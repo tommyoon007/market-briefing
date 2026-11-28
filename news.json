@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-11-28T16:45:18.794665+00:00",
+  "updated_at": "2026-11-28T23:31:14.756077+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "After 'Black October' hacking spree, a new wave of cyberattacks hits the military and spy agencies",
+      "title_ko": "'블랙 옥토버' 해킹 사태 이후, 군과 정보 기관을 겨냥한 새로운 사이버 공격 물결이 몰아치고 있다",
+      "snippet": "Sources told Reuters on Friday that hackers broke into Cloud One, the U.S. Air Force's flagship cloud computing platform.",
+      "snippet_ko": "금요일, 소식통들은 로이터 통신에 해커들이 미 공군의 주력 클라우드 컴퓨팅 플랫폼인 ‘클라우드 원(Cloud One)’에 침입했다고 전했다.",
+      "symbol": "",
+      "sentiment_score": 0.0772,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
+      "cross_verified": true,
+      "published_at": "2026-11-28T18:34:23.000000Z"
+    },
+    {
+      "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
+      "title_ko": "연방 당국, 3년 만에 최대 규모의 금융 폐쇄 조치로 60억 달러 규모 은행을 폐쇄",
+      "snippet": "United Fidelity Bank was shut down by the OCC in the largest financial institution shutdown in two years, with the FDIC valuing its assets at nearly $6 billion.",
+      "snippet_ko": "유나이티드 피델리티 은행은 OCC에 의해 폐쇄되었으며, 이는 2년 만에 발생한 최대 규모의 금융기관 폐쇄 사례로, FDIC는 이 은행의 자산 가치를 약 60억 달러로 평가했다.",
+      "symbol": "",
+      "sentiment_score": -0.8194,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years",
+      "cross_verified": true,
+      "published_at": "2026-11-28T17:57:48.000000Z"
+    },
     {
       "title": "Is Microsoft Office's Moat In Trouble?",
       "title_ko": "마이크로소프트 오피스의 경쟁 우위가 위태로운가?",
@@ -1177,33 +1201,21 @@
       "url": "https://seekingalpha.com/article/4967689-crown-crafts-inc-crws-q2-2027-earnings-call-transcript",
       "cross_verified": true,
       "published_at": "2026-11-13T08:58:59.000000Z"
-    },
-    {
-      "title": "Newmark Appointed to Lead Sale of Two Office Properties in Hong Kong",
-      "title_ko": "뉴마크, 홍콩 내 사무실 부동산 2곳 매각 총괄로 선정",
-      "snippet": "/PRNewswire/ -- Newmark announces that it has been appointed to lead the sale of two Hong Kong office properties: Enterprise Square Three in Kowloon Bay and...",
-      "snippet_ko": "/PRNewswire/ -- 뉴마크(Newmark)는 구룡만(Kowloon Bay)에 위치한 ‘엔터프라이즈 스퀘어 3(Enterprise Square Three)’와... 등 홍콩 내 두 곳의 오피스 건물 매각을 주도할 업체로 선정되었다고 발표했다.",
-      "symbol": "",
-      "sentiment_score": -0.0282,
-      "source": "prnewswire.com",
-      "url": "https://www.prnewswire.com/apac/news-releases/newmark-appointed-to-lead-sale-of-two-office-properties-in-hong-kong-302938321.html",
-      "cross_verified": true,
-      "published_at": "2026-11-13T00:00:00.000000Z"
-    },
-    {
-      "title": "Fortinet, Inc. (FTNT) Presents at BMO Capital Technology and Innovation Leaders Conference Transcript",
-      "title_ko": "포티넷(Fortinet, Inc., FTNT), BMO 캐피털 기술 및 혁신 리더 컨퍼런스에서 발표: 발표 전문",
-      "snippet": "Fortinet, Inc. (FTNT) BMO Capital Technology and Innovation Leaders Conference November 12, 2026 3:15 PM ESTCompany ParticipantsChristiane Ohlgart - Chief...",
-      "snippet_ko": "Fortinet, Inc. (FTNT) BMO 캐피털 기술 및 혁신 리더 컨퍼런스 2026년 11월 12일 오후 3시 15분(미국 동부 표준시) 참가 기업 대표 크리스티아네 올가르트 - 최고...",
-      "symbol": "",
-      "sentiment_score": 0.6235,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967369-fortinet-inc-ftnt-presents-at-bmo-capital-technology-and-innovation-leaders-conference",
-      "cross_verified": true,
-      "published_at": "2026-11-12T23:59:13.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return",
+      "title_ko": "엔비디아, 오라클, 그리고 네오클라우드: 채권 시장은 여전히 경계 태세를 유지하는 반면, 주식 시장은 젠슨 황의 복귀 소식에 안도감을 보이고 있다",
+      "snippet": "Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return",
+      "snippet_ko": "엔비디아, 오라클, 그리고 네오클라우드: 채권 시장은 여전히 경계 태세를 유지하는 반면, 주식 시장은 젠슨 황의 복귀 소식에 안도감을 보이고 있다",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0578,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/portfolio/nvidia-oracle-and-the-neoclouds-bond-markets-remain-wary-while-stock-markets-soothe-on-jensen-huangs-return/article71754365.ece",
+      "cross_verified": true,
+      "published_at": "2026-11-28T18:07:54.000000Z"
+    },
     {
       "title": "Elon Musk says Google willing to rent more compute from SpaceX",
       "title_ko": "일론 머스크, 구글이 스페이스X로부터 더 많은 컴퓨팅 자원을 임대할 의향이 있다고 밝혀",
@@ -2391,18 +2403,6 @@
       "url": "https://fortune.com/2026/11/20/ex-super-micro-exec-cenly-chen-married-nvda-jay-puri-chronoscale-ceo-china-gpu-scandal/",
       "cross_verified": true,
       "published_at": "2026-11-20T15:20:04.000000Z"
-    },
-    {
-      "title": "AI stocks sell off after Anthropic’s record IPO as Wall Street splits on whether it’s the top",
-      "title_ko": "앤트로픽의 사상 최대 규모 기업공개(IPO) 이후 AI 관련주들이 급락하는 가운데, 월가에서는 이것이 정점인지에 대해 의견이 엇갈리고 있다",
-      "snippet": "The Dow fell 1,101 points Thursday as Anthropic closed its debut up 17%. Capital Economics says the falls “have further to run.” Goldman still sees 8,700.",
-      "snippet_ko": "목요일 다우지수는 1,101포인트 하락한 가운데, 앤트로픽은 상장 첫날 17% 상승하며 장을 마감했다. 캐피털 이코노믹스는 이번 하락세가 “아직 더 이어질 것”이라고 전망했다. 골드만삭스는 여전히 8,700을 예상하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2263,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/20/ai-stocks-selloff-anthropic-record-ipo-wall-street-split-top/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T15:19:29.000000Z"
     }
   ]
 }
