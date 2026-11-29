@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-11-29T16:51:35.218130+00:00",
+  "updated_at": "2026-11-29T23:53:40.359156+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Centrica Issues Jobs Warning as UK Rejects Gas-Storage Deal",
+      "title_ko": "영국, 가스 저장 시설 계약 거부함에 따라 센트리카, 고용 경보 발령",
+      "snippet": "Centrica Plc told staff it’s seeking urgent talks with the UK government after the latter rejected a short-term arrangement for supporting its biggest gas storage site this winter, placing jobs at risk.",
+      "snippet_ko": "센트리카(Centrica Plc)는 영국 정부가 올겨울 자사의 최대 가스 저장 시설을 지원하기 위한 단기 조치를 거부함에 따라, 직원들의 일자리가 위태로워진 상황에서 영국 정부와 긴급 협의를 추진 중이라고 밝혔다.",
+      "symbol": "",
+      "sentiment_score": -0.4493,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/centrica-issues-jobs-warning-as-uk-rejects-gas-storage-deal-11795989038623.html",
+      "cross_verified": true,
+      "published_at": "2026-11-29T21:50:38.000000Z"
+    },
+    {
+      "title": "The 10 Cheapest Large-Cap Stocks This Week",
+      "title_ko": "이번 주 가장 저렴한 대형주 10종목",
+      "snippet": "This week’s Acquirer’s Multiple® Large-Cap screen remains dominated by energy companies, which account for six of the 10 cheapest stocks . Equinor (EQNR) retains first place, followed by Petrobras (PB",
+      "snippet_ko": "이번 주 ‘Acquirer’s Multiple®’ 대형주 선별 결과에서는 여전히 에너지 기업들이 주를 이루고 있으며, 가장 저렴한 10개 종목 중 6개가 에너지 기업이다. 에퀴노르(EQNR)가 1위를 유지했고, 그 뒤를 페트로브라스(PB)가 이었다.",
+      "symbol": "",
+      "sentiment_score": 0.6908,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/11/the-10-cheapest-large-cap-stocks-this-week-5/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T20:34:11.000000Z"
+    },
     {
       "title": "TimesSquare International Small Cap Strategy Q3 2026 Commentary",
       "title_ko": "타임스스퀘어 인터내셔널 소형주 전략 2026년 3분기 분석 보고서",
@@ -1177,33 +1201,45 @@
       "url": "https://www.livemint.com/money/personal-finance/indias-biggest-small-cap-mutual-fund-adds-8-stocks-exits-4-in-october-2026-itc-tops-fresh-buys-expense-ratio-rises-11794625744671.html",
       "cross_verified": true,
       "published_at": "2026-11-14T04:35:31.000000Z"
-    },
-    {
-      "title": "Stantec Inc. 2026 Q3 - Results - Earnings Call Presentation",
-      "title_ko": "Stantec Inc. 2026년 3분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-11-13. The following slide deck was published by Stantec Inc.",
-      "snippet_ko": "2026년 11월 13일. 다음 슬라이드 자료는 Stantec Inc.에서 발간한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968022-stantec-inc-2026-q3-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-11-13T22:29:36.000000Z"
-    },
-    {
-      "title": "Stantec Inc. (STN:CA) Q3 2026 Earnings Call Transcript",
-      "title_ko": "Stantec Inc. (STN:CA) 2026년 3분기 실적 발표 전화 회의 기록",
-      "snippet": "Stantec Inc. (STN:CA) Q3 2026 Earnings Call November 13, 2026 8:00 AM ESTCompany ParticipantsSusan Reisbord - President, CEO & Non-Independent...",
-      "snippet_ko": "Stantec Inc. (STN:CA) 2026년 3분기 실적 발표 전화회의 2026년 11월 13일 오전 8:00 (미국 동부 표준시) 회사 참석자: Susan Reisbord - 사장, CEO 및 비독립 이사...",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967831-stantec-inc-stn-ca-q3-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-13T22:28:58.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "A Chip Shot From the 200-Day: Can Santa Deliver?",
+      "title_ko": "200일 이동평균선에서 칩 샷: 산타가 선물을 가져다줄 수 있을까?",
+      "snippet": "The AI trade is showing signs of life, the major averages have bounced sharply, and the S&P 500 is approaching a critical technical inflection point. The bounce off the November 20 lows has been impressive, led largely by some of the more beaten-down names in the AI and mega-cap universe. Nvidia has rallied 20.9 percent…",
+      "snippet_ko": "AI 관련주가 활기를 되찾는 조짐을 보이고 있으며, 주요 지수들은 급반등했고, S&P 500 지수는 기술적 관점에서 중요한 전환점에 다가가고 있습니다. 지난 11월 20일 저점에서 시작된 반등세는 인상적이었으며, 이는 주로 AI 및 초대형주 부문에서 상대적으로 큰 타격을 입었던 종목들이 주도했다. 엔비디아는 20.9% 급등했다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1113,
+      "source": "global-macro-monitor.com",
+      "url": "https://global-macro-monitor.com/2026/11/29/a-chip-shot-from-the-200-day-can-santa-deliver/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T22:44:46.000000Z"
+    },
+    {
+      "title": "Value Options: Can Nvidia Keep Its Margins When Its Customers Build Their Own Chips?",
+      "title_ko": "가치 분석: 고객사가 자체 칩을 개발할 경우 엔비디아는 마진을 유지할 수 있을까?",
+      "snippet": "During their recent episode of the Value Options Podcast, Travis and Carlisle discussed: Can Nvidia Sustain Its Margins as Big Tech Builds Its Own Chips? Are Apple, Costco and Walmart Becoming Overval",
+      "snippet_ko": "최근 방송된 ‘Value Options 팟캐스트’에서 트래비스와 칼라일은 다음과 같은 주제를 다뤘습니다. ‘빅테크 기업들이 자체 칩을 개발하는 상황에서 엔비디아가 마진을 유지할 수 있을까?’, ‘애플, 코스트코, 월마트의 주가가 과대평가되고 있는 것일까?’",
+      "symbol": "AAPL",
+      "sentiment_score": 0.7202,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/11/value-options-can-nvidia-keep-its-margins-when-its-customers-build-their-own-chips/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T20:33:19.000000Z"
+    },
+    {
+      "title": "VALUE: After Hours (S08 E40): Raoul Pal: \"Economic History Is Over.\" The Exponential Age Has Begun",
+      "title_ko": "VALUE: After Hours (시즌 8, 40화): 라울 팔: “경제사의 시대는 끝났다.” 기하급수적 시대가 시작되었다",
+      "snippet": "During their recent episode, Tobias Carlisle and Raoul Pal discussed: Raoul Pal’s Everything Code: How Debt and Currency Debasement Drive Markets How AI and Robotics Could Transform Investing Bitcoin",
+      "snippet_ko": "최근 방송에서 토비아스 칼라일(Tobias Carlisle)과 라울 팔(Raoul Pal)은 다음과 같은 주제를 다뤘습니다: 라울 팔의 『Everything Code: 부채와 통화 가치 하락이 시장을 움직이는 방식』, AI와 로봇공학이 투자와 비트코인을 어떻게 변화시킬 수 있는지",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6438,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/11/value-after-hours-s08-e18-4/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T20:32:58.000000Z"
+    },
     {
       "title": "“Most value creation is in private markets\"",
       "title_ko": "“가치 창출의 대부분은 사모 시장에서 이루어집니다”",
@@ -2367,42 +2403,6 @@
       "url": "https://www.investors.com/news/technology/crowdstrike-zscaler-merger-create-cybersecurity-giant/",
       "cross_verified": true,
       "published_at": "2026-11-20T23:56:14.000000Z"
-    },
-    {
-      "title": "BNP Paribas sees ‘panic selling’ as the AI selloff drags the S&P 500 into a correction and wipes out the Nasdaq’s 2026 gains",
-      "title_ko": "BNP 파리바는 AI 관련 주가 급락으로 S&P 500 지수가 조정 국면에 접어들고 나스닥의 2026년 상승분을 모두 날려버리자 이를 ‘공황 매도’로 보고 있다.",
-      "snippet": "The S&P 500 and Dow slid more than 10% below their records Friday as the AI selloff spread. Some on Wall Street called it panic.",
-      "snippet_ko": "금요일, 인공지능(AI) 관련 매도세가 확산되면서 S&P 500 지수와 다우 지수가 사상 최고치보다 10% 이상 하락했다. 월가의 일부에서는 이를 ‘공황’이라고 표현했다.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.3437,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T21:38:50.000000Z"
-    },
-    {
-      "title": "When Will Buy the Dip Stop Working?",
-      "title_ko": "‘저점 매수’ 전략은 언제 더 이상 통하지 않게 될까?",
-      "snippet": "What will it take for investors to stop buying the dip?",
-      "snippet_ko": "투자자들이 ‘저점 매수’를 멈추려면 무엇이 필요할까?",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2901,
-      "source": "awealthofcommonsense.com",
-      "url": "https://awealthofcommonsense.com/2026/11/when-hubris-fails/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T21:30:47.000000Z"
-    },
-    {
-      "title": "Broadcom sinks 12% as Google trims 2027 TPU orders, tech stocks drop",
-      "title_ko": "구글이 2027년 TPU 주문량을 줄이면서 브로드컴 주가가 12% 급락, 기술주 전반이 하락세를 보임",
-      "snippet": "Broadcom shares fall 12.1% after Google reportedly cuts planned 2027 orders for Broadcom-designed TPU 8i chips by about 1 million units, or roughly 20%.",
-      "snippet_ko": "구글이 브로드컴이 설계한 TPU 8i 칩에 대한 2027년 예정 주문량을 약 100만 개, 즉 대략 20% 가량 줄였다는 보도가 나온 후 브로드컴 주가가 12.1% 하락했다.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.2732,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4675350-broadcom-sinks-12-as-google-trims-2027-tpu-orders-tech-stocks-drop",
-      "cross_verified": true,
-      "published_at": "2026-11-20T21:25:08.000000Z"
     }
   ]
 }
