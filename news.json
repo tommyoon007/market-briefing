@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-11-29T06:50:39.920359+00:00",
+  "updated_at": "2026-11-29T16:51:35.218130+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "TimesSquare International Small Cap Strategy Q3 2026 Commentary",
+      "title_ko": "타임스스퀘어 인터내셔널 소형주 전략 2026년 3분기 분석 보고서",
+      "snippet": "During this quarter, the International Small Cap strategy underperformed the MSCI EAFE Small Cap Index.",
+      "snippet_ko": "이번 분기 동안, 국제 소형주 전략은 MSCI EAFE 소형주 지수보다 저조한 성과를 기록했습니다.",
+      "symbol": "",
+      "sentiment_score": 0.5859,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4972849-timessquare-international-small-cap-strategy-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-11-29T15:24:00.000000Z"
+    },
+    {
+      "title": "Why SocGen says stocks won't see a sustained rally until March",
+      "title_ko": "소시에테 제네랄이 3월까지는 주가가 지속적인 상승세를 보이지 않을 것이라고 말하는 이유",
+      "snippet": "Investors shouldn't expect a lasting stock rally until next March, with coming Fed rate hikes standing in the way of a new bull run, SocGen said.",
+      "snippet_ko": "소시에테 제네랄(SocGen)은 다가오는 연준의 금리 인상이 새로운 강세장의 발목을 잡을 것으로 보아, 투자자들은 내년 3월까지는 지속적인 주가 상승세를 기대해서는 안 된다고 밝혔다.",
+      "symbol": "",
+      "sentiment_score": 0.2303,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
+      "cross_verified": true,
+      "published_at": "2026-11-29T15:10:01.000000Z"
+    },
+    {
+      "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
+      "title_ko": "스페이스X부터 저지 마이크스까지, 기업들은 마침내 개인 투자자들을 진지하게 받아들이기 시작했다",
+      "snippet": "Everyday investors are getting a bigger slice of IPOs as companies look for shareholders willing to stick around.",
+      "snippet_ko": "기업들이 장기적으로 투자해 줄 주주들을 찾으면서, 일반 투자자들이 기업공개(IPO)에서 차지하는 비중이 점점 커지고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.6124,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/11/29/rise-of-retail-investors-ipo-market-spacex-robinhood-wall-street-investment-banks/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T15:00:00.000000Z"
+    },
     {
       "title": "Binance widens stock trading in push into traditional finance",
       "title_ko": "바이낸스, 전통 금융 시장 진출을 위해 주식 거래 서비스 확대",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4967831-stantec-inc-stn-ca-q3-2026-earnings-call-transcript",
       "cross_verified": true,
       "published_at": "2026-11-13T22:28:58.000000Z"
-    },
-    {
-      "title": "The RMR Group Inc. (RMR) Q4 2026 Earnings Call Transcript",
-      "title_ko": "RMR 그룹(RMR) 2026년 4분기 실적 발표 전화 회의 기록",
-      "snippet": "The RMR Group Inc. (RMR) Q4 2026 Earnings Call November 13, 2026 11:00 AM ESTCompany ParticipantsBryan Maher - Senior VP & Head of Investor...",
-      "snippet_ko": "RMR 그룹(RMR) 2026년 4분기 실적 발표 컨퍼런스 콜, 2026년 11월 13일 오전 11:00(미국 동부 표준시) 회사 측 참석자: 브라이언 마허 - 수석 부사장 겸 투자자 관계 총괄...",
-      "symbol": "",
-      "sentiment_score": 0.4329,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967928-the-rmr-group-inc-rmr-q4-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-13T22:28:54.000000Z"
-    },
-    {
-      "title": "Companhia Energética de Minas Gerais - CEMIG (CIG) Q3 2026 Earnings Call Transcript",
-      "title_ko": "미나스 제라이스 에너지 회사 - CEMIG (CIG) 2026년 3분기 실적 발표 전화 회의 기록",
-      "snippet": "Companhia Energética de Minas Gerais - CEMIG (CIG) Q3 2026 Earnings Call November 13, 2026 9:00 AM ESTCompany ParticipantsCarolina Senna - Investor...",
-      "snippet_ko": "미나스 제라이스 에너지 회사 - CEMIG (CIG) 2026년 3분기 실적 발표 전화 회의 2026년 11월 13일 오전 9:00 (미국 동부 표준시) 회사 참가자: 캐롤라이나 세나 - 투자자...",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967863-companhia-energetica-de-minas-gerais-cemig-cig-q3-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-13T16:48:53.000000Z"
-    },
-    {
-      "title": "Zai Lab Limited (ZLAB) Discusses ZL-1503 Phase 1 Data and Atopic Dermatitis Development Plans Transcript",
-      "title_ko": "Zai Lab Limited(ZLAB), ZL-1503 1상 임상시험 데이터 및 아토피 피부염 치료제 개발 계획에 대해 논의한 회의록",
-      "snippet": "Zai Lab Limited (ZLAB) Discusses ZL-1503 Phase 1 Data and Atopic Dermatitis Development Plans November 13, 2026 8:00 AM ESTCompany ParticipantsRafael Amado...",
-      "snippet_ko": "Zai Lab Limited(ZLAB), ZL-1503 1상 임상 데이터 및 아토피 피부염 치료제 개발 계획 논의 2026년 11월 13일 오전 8:00(미국 동부 표준시) 참가 기업 대표 라파엘 아마도...",
-      "symbol": "",
-      "sentiment_score": 0.2953,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967815-zai-lab-limited-zlab-discusses-zlminus-1503-phase-1-data-and-atopic-dermatitis-development",
-      "cross_verified": true,
-      "published_at": "2026-11-13T16:39:16.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "“Most value creation is in private markets\"",
+      "title_ko": "“가치 창출의 대부분은 사모 시장에서 이루어집니다”",
+      "snippet": "Hamilton Lane managing director direct equity team Jay Rosenberger explains how stock market volatility affects private markets, which sectors look promising, and why M&A activity will pick up and warns that investors without exposure to private markets will miss opportunities”",
+      "snippet_ko": "해밀턴 레인(Hamilton Lane)의 다이렉트 에쿼티 팀 전무이사 제이 로젠버거는 주식 시장의 변동성이 사모 시장에 어떤 영향을 미치는지, 어떤 부문이 유망한지, 그리고 M&A 활동이 왜 활성화될 것인지에 대해 설명하며, 사모 시장에 투자하지 않은 투자자들은 기회를 놓치게 될 것이라고 경고했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6411,
+      "source": "en.globes.co.il",
+      "url": "https://en.globes.co.il/en/article-most-value-creation-is-in-private-markets-1001565385",
+      "cross_verified": true,
+      "published_at": "2026-11-29T13:42:00.000000Z"
+    },
+    {
+      "title": "Intel Stock $57.40: Down 12.7% in November Into Month-End",
+      "title_ko": "인텔 주가 57.40달러: 11월 들어 월말까지 12.7% 하락",
+      "snippet": "Intel (INTC) closed at $57.40 on 27 November, up 11.9 percent for the week but down 12.7 percent in November. Marvell and jobs data this week; bull $62.50, bear $51.28.",
+      "snippet_ko": "인텔(INTC)은 11월 27일 종가 57.40달러를 기록했으며, 주간 기준 11.9% 상승했으나 11월 한 달 동안은 12.7% 하락했다. 이번 주에는 마벨(Marvell) 실적 발표와 고용 지표가 예정되어 있다. 강세 전망가는 62.50달러, 약세 전망가는 51.28달러다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1424,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-57-sunday-week-ahead-down-12-7-percent-in-november-bull-62-bear-51/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T13:14:11.000000Z"
+    },
+    {
+      "title": "Rare Earth Metals: List of 17, Uses, Prices and China",
+      "title_ko": "희토류 금속: 17가지 목록, 용도, 가격 및 중국",
+      "snippet": "Rare earth metals explained: the 17 elements, their uses, 2025 prices for 15 of them, who mines and refines them, and which China export rules apply.",
+      "snippet_ko": "희토류 금속 총정리: 17가지 원소, 용도, 그중 15가지 원소의 2025년 예상 가격, 채굴 및 정제 업체, 그리고 적용되는 중국의 수출 규정.",
+      "symbol": "MP",
+      "sentiment_score": -0.0417,
+      "source": "equedia.com",
+      "url": "https://equedia.com/rare-earth-metals",
+      "cross_verified": true,
+      "published_at": "2026-11-29T12:30:17.000000Z"
+    },
+    {
+      "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+      "title_ko": "AI 관련주 급등락, 연준 금리 인상 우려: 다음 주 월스트리트에서 투자자들이 주목할 점",
+      "snippet": "US stocks are heading into a crucial week as investors brace for November employment data and fresh signals on the Federal Reserve's interest rate",
+      "snippet_ko": "투자자들이 11월 고용 지표와 연방준비제도(Fed)의 금리 정책에 대한 새로운 신호를 주시하는 가운데, 미국 증시는 중요한 한 주를 맞이하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2105,
+      "source": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/ai-stock-turmoil-fed-rate-fears-what-investors-are-watching-on-wall-street-next-week/articleshow/136269459.cms",
+      "cross_verified": true,
+      "published_at": "2026-11-29T14:43:34.000000Z"
+    },
+    {
+      "title": "AI’s next great opportunity is in the physical world",
+      "title_ko": "AI의 다음 큰 기회는 현실 세계에 있다",
+      "snippet": "As competing on frontier models becomes prohibitively expensive, founders are finding new opportunities at the intersection of AI, manufacturing, energy, and mobility.",
+      "snippet_ko": "최첨단 모델 분야에서 경쟁하는 데 드는 비용이 감당하기 어려울 정도로 높아짐에 따라, 창업자들은 AI, 제조, 에너지, 모빌리티가 교차하는 지점에서 새로운 기회를 모색하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2263,
+      "source": "fastcompany.com",
+      "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "cross_verified": true,
+      "published_at": "2026-11-29T14:00:00.000000Z"
+    },
     {
       "title": "Nvidia, Oracle and the Neoclouds: Bond markets remain wary, while stock markets soothe on Jensen Huang’s return",
       "title_ko": "엔비디아, 오라클, 그리고 네오클라우드: 채권 시장은 여전히 경계 태세를 유지하는 반면, 주식 시장은 젠슨 황의 복귀 소식에 안도감을 보이고 있다",
@@ -2343,66 +2403,6 @@
       "url": "https://seekingalpha.com/news/4675350-broadcom-sinks-12-as-google-trims-2027-tpu-orders-tech-stocks-drop",
       "cross_verified": true,
       "published_at": "2026-11-20T21:25:08.000000Z"
-    },
-    {
-      "title": "Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?",
-      "title_ko": "다우존스 선물: 엔비디아와 앤트로픽 여파로 시장, 코로나19 이후 최악의 한 주 기록. ‘공포 지수’가 희망을 줄 수 있을까?",
-      "snippet": "Dow Jones futures: The Dow Jones and Nasdaq had their worst week since March 2020., fueled by Nvidia and Anthropic. A fear gauge is soaring.",
-      "snippet_ko": "다우존스 선물: 엔비디아와 앤트로픽의 영향으로 다우존스와 나스닥은 2020년 3월 이후 최악의 한 주를 보냈다. 공포 지수가 급등하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.6597,
-      "source": "investors.com",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-worst-week-covid-nvidia-anthropic-vix-fear-gauge/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T21:49:14.000000Z"
-    },
-    {
-      "title": "Nvidia Overtaken by Alphabet Amid Leadership Turmoil; US-China Trade Talks Intensify",
-      "title_ko": "경영진 혼란 속 엔비디아, 알파벳에 추월당해… 미·중 무역 협상 격화",
-      "snippet": "Nvidia (NVDA) surrendered its position as the third-most valuable US public company to Google-parent Alphabet (GOOGL) on Friday. The chipmaker's market",
-      "snippet_ko": "엔비디아(NVDA)는 금요일, 미국 상장 기업 시가총액 3위 자리를 구글의 모회사인 알파벳(GOOGL)에 내주었다. 이 반도체 제조사의 시가총액은",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.3816,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/nvidia-overtaken-by-alphabet-amid-leadership-turmoil-us-china-trade-talks-intensify/75025/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T15:38:13.000000Z"
-    },
-    {
-      "title": "Tech Sector Volatility and Retail Earnings Take Center Stage This Friday",
-      "title_ko": "이번 금요일, 기술주 변동성과 소매업체 실적 발표가 주목받을 전망",
-      "snippet": "The U.S. stock market enters Friday, November 20th, 2026, with a cautious tone as investors navigate a landscape defined by significant volatility in the",
-      "snippet_ko": "2026년 11월 20일 금요일, 미국 증시는 투자자들이 [ ]의 상당한 변동성이 특징인 시장 상황을 헤쳐나가는 가운데 신중한 분위기 속에서 장을 열었다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.3478,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-volatility-and-retail-earnings-take-center-stage-this-friday/75016/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T14:07:13.000000Z"
-    },
-    {
-      "title": "Anthropic’s Nasdaq Debut Sparks Buying Rush Among Indian Retail Investors",
-      "title_ko": "앤트로픽의 나스닥 상장 소식에 인도 개인 투자자들 사이에서 매수 열풍이 일고 있다",
-      "snippet": "For much of the AI boom, direct investments in companies such as Anthropic and OpenAI have been largely limited to VC firms, institutional investors, and wealthy individuals",
-      "snippet_ko": "AI 붐이 일던 기간 대부분 동안, Anthropic이나 OpenAI와 같은 기업에 대한 직접 투자는 주로 벤처캐피털(VC) 회사, 기관 투자자, 그리고 부유한 개인 투자자들로 제한되어 왔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3554,
-      "source": "inc42.com",
-      "url": "https://inc42.com/buzz/anthropics-nasdaq-debut-sparks-buying-rush-among-indian-retail-investors/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T13:42:49.000000Z"
-    },
-    {
-      "title": "Ex-Super Micro exec married to Nvidia’s former sales chief says she took CEO job days before smuggling scandal broke",
-      "title_ko": "엔비디아의 전 영업 총괄과 결혼한 슈퍼마이크로 전 임원은 밀수 스캔들이 터지기 며칠 전에 CEO 직을 맡았다고 밝혔다",
-      "snippet": "ChronoScale, which is majority owned by Applied Digital, is sending $200 million to Super Micro through a subsidiary to pay for GPUs, a filing this week shows.",
-      "snippet_ko": "애플라이드 디지털이 지분의 과반수를 보유한 크로노스케일(ChronoScale)이 GPU 대금을 지급하기 위해 자회사를 통해 슈퍼 마이크로(Super Micro)에 2억 달러를 송금하고 있는 것으로, 이번 주 제출된 서류에 따르면 밝혀졌다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1655,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/20/ex-super-micro-exec-cenly-chen-married-nvda-jay-puri-chronoscale-ceo-china-gpu-scandal/",
-      "cross_verified": true,
-      "published_at": "2026-11-20T15:20:04.000000Z"
     }
   ]
 }
