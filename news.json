@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-11-28T23:31:14.756077+00:00",
+  "updated_at": "2026-11-29T06:50:39.920359+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Binance widens stock trading in push into traditional finance",
+      "title_ko": "바이낸스, 전통 금융 시장 진출을 위해 주식 거래 서비스 확대",
+      "snippet": "Binance expands into traditional finance with HK stock/ETF trading, signaling crypto-to-mainstream market convergence.",
+      "snippet_ko": "바이낸스가 홍콩 주식 및 ETF 거래를 통해 전통 금융 분야로 사업을 확장하며, 암호화폐와 주류 시장의 융합을 예고하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.5423,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance/article71757064.ece",
+      "cross_verified": true,
+      "published_at": "2026-11-29T06:33:28.000000Z"
+    },
+    {
+      "title": "8th Pay Commission: ₹2.4-3 lakh crore expenditure — Here's how much 8th CPC could cost the Indian government",
+      "title_ko": "제8차 급여위원회: 2.4~3 라크 크로르 루피의 지출 — 제8차 급여위원회가 인도 정부에 얼마나 많은 비용을 초래할지 살펴보자",
+      "snippet": "8th Pay Commission: Implementation of the 8th CPC could add between ₹2.4 lakh crore to 3 lakh crore to the Indian government's additional expenditure burden in FY28, according to research reports.",
+      "snippet_ko": "제8차 급여위원회: 연구 보고서에 따르면, 제8차 급여위원회(CPC)의 시행으로 인해 2028 회계연도에 인도 정부의 추가 지출 부담이 2.4 lakh crore에서 3 lakh crore까지 늘어날 수 있는 것으로 나타났다.",
+      "symbol": "",
+      "sentiment_score": 0.0772,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/money/8th-pay-commission-rs-2-4-trillion-3-lakh-crore-additional-expenditure-how-much-8th-cpc-could-cost-the-indian-government-11795925019719.html",
+      "cross_verified": true,
+      "published_at": "2026-11-29T06:29:30.000000Z"
+    },
+    {
+      "title": "What Is It, Vs VOO & iShares, 4 Examples",
+      "title_ko": "이 상품이란 무엇인가, VOO 및 iShares와의 비교, 4가지 예시",
+      "snippet": "Guide to what is SPDR. Here, we explain the concept along with its differences with VOO and iShares and its examples.",
+      "snippet_ko": "SPDR에 대한 안내. 여기서는 SPDR의 개념과 VOO 및 iShares와의 차이점, 그리고 구체적인 사례를 설명합니다.",
+      "symbol": "",
+      "sentiment_score": 0.2123,
+      "source": "wallstreetmojo.com",
+      "url": "https://www.wallstreetmojo.com/spdr/",
+      "cross_verified": true,
+      "published_at": "2026-11-29T05:30:00.000000Z"
+    },
     {
       "title": "After 'Black October' hacking spree, a new wave of cyberattacks hits the military and spy agencies",
       "title_ko": "'블랙 옥토버' 해킹 사태 이후, 군과 정보 기관을 겨냥한 새로운 사이버 공격 물결이 몰아치고 있다",
@@ -1165,42 +1201,6 @@
       "url": "https://seekingalpha.com/article/4967815-zai-lab-limited-zlab-discusses-zlminus-1503-phase-1-data-and-atopic-dermatitis-development",
       "cross_verified": true,
       "published_at": "2026-11-13T16:39:16.000000Z"
-    },
-    {
-      "title": "Crown Crafts outlines warehouse consolidation around April to May 2028 while focusing on higher-margin mix",
-      "title_ko": "크라운 크래프트는 2028년 4월에서 5월경 창고 통합 계획을 발표하는 한편, 마진이 높은 제품 구성에 주력하고 있다.",
-      "snippet": "Crown Crafts Q2 sales fell to $19 million from $23.7 million, while gross margin rose to 32% (30.9% adjusted) and EPS reached $0.12 amid soft demand.",
-      "snippet_ko": "크라운 크래프트의 2분기 매출은 2,370만 달러에서 1,900만 달러로 감소한 반면, 수요 부진 속에서도 매출총이익률은 32%(조정 기준 30.9%)로 상승했고 주당순이익(EPS)은 0.12달러를 기록했다.",
-      "symbol": "",
-      "sentiment_score": 0.2572,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4672195-crown-crafts-outlines-warehouse-consolidation-around-april-to-may-2028-while-focusing-on",
-      "cross_verified": true,
-      "published_at": "2026-11-13T08:59:53.000000Z"
-    },
-    {
-      "title": "Smith Micro forecasts Q4 revenue of $5.4M-$5.6M while expanding SafePath Connect and SafePath OS deployments",
-      "title_ko": "스미스 마이크로는 ‘세이프패스 커넥트(SafePath Connect)’와 ‘세이프패스 OS(SafePath OS)’의 도입을 확대하는 가운데, 4분기 매출이 540만~560만 달러에 달할 것으로 전망했다.",
-      "snippet": "Smith Micro Software Q3 revenue rises 16% sequentially to $5.0 million; it expects Q4 revenue of $5.4 million-$5.6 million and 81%-83% gross margin.",
-      "snippet_ko": "스미스 마이크로 소프트웨어의 3분기 매출은 전분기 대비 16% 증가한 500만 달러를 기록했으며, 4분기 매출은 540만~560만 달러, 매출총이익률은 81%~83%에 달할 것으로 전망하고 있다.",
-      "symbol": "",
-      "sentiment_score": -0.1739,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4672194-smith-micro-forecasts-q4-revenue-of-5_4m-5_6m-while-expanding-safepath-connect-and-safepath",
-      "cross_verified": true,
-      "published_at": "2026-11-13T08:59:50.000000Z"
-    },
-    {
-      "title": "Crown Crafts, Inc. (CRWS) Q2 2027 Earnings Call Transcript",
-      "title_ko": "크라운 크래프트(Crown Crafts, Inc., CRWS) 2027년 2분기 실적 발표 회의록",
-      "snippet": "Crown Crafts, Inc. (CRWS) Q2 2027 Earnings Call November 12, 2026 5:00 PM ESTCompany ParticipantsOlivia Elliott - CEO, President & DirectorConference...",
-      "snippet_ko": "Crown Crafts, Inc. (CRWS) 2027년 2분기 실적 발표 전화회의 2026년 11월 12일 오후 5:00 (미국 동부 표준시) 회사 참석자: 올리비아 엘리엇 - CEO, 사장 겸 이사 컨퍼런스...",
-      "symbol": "",
-      "sentiment_score": 0.0333,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4967689-crown-crafts-inc-crws-q2-2027-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-13T08:58:59.000000Z"
     }
   ],
   "portfolio_news": [
