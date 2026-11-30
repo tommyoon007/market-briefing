@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-11-30T07:34:50.973402+00:00",
+  "updated_at": "2026-11-30T21:03:50.385463+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Sol-Gel Technologies Ltd. (SLGL) Discusses Positive Phase III Results for Patidegib Gel in Gorlin Syndrome Transcript",
+      "title_ko": "솔-젤 테크놀로지스(Sol-Gel Technologies Ltd., SLGL), 고를린 증후군 치료제 ‘파티데기브 젤’의 긍정적인 3상 임상시험 결과에 대해 논의한 회의록",
+      "snippet": "Sol-Gel Technologies Ltd. (SLGL) Discusses Positive Phase III Results for Patidegib Gel in Gorlin Syndrome November 30, 2026 8:00 AM ESTCompany...",
+      "snippet_ko": "솔-젤 테크놀로지스(Sol-Gel Technologies Ltd., SLGL), 고를린 증후군 치료제 ‘파티데기브 젤’의 긍정적인 3상 임상시험 결과에 대해 논의 2026년 11월 30일 오전 8:00(미국 동부 표준시) 회사...",
+      "symbol": "",
+      "sentiment_score": 0.5574,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973141-sol-gel-technologies-ltd-slgl-discusses-positive-phase-iii-results-for-patidegib-gel-in",
+      "cross_verified": true,
+      "published_at": "2026-11-30T20:01:20.000000Z"
+    },
+    {
+      "title": "Franklin Federal Intermediate-Term Tax-Free Income Fund Q3 2026 Commentary",
+      "title_ko": "프랭클린 연방 중기 무과세 소득 펀드 2026년 3분기 분석 보고서",
+      "snippet": "Over the quarter, Franklin Federal Intermediate-Term Tax-Free Income Fund fared better than its benchmark, the Bloomberg Municipal 1-15 Year Index.",
+      "snippet_ko": "이번 분기 동안 프랭클린 연방 중기 면세 소득 펀드는 벤치마크인 블룸버그 지방채 1~15년 지수보다 더 좋은 성과를 거두었습니다.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973197-franklin-federal-intermediate-term-tax-free-income-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-11-30T19:27:00.000000Z"
+    },
     {
       "title": "Abbott Laboratories: Libre's Slowdown Is Priced In, But Not The Spin-Off",
       "title_ko": "애보트 래버러토리스: 리브레의 성장 둔화는 주가에 이미 반영되었으나, 분사 계획은 그렇지 않다",
@@ -1177,33 +1201,69 @@
       "url": "https://www.insidermonkey.com/news/should-you-sell-texas-pacific-land-tpl-now-that-the-blue-wave-is-here-1865753/",
       "cross_verified": true,
       "published_at": "2026-11-14T17:22:17.000000Z"
-    },
-    {
-      "title": "US-China Trade Council Convenes to Discuss $60 Billion Tariff-Reduction Package",
-      "title_ko": "미·중 무역협의회, 600억 달러 규모의 관세 인하 패키지 논의 위해 소집",
-      "snippet": "The United States and China held the first official meeting of their newly established Trade Council via video link on Friday, November 13, 2025. The",
-      "snippet_ko": "미국과 중국은 2025년 11월 13일 금요일, 화상 회의를 통해 새로 설립된 무역협의회의 첫 공식 회의를 개최했다. 이",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-china-trade-council-convenes-to-discuss-60-billion-tariff-reduction-package/74686/",
-      "cross_verified": true,
-      "published_at": "2026-11-14T12:08:17.000000Z"
-    },
-    {
-      "title": "Procter & Gamble: When Defense Becomes Risky",
-      "title_ko": "프록터 앤 갬블: 방어가 위험 요소로 변할 때",
-      "snippet": "Analyst reiterates a Sell rating on Procter & Gamble: its 24.10x forward P/E looks elevated as Q1 core gross margin ex-FX contracted 150 basis points.",
-      "snippet_ko": "한 애널리스트가 프록터 앤 갬블(Procter & Gamble)에 대해 ‘매도’ 투자의견을 재확인했다. 1분기 환율 변동을 제외한 핵심 매출총이익률이 150 베이시스 포인트 감소함에 따라, 향후 예상 주가수익비율(P/E) 24.10배는 높은 수준으로 보인다.",
-      "symbol": "",
-      "sentiment_score": 0.885,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968181-procter-and-gamble-when-defense-becomes-risky",
-      "cross_verified": true,
-      "published_at": "2026-11-14T11:47:20.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Texas’ ‘Y’all Street’ asks SEC to scrap Wall Street rules so bosses keep voting control",
+      "title_ko": "텍사스의 ‘Y’all Street’는 경영진이 의결권을 유지할 수 있도록 SEC에 월가 규정을 폐지해 줄 것을 요청했다",
+      "snippet": "“Y’all Street” in Texas is launching a brazen raid on Wall Street’s old guard, asking federal regulators Monday to let corporate bosses grab super-voting control of their companies even after they go public.",
+      "snippet_ko": "텍사스의 ‘Y’all Street’가 월스트리트의 기성 세력에 대담한 공세를 펼치며, 월요일 연방 규제 당국에 기업 최고경영자들이 상장 후에도 자사의 초다수 의결권을 확보할 수 있도록 허용해 줄 것을 요청했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4188,
+      "source": "nypost.com",
+      "url": "https://nypost.com/2026/11/30/business/texas-yall-street-asks-sec-to-scrap-wall-street-rules-so-bosses-keep-voting-control/",
+      "cross_verified": true,
+      "published_at": "2026-11-30T19:19:54.000000Z"
+    },
+    {
+      "title": "Netflix Hires Former Warner Bros. Film Chiefs for New Label",
+      "title_ko": "넷플릭스, 신규 레이블 출범을 위해 전 워너브라더스 영화 부문 임원들 영입",
+      "snippet": "Netflix Inc. is hiring former Warner Bros. film studio chiefs Michael De Luca and Pamela Abdy to form a new film production label.",
+      "snippet_ko": "넷플릭스(Netflix Inc.)는 워너브라더스(Warner Bros.)의 전 영화 스튜디오 책임자인 마이클 드 루카와 파멜라 압디를 영입해 새로운 영화 제작 레이블을 출범시킬 예정이다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.1405,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/netflix-hires-former-warner-bros-film-chiefs-for-new-label-11796064025424.html",
+      "cross_verified": true,
+      "published_at": "2026-11-30T18:40:24.000000Z"
+    },
+    {
+      "title": "Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack",
+      "title_ko": "알파벳: 시장은 완전한 AI 스택이 아닌 검색 기업으로서의 가치를 반영하고 있다",
+      "snippet": "Analyst rates Alphabet a relative Buy at 14.5x CY2027 core EV/EBIT, with Cloud up 103% year over year and TPU sales set to scale in 2027.",
+      "snippet_ko": "한 애널리스트는 알파벳에 대해 2027 회계연도 핵심 EV/EBIT 배수 14.5배를 기준으로 ‘상대적 매수’ 등급을 부여했으며, 클라우드 부문 매출이 전년 대비 103% 증가했고 2027년에는 TPU 매출이 확대될 전망이라고 밝혔다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.4919,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973177-alphabet-market-pricing-search-company-not-full-ai-stack",
+      "cross_verified": true,
+      "published_at": "2026-11-30T18:26:09.000000Z"
+    },
+    {
+      "title": "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’",
+      "title_ko": "주식 시장 전망: 조정 국면은 끝났으며, ‘강세장의 다음 국면이 시작되고 있다’",
+      "snippet": "“Hesitation often leads to participants getting hurt or simply losing,” Morgan Stanley said. “Now is one of those times to trust the process and step in.”",
+      "snippet_ko": "모건 스탠리는 “주저하는 태도는 종종 참가자들이 부상을 입거나 단순히 패배로 이어지곤 한다”며, “지금이야말로 과정을 믿고 나서야 할 때 중 하나”라고 말했다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.0083,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/11/30/stock-market-outlook-correction-bottom-next-phase-bull-market-fed-rate-hikes-ai-shares/",
+      "cross_verified": true,
+      "published_at": "2026-11-30T17:09:31.000000Z"
+    },
+    {
+      "title": "Tech and AI Surge Leads Markets Higher to Close Out November",
+      "title_ko": "기술주와 AI 관련주 급등에 힘입어 11월 마지막 날 증시 상승 마감",
+      "snippet": "The U.S. stock market showed resilient momentum during midday trading on Monday, November 30th, 2026, as investors looked to wrap up the month on a high note.",
+      "snippet_ko": "2026년 11월 30일 월요일 정오 거래에서 미국 증시는 투자자들이 이번 달을 호조로 마무리하고자 하는 가운데 탄탄한 상승세를 보였다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4456,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-surge-leads-markets-higher-to-close-out-november/75495/",
+      "cross_verified": true,
+      "published_at": "2026-11-30T17:07:17.000000Z"
+    },
     {
       "title": "Tata Sons board meets today as court defers Noel Tata dispute to January",
       "title_ko": "법원이 노엘 타타 관련 분쟁 심리를 1월로 연기함에 따라 타타 손스 이사회가 오늘 회의를 연다",
@@ -2343,66 +2403,6 @@
       "url": "https://leadchangegroup.com/software/litmos/",
       "cross_verified": true,
       "published_at": "2026-11-21T23:08:15.000000Z"
-    },
-    {
-      "title": "Sunday Morning Briefing – Thailand Business News",
-      "title_ko": "일요일 아침 브리핑 – 태국 비즈니스 뉴스",
-      "snippet": "SET slides as global tech rout deepens. The SET Index closed Friday at 1,453.28, down 1.31%, on turnover of THB 61.66 billion. The market fell less than regiona",
-      "snippet_ko": "세계 기술주 폭락이 심화되면서 SET 지수가 하락했다. SET 지수는 금요일 1,453.28로 1.31% 하락하며 마감했으며, 거래량은 616억 6천만 바트였다. 시장 하락폭은 지역 내 다른 시장보다 작았다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.7657,
-      "source": "thailand-business-news.com",
-      "url": "https://www.thailand-business-news.com/news/341632-thailand-business-news-sunday-morning-briefing",
-      "cross_verified": true,
-      "published_at": "2026-11-22T01:18:00.000000Z"
-    },
-    {
-      "title": "CrowdStrike’s Talks with Zscaler Show AI-Led Cyber Consolidation",
-      "title_ko": "크라우드스트라이크와 Zscaler 간의 협상이 AI 주도형 사이버 보안 업계 통합을 보여준다",
-      "snippet": "A wave of multibillion-dollar takeovers is reshaping the cybersecurity industry as the biggest companies race to expand their defenses against increasingly sophisticated attacks powered by artificial intelligence.",
-      "snippet_ko": "인공지능을 활용한 공격이 점점 더 정교해짐에 따라 주요 기업들이 이에 대한 방어 체계를 강화하기 위해 경쟁을 벌이면서, 수십억 달러 규모의 인수합병 열풍이 사이버 보안 산업의 판도를 바꾸고 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1215,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/crowdstrikes-talks-with-zscaler-show-ai-led-cyber-consolidation-11795289624175.html",
-      "cross_verified": true,
-      "published_at": "2026-11-21T19:33:43.000000Z"
-    },
-    {
-      "title": "Rare Earth Stocks: From NdPr Prices to Magnet Sales",
-      "title_ko": "희토류 관련 주식: Nd·Pr 가격에서 자석 판매량까지",
-      "snippet": "Compare rare earth stocks by what companies sell, how NdPr prices affect margins, what supply contracts cover and what the REMX ETF tracks.",
-      "snippet_ko": "각 기업의 주요 판매 품목, NdPr 가격 변동이 마진에 미치는 영향, 공급 계약의 내용, REMX ETF가 추적하는 지수 등을 기준으로 희토류 관련 주식을 비교해 보세요.",
-      "symbol": "MP",
-      "sentiment_score": 0.2218,
-      "source": "equedia.com",
-      "url": "https://equedia.com/rare-earth-stocks",
-      "cross_verified": true,
-      "published_at": "2026-11-21T19:00:22.000000Z"
-    },
-    {
-      "title": "Dario Amodei, facing an Oppenheimer moment, races ahead with Anthropic's market debut",
-      "title_ko": "‘오펜하이머의 순간’을 맞이한 다리오 아모데이, 앤트로픽의 시장 데뷔를 앞당기다",
-      "snippet": "Anthropic, despite its co-founder's warning in recent months, is leading the pack on AI development while breaking records with last week's float on the US stock exchange.",
-      "snippet_ko": "앤트로픽은 최근 몇 달간 공동 창업자가 제기한 경고에도 불구하고, AI 개발 분야에서 선두를 달리고 있으며, 지난주 미국 증시에 상장하며 신기록을 세웠다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1434,
-      "source": "abc.net.au",
-      "url": "https://www.abc.net.au/news/2026-11-22/dario-amodei-facing-an-oppenheimer-moment-races-ahead/107264748",
-      "cross_verified": true,
-      "published_at": "2026-11-21T18:00:00.000000Z"
-    },
-    {
-      "title": "The S&P 500 Breaks Major Technical Support As Nvidia Drags It Down",
-      "title_ko": "엔비디아가 지수를 끌어내리면서 S&P 500 지수가 주요 기술적 지지선을 하회했다",
-      "snippet": "The S&P 500 fell sharply on Friday, and has broken key support as Nvidia drags the entire market lower.",
-      "snippet_ko": "금요일 S&P 500 지수가 급락했으며, 엔비디아가 전체 시장을 끌어내리면서 주요 지지선을 하회했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2225,
-      "source": "mottcapitalmanagement.com",
-      "url": "https://mottcapitalmanagement.com/the-sp-500-breaks-major-technical-support-as-nvidia-drags-it-down/",
-      "cross_verified": true,
-      "published_at": "2026-11-21T19:02:54.000000Z"
     }
   ]
 }
