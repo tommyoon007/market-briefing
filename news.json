@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-11-30T21:03:50.385463+00:00",
+  "updated_at": "2026-12-01T10:33:15.666239+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Cisco Duo Review 2026: Pricing, Pros & Cons",
+      "title_ko": "Cisco Duo 2026년 리뷰: 가격, 장점 및 단점",
+      "snippet": "Cisco Duo review: from $3/user/mo, 4 plans. Verified specs, pros and cons, LeadChange Score 8.6/10 in Identity & Access Management.",
+      "snippet_ko": "Cisco Duo 리뷰: 사용자당 월 3달러부터, 4가지 요금제. 검증된 사양, 장단점, 신원 및 접근 관리 부문에서 LeadChange 점수 8.6/10.",
+      "symbol": "",
+      "sentiment_score": 0.322,
+      "source": "leadchangegroup.com",
+      "url": "https://leadchangegroup.com/software/cisco-duo/",
+      "cross_verified": true,
+      "published_at": "2026-12-01T09:54:35.000000Z"
+    },
+    {
+      "title": "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3410",
+      "title_ko": "iShares Core U.S. Aggregate Bond ETF가 월 배당금 0.3410달러를 확정했습니다.",
+      "snippet": "iShares Core U.S. Aggregate Bond ETF (AGG) declares a $0.3410 distribution, with a 4.98% 30-day SEC yield as of Nov.",
+      "snippet_ko": "iShares Core U.S. Aggregate Bond ETF(AGG)는 0.3410달러의 배당금을 발표했으며, 11월 기준 30일 SEC 수익률은 4.98%입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4677772-ishares-core-us-aggregate-bond-etf-declares-monthly-distribution-of-03410",
+      "cross_verified": true,
+      "published_at": "2026-12-01T09:40:42.000000Z"
+    },
+    {
+      "title": "Bloom Energy Stock Jumps 18% as SpaceX Filing Lists 4.3 GW of Its Fuel Cells",
+      "title_ko": "스페이스X가 제출한 서류에 블룸 에너지의 연료전지 4.3GW가 포함되면서 블룸 에너지 주가가 18% 급등했다",
+      "snippet": "Bloom Energy stock closed up 18% at $192.42 after a SpaceX Texas permit listed 4.3 GW of its fuel cells. What the filing means, risks and Q3 numbers.",
+      "snippet_ko": "스페이스X의 텍사스주 허가 신청서에 블룸 에너지의 연료전지 4.3GW가 기재된 후, 블룸 에너지 주가는 18% 상승한 192.42달러로 장을 마감했다. 이번 신청서의 의미, 위험 요인 및 3분기 실적에 대해 살펴본다.",
+      "symbol": "",
+      "sentiment_score": 0.2416,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
+      "cross_verified": true,
+      "published_at": "2026-12-01T09:14:00.000000Z"
+    },
     {
       "title": "Sol-Gel Technologies Ltd. (SLGL) Discusses Positive Phase III Results for Patidegib Gel in Gorlin Syndrome Transcript",
       "title_ko": "솔-젤 테크놀로지스(Sol-Gel Technologies Ltd., SLGL), 고를린 증후군 치료제 ‘파티데기브 젤’의 긍정적인 3상 임상시험 결과에 대해 논의한 회의록",
@@ -1165,45 +1201,57 @@
       "url": "https://seekingalpha.com/article/4968237-acacia-research-corporation-2026-q3-results-earnings-call-presentation",
       "cross_verified": true,
       "published_at": "2026-11-14T23:16:43.000000Z"
-    },
-    {
-      "title": "APA Has Rallied by 91% This Year. Here’s Why You Should Take Some Chips Off The Table",
-      "title_ko": "APA는 올해 91%나 급등했습니다. 지금 일부 매도를 고려해야 하는 이유는 다음과 같습니다.",
-      "snippet": "We just published a list of the 10 Toxic Energy Stocks to Sell Now That the Blue Wave is Here, and APA Corporation (NASDAQ:APA) ranked 9th on this list.",
-      "snippet_ko": "‘블루 웨이브’가 도래한 지금 당장 매도해야 할 유해 에너지 주식 10선 목록을 방금 공개했는데, APA 코퍼레이션(NASDAQ:APA)이 이 목록에서 9위를 차지했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.2125,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/apa-has-rallied-by-91-this-year-heres-why-you-should-take-some-chips-off-the-table-1865742/",
-      "cross_verified": true,
-      "published_at": "2026-11-14T17:23:43.000000Z"
-    },
-    {
-      "title": "Here is Why Range Resources (RRC) Could be Vulnerable to a Sharp Correction",
-      "title_ko": "레인지 리소스(RRC)가 급격한 조정 국면에 직면할 수 있는 이유는 다음과 같습니다.",
-      "snippet": "We just published a list of the 10 Toxic Energy Stocks to Sell Now That the Blue Wave is Here, and Range Resources Corporation (NYSE:RRC) ranked 8th on this list.",
-      "snippet_ko": "저희는 방금 ‘블루 웨이브가 도래한 지금 당장 매도해야 할 유해 에너지 주식 10선’ 목록을 발표했는데, 레인지 리소스 코퍼레이션(NYSE:RRC)이 이 목록에서 8위를 차지했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.0568,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/here-is-why-range-resources-rrc-could-be-vulnerable-to-a-sharp-correction-1865750/",
-      "cross_verified": true,
-      "published_at": "2026-11-14T17:22:30.000000Z"
-    },
-    {
-      "title": "Should You Sell Texas Pacific Land (TPL) Now That the Blue Wave is Here?",
-      "title_ko": "‘블루 웨이브’가 찾아온 지금, 텍사스 퍼시픽 랜드(TPL)를 매도해야 할까?",
-      "snippet": "We just published a list of the 10 Toxic Energy Stocks to Sell Now That the Blue Wave is Here, and Texas Pacific Land Corporation (NYSE:TPL) ranked 7th on this list.",
-      "snippet_ko": "저희는 방금 ‘블루 웨이브가 도래한 지금 당장 매도해야 할 유해 에너지 주식 10선’ 목록을 발표했는데, 텍사스 퍼시픽 랜드 코퍼레이션(NYSE:TPL)이 이 목록에서 7위를 차지했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.17,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/should-you-sell-texas-pacific-land-tpl-now-that-the-blue-wave-is-here-1865753/",
-      "cross_verified": true,
-      "published_at": "2026-11-14T17:22:17.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Intel Stock $59.20: 10% November Loss, Marvell Up Tonight",
+      "title_ko": "인텔 주가 59.20달러: 11월 10% 하락, 마벨은 오늘 밤 상승세",
+      "snippet": "Intel closed at $59.20 on 30 November, up 3.14%, ending November down 10%. Micron at UBS and Marvell's results set Tuesday's tone. Bull $62.50, bear $54.47.",
+      "snippet_ko": "인텔 주가는 11월 30일 59.20달러로 마감하며 3.14% 상승했으나, 11월 한 달 동안은 10% 하락했다. 화요일 시장의 분위기는 UBS의 마이크론과 마벨의 실적 발표가 주도했다. 강세 전망가는 62.50달러, 약세 전망가는 54.47달러다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.0725,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-59-tuesday-after-10-percent-november-loss-marvell-tonight-bull-62-bear-54/",
+      "cross_verified": true,
+      "published_at": "2026-12-01T06:51:22.000000Z"
+    },
+    {
+      "title": "MU Stock $690: Micron Speaks at UBS Before Marvell Results",
+      "title_ko": "MU 주가 690달러: 마벨 실적 발표를 앞두고 마이크론, UBS에서 발표",
+      "snippet": "Micron closed at $690.46 on 30 November, up 6.73%, but fell 22% in November. Management speaks at UBS today and Marvell reports tonight. Bull $721, bear $647.",
+      "snippet_ko": "마이크론은 11월 30일 690.46달러로 장을 마감하며 6.73% 상승했으나, 11월 한 달 동안은 22% 하락했다. 오늘 경영진이 UBS에서 발표를 할 예정이며, 마벨은 오늘 밤 실적을 발표한다. 강세 전망 721달러, 약세 전망 647달러.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.0554,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-690-tuesday-ubs-fireside-chat-marvell-results-tonight-bull-721-bear-647/",
+      "cross_verified": true,
+      "published_at": "2026-12-01T06:51:07.000000Z"
+    },
+    {
+      "title": "Rising tech stocks help Wall Street trim its big November loss",
+      "title_ko": "기술주 상승에 힘입어 월스트리트가 11월의 큰 손실을 일부 만회했다",
+      "snippet": "Rising technology stocks on Monday are helping a mixed US market trim its losses for a manic November that was marred by Wall Street’s sharpest swings in years. The S&P 500 added 0.7 per cent and is on track for its first two-day winning streak in three weeks. Gains for companies like Broadcom and Micron Technology drove the Nasdaq composite up a market-leading 1.3 per cent, as of 2:01 p.m. Eastern time, while the Dow Jones Industrial Average was up 129 points, or 0.3 per cent.",
+      "snippet_ko": "월요일 기술주 상승세가 혼조세를 보이는 미국 증시의 손실을 줄여주고 있다. 지난 11월은 월스트리트가 수년 만에 가장 큰 변동성을 보이며 혼란스러운 한 달이었다. S&P 500 지수는 0.7% 상승했으며, 3주 만에 처음으로 2일 연속 상승세를 기록할 전망이다. 동부 시간 기준 오후 2시 1분 현재, 브로드컴(Broadcom)과 마이크론 테크놀로지(Micron Technology) 등의 주가 상승에 힘입어 나스닥 종합지수는 시장 최고 상승률인 1.3%를 기록한 반면, 다우존스 산업평균지수는 129포인트(0.3%) 상승했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.1356,
+      "source": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/business/20261201/rising-tech-stocks-help-wall-street-trim-its-big-november-loss",
+      "cross_verified": true,
+      "published_at": "2026-12-01T06:09:44.000000Z"
+    },
+    {
+      "title": "Dow Jones 50,824: First December Session After a 1.8% Drop",
+      "title_ko": "다우존스 50,824: 1.8% 하락 후 첫 12월 거래일",
+      "snippet": "The Dow closed at 50,823.73 on 30 November, up 0.10%, ending November down 1.8%. Futures flat; Salesforce Wednesday, payrolls Friday. Bull 51,770, bear 50,019.",
+      "snippet_ko": "다우 지수는 11월 30일 0.10% 상승한 50,823.73으로 마감했으며, 11월 한 달 동안은 1.8% 하락했다. 선물 시장은 보합세를 보였으며, 수요일에는 세일즈포스 실적 발표, 금요일에는 고용통계가 예정되어 있다. 강세 목표치는 51,770, 약세 목표치는 50,019이다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0363,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-50824-tuesday-first-december-session-after-1-8-percent-november-drop-bull-51770-bear-50019/",
+      "cross_verified": true,
+      "published_at": "2026-12-01T06:51:49.000000Z"
+    },
     {
       "title": "Texas’ ‘Y’all Street’ asks SEC to scrap Wall Street rules so bosses keep voting control",
       "title_ko": "텍사스의 ‘Y’all Street’는 경영진이 의결권을 유지할 수 있도록 SEC에 월가 규정을 폐지해 줄 것을 요청했다",
@@ -2355,54 +2403,6 @@
       "url": "https://timesofindia.indiatimes.com/business/india-business/record-rs-1-22-lakh-crore-foreign-inflows-is-india-becoming-the-worlds-anti-ai-trade/articleshow/136075365.cms",
       "cross_verified": true,
       "published_at": "2026-11-22T14:05:58.000000Z"
-    },
-    {
-      "title": "The AI sell-off has investors on edge. 5 pros weigh in on whether to buy the dip — or skip.",
-      "title_ko": "AI 관련 주가 급락으로 투자자들이 불안해하고 있다. 5명의 전문가들이 ‘저점 매수’를 할지, 아니면 ‘기회를 놓칠지’에 대해 의견을 밝혔다.",
-      "snippet": "It's been the roughest week for the tech trade since Liberation Day. We asked investors whether it's time to buy at better prices or to sit back.",
-      "snippet_ko": "해방일 이후 기술주 시장에 있어 가장 힘든 한 주였습니다. 우리는 투자자들에게 지금이 더 좋은 가격에 매수할 시기인지, 아니면 관망해야 할 시기인지 물었습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0372,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/tech-stocks-buying-opportunity-falling-knife-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-22T11:01:01.000000Z"
-    },
-    {
-      "title": "Intel's Turnaround Story Remains Firmly Intact, Buy The Panic",
-      "title_ko": "인텔의 실적 반등 추세는 여전히 확고하며, 시장 패닉 속에서 매수하라",
-      "snippet": "Analyst rates Intel a Buy: its turnaround remains intact, with a 0.50 forward PEG and forward P/E below 40x offering an accumulation opportunity.",
-      "snippet_ko": "한 애널리스트가 인텔에 ‘매수’ 등급을 부여했다. 인텔의 실적 회복세는 여전히 견고하며, 0.50의 미래 PEG와 40배 미만의 미래 P/E는 매수 기회를 제공한다.",
-      "symbol": "INTC",
-      "sentiment_score": 0.7269,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970889-intels-turnaround-story-remains-firmly-intact-buy-the-panic",
-      "cross_verified": true,
-      "published_at": "2026-11-22T01:45:47.000000Z"
-    },
-    {
-      "title": "When the Plumbing Breaks: Nvidia, the SEC, and the AI Reassessment",
-      "title_ko": "배관 고장 때: 엔비디아, SEC, 그리고 AI 재평가",
-      "snippet": "On the surface, the broader equity market still looks respectable for 2026. Most of the major benchmarks, including the S&P 500, Nasdaq, Dow, and Russell 2000, remain in positive territory for the year. Look just beneath the headline year-to-date gains, however, and a far more sobering picture emerges. Almost every major index is now down…",
-      "snippet_ko": "표면적으로 볼 때, 2026년 전체 주식 시장은 여전히 괜찮아 보입니다. S&P 500, 나스닥, 다우, 러셀 2000을 포함한 대부분의 주요 지수는 올해 들어 여전히 플러스 영역을 유지하고 있습니다. 하지만 연초부터 현재까지의 상승률이라는 표면적인 수치 이면을 들여다보면, 훨씬 더 냉정한 현실이 드러납니다. 현재 거의 모든 주요 지수가 하락세를 보이고 있습니다…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.0082,
-      "source": "global-macro-monitor.com",
-      "url": "https://global-macro-monitor.com/2026/11/21/when-the-plumbing-breaks-nvidia-the-sec-and-the-ai-reassessment/",
-      "cross_verified": true,
-      "published_at": "2026-11-22T01:04:13.000000Z"
-    },
-    {
-      "title": "Litmos Review 2026: Pricing, Pros & Cons",
-      "title_ko": "Litmos 2026년 리뷰: 가격, 장점 및 단점",
-      "snippet": "Litmos review: published prices, 3 plans. Verified specs, pros and cons, LeadChange Score 7.4/10 in Corporate LMS. Updated Nov 2026.",
-      "snippet_ko": "Litmos 리뷰: 공개된 가격, 3가지 요금제. 검증된 사양, 장단점, 기업용 LMS 부문 LeadChange 점수 7.4/10. 2026년 11월 업데이트.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2809,
-      "source": "leadchangegroup.com",
-      "url": "https://leadchangegroup.com/software/litmos/",
-      "cross_verified": true,
-      "published_at": "2026-11-21T23:08:15.000000Z"
     }
   ]
 }
