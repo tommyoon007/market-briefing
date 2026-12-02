@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-01T10:33:15.666239+00:00",
+  "updated_at": "2026-12-02T10:33:43.494753+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Why Tokyo? How Japan rewards the fintech firms that commit to it",
+      "title_ko": "왜 도쿄인가? 일본은 자국에 진출한 핀테크 기업들에게 어떤 혜택을 제공하는가",
+      "snippet": "FINOLAB's Makoto Shibata and Tim Way of Fireblocks on why Japan's clear rules, deep capital and thorough banks reward fintech firms that commit.",
+      "snippet_ko": "FINOLAB의 시바타 마코토와 Fireblocks의 팀 웨이, 일본의 명확한 규정, 풍부한 자본, 철저한 은행 시스템이 헌신하는 핀테크 기업들에게 어떻게 보상을 주는지에 대해 설명한다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "thefintechtimes.com",
+      "url": "https://thefintechtimes.com/why-tokyo-how-japan-rewards-the-fintech-firms-that-commit-to-it/",
+      "cross_verified": true,
+      "published_at": "2026-12-02T10:03:43.000000Z"
+    },
+    {
+      "title": "Hecla Mining Company (HL) Presents at 28th Annual Scotiabank Mining Conference - Slideshow",
+      "title_ko": "헤클라 마이닝 컴퍼니(HL), 제28회 스코티아뱅크 연례 광업 컨퍼런스에서 발표 - 슬라이드 쇼",
+      "snippet": "2026-12-02. The following slide deck was published by Hecla Mining Company in conjunction with this event.",
+      "snippet_ko": "2026년 12월 2일. 다음 슬라이드 자료는 이번 행사와 관련하여 Hecla Mining Company에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973903-hecla-mining-company-hl-presents-at-28th-annual-scotiabank-mining-conference-slideshow",
+      "cross_verified": true,
+      "published_at": "2026-12-02T10:03:00.000000Z"
+    },
+    {
+      "title": "Uniti Group Inc. (UNIT) Presents at The BofA Securities Leveraged Finance Conference Transcript",
+      "title_ko": "유니티 그룹(Uniti Group Inc., UNIT), BofA 증권 레버리지 파이낸스 컨퍼런스에서 발표: 발표록",
+      "snippet": "Uniti Group Inc. (UNIT) The BofA Securities Leveraged Finance Conference December 1, 2026 4:50 PM ESTCompany ParticipantsPaul Bullington - Senior EVP, CFO...",
+      "snippet_ko": "유니티 그룹(Uniti Group Inc., UNIT) BofA 증권 레버리지 파이낸스 컨퍼런스 2026년 12월 1일 오후 4시 50분(미국 동부 표준시) 참가 기업 대표 폴 불링턴(Paul Bullington) - 수석 부사장 겸 최고재무책임자(CFO)...",
+      "symbol": "",
+      "sentiment_score": 0.2452,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973748-uniti-group-inc-unit-presents-at-the-bofa-securities-leveraged-finance-conference-transcript",
+      "cross_verified": true,
+      "published_at": "2026-12-02T09:53:51.000000Z"
+    },
     {
       "title": "Cisco Duo Review 2026: Pricing, Pros & Cons",
       "title_ko": "Cisco Duo 2026년 리뷰: 가격, 장점 및 단점",
@@ -1165,45 +1201,81 @@
       "url": "https://www.livemint.com/news/us-news/flight-ground-stop-leaves-travelers-scrambling-for-ways-home-11794716343010.html",
       "cross_verified": true,
       "published_at": "2026-11-15T04:19:02.000000Z"
-    },
-    {
-      "title": "Altimmune, Inc. (ALT) Presents at American Association for the Study of Liver Diseases (AASLD) - The Liver Meeting 2026 - Slideshow",
-      "title_ko": "Altimmune, Inc. (ALT), 미국간학회(AASLD) - ‘The Liver Meeting 2026’에서 발표 - 슬라이드 쇼",
-      "snippet": "2026-11-14. The following slide deck was published by Altimmune, Inc.",
-      "snippet_ko": "2026년 11월 14일. 다음 슬라이드 자료는 Altimmune, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968249-altimmune-inc-alt-presents-at-american-association-for-the-study-of-liver-diseases-aasld-the",
-      "cross_verified": true,
-      "published_at": "2026-11-14T23:24:31.000000Z"
-    },
-    {
-      "title": "FRP Holdings, Inc. 2026 Q3 - Results - Earnings Call Presentation",
-      "title_ko": "FRP Holdings, Inc. 2026년 3분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-11-14. The following slide deck was published by FRP Holdings, Inc.",
-      "snippet_ko": "2026년 11월 14일. 다음 슬라이드 자료는 FRP Holdings, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968239-frp-holdings-inc-2026-q3-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-11-14T23:18:03.000000Z"
-    },
-    {
-      "title": "Acacia Research Corporation 2026 Q3 - Results - Earnings Call Presentation",
-      "title_ko": "아카시아 리서치 코퍼레이션 2026년 3분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-11-14. The following slide deck was published by Acacia Research Corporation in conjunction with their 2026 Q3 earnings call.",
-      "snippet_ko": "2026년 11월 14일. 다음 슬라이드 자료는 Acacia Research Corporation이 2026년 3분기 실적 발표와 함께 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968237-acacia-research-corporation-2026-q3-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-11-14T23:16:43.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Shein India Unit Generates 4.4 Million Rupees In Revenue",
+      "title_ko": "Shein 인도 지사, 440만 루피 매출 달성",
+      "snippet": "Reliance’s partnership with the fast-fashion brand faces weak adoption as monthly active users trail Myntra’s 100 million.",
+      "snippet_ko": "릴라이언스와 이 패스트패션 브랜드 간의 제휴는 월간 활성 사용자 수가 마이트라(Myntra)의 1억 명에 미치지 못하면서 저조한 반응을 보이고 있다.",
+      "symbol": "META",
+      "sentiment_score": 0.5803,
+      "source": "retailnews.asia",
+      "url": "https://retailnews.asia/shein-india-unit-generates-4-4-million-rupees-in-revenue",
+      "cross_verified": true,
+      "published_at": "2026-12-02T09:42:07.000000Z"
+    },
+    {
+      "title": "Mastercard: Resilient Fundamentals And An Increasingly Powerful Growth Engine",
+      "title_ko": "마스터카드: 탄탄한 기초 체력과 점점 더 강력해지는 성장 동력",
+      "snippet": "Mastercard Incorporated remains a Buy, with its current valuation offering a good margin of safety, though the stock is approaching fair value.",
+      "snippet_ko": "마스터카드(Mastercard Incorporated)는 여전히 ‘매수’ 추천을 유지하며, 주가가 공정가치에 근접하고 있음에도 불구하고 현재의 평가 수준은 충분한 안전 마진을 제공하고 있다.",
+      "symbol": "MA",
+      "sentiment_score": 0.802,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4973863-mastercard-resilient-fundamentals-increasingly-powerful-growth-engine",
+      "cross_verified": true,
+      "published_at": "2026-12-02T08:34:39.000000Z"
+    },
+    {
+      "title": "(META) Meta Builds IRL App for Discovering Local Events",
+      "title_ko": "(META) 메타, 지역 행사 정보를 찾아볼 수 있는 IRL 앱 개발",
+      "snippet": "Meta Platforms (NASDAQ: META) disclosed that it is developing IRL, a local event discovery app that is already listed on Apple's App Store",
+      "snippet_ko": "메타 플랫폼스(나스닥: META)는 이미 애플 앱 스토어에 등록된 지역 행사 검색 앱인 ‘IRL’을 개발 중이라고 밝혔다.",
+      "symbol": "META",
+      "sentiment_score": 0.0,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9234463/meta-meta-builds-irl-app-for-discovering-local-events",
+      "cross_verified": true,
+      "published_at": "2026-12-02T07:14:40.000000Z"
+    },
+    {
+      "title": "(AMZN) Amazon Unveils Ergo Open-Weight AI Model to Challenge Rivals",
+      "title_ko": "(AMZN) 아마존, 경쟁사들에 맞서기 위해 ‘Ergo’ 오픈-웨이트 AI 모델 공개",
+      "snippet": "Amazon.com Inc. (NASDAQ: AMZN) announced Ergo, an open-weight reasoning model meant to compete with popular open-source AI alternatives, a",
+      "snippet_ko": "아마존닷컴(Amazon.com Inc., 나스닥: AMZN)은 인기 있는 오픈소스 AI 대안들과 경쟁하기 위해 고안된 개방형 추론 모델인 ‘Ergo’를 발표했으며, 이는",
+      "symbol": "AMZN",
+      "sentiment_score": 0.3513,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9234460/amzn-amazon-unveils-ergo-openweight-ai-model-to-challenge-rivals",
+      "cross_verified": true,
+      "published_at": "2026-12-02T07:10:48.000000Z"
+    },
+    {
+      "title": "Dow Jones 50,935: Wall Street’s First Session After Buffett",
+      "title_ko": "다우존스 50,935: 버핏 이후 첫 거래일인 월가",
+      "snippet": "The Dow closed at 50,935.33, a sixth straight gain, before Berkshire announced Warren Buffett's death. Futures, Salesforce tonight, payrolls Friday; bull 51,770, bear 50,019.",
+      "snippet_ko": "버크셔가 워런 버핏의 사망 소식을 발표하기 전, 다우 지수는 50,935.33으로 마감하며 6일 연속 상승세를 이어갔다. 오늘 밤은 선물 시장, 세일즈포스 실적 발표, 금요일은 고용통계 발표가 예정되어 있다. 강세 전망치는 51,770, 약세 전망치는 50,019이다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.169,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-50935-wednesday-first-session-after-buffett-six-straight-gains-bull-51770-bear-50019/",
+      "cross_verified": true,
+      "published_at": "2026-12-02T06:53:18.000000Z"
+    },
+    {
+      "title": "Intel Stock $62.54: INTC Slips 3% Overnight After Marvell",
+      "title_ko": "인텔 주가 62.54달러: 마벨 소식 이후 INTC, 밤사이 3% 하락",
+      "snippet": "Intel closed at $62.54, up 5.64% and its best close since 30 October, then slipped to $60.48 overnight after Marvell. Bull $65.76, bear $59.20.",
+      "snippet_ko": "인텔은 5.64% 상승한 62.54달러로 장을 마감하며 10월 30일 이후 최고 종가를 기록했으나, 마벨 관련 소식이 전해진 후 밤사이 60.48달러로 하락했다. 강세 목표가 65.76달러, 약세 목표가 59.20달러.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.0307,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-62-wednesday-slips-overnight-after-marvell-bull-65-bear-59/",
+      "cross_verified": true,
+      "published_at": "2026-12-02T06:52:35.000000Z"
+    },
     {
       "title": "Intel Stock $59.20: 10% November Loss, Marvell Up Tonight",
       "title_ko": "인텔 주가 59.20달러: 11월 10% 하락, 마벨은 오늘 밤 상승세",
@@ -2331,78 +2403,6 @@
       "url": "https://timesofindia.indiatimes.com/business/india-business/indian-retail-investors-show-strong-interest-in-anthropic/articleshow/136084466.cms",
       "cross_verified": true,
       "published_at": "2026-11-22T22:34:08.000000Z"
-    },
-    {
-      "title": "Market Open: Global sell-off deepens as nearly US$9 trillion wiped from sharemarket values",
-      "title_ko": "장 개장: 주식시장 시가총액에서 약 9조 달러가 증발하며 전 세계적인 매도세가 심화되고 있다",
-      "snippet": "Global markets are heading into a new week under pressure after Wall…",
-      "snippet_ko": "월가에서 발생한 여파로 전 세계 시장은 압박을 받으며 새로운 한 주를 맞이하고 있다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.7184,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-global-sell-off-deepens-as-nearly-us9-trillion-wiped-from-sharemarket-values-2026-11-23/",
-      "cross_verified": true,
-      "published_at": "2026-11-22T22:13:46.000000Z"
-    },
-    {
-      "title": "VALUE: After Hours (S08 E39): Value Investing in Japan: Governance, Buybacks & Microcaps | Dan Rasmussen",
-      "title_ko": "VALUE: After Hours (시즌 8, 39화): 일본의 가치 투자: 기업 지배구조, 자사주 매입 및 마이크로캡 기업 | 댄 라스무센",
-      "snippet": "During their recent episode, Taylor, Carlisle, and Barry Ritholz discussed: TRANSCRIPT",
-      "snippet_ko": "최근 방송에서 테일러, 칼라일, 배리 리톨즈는 다음과 같은 주제를 논의했습니다: 대본",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5315,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/11/value-after-hours-s08-e18-3/",
-      "cross_verified": true,
-      "published_at": "2026-11-22T21:36:41.000000Z"
-    },
-    {
-      "title": "Intel Stock $51: HP and Dell Results Test PC Demand Tuesday",
-      "title_ko": "인텔 주가 51달러: 화요일, HP와 델의 실적 발표가 PC 수요를 가늠할 전망",
-      "snippet": "Intel stock closed at $51.28 after a 14% weekly fall. HP and Dell report Tuesday after the close. Week-ahead levels: bull $56, bear $48.",
-      "snippet_ko": "인텔 주가는 주간 14% 하락한 뒤 51.28달러에 장을 마감했다. HP와 델은 화요일 장 마감 후 실적을 발표할 예정이다. 다음 주 목표 가격: 강세 56달러, 약세 48달러.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0892,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-51-sunday-week-ahead-hp-dell-results-thanksgiving-bull-56-bear-48/",
-      "cross_verified": true,
-      "published_at": "2026-11-22T13:14:33.000000Z"
-    },
-    {
-      "title": "Wall Street Week Ahead",
-      "title_ko": "월스트리트 주간 전망",
-      "snippet": "U.S. markets enter Thanksgiving week after the Nasdaq fell 10% and S&P 500 8.6%; investors watch Dell AI results and core PCE, expected at 3.2%.",
-      "snippet_ko": "나스닥이 10%, S&P 500이 8.6% 하락한 가운데 미국 증시가 추수감사절 주간에 접어들었다. 투자자들은 델의 AI 실적과 3.2%로 예상되는 핵심 개인소비지출(PCE) 지표를 주시하고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2422,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970920-wall-street-week-ahead",
-      "cross_verified": true,
-      "published_at": "2026-11-22T11:21:37.000000Z"
-    },
-    {
-      "title": "Donald Trump’s investment portfolio: Latest stocks disclosure shows move in Home Depot, McDonald, Nvidia, Tesla, Apple",
-      "title_ko": "도널드 트럼프의 투자 포트폴리오: 최근 주식 공개 자료에 따르면 홈디포, 맥도날드, 엔비디아, 테슬라, 애플에 대한 투자 동향이 드러났다",
-      "snippet": "President Donald Trump’s sprawling investment portfolio shifted into dividend-producing ETFs and government securities in September, selling blue-chip names like McDonald’s Corp., Home Depot Inc., and Comcast Corp.",
-      "snippet_ko": "도널드 트럼프 대통령의 방대한 투자 포트폴리오는 지난 9월 배당금을 지급하는 ETF와 국채로 전환되었으며, 맥도날드, 홈디포, 컴캐스트와 같은 우량주들은 매도했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0673,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/money/donald-trump-s-investment-portfolio-latest-stocks-disclosure-shows-move-in-home-depot-mcdonald-nvidia-tesla-apple-11795337196628.html",
-      "cross_verified": true,
-      "published_at": "2026-11-22T09:40:02.000000Z"
-    },
-    {
-      "title": "Record Rs 1.22 lakh crore foreign inflows: Is India becoming the world's 'anti-AI' trade?",
-      "title_ko": "1.22 라크 크로레 루피라는 사상 최대 규모의 외국인 자금 유입: 인도가 세계의 ‘반(反) AI’ 거점으로 떠오르고 있는가?",
-      "snippet": "Was the artificial intelligence (AI)-led stock rally a bubble all along? Has it burst?",
-      "snippet_ko": "인공지능(AI)에 힘입은 주가 상승세는 애초부터 거품이었을까? 그 거품은 이미 터진 것일까?",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0062,
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/record-rs-1-22-lakh-crore-foreign-inflows-is-india-becoming-the-worlds-anti-ai-trade/articleshow/136075365.cms",
-      "cross_verified": true,
-      "published_at": "2026-11-22T14:05:58.000000Z"
     }
   ]
 }
