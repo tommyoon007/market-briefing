@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-02T10:33:43.494753+00:00",
+  "updated_at": "2026-12-03T14:52:18.362827+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Tech and AI Volatility Steer Markets as Investors Await Economic Data",
+      "title_ko": "투자자들이 경제 지표를 기다리는 가운데, 기술주와 AI 관련 종목의 변동성이 시장을 주도하고 있다",
+      "snippet": "The U.S. stock market is navigating a complex landscape of shifting sentiment this Thursday, December 3rd, 2026. As the trading day unfolds, investors are",
+      "snippet_ko": "2026년 12월 3일 목요일, 미국 주식 시장은 변화무쌍한 투자 심리가 얽힌 복잡한 국면을 헤쳐 나가고 있다. 거래일이 진행됨에 따라 투자자들은",
+      "symbol": "",
+      "sentiment_score": 0.3373,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-volatility-steer-markets-as-investors-await-economic-data/75674/",
+      "cross_verified": true,
+      "published_at": "2026-12-03T14:07:12.000000Z"
+    },
+    {
+      "title": "Tecsys Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "title_ko": "Tecsys Inc. 2027년 2분기 - 실적 - 실적 발표회 프레젠테이션",
+      "snippet": "2026-12-03. The following slide deck was published by Tecsys Inc.",
+      "snippet_ko": "2026년 12월 3일. 다음 슬라이드 자료는 Tecsys Inc.에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4974454-tecsys-inc-2027-q2-results-earnings-call-presentation",
+      "cross_verified": true,
+      "published_at": "2026-12-03T14:02:37.000000Z"
+    },
+    {
+      "title": "AITX Terminates Trillium Equity Line Agreement",
+      "title_ko": "AITX, 트릴리움 주식 대출 계약 해지",
+      "snippet": "No Further Share Sales Will Be Made Under the Agreement; Final Share and Proceeds Figures to Be Reported in Next Quarterly ReportDetroit, Michigan...",
+      "snippet_ko": "본 계약에 따라 추가적인 주식 매각은 이루어지지 않을 예정이며, 최종 주식 수 및 매각 대금 규모는 다음 분기 보고서에 공개될 예정입니다. 미시간주 디트로이트...",
+      "symbol": "",
+      "sentiment_score": 0.5682,
+      "source": "markets.businessinsider.com",
+      "url": "https://markets.businessinsider.com/news/stocks/aitx-terminates-trillium-equity-line-agreement-1036820963",
+      "cross_verified": true,
+      "published_at": "2026-12-03T13:40:00.000000Z"
+    },
     {
       "title": "Why Tokyo? How Japan rewards the fintech firms that commit to it",
       "title_ko": "왜 도쿄인가? 일본은 자국에 진출한 핀테크 기업들에게 어떤 혜택을 제공하는가",
@@ -1165,45 +1201,57 @@
       "url": "https://seekingalpha.com/article/4968373-imperial-brands-stock-massive-cash-flow-driving-double-digit-returns",
       "cross_verified": true,
       "published_at": "2026-11-15T11:20:30.000000Z"
-    },
-    {
-      "title": "Standard Chartered taps GIFT City to help wealthy Indians diversify overseas",
-      "title_ko": "스탠다드차타드, 인도 부유층의 해외 투자 다각화를 위해 GIFT 시티와 손잡아",
-      "snippet": "The launch follows an August approval from the IFSCA, GIFT City’s regulator, allowing the bank to distribute the funds to resident Indians. Launched four years ago, the funds manage $5 billion in assets across 13 markets.",
-      "snippet_ko": "이번 출시 소식은 GIFT 시티의 규제 기관인 IFSCA가 지난 8월 해당 은행이 인도 거주자들에게 펀드를 판매할 수 있도록 승인한 데 따른 것이다. 4년 전 출시된 이 펀드들은 13개 시장에서 총 50억 달러 규모의 자산을 운용하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.4482,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/standard-chartered-taps-gift-city-to-help-wealthy-indians-diversify-overseas-11794726225669.html",
-      "cross_verified": true,
-      "published_at": "2026-11-15T10:46:30.000000Z"
-    },
-    {
-      "title": "Northeast Community Bancorp: Earnings And Asset Quality Are Suddenly A Small Concern (Rating Downgrade)",
-      "title_ko": "노스이스트 커뮤니티 뱅크코프: 실적과 자산 건전성은 갑자기 사소한 우려 사항으로 전락 (신용등급 하향 조정)",
-      "snippet": "Analyst rates Northeast Community Bancorp a Hold: four earnings misses and falling loan yields weaken growth; its 3.44% yield may appeal to holders.",
-      "snippet_ko": "한 애널리스트가 노스이스트 커뮤니티 뱅크코프에 ‘보유(Hold)’ 등급을 부여했다. 4회 연속 실적 부진과 대출 수익률 하락이 성장세를 약화시키고 있지만, 3.44%의 수익률은 주주들에게 매력적으로 다가올 수 있다.",
-      "symbol": "",
-      "sentiment_score": 0.1806,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968343-northeast-community-bancorp-earnings-and-asset-quality-are-suddenly-a-small-concern",
-      "cross_verified": true,
-      "published_at": "2026-11-15T04:26:56.000000Z"
-    },
-    {
-      "title": "Flight Ground Stop Leaves Travelers Scrambling for Ways Home",
-      "title_ko": "항공편 운항 중단으로 여행객들, 귀가 방법을 찾아 분주히 움직이고 있다",
-      "snippet": "It was arguably one of the worst times for a nationwide flight grounding: Friday, late afternoon, just as people were heading to airports for weekend jaunts or to return home from business trips.",
-      "snippet_ko": "전국적인 항공편 운항 중단이 발생하기에는 아마도 최악의 시기 중 하나였을 것이다. 바로 금요일 늦은 오후, 사람들이 주말 여행을 떠나거나 출장에서 집으로 돌아가기 위해 공항으로 향하던 바로 그 시각이었다.",
-      "symbol": "",
-      "sentiment_score": -0.0363,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/news/us-news/flight-ground-stop-leaves-travelers-scrambling-for-ways-home-11794716343010.html",
-      "cross_verified": true,
-      "published_at": "2026-11-15T04:19:02.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "GOOG Stock $285: Alphabet Extends Wednesday’s 2.7% Drop",
+      "title_ko": "GOOG 주가 285달러: 알파벳, 수요일 2.7% 하락세 이어가",
+      "snippet": "GOOG was $284.59 premarket on 3 December, down 1.4 percent after a 2.7 percent drop on Wednesday. Bull $298, bear $272, Baird target $383, sources inside.",
+      "snippet_ko": "12월 3일 장전 거래에서 GOOG 주가는 284.59달러를 기록했으며, 수요일 2.7% 하락에 이어 이날도 1.4% 하락했다. 강세 전망가는 298달러, 약세 전망가는 272달러이며, 베어드(Baird)의 목표가는 383달러로 내부 소식통이 전했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.309,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/alphabet-goog-stock-285-thursday-extends-wednesday-drop-bull-298-bear-272/",
+      "cross_verified": true,
+      "published_at": "2026-12-03T13:19:34.000000Z"
+    },
+    {
+      "title": "Intel Stock $60: INTC After Report of Tesla Chip Talks",
+      "title_ko": "인텔 주가 60달러: 테슬라 칩 협력 논의 보도 이후 INTC 주가 동향",
+      "snippet": "Intel stock was $59.97 premarket on 3 December after a report of Tesla AI chip talks and a 3.3 percent drop. Bull $63.09, bear $57.40, sources inside.",
+      "snippet_ko": "테슬라와의 AI 칩 협상 소식이 전해지고 주가가 3.3% 하락한 후, 12월 3일 인텔 주가는 장전 거래에서 59.97달러를 기록했다. 내부 소식통에 따르면 강세 전망가는 63.09달러, 약세 전망가는 57.40달러다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0243,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-60-thursday-after-tesla-chip-talks-report-bull-63-bear-57/",
+      "cross_verified": true,
+      "published_at": "2026-12-03T13:19:28.000000Z"
+    },
+    {
+      "title": "Bitcoin Plunges 9% on Quantum Computing Security Fears",
+      "title_ko": "양자 컴퓨팅에 대한 보안 우려로 비트코인 9% 급락",
+      "snippet": "Bitcoin fell more than 9% to near $53,000 as investors questioned whether future quantum computers could threaten the cryptography that se",
+      "snippet_ko": "투자자들이 미래의 양자 컴퓨터가 현재 사용되고 있는 암호화 방식을 위협할 수 있을지 의문을 제기함에 따라 비트코인 가격은 9% 이상 하락해 5만 3천 달러 선까지 떨어졌다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.6597,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9237349/bitcoin-plunges-9-on-quantum-computing-security-fears",
+      "cross_verified": true,
+      "published_at": "2026-12-03T12:10:47.000000Z"
+    },
+    {
+      "title": "Dow Jones 51,257: Futures Fall After Seventh Straight Gain",
+      "title_ko": "다우존스 51,257: 7일 연속 상승 후 선물 지수 하락",
+      "snippet": "The Dow closed at 51,257.32 for a seventh straight gain; futures fell 1.06 percent on 3 December as Salesforce slid 9 percent. Bull 51,770, bear 50,019.",
+      "snippet_ko": "다우 지수는 51,257.32로 마감하며 7일 연속 상승세를 이어갔다. 12월 3일, 세일즈포스가 9% 하락함에 따라 선물 지수는 1.06% 하락했다. 강세선 51,770, 약세선 50,019.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0258,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-51257-thursday-futures-fall-after-seventh-straight-gain-bull-51770-bear-50019/",
+      "cross_verified": true,
+      "published_at": "2026-12-03T13:19:31.000000Z"
+    },
     {
       "title": "Shein India Unit Generates 4.4 Million Rupees In Revenue",
       "title_ko": "Shein 인도 지사, 440만 루피 매출 달성",
@@ -2355,54 +2403,6 @@
       "url": "https://www.manilatimes.net/2026/11/23/tmt-newswire/media-outreach-newswire/leverage-shares-prepares-three-anthropic-etfs-after-nasdaq-debut-for-short-term-bullish-and-bearish-views/2475846",
       "cross_verified": true,
       "published_at": "2026-11-23T04:21:22.000000Z"
-    },
-    {
-      "title": "Wall Street Brunch: Can AI Bulls Get Up Off The Canvas?",
-      "title_ko": "월스트리트 브런치: AI 강세론자들은 다시 일어설 수 있을까?",
-      "snippet": "Wall Street suffers its worst tech selloff in years. Anthropic loses $109B in value after IPO. October inflation data sets stage for Fed decision.",
-      "snippet_ko": "월스트리트, 수년 만에 최악의 기술주 매도세 겪어. 앤트로픽, 기업공개(IPO) 후 시가총액 1,090억 달러 감소. 10월 물가 상승률 데이터, 연준의 결정에 영향을 미칠 전망.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.095,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970939-wall-street-brunch-can-ai-bulls-get-up-off-the-canvas",
-      "cross_verified": true,
-      "published_at": "2026-11-22T18:34:00.000000Z"
-    },
-    {
-      "title": "Everything Is Breaking. Here’s the Cybersecurity Stock That Benefits",
-      "title_ko": "모든 것이 무너지고 있다. 이 상황에서 수혜를 볼 사이버보안 관련 종목은 바로 이것이다",
-      "snippet": "InvestorPlace - Stock Market News, Stock Advice & Trading Tips Hello, Reader. If the recent technology outage stories were grouped together...",
-      "snippet_ko": "InvestorPlace - 주식 시장 뉴스, 주식 투자 조언 및 거래 팁 독자 여러분, 안녕하세요. 최근 발생한 기술 장애 관련 소식들을 한데 모아보면...",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2027,
-      "source": "markets.businessinsider.com",
-      "url": "https://markets.businessinsider.com/news/stocks/everything-is-breaking-heres-the-cybersecurity-stock-that-benefits-1036790107",
-      "cross_verified": true,
-      "published_at": "2026-11-22T18:00:00.000000Z"
-    },
-    {
-      "title": "Deepinder Goyal's big brainwave: Temple faces medical, regulatory hurdles",
-      "title_ko": "딥인더 고얄의 기발한 아이디어: 템플, 의료 및 규제상의 난관에 직면",
-      "snippet": "Deepinder Goyal's Temple wearable has attracted investor backing and global pre-bookings, but its ₹85,000 price, scientific claims and regulatory status have drawn scrutiny from doctors.",
-      "snippet_ko": "딥인더 고얄이 개발한 웨어러블 기기 ‘템플’은 투자자들의 지지를 얻고 전 세계적으로 사전 예약이 이어지고 있지만, 85,000루피에 달하는 가격과 과학적 효능 주장, 규제상 지위 등으로 인해 의료계로부터 비판을 받고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/companies/people/deepinder-goyal-s-big-brainwave-temple-faces-medical-regulatory-hurdles-126112200799_1.html",
-      "cross_verified": true,
-      "published_at": "2026-11-22T17:06:41.000000Z"
-    },
-    {
-      "title": "Indian retail investors show strong interest in Anthropic",
-      "title_ko": "인도 개인 투자자들이 앤트로픽에 큰 관심을 보이고 있다",
-      "snippet": "BENGALURU: Indian investors continued to trade shares of Claude maker Anthropic after its Nasdaq debut.",
-      "snippet_ko": "벵갈루루: 나스닥에 상장한 후에도 인도 투자자들은 ‘클로드’ 개발사 앤트로픽의 주식을 계속 거래했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6654,
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indian-retail-investors-show-strong-interest-in-anthropic/articleshow/136084466.cms",
-      "cross_verified": true,
-      "published_at": "2026-11-22T22:34:08.000000Z"
     }
   ]
 }
