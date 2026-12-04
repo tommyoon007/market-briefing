@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-04T08:54:57.985238+00:00",
+  "updated_at": "2026-12-04T18:52:40.767706+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Gladstone Commercial: 13% Yield With A Quality Portfolio",
+      "title_ko": "글래드스톤 커머셜: 우수한 포트폴리오로 13% 수익률",
+      "snippet": "The bull case for Gladstone Commercial: its portfolio is 69% industrial, with 8%-10% acquisition yields set against refinancing costs and Austin vacancy.",
+      "snippet_ko": "글래드스톤 커머셜에 대한 긍정적 전망: 포트폴리오의 69%가 산업용 부동산으로 구성되어 있으며, 재융자 비용과 오스틴 지역의 공실률을 고려했을 때 8%~10%의 매입 수익률을 기록하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.5719,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4974924-gladstone-commercial-13-percent-yield-with-quality-portfolio",
+      "cross_verified": true,
+      "published_at": "2026-12-04T18:10:54.000000Z"
+    },
+    {
+      "title": "Invesco International Value Fund Q3 2026 Commentary",
+      "title_ko": "인베스코 인터내셔널 밸류 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "Invesco International Value Fund Class A Shares underperformed the MSCI ACWI ex USA Value Index during the third quarter.",
+      "snippet_ko": "인베스코 인터내셔널 밸류 펀드 A 클래스 주식은 3분기 동안 MSCI ACWI(미국 제외) 밸류 지수보다 저조한 성과를 기록했습니다.",
+      "symbol": "",
+      "sentiment_score": 0.2247,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4974910-invesco-international-value-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-04T17:31:00.000000Z"
+    },
+    {
+      "title": "SCHG: Growth Has Never Lagged Dividend Stocks This Much",
+      "title_ko": "SCHG: 성장주가 배당주보다 이토록 뒤처진 적은 없었다",
+      "snippet": "Schwab US Large-Cap Growth ETF's bull case: shares fell 17% in six weeks as SCHD led by 31 points; after weekly RSI closed below 35, shares usually rose.",
+      "snippet_ko": "슈왑 미국 대형주 성장형 ETF의 상승 전망: SCHD가 31포인트 차이로 선두를 달리는 가운데 주가는 6주 만에 17% 하락했으나, 주간 RSI가 35 미만으로 마감된 후에는 대개 주가가 상승했다.",
+      "symbol": "",
+      "sentiment_score": 0.6705,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4974908-schg-growth-has-never-lagged-dividend-stocks-this-much",
+      "cross_verified": true,
+      "published_at": "2026-12-04T17:21:38.000000Z"
+    },
     {
       "title": "ClearBridge Value Fund Q3 2026 Commentary",
       "title_ko": "클리어브리지 밸류 펀드 2026년 3분기 투자 동향 보고서",
@@ -1165,45 +1201,69 @@
       "url": "https://www.gurufocus.com/news/9201663/jackson-financial-jxn-launches-aarp-annuity-program-for-targeted-retirement-solutions",
       "cross_verified": true,
       "published_at": "2026-11-16T14:53:34.000000Z"
-    },
-    {
-      "title": "Northland Power: From Construction Cycle To Cash Flow Compounder",
-      "title_ko": "노스랜드 파워: 건설 주기에서 현금 흐름 증대 기업으로",
-      "snippet": "Analyst sees Northland Power nearing a cash-flow inflection, with 9% annual free cash flow per share growth targeted through 2030.",
-      "snippet_ko": "한 애널리스트는 노스랜드 파워가 현금 흐름의 전환점을 앞두고 있으며, 2030년까지 주당 연간 자유 현금 흐름이 9% 성장할 것으로 전망했다.",
-      "symbol": "",
-      "sentiment_score": 0.2673,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968457-northland-power-from-construction-cycle-to-cash-flow-compounder",
-      "cross_verified": true,
-      "published_at": "2026-11-16T04:44:00.000000Z"
-    },
-    {
-      "title": "Airbus, Boeing supply-chain shift boosts India’s aerospace stocks",
-      "title_ko": "에어버스와 보잉의 공급망 재편으로 인도 항공우주주주가 상승세를 타고 있다",
-      "snippet": "India’s aerospace supply-chain shift to Airbus and Boeing lifts local suppliers, boosting stocks by over 100% year‑to‑date.",
-      "snippet_ko": "인도의 항공우주 공급망이 에어버스와 보잉으로 전환되면서 현지 공급업체들이 호조를 보였고, 이에 따라 주가는 연초 대비 100% 이상 급등했다.",
-      "symbol": "",
-      "sentiment_score": 0.2611,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/airbus-boeing-supply-chain-shift-boosts-indias-aerospace-stocks/article71706736.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-16T04:29:01.000000Z"
-    },
-    {
-      "title": "Oki Electric Industry Co., Ltd. 2027 Q2 - Results - Earnings Call Presentation",
-      "title_ko": "오키 전기공업 주식회사 2027년 2분기 - 실적 - 실적 설명회 발표 자료",
-      "snippet": "2026-11-15. The following slide deck was published by Oki Electric Industry Co., Ltd.",
-      "snippet_ko": "2026년 11월 15일. 다음 슬라이드 자료는 오키 전기 산업 주식회사에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968420-oki-electric-industry-co-ltd-2027-q2-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-11-15T23:15:54.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Tech and Semi Sell-Off Drags Nasdaq Lower Following November Jobs Report",
+      "title_ko": "11월 고용 보고서 발표 후 기술주와 반도체주 매도세로 나스닥 지수 하락",
+      "snippet": "U.S. equity markets are experiencing a bifurcated session this Friday, December 4th, 2026, as investors digest a pivotal November nonfarm payrolls report and",
+      "snippet_ko": "2026년 12월 4일 금요일, 미국 주식 시장은 투자자들이 11월 비농업 부문 고용 보고서를 소화하는 가운데 혼조세를 보이고 있으며,",
+      "symbol": "AVGO",
+      "sentiment_score": 0.178,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-semi-sell-off-drags-nasdaq-lower-following-november-jobs-report/75749/",
+      "cross_verified": true,
+      "published_at": "2026-12-04T17:07:14.000000Z"
+    },
+    {
+      "title": "AMD Stock Drops 9% as OpenAI Revenue Falls 20% Short of Internal Target",
+      "title_ko": "오픈AI 매출이 내부 목표치보다 20% 미달하면서 AMD 주가가 9% 하락했다",
+      "snippet": "AMD was among the hardest-hit major semiconductor stocks. It had fallen about 6% by 5:30 a.m. ET, compared with premarket declines of approximately 3.5% for",
+      "snippet_ko": "AMD는 타격을 가장 심하게 입은 주요 반도체 종목 중 하나였다. 동부 표준시 오전 5시 30분 기준 주가는 약 6% 하락했는데, 이는 장전 거래에서 약 3.5% 하락했던 것에 비해",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4939,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-drops-9-as-openai-revenue-falls-20-short-of-internal-target/",
+      "cross_verified": true,
+      "published_at": "2026-12-04T16:36:33.000000Z"
+    },
+    {
+      "title": "SIT Investment Associates Inc Adds 509,429 Shares of Virtus Global Multi Sector Income Fund (VGI)",
+      "title_ko": "SIT Investment Associates Inc, 버투스 글로벌 멀티 섹터 인컴 펀드(VGI) 주식 509,429주를 추가 매입",
+      "snippet": "A Closer Look at the Latest VGI Purchase SIT Investment Associates Inc has increased its stake in Virtus Global Multi Sector Income Fund (VGI), according…",
+      "snippet_ko": "VGI의 최근 매입 사례 심층 분석: SIT Investment Associates Inc는 Virtus Global Multi Sector Income Fund(VGI)에 대한 지분을 늘렸다고…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6916,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9240425/sit-investment-associates-inc-adds-509429-shares-of-virtus-global-multi-sector-income-fund-vgi",
+      "cross_verified": true,
+      "published_at": "2026-12-04T16:30:58.000000Z"
+    },
+    {
+      "title": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
+      "title_ko": "주식 시장 리뷰: 엔비디아·오픈AI 실적 발표로 나스닥, 주간 상승폭 대폭 축소…사이버보안주 강세",
+      "snippet": "The stock market indexes rose for the week, but the S&P 500 and Nasdaq lost key levels Friday on OpenAI and Nvidia news.",
+      "snippet_ko": "이번 주 주식 시장 지수는 상승세를 보였으나, 금요일 오픈AI와 엔비디아 관련 소식에 힘입어 S&P 500 지수와 나스닥 지수는 주요 지지선을 하회했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.5994,
+      "source": "investors.com",
+      "url": "https://www.investors.com/news/stock-market-review-nasdaq-slashes-weekly-gains-on-nvidia-openai-reports-cybersecurity-strong/",
+      "cross_verified": true,
+      "published_at": "2026-12-04T17:03:17.000000Z"
+    },
+    {
+      "title": "Oracle Stock and CoreWeave Hit Hard By OpenAI Fears. Here's Why.",
+      "title_ko": "오라클과 코어위브, 오픈AI 관련 우려로 큰 타격. 그 이유는 다음과 같습니다.",
+      "snippet": "Oracle stock tumbled about 8% after a report that OpenAI's growth is stalling. It was also a bad day for CoreWeave and Anthropic.",
+      "snippet_ko": "오라클 주가는 오픈AI의 성장세가 주춤하고 있다는 보도가 나온 후 약 8% 급락했다. 코어위브와 앤트로픽에게도 힘든 하루였다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.128,
+      "source": "investors.com",
+      "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/",
+      "cross_verified": true,
+      "published_at": "2026-12-04T16:46:41.000000Z"
+    },
     {
       "title": "Semiconductor Rebound Outlook Amid AI Spending Concerns (NVDA, MU)",
       "title_ko": "AI 투자 우려 속 반도체 시장 반등 전망 (NVDA, MU)",
@@ -2343,66 +2403,6 @@
       "url": "https://www.investorideas.com/news/2026/technology/11245-nvidia-nasdaq-nvda-now-faces-three-big-tests-after-huangs-reappointment.asp",
       "cross_verified": true,
       "published_at": "2026-11-24T14:52:00.000000Z"
-    },
-    {
-      "title": "Nvidia's board was no match for Trump or powerful backers of Jensen Huang",
-      "title_ko": "엔비디아 이사회는 트럼프나 젠슨 황의 강력한 후원자들을 상대할 수 없었다",
-      "snippet": "Trump said he spoke directly and indirectly with Nvidia directors and believed his intervention was crucial to Jensen Huang's reinstatement, raising questions about the board's independence",
-      "snippet_ko": "트럼프는 엔비디아 이사들과 직접 및 간접적으로 대화를 나눴으며, 자신의 개입이 젠슨 황의 복직에 결정적인 역할을 했다고 믿는다고 말해, 이사회 독립성에 대한 의문을 제기했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.0772,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/technology/tech-news/nvidia-s-board-was-no-match-for-trump-or-powerful-backers-of-jensen-huang-126112400184_1.html",
-      "cross_verified": true,
-      "published_at": "2026-11-24T04:12:28.000000Z"
-    },
-    {
-      "title": "Baron Asset Fund Q3 2026 Shareholder Letter",
-      "title_ko": "바론 자산 펀드 2026년 3분기 주주 서한",
-      "snippet": "Baron Asset Fund fell 6.22% in Q3 2026 as software rebounded while SpaceX and AI infrastructure pulled back. Read the full Q3 2026 shareholder letter.",
-      "snippet_ko": "2026년 3분기, 소프트웨어 부문이 반등한 반면 스페이스X와 AI 인프라 부문은 주가가 하락하면서 바론 애셋 펀드는 6.22% 하락했습니다. 2026년 3분기 주주 서한 전문을 읽어보세요.",
-      "symbol": "DKNG",
-      "sentiment_score": 0.3919,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971256-baron-asset-fund-q3-2026-shareholder-letter",
-      "cross_verified": true,
-      "published_at": "2026-11-24T01:05:00.000000Z"
-    },
-    {
-      "title": "In Jensen Huang’s return, are national security concerns being shoved aside?",
-      "title_ko": "젠슨 황의 복귀 과정에서 국가 안보 문제가 뒷전으로 밀려나고 있는 것일까?",
-      "snippet": "With a boost from President Trump, the controversial tech mogul Jensen Huang has returned to the CEO role at Nvidia. But investigations are underway regar…",
-      "snippet_ko": "트럼프 대통령의 지지 덕분에 논란의 중심에 서 있던 기술 업계 거물 젠슨 황이 엔비디아의 CEO직에 복귀했다. 하지만 이와 관련해 조사가 진행 중이며…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.4919,
-      "source": "csmonitor.com",
-      "url": "https://www.csmonitor.com/Business/2026/1123/trump-jensen-huang-nvidia-security?icid=rss",
-      "cross_verified": true,
-      "published_at": "2026-11-23T23:16:32.000000Z"
-    },
-    {
-      "title": "Nvidia shares soar 31% as Jensen Huang's return sparks Wall Street rally",
-      "title_ko": "젠슨 황의 복귀가 월가 상승세를 이끌며 엔비디아 주가가 31% 급등했다",
-      "snippet": "Nvidia's rally lifted the Nasdaq 100 by 6.5% and the S&P 500 by 4.7%, while shorter-dated Treasury yields and the dollar climbed on bets of a more hawkish Fed",
-      "snippet_ko": "엔비디아의 주가 급등에 힘입어 나스닥 100 지수는 6.5%, S&P 500 지수는 4.7% 상승한 반면, 연준의 더 매파적인 기조를 예상하는 심리에 단기 국채 수익률과 달러화 가치는 상승했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1948,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/nvidia-shares-soar-31-as-jensen-huang-s-return-sparks-wall-street-rally-126112400047_1.html",
-      "cross_verified": true,
-      "published_at": "2026-11-24T03:11:15.000000Z"
-    },
-    {
-      "title": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade",
-      "title_ko": "젠슨 황의 엔비디아 복귀가 AI 관련 투자 열기를 다시 불러일으키며 아시아 증시가 급반등했다",
-      "snippet": "Asia is central to Nvidia's AI supply chain, from Taiwan's advanced chipmaking to South Korea's memory chips and Japan's semiconductor equipment.",
-      "snippet_ko": "대만의 첨단 칩 제조부터 한국의 메모리 칩, 일본의 반도체 장비에 이르기까지, 아시아는 엔비디아의 AI 공급망에서 핵심적인 역할을 하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2689,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/nvidia-jensen-huang-ceo-return-kospi-tsmc-nikkei-ai-stocks-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-24T02:40:57.000000Z"
     }
   ]
 }
