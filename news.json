@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-05T02:21:48.989818+00:00",
+  "updated_at": "2026-12-05T13:09:05.802423+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs",
+      "title_ko": "SaaStr의 ‘이번 주 AI 앱’: Avature Cortex는 채용 담당자를 관리해 주며, 각 담당자가 실제로 드는 비용을 IT 부서에 보여줍니다.",
+      "snippet": "Most AI App of the Week picks are AI-native startups. This one isn’t. Avature has been around since 2005, and it already holds the workflows and data that agents need to do real work. Writing…",
+      "snippet_ko": "‘이번 주의 AI 앱’으로 선정된 기업 대부분은 AI 전문 스타트업입니다. 하지만 이번 선정 기업은 그렇지 않습니다. Avature는 2005년부터 운영되어 왔으며, 상담원이 실제 업무를 수행하는 데 필요한 워크플로우와 데이터를 이미 보유하고 있습니다. 작성 중…",
+      "symbol": "",
+      "sentiment_score": 0.6808,
+      "source": "saastr.com",
+      "url": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T12:00:28.000000Z"
+    },
+    {
+      "title": "Enovix: A Death Spiral Is Hard To Stop",
+      "title_ko": "에노빅스: 죽음의 소용돌이는 멈추기 어렵다",
+      "snippet": "The bear case on Enovix (ENVX) stock: paused smartphone battery plans leave its $68 million Routejade deal supporting nearly all its businesses.",
+      "snippet_ko": "Enovix(ENVX) 주식에 대한 약세 전망: 스마트폰 배터리 사업 계획이 보류되면서, 회사의 거의 모든 사업을 지탱하고 있는 6,800만 달러 규모의 Routejade 거래가 유일한 버팀목이 되고 있다.",
+      "symbol": "",
+      "sentiment_score": -0.379,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975101-enovix-death-spiral-hard-to-stop",
+      "cross_verified": true,
+      "published_at": "2026-12-05T11:40:17.000000Z"
+    },
     {
       "title": "Occidental Petroleum (OXY) Expands Debt Tender Offers to $2 Billion, Amends Bond Covenants",
       "title_ko": "옥시덴탈 페트롤리엄(OXY), 채권 매입 제안을 20억 달러로 확대하고 채권 약정 조건 수정",
@@ -1177,33 +1201,57 @@
       "url": "https://seekingalpha.com/article/4968838-third-point-q3-2026-investor-letter",
       "cross_verified": true,
       "published_at": "2026-11-16T23:30:00.000000Z"
-    },
-    {
-      "title": "Terreno Realty (TRNO) Secures 57,000 Sq Ft Lease in Oakland for Renewable Energy Manufacturing",
-      "title_ko": "테레노 리얼티(TRNO), 오클랜드에서 재생에너지 제조 시설용 57,000 제곱피트 규모 임대 계약 체결",
-      "snippet": "On November 16, 2026, Terreno Realty Corp (NYSE: TRNO) announced the signing of a lease agreement for a 57,000 square foot industrial facility in Oakland, Calif",
-      "snippet_ko": "2026년 11월 16일, 테레노 리얼티 코퍼레이션(Terreno Realty Corp, NYSE: TRNO)은 캘리포니아주 오클랜드에 위치한 57,000제곱피트 규모의 산업용 시설에 대한 임대차 계약 체결을 발표했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.5969,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9201666/terreno-realty-trno-secures-57000-sq-ft-lease-in-oakland-for-renewable-energy-manufacturing",
-      "cross_verified": true,
-      "published_at": "2026-11-16T14:54:53.000000Z"
-    },
-    {
-      "title": "Nike (NKE) Unveils New Product Innovations at World of Athletes Event",
-      "title_ko": "나이키(NKE), ‘월드 오브 애슬리트’ 행사에서 신제품 혁신 기술 공개",
-      "snippet": "On November 16, 2026, Nike Inc. (NYSE: NKE) showcased a preview of its latest advancements in footwear, sportswear, and performance apparel during its World of",
-      "snippet_ko": "2026년 11월 16일, 나이키(Nike Inc., NYSE: NKE)는 ‘월드 오브(World of)’ 행사에서 신발, 스포츠웨어, 퍼포먼스 의류 분야의 최신 기술 발전을 미리 선보였습니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9201664/nike-nke-unveils-new-product-innovations-at-world-of-athletes-event",
-      "cross_verified": true,
-      "published_at": "2026-11-16T14:53:59.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down",
+      "title_ko": "이것이 AI 버블의 종말의 서막일까? – 탑다운 경제학",
+      "snippet": "Now that the AI bubble shows signs of deflating, I break out the stock-bubble math.",
+      "snippet_ko": "AI 버블이 사그라들 조짐을 보이니, 이제 주식 버블을 분석하는 수학적 공식을 꺼내 보겠습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.8207,
+      "source": "economicsfromthetopdown.com",
+      "url": "https://economicsfromthetopdown.com/2026/12/05/is-this-the-beginning-of-the-end-of-the-ai-bubble/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T11:44:15.000000Z"
+    },
+    {
+      "title": "What Moved Markets This Week",
+      "title_ko": "이번 주 시장을 움직인 요인",
+      "snippet": "U.S. stocks had a turbulent week, with the major indexes ending nearly flat amid a rocky tech and AI trade. Read more about this week's major events on Wall Street.",
+      "snippet_ko": "미국 증시는 격동의 한 주를 보냈으며, 기술주와 AI 관련 종목의 등락이 심한 가운데 주요 지수들은 거의 보합세로 마감했습니다. 이번 주 월스트리트의 주요 사건들에 대해 자세히 알아보세요.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.1251,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975111-what-moved-markets-this-week",
+      "cross_verified": true,
+      "published_at": "2026-12-05T11:39:46.000000Z"
+    },
+    {
+      "title": "GOOGL: YouTube Ends Subscription Payouts for Fully AI-Generated Music",
+      "title_ko": "GOOGL: 유튜브, AI로 완전히 생성된 음악에 대한 구독 수익 지급 중단",
+      "snippet": "YouTube, the video platform owned by Alphabet (GOOGL), said it will stop sharing subscription revenue from music that is entirely generate",
+      "snippet_ko": "알파벳(GOOGL)이 소유한 동영상 플랫폼 유튜브는 전적으로 생성된 음악에 대한 구독 수익 분배를 중단하겠다고 밝혔다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3862,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241406/googl-youtube-ends-subscription-payouts-for-fully-aigenerated-music",
+      "cross_verified": true,
+      "published_at": "2026-12-05T06:50:33.000000Z"
+    },
+    {
+      "title": "Nvidia Stock $138.81: First Late 10-Q Since 2006, Due Dec 9",
+      "title_ko": "엔비디아 주가 138.81달러: 2006년 이후 처음으로 10-Q 보고서 제출이 지연, 12월 9일 마감",
+      "snippet": "Updated 5 December 2026. Nvidia (NASDAQ: NVDA) closed at $138.81 on Friday 4 December, down 7.81 percent, as reports spread that it would miss the deadline",
+      "snippet_ko": "2026년 12월 5일 업데이트. 엔비디아(나스닥: NVDA)는 12월 4일 금요일, 마감 시점에 138.81달러를 기록하며 7.81% 하락했는데, 이는 마감 기한을 지키지 못할 것이라는 보도가 확산되면서 발생한 것이다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1987,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nvidia-nvda-stock-138-saturday-after-late-10-q-filing-material-weakness-bull-151-bear-125/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T06:51:02.000000Z"
+    },
     {
       "title": "America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's \"Treasury-Equity Substitution Trap\"",
       "title_ko": "미국의 ‘과도한 특권’이 이제 나스닥에 걸린 내기가 되었다: 크레디 아그리콜의 “국채-주식 대체 함정” 속으로",
@@ -2355,54 +2403,6 @@
       "url": "https://www.zacks.com/research-daily/3034628/top-analyst-reports-for-apple-philip-morris-intel?cid=CS-ZC-FT-research_daily-3034628",
       "cross_verified": true,
       "published_at": "2026-11-24T20:53:00.000000Z"
-    },
-    {
-      "title": "Equity derivatives house of the year: JP Morgan",
-      "title_ko": "올해의 주식 파생상품 전문사: JP 모건",
-      "snippet": "Risk Awards 2027: Gap risk in leveraged SK Hynix ETF spawned a new hedging ecosystem",
-      "snippet_ko": "2027 리스크 어워드: 레버리지형 SK하이닉스 ETF의 갭 리스크가 새로운 헤징 생태계를 탄생시켰다",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2486,
-      "source": "risk.net",
-      "url": "https://www.risk.net/awards/7964527/equity-derivatives-house-of-the-year-jp-morgan",
-      "cross_verified": true,
-      "published_at": "2026-11-24T23:00:00.000000Z"
-    },
-    {
-      "title": "Nasdaq 100 Tumbles 2% as AI Concerns and Global Tariff Threats Rattle Markets",
-      "title_ko": "AI에 대한 우려와 전 세계적인 관세 위협이 시장을 뒤흔들며 나스닥 100 지수가 2% 급락했다",
-      "snippet": "The Nasdaq 100 (QQQ) faced significant downward pressure today, sliding 2% as investors questioned the long-term returns of massive AI infrastructure",
-      "snippet_ko": "나스닥 100 지수(QQQ)는 오늘 상당한 하락 압력을 받아 2% 하락했는데, 이는 투자자들이 막대한 규모의 AI 인프라에 대한 장기적인 수익성에 의문을 제기했기 때문이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2571,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/nasdaq-100-tumbles-2-as-ai-concerns-and-global-tariff-threats-rattle-markets/75223/",
-      "cross_verified": true,
-      "published_at": "2026-11-24T22:38:22.000000Z"
-    },
-    {
-      "title": "Record Earnings, 17% Drop: Chip Selling Gets Ugly",
-      "title_ko": "역대 최고 실적, 17% 급락: 반도체 판매 상황이 악화되고 있다",
-      "snippet": "Today was a split session. The Dow gained more than 400 points and closed back above 50,000. The Nasdaq fell almost 1.5%, and the S&P 500 lost half a percent. If you're in the names that have been leading the market, it was another rough day. If you only look…",
-      "snippet_ko": "오늘은 장세가 엇갈린 하루였습니다. 다우지수는 400포인트 이상 상승하며 다시 50,000선을 넘어 마감했습니다. 나스닥은 1.5% 가까이 하락했고, S&P 500 지수는 0.5% 하락했습니다. 시장을 주도해 온 종목에 투자 중이시라면, 오늘도 힘든 하루였을 것입니다. 만약 단지…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5032,
-      "source": "upsidetrader.com",
-      "url": "https://www.upsidetrader.com/2026/11/24/record-earnings-17-drop-chip-selling-gets-ugly/",
-      "cross_verified": true,
-      "published_at": "2026-11-24T22:37:33.000000Z"
-    },
-    {
-      "title": "GOOY: Options Income Through Synthetic Exposure To GOOGL",
-      "title_ko": "GOOY: GOOGL에 대한 합성 노출을 통한 옵션 수익",
-      "snippet": "Analyst sees GOOY as an income play: its 56% yield mostly comes from return of capital, while long calls may expire worthless in corrections.",
-      "snippet_ko": "한 애널리스트는 GOOY를 배당 투자 대상으로 보고 있다. 이 종목의 56%에 달하는 수익률은 대부분 원금 상환에서 비롯된 것이며, 롱 콜 옵션은 시장 조정 국면에서 만기 시 무가치하게 될 가능성이 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.2716,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971508-gooy-options-income-through-synthetic-exposure-to-googl",
-      "cross_verified": true,
-      "published_at": "2026-11-24T15:38:39.000000Z"
     }
   ]
 }
