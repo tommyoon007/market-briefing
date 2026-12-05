@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-05T13:09:05.802423+00:00",
+  "updated_at": "2026-12-05T21:49:18.144829+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Pakistan Security Forces Neutralize Attackers in Reko Diq Mine Hostage Rescue",
+      "title_ko": "파키스탄 보안군, 레코 디크 광산 인질 구출 작전에서 공격자들을 제압",
+      "snippet": "Pakistani security forces have successfully concluded a major hostage rescue operation at the Reko Diq mining project in Balochistan, neutralizing all seven",
+      "snippet_ko": "파키스탄 보안군은 발로치스탄의 레코 디크 광산 프로젝트 현장에서 대규모 인질 구출 작전을 성공적으로 마무리하고, 인질 7명 전원을 무력화시켰다.",
+      "symbol": "",
+      "sentiment_score": 0.311,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/pakistan-security-forces-neutralize-attackers-in-reko-diq-mine-hostage-rescue/75792/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T18:08:16.000000Z"
+    },
+    {
+      "title": "Grasberg Mine: Owner, Output, Reserves and Restart Date",
+      "title_ko": "그라스버그 광산: 소유주, 생산량, 매장량 및 재가동일",
+      "snippet": "The Grasberg mine in Papua, from Freeport's filings: who owns it, its copper and gold output, reserves to 2041 and when the restart nears full capacity.",
+      "snippet_ko": "프리포트의 제출 자료를 바탕으로 한 파푸아의 그라스버그 광산: 소유주, 구리 및 금 생산량, 2041년까지의 매장량, 그리고 재가동이 완전 가동 수준에 근접하는 시점.",
+      "symbol": "",
+      "sentiment_score": 0.0139,
+      "source": "equedia.com",
+      "url": "https://equedia.com/grasberg-mine",
+      "cross_verified": true,
+      "published_at": "2026-12-05T17:30:17.000000Z"
+    },
     {
       "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs",
       "title_ko": "SaaStr의 ‘이번 주 AI 앱’: Avature Cortex는 채용 담당자를 관리해 주며, 각 담당자가 실제로 드는 비용을 IT 부서에 보여줍니다.",
@@ -1177,33 +1201,81 @@
       "url": "https://www.manilatimes.net/2026/11/17/tmt-newswire/globenewswire/vivos-therapeutics-reports-third-quarter-2026-financial-results-and-provides-operational-update/2471510",
       "cross_verified": true,
       "published_at": "2026-11-16T23:35:55.000000Z"
-    },
-    {
-      "title": "Spotify: Straightforward Business, Senseless Valuation (Rating Downgrade)",
-      "title_ko": "스포티파이: 건실한 사업, 터무니없는 기업 가치 평가 (투자의견 하향 조정)",
-      "snippet": "Analyst rates Spotify Technology S.A. stock a Sell with a $480 target: at $610, shares trade at 46x forward earnings, above the 30x fair-value ceiling.",
-      "snippet_ko": "한 애널리스트는 스포티파이 테크놀로지 S.A. 주식을 ‘매도’로 평가하고 목표 주가를 480달러로 제시했다. 현재 주가는 610달러로, 향후 예상 이익 대비 주가수익비율(PER)이 46배에 달해 공정가치 상한선인 30배를 상회하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.765,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968791-spotify-straightforward-business-senseless-valuation-rating-downgrade",
-      "cross_verified": true,
-      "published_at": "2026-11-16T23:34:03.000000Z"
-    },
-    {
-      "title": "Third Point Q3 2026 Investor Letter",
-      "title_ko": "서드 포인트 2026년 3분기 투자자 서한",
-      "snippet": "Third Point's Q3 2026 letter details a -6.8% return, AI capex debates, and credit market shifts. Read the full analysis.",
-      "snippet_ko": "서드 포인트(Third Point)의 2026년 3분기 서한에는 -6.8%의 수익률, AI 설비 투자에 대한 논의, 그리고 신용 시장의 변화 등이 상세히 담겨 있습니다. 전체 분석을 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.0349,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4968838-third-point-q3-2026-investor-letter",
-      "cross_verified": true,
-      "published_at": "2026-11-16T23:30:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Weekend Market Report: Four Days of Gains, One Bad Headline, and We’re Back to Square One",
+      "title_ko": "주말 시장 보고서: 4일 연속 상승, 악재 한 건, 그리고 다시 원점으로",
+      "snippet": "The Week in One Sentence For four days, the bulls had the ball. SPY climbed above 739 by midweek, chips ran hard, and the AI trade looked like it was healing from November's beating. Then the Wall Street Journal published a story about OpenAI's revenue Thursday night, and by…",
+      "snippet_ko": "한 문장으로 보는 이번 주: 4일 동안 강세장이 주도권을 쥐고 있었습니다. SPY는 주중 중반에 739를 넘어섰고, 주식 시장은 활기를 띠었으며, AI 관련 종목들은 지난 11월의 타격에서 회복되는 듯 보였습니다. 그러다 목요일 밤 《월스트리트저널》이 OpenAI의 매출에 관한 기사를 보도했고, 그 결과…",
+      "symbol": "AVGO",
+      "sentiment_score": 0.206,
+      "source": "upsidetrader.com",
+      "url": "https://www.upsidetrader.com/2026/12/05/weekend-market-report-four-days-of-gains-one-bad-headline-and-were-back-to-square-one/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T20:27:22.000000Z"
+    },
+    {
+      "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
+      "title_ko": "내부자 거래: 알파벳, 코노코필립스, 테이크투 인터랙티브 등 주목할 만한 기업들",
+      "snippet": "This week, insider trades were seen across firms, including Alphabet (GOOGL), ConocoPhillips (COP) and Take-Two Interactive Software (TTWO). The following transactions took place between November 30 and December 4.",
+      "snippet_ko": "이번 주에는 알파벳(GOOGL), 코노코필립스(COP), 테이크투 인터랙티브 소프트웨어(TTWO)를 비롯한 여러 기업에서 내부자 거래가 포착되었습니다. 다음 거래들은 11월 30일부터 12월 4일 사이에 이루어졌습니다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.148,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names",
+      "cross_verified": true,
+      "published_at": "2026-12-05T16:03:00.000000Z"
+    },
+    {
+      "title": "India has been a great story for the last few years: Coca-Cola Global CFO",
+      "title_ko": "지난 몇 년간 인도는 놀라운 성공 스토리를 써 내려왔습니다: 코카콜라 글로벌 최고재무책임자(CFO)",
+      "snippet": "Coca-Cola highlights India’s growth, competitive market, and HCCH IPO progress, emphasizing ₹10-pack strategy and franchise expansion.",
+      "snippet_ko": "코카콜라는 인도의 성장세와 경쟁이 치열한 시장, HCCH의 기업공개(IPO) 진행 상황을 강조하며, ₹10 팩 전략과 프랜차이즈 확장에 중점을 두고 있다.",
+      "symbol": "KO",
+      "sentiment_score": 0.4404,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/companies/india-has-been-a-great-story-for-the-last-few-years-coca-cola-global-cfo/article71781276.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-05T16:00:55.000000Z"
+    },
+    {
+      "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+      "title_ko": "크립토의 파편 속에서, 월스트리트 기술 붐에 대한 경고",
+      "snippet": "Bitcoin crash highlights crypto’s security risks and AI-fueled tech volatility impacting Wall Street’s fragile digital-economy outlook.",
+      "snippet_ko": "비트코인 폭락은 암호화폐의 보안 위험과 AI로 인한 기술 시장의 변동성이 월가의 취약한 디지털 경제 전망에 미치는 영향을 여실히 드러내고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.522,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-05T16:28:35.000000Z"
+    },
+    {
+      "title": "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us",
+      "title_ko": "엔비디아: 지난 10년 동안 가장 큰 가격 오판은 우리에게 기대감을 불러일으켜야 한다",
+      "snippet": "Nvidia is a Buy, as it has suffered its lowest valuation in the past 10 years amid the ongoing tensions, yet fundamentals remain incredibly resilient.",
+      "snippet_ko": "엔비디아는 지속적인 긴장 국면 속에서 지난 10년 만에 최저 수준의 기업 가치를 기록하고 있지만, 펀더멘털은 여전히 놀라울 정도로 탄탄하므로 ‘매수’를 권합니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0903,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975130-nvidia-biggest-mispricing-in-past-10-years-should-excite-us",
+      "cross_verified": true,
+      "published_at": "2026-12-05T13:49:51.000000Z"
+    },
+    {
+      "title": "How Silicon Valley uses ‘effective altruism’ for moral laundering",
+      "title_ko": "실리콘밸리가 ‘효과적 이타주의’를 이용해 도덕적 세탁을 하는 방법",
+      "snippet": "Note to effective altruists: you didn’t invent cost-effective philanthropy.",
+      "snippet_ko": "효과적 이타주의자들에게 드리는 말씀: 비용 효율적인 자선 활동을 여러분이 처음 고안한 것은 아닙니다.",
+      "symbol": "NFLX",
+      "sentiment_score": 0.34,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/05/silicon-valley-effective-altruism-moral-laundering/",
+      "cross_verified": true,
+      "published_at": "2026-12-05T13:30:00.000000Z"
+    },
     {
       "title": "Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down",
       "title_ko": "이것이 AI 버블의 종말의 서막일까? – 탑다운 경제학",
@@ -2331,78 +2403,6 @@
       "url": "https://www.livemint.com/companies/news/foxconn-india-insolvency-case-bcd-emprasa-llp-11795580916661.html",
       "cross_verified": true,
       "published_at": "2026-11-25T04:39:19.000000Z"
-    },
-    {
-      "title": "Morning Market Movers: DKI, AMBA, BNAI, APUS, JAGX See Big Swings",
-      "title_ko": "오늘 아침 시장 주도주: DKI, AMBA, BNAI, APUS, JAGX, 큰 등락세 보여",
-      "snippet": "Despite tech stocks sliding heavily, premarket trading on Wednesday morning is seeing notable activity. DKI, AMBA, BNAI, APUS and JAGX have recorded big swings..",
-      "snippet_ko": "기술주들이 급락하고 있음에도 불구하고, 수요일 오전 장전 거래에서는 눈에 띄는 움직임이 나타나고 있다. DKI, AMBA, BNAI, APUS, JAGX 등 종목들이 큰 등락을 기록하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1331,
-      "source": "rttnews.com",
-      "url": "https://www.rttnews.com/3717949/morning-market-movers-dki-amba-bnai-apus-jagx-see-big-swings.aspx?type=ts",
-      "cross_verified": true,
-      "published_at": "2026-11-25T12:22:13.000000Z"
-    },
-    {
-      "title": "Tariff Threats And Tech Slide Cause Market Tremors",
-      "title_ko": "관세 위협과 기술주 하락으로 시장 동요",
-      "snippet": "Lingering concerns about artificial intelligence and threats of additional U.S. tariffs rattled global markets on Wednesday. Worries about a debt fueled AI and data center boom dampened market sentiment amidst fears of a hawkish monetary policy outlook from the Federal Reserve.",
-      "snippet_ko": "수요일, 인공지능에 대한 지속적인 우려와 미국의 추가 관세 부과 위협이 세계 시장을 뒤흔들었다. 부채에 힘입은 인공지능 및 데이터 센터 붐에 대한 우려가 연방준비제도(Fed)의 매파적인 통화 정책 전망에 대한 우려와 맞물려 시장 심리를 위축시켰다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1336,
-      "source": "rttnews.com",
-      "url": "https://www.rttnews.com/3717940/tariff-threats-and-tech-slide-cause-market-tremors.aspx?type=ts",
-      "cross_verified": true,
-      "published_at": "2026-11-25T11:47:36.000000Z"
-    },
-    {
-      "title": "Tech Sector Slump and Semiconductor Sell-Off Weigh on Markets Ahead of Thanksgiving Holiday",
-      "title_ko": "추수감사절 연휴를 앞두고 기술주 부진과 반도체 매도세가 시장에 부담으로 작용하고 있다",
-      "snippet": "U.S. stock markets are facing significant downward pressure this Wednesday, November 25th, 2026, as a sharp retreat in the technology sector and a broad",
-      "snippet_ko": "2026년 11월 25일 수요일, 미국 증시는 기술주 부문의 급격한 하락과 광범위한",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0341,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-slump-and-semiconductor-sell-off-weigh-on-markets-ahead-of-thanksgiving-holiday/75247/",
-      "cross_verified": true,
-      "published_at": "2026-11-25T11:07:12.000000Z"
-    },
-    {
-      "title": "Foxconn faces vendor payment delays in India; contractor seeks $15.3 million",
-      "title_ko": "폭스콘, 인도에서 공급업체 대금 지급 지연에 직면… 하청업체, 1,530만 달러 청구",
-      "snippet": "Foxconn's Indian unit faces payment delays to vendors, while BCD Emprasa seeks $15.3 million in unpaid dues through an NCLT petition.",
-      "snippet_ko": "폭스콘의 인도 법인이 공급업체에 대한 대금 지급 지연 문제에 직면한 가운데, BCD 엠프라사는 NCLT에 청원을 제기해 미지급금 1,530만 달러를 청구했다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.1779,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/foxconn-faces-payment-delays-to-indian-vendors-contractor-seeks-153-million-in-dues/article71740885.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-25T00:19:48.000000Z"
-    },
-    {
-      "title": "Markets Take A Breather: Traders Sell The Rip After Monday’s Surge",
-      "title_ko": "시장, 잠시 숨 고르기: 월요일 급등세 이후 트레이더들, 반등주 매도",
-      "snippet": "[Chart courtesy of MarketWatch.com] Yesterday’s AI-fueled celebration came back down to earth today. The Nasdaq surrendered a good chunk of Monday’s gains as investors took a fresh look at Nvidia and decided that bringing back Jensen Huang may have solved one problem, but not all of them. Apparently, corporate governance concerns don’t disappear as quickly as stock prices can rise. ... Read More",
-      "snippet_ko": "[차트 출처: MarketWatch.com] 어제 AI 열풍에 힘입어 고공행진을 이어가던 시장은 오늘 다시 현실로 돌아왔다. 투자자들이 엔비디아를 다시 면밀히 살펴본 결과, 젠슨 황 회장의 복귀가 한 가지 문제는 해결했을지 몰라도 모든 문제를 해결한 것은 아니라는 판단에 따라 나스닥은 월요일 상승분의 상당 부분을 반납했다. 보아하니, 기업 지배 구조에 대한 우려는 주가가 오르는 속도만큼 빨리 사라지지는 않는 모양이다. ... 더 보기",
-      "symbol": "AVGO",
-      "sentiment_score": 0.6639,
-      "source": "theetfbully.com",
-      "url": "https://theetfbully.com/2026/11/markets-take-a-breather-traders-sell-the-rip-after-mondays-surge/",
-      "cross_verified": true,
-      "published_at": "2026-11-24T22:06:14.000000Z"
-    },
-    {
-      "title": "Top Analyst Reports for Apple, Philip Morris & Intel",
-      "title_ko": "애플, 필립 모리스, 인텔에 대한 주요 애널리스트 보고서",
-      "snippet": "Apple's expanding Services business, Philip Morris' smoke-free momentum and Intel's manufacturing recovery and AI expansion headline today's top analyst reports.",
-      "snippet_ko": "애플의 서비스 사업 확대, 필립 모리스의 무연 담배 사업 성장세, 인텔의 제조 부문 회복 및 AI 사업 확장이 오늘의 주요 애널리스트 보고서 헤드라인을 장식하고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.261,
-      "source": "zacks.com",
-      "url": "https://www.zacks.com/research-daily/3034628/top-analyst-reports-for-apple-philip-morris-intel?cid=CS-ZC-FT-research_daily-3034628",
-      "cross_verified": true,
-      "published_at": "2026-11-24T20:53:00.000000Z"
     }
   ]
 }
