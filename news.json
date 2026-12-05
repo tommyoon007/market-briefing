@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-04T18:52:40.767706+00:00",
+  "updated_at": "2026-12-05T02:21:48.989818+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Occidental Petroleum (OXY) Expands Debt Tender Offers to $2 Billion, Amends Bond Covenants",
+      "title_ko": "옥시덴탈 페트롤리엄(OXY), 채권 매입 제안을 20억 달러로 확대하고 채권 약정 조건 수정",
+      "snippet": "Occidental Petroleum Corporation (OXY) announced on December 3, 2026, the early results of its previously announced cash tender offers for outstanding…",
+      "snippet_ko": "옥시덴탈 페트롤리엄 코퍼레이션(OXY)은 2026년 12월 3일, 앞서 발표한 유통 중인 주식에 대한 현금 공개매수 제안의 초기 결과를 발표했습니다…",
+      "symbol": "",
+      "sentiment_score": 0.1484,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241040/occidental-petroleum-oxy-expands-debt-tender-offers-to-2-billion-amends-bond-covenants",
+      "cross_verified": true,
+      "published_at": "2026-12-05T00:30:10.000000Z"
+    },
     {
       "title": "Gladstone Commercial: 13% Yield With A Quality Portfolio",
       "title_ko": "글래드스톤 커머셜: 우수한 포트폴리오로 13% 수익률",
@@ -1189,21 +1201,69 @@
       "url": "https://www.gurufocus.com/news/9201664/nike-nke-unveils-new-product-innovations-at-world-of-athletes-event",
       "cross_verified": true,
       "published_at": "2026-11-16T14:53:59.000000Z"
-    },
-    {
-      "title": "Jackson Financial (JXN) Launches AARP Annuity Program for Targeted Retirement Solutions",
-      "title_ko": "잭슨 파이낸셜(JXN), 맞춤형 은퇴 솔루션을 위한 AARP 연금 프로그램 출시",
-      "snippet": "On November 16, 2026, Jackson National Life Insurance Company announced the launch of its new AARP Annuity Program, offering specialized annuity products to AAR",
-      "snippet_ko": "2026년 11월 16일, 잭슨 내셔널 생명보험사는 AARP를 대상으로 특화된 연금 상품을 제공하는 새로운 ‘AARP 연금 프로그램’의 출시를 발표했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.456,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9201663/jackson-financial-jxn-launches-aarp-annuity-program-for-targeted-retirement-solutions",
-      "cross_verified": true,
-      "published_at": "2026-11-16T14:53:34.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's \"Treasury-Equity Substitution Trap\"",
+      "title_ko": "미국의 ‘과도한 특권’이 이제 나스닥에 걸린 내기가 되었다: 크레디 아그리콜의 “국채-주식 대체 함정” 속으로",
+      "snippet": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+      "snippet_ko": "ZeroHedge - 시간이 충분히 길어지면, 모든 사람의 생존율은 0으로 떨어진다",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3247,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/americas-exorbitant-privilege-now-bet-nasdaq-inside-credit-agricoles-treasury-equity",
+      "cross_verified": true,
+      "published_at": "2026-12-05T01:00:00.000000Z"
+    },
+    {
+      "title": "Amazon (AMZN) Completes $13 Billion Convertible Senior Notes Offering",
+      "title_ko": "아마존(AMZN), 130억 달러 규모의 전환형 선순위 채권 발행 완료",
+      "snippet": "Amazon.com, Inc. (AMZN) announced the completion of its previously announced private unregistered offering of $13 billion aggregate principal amount of…",
+      "snippet_ko": "Amazon.com, Inc. (AMZN)는 앞서 발표한 총 원금 130억 달러 규모의 비공개 미등록 사모 발행이 완료되었다고 발표했습니다…",
+      "symbol": "AMZN",
+      "sentiment_score": 0.0,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241033/amazon-amzn-completes-13-billion-convertible-senior-notes-offering",
+      "cross_verified": true,
+      "published_at": "2026-12-05T00:30:07.000000Z"
+    },
+    {
+      "title": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
+      "title_ko": "알파벳: 시장은 여전히 더 이상 존재하지 않는 검색 기업으로 이 회사를 평가하고 있다",
+      "snippet": "Alphabet Inc.'s Cloud revenue rose 103% in Q3, with a $561B backlog, while Search revenue growth slowed to 12% and spending turned free cash flow negative.",
+      "snippet_ko": "알파벳(Alphabet Inc.)의 3분기 클라우드 매출은 103% 증가했으며, 미수주액은 5,610억 달러를 기록했지만, 검색 부문 매출 성장률은 12%로 둔화되었고, 지출로 인해 자유 현금 흐름이 마이너스로 전환되었다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4059,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
+      "cross_verified": true,
+      "published_at": "2026-12-04T23:28:43.000000Z"
+    },
+    {
+      "title": "Nvidia misses quarterly filing deadline for first time in 20 years amid Jensen Huang controversy",
+      "title_ko": "젠슨 황 관련 논란 속에서 엔비디아가 20년 만에 처음으로 분기 보고서 제출 기한을 지키지 못했다",
+      "snippet": "Nvidia missed its quarterly filing deadline for the first time in nearly 20 years, saying it expects to submit the report by Wednesday.",
+      "snippet_ko": "엔비디아는 거의 20년 만에 처음으로 분기 보고서 제출 기한을 지키지 못했으나, 수요일까지 보고서를 제출할 예정이라고 밝혔다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0914,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html",
+      "cross_verified": true,
+      "published_at": "2026-12-05T01:42:43.000000Z"
+    },
+    {
+      "title": "(NVDA) Leads Tech Selloff as Dow Drops Nearly 400 Points",
+      "title_ko": "(NVDA)가 기술주 매도세를 주도하며 다우지수가 400포인트 가까이 하락했다",
+      "snippet": "U.S. stocks closed lower as the Dow Jones Industrial Average fell nearly 400 points and the Nasdaq dropped more than 2%, with NVIDIA (NVDA",
+      "snippet_ko": "다우존스 산업평균지수가 400포인트 가까이 하락하고 나스닥 지수가 2% 이상 떨어지면서 미국 증시는 하락 마감했다. 엔비디아(NVDA)는",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0474,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9240925/nvda-leads-tech-selloff-as-dow-drops-nearly-400-points",
+      "cross_verified": true,
+      "published_at": "2026-12-04T23:30:39.000000Z"
+    },
     {
       "title": "Tech and Semi Sell-Off Drags Nasdaq Lower Following November Jobs Report",
       "title_ko": "11월 고용 보고서 발표 후 기술주와 반도체주 매도세로 나스닥 지수 하락",
@@ -2343,66 +2403,6 @@
       "url": "https://seekingalpha.com/article/4971508-gooy-options-income-through-synthetic-exposure-to-googl",
       "cross_verified": true,
       "published_at": "2026-11-24T15:38:39.000000Z"
-    },
-    {
-      "title": "Uber, Nuro to Start Driverless Testing of Lucid Robotaxis in Bay Area",
-      "title_ko": "우버와 누로, 베이 에어리어에서 루시드 로봇택시 무인 주행 시험 시작",
-      "snippet": "Uber Technologies Inc. has started testing robotaxis developed by Nuro Inc. and Lucid Group Inc. without a safety driver, a key milestone ahead of a",
-      "snippet_ko": "우버 테크놀로지스(Uber Technologies Inc.)는 누로(Nuro Inc.)와 루시드 그룹(Lucid Group Inc.)이 개발한 로봇택시를 안전 운전사 없이 시험 운행하기 시작했는데, 이는",
-      "symbol": "AMZN",
-      "sentiment_score": 0.1223,
-      "source": "insurancejournal.com",
-      "url": "https://www.insurancejournal.com/news/west/2026/11/24/893605.htm",
-      "cross_verified": true,
-      "published_at": "2026-11-24T14:52:52.000000Z"
-    },
-    {
-      "title": "Meta Platforms: Funding Uncertainty Is Burying The Muse Option (Rating Upgrade)",
-      "title_ko": "메타 플랫폼스: 자금 조달 불확실성이 ‘뮤즈’ 옵션을 무산시키고 있다 (투자의견 상향)",
-      "snippet": "Analyst upgrades Meta Platforms, Inc. to Buy from Hold with a $658 target, citing 14% Q3 ad-price growth versus 10% impression growth and AI pricing power.",
-      "snippet_ko": "한 애널리스트는 메타 플랫폼스(Meta Platforms, Inc.)에 대한 투자의견을 ‘보유(Hold)’에서 ‘매수(Buy)’로 상향 조정하고 목표주가를 658달러로 제시했다. 이는 3분기 광고 단가가 14% 증가한 반면 노출 수는 10% 증가에 그쳤다는 점과 AI 분야의 가격 결정력을 근거로 한 것이다.",
-      "symbol": "META",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971437-meta-platforms-funding-uncertainty-is-burying-the-muse-option-rating-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-11-24T14:11:15.000000Z"
-    },
-    {
-      "title": "Why US stocks are falling today: Nasdaq drops over 1% as Nvidia-fueled AI rally fades; Anthropic shares decline 8%",
-      "title_ko": "오늘 미국 주가가 하락하는 이유: 엔비디아에 힘입은 AI 랠리가 주춤하면서 나스닥 지수가 1% 이상 하락했고, 앤트로픽 주가는 8% 하락했다.",
-      "snippet": "Wall Streets major indexes opened lower on Tuesday as AI-linked stocks pulled back from a rally driven by Nvidia, while investors awaited key inflation data due later this week for further clues on the Federal Reserves monetary policy ahead of its December meeting.",
-      "snippet_ko": "화요일 월스트리트의 주요 지수들은 엔비디아(Nvidia)에 힘입어 상승세를 보였던 AI 관련주들이 조정 국면에 접어들면서 하락세로 출발했다. 한편 투자자들은 12월 연방준비제도(Fed) 회의에 앞서 이번 주 후반 발표될 주요 인플레이션 지표를 주시하며, 이를 통해 연준의 통화 정책에 대한 추가 단서를 얻으려 하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1531,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-us-stocks-are-falling-today-nasdaq-drops-over-1-as-nvidia-fueled-ai-rally-fades-anthropic-shares-decline-8/articleshow/136134963.cms",
-      "cross_verified": true,
-      "published_at": "2026-11-24T15:20:34.000000Z"
-    },
-    {
-      "title": "Crypto Fear and Greed Hits 11 After Bitcoin’s Huang Spike Fades",
-      "title_ko": "비트코인의 황 급등세가 잦아들면서 암호화폐 시장의 ‘공포와 탐욕 지수’가 11을 기록했다",
-      "snippet": "Bitcoin spiked to $64,505 on the Nvidia CEO news and gave it all back within hours, leaving the Fear and Greed Index at 11",
-      "snippet_ko": "비트코인은 엔비디아 CEO 관련 소식에 힘입어 64,505달러까지 급등했으나, 몇 시간 만에 모든 상승분을 반납했고, 이로 인해 ‘공포와 탐욕 지수’는 11을 기록했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1132,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/crypto-fear-and-greed-hits-11/",
-      "cross_verified": true,
-      "published_at": "2026-11-24T15:04:48.000000Z"
-    },
-    {
-      "title": "Nvidia (Nasdaq: NVDA) Now Faces Three Big Tests After Huang's Reappointment",
-      "title_ko": "엔비디아(나스닥: NVDA), 황 회장의 재임명 이후 세 가지 큰 고비에 직면",
-      "snippet": "deVere Group CEO Nigel Green says Nvidia (Nasdaq: NVDA) could double in value after Huang's return but faces three tests: Washington, China and AI demand.",
-      "snippet_ko": "deVere Group의 나이젤 그린 CEO는 엔비디아(나스닥: NVDA)가 황 회장의 복귀 이후 주가가 두 배로 오를 수 있겠지만, 워싱턴, 중국, AI 수요라는 세 가지 고비를 넘어야 할 것이라고 말했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3863,
-      "source": "investorideas.com",
-      "url": "https://www.investorideas.com/news/2026/technology/11245-nvidia-nasdaq-nvda-now-faces-three-big-tests-after-huangs-reappointment.asp",
-      "cross_verified": true,
-      "published_at": "2026-11-24T14:52:00.000000Z"
     }
   ]
 }
