@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-06T13:07:28.818085+00:00",
+  "updated_at": "2026-12-06T21:43:09.932993+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "VALUE: After Hours: Ted Wagenknecht's Top Value Stock Picks",
+      "title_ko": "VALUE: 장 마감 후: 테드 바겐크네히트가 선정한 최고의 가치주",
+      "snippet": "During their recent episode, Taylor, Carlisle, and Ted Wagenknecht discussed: Goldman Sachs AI Index: Where Are the Real AI Investment Opportunities? AI Disruption: Are Traditional Business Models and",
+      "snippet_ko": "최근 방송에서 테일러, 칼라일, 테드 와겐크네흐트는 다음과 같은 주제를 논의했습니다. 골드만삭스 AI 지수: 진정한 AI 투자 기회는 어디에 있는가? AI가 가져오는 혁신: 전통적인 비즈니스 모델과",
+      "symbol": "",
+      "sentiment_score": 0.4876,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/12/align-bright-horizons-and-figs-through-value-investor-ted-wagenknechts-eyes/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T20:52:11.000000Z"
+    },
+    {
+      "title": "Authentic Brands Group Plans 2027 New York IPO at $25-$30B: What It Means for SPY",
+      "title_ko": "오센틱 브랜드 그룹, 2027년 뉴욕 증시 상장 계획…기업가치 250억~300억 달러: SPY에 미치는 영향",
+      "snippet": "Reports surfaced that Authentic Brands Group is preparing a New York listing that could value the brand licensor at $25 billion to $30 bil",
+      "snippet_ko": "오토센틱 브랜즈 그룹(Authentic Brands Group)이 뉴욕 증시 상장을 준비 중이며, 이로 인해 이 브랜드 라이선싱 기업의 기업 가치가 250억~300억 달러에 달할 수 있다는 보도가 나왔다.",
+      "symbol": "",
+      "sentiment_score": 0.6597,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241520/authentic-brands-group-plans-2027-new-york-ipo-at-2530b-what-it-means-for-spy",
+      "cross_verified": true,
+      "published_at": "2026-12-06T19:55:29.000000Z"
+    },
     {
       "title": "Wall Street Week Ahead",
       "title_ko": "월스트리트 주간 전망",
@@ -1177,33 +1201,45 @@
       "url": "https://www.rediff.com/business/report/sensex-nosedives-500-points-profit-booking-us-fed-rate-hike-fears-trigger-market-sell-off/20261118.htm",
       "cross_verified": true,
       "published_at": "2026-11-18T11:26:49.000000Z"
-    },
-    {
-      "title": "Verisk Analytics, Inc. (VRSK) Presents at J.P. Morgan Ultimate Services Investor Conference 2026 Transcript",
-      "title_ko": "베리스크 애널리틱스(Verisk Analytics, Inc., VRSK), ‘J.P. 모건 얼티밋 서비스 투자자 컨퍼런스 2026’에서 발표: 회의록",
-      "snippet": "Verisk Analytics, Inc. (VRSK) J.P.",
-      "snippet_ko": "Verisk Analytics, Inc. (VRSK) J.P.",
-      "symbol": "",
-      "sentiment_score": 0.1509,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969282-verisk-analytics-inc-vrsk-presents-at-j-p-morgan-ultimate-services-investor-conference-2026",
-      "cross_verified": true,
-      "published_at": "2026-11-18T02:52:46.000000Z"
-    },
-    {
-      "title": "Ideaya Biosciences: Staying Bullish On Darovasertib NDA Submission And More",
-      "title_ko": "아이데아야 바이오사이언스: 다로바세르티브 신약허가신청(NDA) 제출 등에 대한 긍정적 전망 유지",
-      "snippet": "Ideaya Biosciences is continuing to advance its first-in-class, oral, small-molecule protein kinase C [PKC] inhibitor darovasertib. I rate IDYA stock as Strong Buy.",
-      "snippet_ko": "아이데야 바이오사이언스(Ideaya Biosciences)는 동종 최초(first-in-class)의 경구용 소분자 단백질 키나아제 C[PKC] 억제제인 다로바세르티브(darovasertib)의 개발을 지속적으로 추진하고 있습니다. 저는 IDYA 주식을 ‘강력 매수(Strong Buy)’로 평가합니다.",
-      "symbol": "",
-      "sentiment_score": -0.0766,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969223-ideaya-biosciences-staying-bullish-on-darovasertib-nda-submission-and-more",
-      "cross_verified": true,
-      "published_at": "2026-11-17T19:56:58.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Value Options: Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
+      "title_ko": "가치 투자: 투자로 실제로 수익을 냈나요? 버핏의 햄버거 테스트",
+      "snippet": "During their recent episode of the Value Options Podcast, Travis and Carlisle discussed: Warren Buffett’s Investing Legacy: The Power of Compounding and Integrity Rising Interest Rates and Inflation:",
+      "snippet_ko": "최근 방송된 ‘Value Options 팟캐스트’에서 트래비스와 칼라일은 다음과 같은 주제를 다뤘습니다. 워런 버핏의 투자 유산: 복리의 힘과 정직성, 금리 상승과 인플레이션:",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6413,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/12/value-options-did-your-investment-actually-make-money-buffetts-hamburger-test/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T20:52:29.000000Z"
+    },
+    {
+      "title": "Nasdaq 100 Week Ahead: Fed Wednesday, Nvidia’s Late 10-Q and Broadcom’s Results",
+      "title_ko": "나스닥 100, 이번 주 전망: 수요일 연준 회의, 엔비디아의 10-Q 보고서 지연 제출 및 브로드컴 실적 발표",
+      "snippet": "Nasdaq-100 futures will provide an early indication of sentiment when trading resumes ahead of Monday's session, although Wednesday's announcements could",
+      "snippet_ko": "나스닥-100 선물은 월요일 장 개시를 앞두고 거래가 재개될 때 시장 심리를 가늠할 수 있는 초기 지표가 될 것이지만, 수요일의 발표 내용은",
+      "symbol": "AVGO",
+      "sentiment_score": 0.303,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T18:46:33.000000Z"
+    },
+    {
+      "title": "Palantir Stock Falls 2.1% to $178: $20.4M Insider Sales",
+      "title_ko": "팔란티어 주가 2.1% 하락해 178달러 기록: 내부자 매도액 2,040만 달러",
+      "snippet": "Palantir closed at $177.92, down 2.12%, as AI stocks sank and Nvidia lost 7.8%. Inside the $20.4M of insider sales and a Seeking Alpha downgrade.",
+      "snippet_ko": "AI 관련주들이 하락세를 보이고 엔비디아가 7.8% 하락한 가운데, 팔란티어는 2.12% 하락한 177.92달러에 장을 마감했다. 내부자 매도액 2,040만 달러와 시킹 알파의 등급 하향 조정에 대한 소식도 전해졌다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.277,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/palantir-stock-falls-2-1-to-178-amid-ai-sell-off-and-downgrade/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T17:01:09.000000Z"
+    },
     {
       "title": "Warren Buffett bought 5% of Disney in 1966 and sold too soon. He later helped it buy ABC and ESPN",
       "title_ko": "워런 버핏은 1966년에 디즈니 지분 5%를 매입했으나 너무 일찍 매도했다. 이후 그는 디즈니가 ABC와 ESPN을 인수하는 데 힘을 보탰다.",
@@ -2367,42 +2403,6 @@
       "url": "https://fortune.com/2026/11/26/jensen-huang-return-lori-huang-foundation-nvidia-stake/",
       "cross_verified": true,
       "published_at": "2026-11-26T08:07:00.000000Z"
-    },
-    {
-      "title": "S&P puts Nvidia's rating on downgrade watch",
-      "title_ko": "S&P, 엔비디아 신용등급을 하향 조정 감시 대상에 포함",
-      "snippet": "S&P Global Ratings has placed Nvidia's credit rating on watch for a possible downgrade, saying the departure and subsequent reinstatement of its CEO had exposed weaknesses in the chipmaker's management and board oversight.",
-      "snippet_ko": "S&P 글로벌 레이팅스는 엔비디아의 신용등급을 하향 조정 가능성 관찰 대상에 올리며, CEO의 사임과 이후 복임이 이 반도체 제조사의 경영 및 이사회 감독 체계의 취약점을 드러냈다고 밝혔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0717,
-      "source": "rte.ie",
-      "url": "https://www.rte.ie/news/business/2026/1126/1600723-s-p-on-nvidia-credit-rating/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T07:49:14.000000Z"
-    },
-    {
-      "title": "Jensen Huang's Message to Nvidia",
-      "title_ko": "젠슨 황이 엔비디아에 전한 메시지",
-      "snippet": "The recently reinstated CEO reportedly says he doesn't believe in succession planning. Preparing for change is widely deemed a board's responsibility.",
-      "snippet_ko": "최근 복직된 CEO는 승계 계획을 믿지 않는다고 밝힌 것으로 알려졌다. 변화에 대비하는 일은 일반적으로 이사회가 담당해야 할 책임으로 여겨진다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.0755,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/jensen-huangs-succession-message-nvidia-we-dont-need-plan-b-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-25T22:57:05.000000Z"
-    },
-    {
-      "title": "‘Data centers in space’: FCC clears SpaceX for 1M satellites to ‘extend America’s lead in superintelligence’",
-      "title_ko": "‘우주 데이터 센터’: FCC, 스페이스X의 100만 개 위성 발사 승인… ‘초지능 분야에서 미국의 선도적 위상 강화’",
-      "snippet": "The FCC has approved Elon Musk's SpaceX to deploy up to 1 million satellites for the",
-      "snippet_ko": "FCC는 일론 머스크가 이끄는 스페이스X가 최대 100만 개의 위성을 배치하는 것을 승인했으며, 이는",
-      "symbol": "AMZN",
-      "sentiment_score": 0.8845,
-      "source": "foxbusiness.com",
-      "url": "https://www.foxbusiness.com/politics/data-centers-space-fcc-clears-spacex-1m-satellites-extend-americas-lead-superintelligence",
-      "cross_verified": true,
-      "published_at": "2026-11-25T19:13:43.000000Z"
     }
   ]
 }
