@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-06T03:06:21.850843+00:00",
+  "updated_at": "2026-12-06T13:07:28.818085+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Wall Street Week Ahead",
+      "title_ko": "월스트리트 주간 전망",
+      "snippet": "Federal Reserve rate decision Wednesday leads the week, with markets expecting another rate increase alongside fresh inflation data and corporate events.",
+      "snippet_ko": "수요일 연방준비제도(Fed)의 금리 결정이 이번 주 시장의 주요 관심사로 떠오를 전망이며, 시장은 새로운 물가 지표와 기업 관련 소식과 함께 추가 금리 인상이 있을 것으로 예상하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.384,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975198-wall-street-week-ahead",
+      "cross_verified": true,
+      "published_at": "2026-12-06T11:42:10.000000Z"
+    },
+    {
+      "title": "GLD vs IAU: Fees, Gold per Share, Custody and Redemption",
+      "title_ko": "GLD 대 IAU: 수수료, 주당 금 보유량, 보관 및 환매",
+      "snippet": "GLD vs IAU from the SEC filings: gold per share, the 0.40% and 0.25% fees in ounces and dollars, the custodians, and the cheaper GLDM and IAUM.",
+      "snippet_ko": "SEC 제출 자료를 바탕으로 한 GLD 대 IAU 비교: 주당 금 보유량, 온스 및 달러 기준 0.40%와 0.25%의 수수료, 수탁사, 그리고 수수료가 더 저렴한 GLDM과 IAUM.",
+      "symbol": "",
+      "sentiment_score": 0.5244,
+      "source": "equedia.com",
+      "url": "https://equedia.com/gld-vs-iau",
+      "cross_verified": true,
+      "published_at": "2026-12-06T11:30:17.000000Z"
+    },
+    {
+      "title": "Verastem (VSTM) Reports 46% Response Rate for KRAS G12D Lung Cancer Drug",
+      "title_ko": "베라스템(VSTM), KRAS G12D 폐암 치료제의 반응률이 46%라고 발표",
+      "snippet": "Verastem Inc (VSTM) presented refreshed Phase 1/2 TARGET-D-101 data for VS-7375, an experimental oral KRAS G12D inhibitor, at the IASLC/AS",
+      "snippet_ko": "Verastem Inc (VSTM)는 IASLC/AS에서 실험용 경구용 KRAS G12D 억제제인 VS-7375에 대한 업데이트된 1/2상 TARGET-D-101 임상 데이터를 발표했습니다.",
+      "symbol": "",
+      "sentiment_score": -0.1822,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241468/verastem-vstm-reports-46-response-rate-for-kras-g12d-lung-cancer-drug",
+      "cross_verified": true,
+      "published_at": "2026-12-06T11:26:19.000000Z"
+    },
     {
       "title": "Iraq-Saudi Diplomacy and Japan’s Market Shifts: Watami Privatizes and Gaming Giants Face GTA VI",
       "title_ko": "이라크-사우디 외교와 일본의 시장 변화: 와타미의 민영화와 게임 업계 거물들의 ‘GTA VI’ 대응",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4969223-ideaya-biosciences-staying-bullish-on-darovasertib-nda-submission-and-more",
       "cross_verified": true,
       "published_at": "2026-11-17T19:56:58.000000Z"
-    },
-    {
-      "title": "The Home Depot, Inc. (HD) Q3 2026 Earnings Call Transcript",
-      "title_ko": "홈디포(The Home Depot, Inc., HD) 2026년 3분기 실적 발표 전화 회의 기록",
-      "snippet": "The Home Depot, Inc. (HD) Q3 2026 Earnings Call November 17, 2026 9:00 AM ESTCompany ParticipantsIsabel Janci - VP of Investor Relations &...",
-      "snippet_ko": "홈디포(The Home Depot, Inc., HD) 2026년 3분기 실적 발표 컨퍼런스 콜, 2026년 11월 17일 오전 9:00(미국 동부 표준시) 회사 참석자: 이사벨 잔시(Isabel Janci) - 투자자 관계 부사장 및...",
-      "symbol": "",
-      "sentiment_score": 0.4479,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969141-the-home-depot-inc-hd-q3-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-17T19:53:11.000000Z"
-    },
-    {
-      "title": "Beam Therapeutics Inc. (BEAM) Presents at UBS Global Biopharma Conference 2026 Prepared Remarks Transcript",
-      "title_ko": "빔 테라퓨틱스(Beam Therapeutics Inc., BEAM), ‘UBS 글로벌 바이오파마 컨퍼런스 2026’에서 발표: 사전 준비된 발언 전문",
-      "snippet": "Beam Therapeutics Inc. (BEAM) UBS Global Biopharma Conference 2026 November 17, 2026 9:00 AM ESTCompany ParticipantsJohn Evans - CEO &...",
-      "snippet_ko": "빔 테라퓨틱스(Beam Therapeutics Inc., BEAM) UBS 글로벌 바이오파마 컨퍼런스 2026 2026년 11월 17일 오전 9:00 (미국 동부 표준시) 참가 임원 존 에반스 - CEO 겸...",
-      "symbol": "",
-      "sentiment_score": 0.5926,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969119-beam-therapeutics-inc-beam-presents-at-ubs-global-biopharma-conference-2026-prepared-remarks",
-      "cross_verified": true,
-      "published_at": "2026-11-17T19:52:46.000000Z"
-    },
-    {
-      "title": "Xcel Brands outlines $7M average annual royalty run rate per brand by 2030 while targeting 2-3 new brand commercializations by Q4 2027",
-      "title_ko": "Xcel Brands는 2030년까지 브랜드당 연평균 700만 달러의 로열티 매출을 달성할 계획이며, 2027년 4분기까지 2~3개의 신규 브랜드를 상용화하는 것을 목표로 하고 있다.",
-      "snippet": "Xcel Brands reports Q3 revenue of $1.1 million, flat year over year, and a $2.4 million net loss; QVC delays cost about $1 million in 2026 royalties.",
-      "snippet_ko": "Xcel Brands는 3분기 매출이 전년 동기 대비 변동이 없는 110만 달러를 기록했으며, 240만 달러의 순손실을 보고했다. QVC와의 계약 지연으로 인해 2026년 로열티 수입이 약 100만 달러 감소할 전망이다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4673517-xcel-brands-outlines-7m-average-annual-royalty-run-rate-per-brand-by-2030-while-targeting",
-      "cross_verified": true,
-      "published_at": "2026-11-17T09:16:36.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Warren Buffett bought 5% of Disney in 1966 and sold too soon. He later helped it buy ABC and ESPN",
+      "title_ko": "워런 버핏은 1966년에 디즈니 지분 5%를 매입했으나 너무 일찍 매도했다. 이후 그는 디즈니가 ABC와 ESPN을 인수하는 데 힘을 보탰다.",
+      "snippet": "Warren Buffett saw Disney as a bargain in 1966, sold early, then returned as a seller when Disney paid $19 billion for Capital Cities/ABC and ESPN.",
+      "snippet_ko": "워런 버핏은 1966년 디즈니 주식을 저평가된 기회로 보고 매수했다가 조기에 매도했고, 이후 디즈니가 캐피털 시티즈/ABC와 ESPN을 190억 달러에 인수했을 때 다시 매도자로 돌아왔다.",
+      "symbol": "DIS",
+      "sentiment_score": -0.0903,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/06/warren-buffett-disney-stake-capital-cities-abc/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T11:08:00.000000Z"
+    },
+    {
+      "title": "MU Stock $727.08: Fed and Broadcom Both on Wednesday",
+      "title_ko": "MU 주가 727.08달러: 연방준비제도(Fed)와 브로드컴, 모두 수요일",
+      "snippet": "Micron closed at $727.08, up 12.4% on the week. The Fed and Broadcom's results both land Wednesday 9 Dec, before MU reports 17 Dec. Bull $761, bear $690.",
+      "snippet_ko": "마이크론은 주간 12.4% 상승한 727.08달러에 장을 마감했다. 연방준비제도(Fed)와 브로드컴의 실적 발표는 모두 12월 9일 수요일에 예정되어 있으며, MU의 실적 발표는 12월 17일에 있을 예정이다. 강세 전망가는 761달러, 약세 전망가는 690달러다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.0293,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-727-sunday-fed-and-broadcom-results-wednesday-bull-761-bear-690/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T06:51:43.000000Z"
+    },
+    {
+      "title": "Apple fans wish company went further with new Product(RED) line",
+      "title_ko": "애플 팬들은 회사가 새로운 Product(RED) 라인을 더 확장했으면 좋겠다고 바란다",
+      "snippet": "Apple revives Product(RED) with subtler red editions amid dwindling AIDS funding, sparking praise and criticisms from fans.",
+      "snippet_ko": "에이즈 지원 자금이 줄어들고 있는 가운데, 애플이 좀 더 은은한 붉은색 에디션을 선보이며 ‘Product(RED)’를 부활시켰고, 이에 팬들로부터 찬사와 비판이 엇갈리고 있다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2368,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-06T04:45:49.000000Z"
+    },
+    {
+      "title": "CoreWeave (CRWV): $4.3B Delayed Draw Term Loan Fuels AI Compute Expansion",
+      "title_ko": "CoreWeave (CRWV): 43억 달러 규모의 지연 인출형 기간 대출, AI 컴퓨팅 확장 가속화",
+      "snippet": "CoreWeave Inc. (NASDAQ: CRWV) secured a $4.3 billion delayed draw term loan to meet demand from contracted customers and fund further expa",
+      "snippet_ko": "CoreWeave Inc. (나스닥: CRWV)는 계약 고객들의 수요를 충족하고 추가 확장에 필요한 자금을 조달하기 위해 43억 달러 규모의 지연 인출형 기간 대출을 확보했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6597,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241460/coreweave-crwv-43b-delayed-draw-term-loan-fuels-ai-compute-expansion",
+      "cross_verified": true,
+      "published_at": "2026-12-06T06:52:45.000000Z"
+    },
+    {
+      "title": "Global Risk Monitor: Week in Review – December 4",
+      "title_ko": "글로벌 리스크 모니터: 주간 리뷰 – 12월 4일",
+      "snippet": "Bitcoin Crashes: Is Santa Bringing a Margin Call? Global Macro Monitor | The Week Ahead | December 6, 2026 Wall Street may be dreaming of a Santa Claus rally, but Bitcoin is delivering a rather different Christmas message this weekend. Bitcoin plunged below $42,000 on Saturday, touching approximately $40,800 before recovering toward $45,000. Concerns over…",
+      "snippet_ko": "비트코인 폭락: 산타가 마진 콜을 가져올까? 글로벌 매크로 모니터 | 이번 주 전망 | 2026년 12월 6일 월스트리트는 ‘산타클로스 랠리’를 꿈꾸고 있을지 모르지만, 비트코인은 이번 주말 다소 다른 크리스마스 메시지를 전하고 있다. 비트코인은 토요일 42,000달러 아래로 급락해 약 40,800달러까지 떨어졌다가 45,000달러 선으로 반등했다. …에 대한 우려로 인해…",
+      "symbol": "NVDA",
+      "sentiment_score": -0.3992,
+      "source": "global-macro-monitor.com",
+      "url": "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T02:51:08.000000Z"
+    },
     {
       "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
       "title_ko": "유능한 투자자 자문사인 ROSEN, 알파벳(Alphabet Inc.) 투자자들에게 증권 집단소송에 대비해 변호사를 선임할 것을 권고 - GOOGL, GOOG, GOOGM, GOOGN",
@@ -2343,66 +2403,6 @@
       "url": "https://www.foxbusiness.com/politics/data-centers-space-fcc-clears-spacex-1m-satellites-extend-americas-lead-superintelligence",
       "cross_verified": true,
       "published_at": "2026-11-25T19:13:43.000000Z"
-    },
-    {
-      "title": "Apple: Great Company, Terrible Price",
-      "title_ko": "애플: 훌륭한 기업, 터무니없는 가격",
-      "snippet": "Analyst sees Apple as a mixed trade: at 37x forward earnings, its $254 DCF trails a roughly $349 price; better AI sentiment could reverse haven flows.",
-      "snippet_ko": "한 애널리스트는 애플을 ‘장단점이 공존하는 투자 대상’으로 평가했다. 향후 주당순이익(EPS) 대비 주가수익비율(PER)이 37배인 상황에서, 254달러로 산출된 DCF(현금흐름할인법) 가치는 약 349달러의 시장 가격에 미치지 못한다. AI에 대한 투자 심리가 개선되면 안전자산으로의 자금 유입 흐름이 반전될 수 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.023,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972002-apple-great-company-terrible-price",
-      "cross_verified": true,
-      "published_at": "2026-11-25T18:49:47.000000Z"
-    },
-    {
-      "title": "Market Open: ASX will require close watch today after mixed US signals",
-      "title_ko": "시장 개장: 미국 증시에서 엇갈린 신호가 나온 만큼, 오늘 ASX를 주의 깊게 지켜봐야 할 전망이다",
-      "snippet": "The Australian share market is set for a mixed open this morning…",
-      "snippet_ko": "오늘 아침 호주 증시는 혼조세를 보이며 개장할 전망입니다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1345,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-asx-will-require-close-watch-today-after-mixed-us-signals-2026-11-26/",
-      "cross_verified": true,
-      "published_at": "2026-11-25T22:05:36.000000Z"
-    },
-    {
-      "title": "Dow Jones Futures: Market Goes On Wild Ride. Nasdaq, Nvidia Slash Losses While Anthropic Reverses Higher.",
-      "title_ko": "다우존스 선물: 시장이 급등락세를 보였다. 나스닥과 엔비디아는 하락폭을 줄인 반면, 앤트로픽은 반등했다.",
-      "snippet": "Dow Jones futures: It was a wild market ride, but the Dow and Anthropic reversed higher while the Nasdaq and Nvidia came well off lows.",
-      "snippet_ko": "다우존스 선물: 시장이 격동적인 움직임을 보였지만, 다우지수와 앤트로픽은 반등해 상승세를 보였고, 나스닥과 엔비디아는 장중 저점에서 크게 반등했다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.6605,
-      "source": "investors.com",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-wild-ride-nasdaq-nvidia-slash-losses-anthropic-higher/",
-      "cross_verified": true,
-      "published_at": "2026-11-25T21:55:28.000000Z"
-    },
-    {
-      "title": "Wall Street Breakfast Podcast: 'Line Up And Wait' Adds To Holiday Travel Frets",
-      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: ‘줄 서서 기다리기’가 연휴 여행에 대한 우려를 더하고 있다",
-      "snippet": "Runway staffing requirements, recent ground stop raise fears of holiday delays. Investors worry about being long into long weekend. CoreWeave debt hits record lows.",
-      "snippet_ko": "활주로 인력 부족과 최근의 이륙 금지 조치로 인해 연휴 기간 항공편 지연에 대한 우려가 커지고 있다. 투자자들은 긴 연휴 기간 동안 매수 포지션을 유지해야 할까 봐 걱정하고 있다. 코어위브(CoreWeave)의 채권 가격은 사상 최저치를 기록했다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.8176,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971821-wall-street-breakfast-podcast-line-up-and-wait-adds-to-holiday-travel-frets",
-      "cross_verified": true,
-      "published_at": "2026-11-25T11:20:00.000000Z"
-    },
-    {
-      "title": "The Best Downturn Ever",
-      "title_ko": "역대 최고의 경기 침체",
-      "snippet": "The S&P 500 has fallen more than 11% from its October high. Nvidia fell 14% last Friday alone, while AMD, Micron, and Broadcom each lost more than 12%. The Nasdaq is now negative for the year. Thi",
-      "snippet_ko": "S&P 500 지수는 지난 10월 고점 대비 11% 이상 하락했습니다. 엔비디아는 지난 금요일 하루 만에 14%나 떨어졌으며, AMD, 마이크론, 브로드컴도 각각 12% 이상 하락했습니다. 나스닥 지수는 올해 들어 마이너스 수익률을 기록하고 있습니다. 이",
-      "symbol": "AVGO",
-      "sentiment_score": -0.4215,
-      "source": "realclearmarkets.com",
-      "url": "https://www.realclearmarkets.com/2026/11/25/the_best_downturn_ever_1223396.html",
-      "cross_verified": true,
-      "published_at": "2026-11-25T09:00:23.000000Z"
     }
   ]
 }
