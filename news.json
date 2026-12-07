@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-06T21:43:09.932993+00:00",
+  "updated_at": "2026-12-07T03:11:49.821134+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Uranium Energy: Biggest U.S. Uranium Miner Barely Mines Any Uranium",
+      "title_ko": "우라늄 에너지: 미국 최대 우라늄 채굴업체, 우라늄 채굴량이 거의 전무하다",
+      "snippet": "Uranium Energy remains unhedged and exposed to uranium spot prices, while losses, cash burn, and continued share issuance threaten returns.",
+      "snippet_ko": "우라늄 에너지(Uranium Energy)는 여전히 헤지 조치를 취하지 않은 상태로 우라늄 현물 가격 변동에 노출되어 있으며, 손실, 현금 소모, 지속적인 주식 발행 등이 투자 수익률을 위협하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.3859,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975237-uranium-energy-biggest-us-uranium-miner-barely-mines-any-uranium",
+      "cross_verified": true,
+      "published_at": "2026-12-07T01:38:59.000000Z"
+    },
+    {
+      "title": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion",
+      "title_ko": "대만, TSMC-소니 합작 투자 승인… 퀄컴, 시선 추적 기술 기업을 26억 대만 달러에 인수",
+      "snippet": "Taiwan's Ministry of Economic Affairs (MOEA) has approved nine major investment projects including TSMC and Sony’s joint venture investment in Japan, and Qualcomm’s acquisition of Ganzin in Taiwan.",
+      "snippet_ko": "대만 경제부(MOEA)는 TSMC와 소니의 일본 합작 투자, 퀄컴의 대만 간진(Ganzin) 인수 등을 포함한 9건의 주요 투자 프로젝트를 승인했다.",
+      "symbol": "",
+      "sentiment_score": 0.4019,
+      "source": "digitimes.com",
+      "url": "https://www.digitimes.com/news/a20261206PD200/tsmc-sony-joint-venture-qualcomm-orsted-investment-taiwan.html",
+      "cross_verified": true,
+      "published_at": "2026-12-07T01:36:53.000000Z"
+    },
+    {
+      "title": "VARA Boosted Its EMCOR (EME) Stake. Can Data Centers Keep Driving Growth?",
+      "title_ko": "VARA가 EMCOR(EME) 지분을 늘렸다. 데이터 센터가 계속해서 성장을 견인할 수 있을까?",
+      "snippet": "EMCOR Group, Inc. (NYSE:EME) took the 6th spot on our list of Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 10 Stock Picks.",
+      "snippet_ko": "EMCOR Group, Inc. (NYSE:EME)는 ‘Inside Wall Street’가 선정한 ‘가장 빠르게 성장하는 AI 헤지펀드: Value Aligned Research Advisors의 상위 10대 추천 종목’ 목록에서 6위를 차지했습니다.",
+      "symbol": "",
+      "sentiment_score": 0.6309,
+      "source": "insidermonkey.com",
+      "url": "https://www.insidermonkey.com/news/vara-boosted-its-emcor-eme-stake-can-data-centers-keep-driving-growth-1874805/",
+      "cross_verified": true,
+      "published_at": "2026-12-07T01:06:52.000000Z"
+    },
     {
       "title": "VALUE: After Hours: Ted Wagenknecht's Top Value Stock Picks",
       "title_ko": "VALUE: 장 마감 후: 테드 바겐크네히트가 선정한 최고의 가치주",
@@ -1165,45 +1201,45 @@
       "url": "https://ventureburn.com/ansa-biotechnologies-raises-71-5m-dna-synthesis/",
       "cross_verified": true,
       "published_at": "2026-11-18T20:44:24.000000Z"
-    },
-    {
-      "title": "Flex: The Market Is Pricing Axiom Below Its Power Business Alone (Rating Upgrade)",
-      "title_ko": "Flex: 시장이 Axiom의 가치를 전력 사업 부문만 고려한 수준보다 낮게 평가하고 있다 (투자의견 상향)",
-      "snippet": "Flex stock is upgraded to a buy with a $110.06 target, implying 46.8% upside from the November 13 close, while Axiom trades at 6.1x CY27 EBITDA.",
-      "snippet_ko": "플렉스(Flex) 주식은 ‘매수’로 상향 조정되었으며, 목표가는 110.06달러로, 이는 11월 13일 종가 대비 46.8%의 상승 여력을 시사하는 반면, 액시옴(Axiom)은 2027 회계연도 EBITDA의 6.1배 수준에서 거래되고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969522-flex-the-market-is-pricing-axiom-below-its-power-business-alone-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-11-18T11:52:12.000000Z"
-    },
-    {
-      "title": "ImpediMed Limited (IPDQF) Shareholder/Analyst Call Transcript",
-      "title_ko": "임피디메드 리미티드(IPDQF) 주주·애널리스트 컨퍼런스콜 기록",
-      "snippet": "ImpediMed Limited (IPDQF) Shareholder/Analyst Call November 17, 2026 7:01 PM ESTCompany ParticipantsChristine Emmanuel-DonnellyErik Anderson - CEO, MD &...",
-      "snippet_ko": "임피디메드 리미티드(IPDQF) 주주·애널리스트 컨퍼런스콜 2026년 11월 17일 오후 7시 01분(미국 동부 표준시) 회사 측 참석자: 크리스틴 엠마누엘-도넬리, 에릭 앤더슨 - CEO, MD 및...",
-      "symbol": "",
-      "sentiment_score": 0.4667,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969524-impedimed-limited-ipdqf-shareholder-analyst-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-18T11:32:46.000000Z"
-    },
-    {
-      "title": "Sensex Falls 500 Points on Profit Booking, US Fed Rate Hike Speculations",
-      "title_ko": "이익 실현 매도와 미 연방준비제도(Fed)의 금리 인상 전망에 힘입어 센섹스 지수가 500포인트 하락했다",
-      "snippet": "Indian benchmark equity indices snapped a two-day rally, with the Sensex falling over 500 points and the Nifty settling below 25,230, driven by profit-taking and global market bearishness fueled by US Federal Reserve rate hike speculations.",
-      "snippet_ko": "인도의 주요 주가지수는 2일 연속 상승세를 마감했으며, 센섹스 지수는 500포인트 이상 하락했고 니프티 지수는 25,230선 아래에서 마감했다. 이는 미국 연방준비제도(Fed)의 금리 인상 전망에 따른 매도세와 글로벌 시장의 약세 분위기가 영향을 미친 결과다.",
-      "symbol": "",
-      "sentiment_score": 0.0904,
-      "source": "rediff.com",
-      "url": "https://www.rediff.com/business/report/sensex-nosedives-500-points-profit-booking-us-fed-rate-hike-fears-trigger-market-sell-off/20261118.htm",
-      "cross_verified": true,
-      "published_at": "2026-11-18T11:26:49.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
+      "title_ko": "한 AI 헤지펀드가 인텔(INTC)에서 이익을 실현했다. 반등세는 끝난 것일까?",
+      "snippet": "We recently published our list of Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 10 Stock Picks, and Intel Corporation (NASDAQ:INTC) came in at No. 9.",
+      "snippet_ko": "최근 저희는 ‘인사이드 월스트리트(Inside Wall Street)’가 선정한 가장 빠르게 성장하는 AI 헤지펀드인 ‘밸류 얼라인드 리서치 어드바이저스(Value Aligned Research Advisors)’의 주요 주식 10선 목록을 발표했는데, 인텔(NASDAQ:INTC)이 9위를 차지했습니다.",
+      "symbol": "INTC",
+      "sentiment_score": 0.4542,
+      "source": "insidermonkey.com",
+      "url": "https://www.insidermonkey.com/news/an-ai-hedge-fund-took-profits-on-intel-intc-is-the-comeback-over-1874790/",
+      "cross_verified": true,
+      "published_at": "2026-12-07T01:05:02.000000Z"
+    },
+    {
+      "title": "NVDA Slides Over 7% as Dow Drops 400 Points and Nasdaq Falls 2%",
+      "title_ko": "다우 지수가 400포인트, 나스닥 지수가 2% 하락하면서 NVDA 주가가 7% 이상 급락했다",
+      "snippet": "U.S. stocks closed lower as technology shares sold off sharply, with NVIDIA Corp (NVDA) plunging more than 7% and the Nasdaq falling over",
+      "snippet_ko": "기술주들이 급락하면서 미국 증시는 하락 마감했으며, 엔비디아(NVDA)는 7% 이상 폭락했고 나스닥 지수는",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0276,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9241525/nvda-slides-over-7-as-dow-drops-400-points-and-nasdaq-falls-2",
+      "cross_verified": true,
+      "published_at": "2026-12-06T22:30:35.000000Z"
+    },
+    {
+      "title": "Market Open: Another positive start for ASX despite Wall Street collapse",
+      "title_ko": "시장 개장: 월가 폭락에도 불구하고 ASX는 또다시 상승세로 출발",
+      "snippet": "The ASX faces another positive start today after some markets finished Friday…",
+      "snippet_ko": "일부 시장이 금요일 장을 마감한 가운데, ASX는 오늘 또다시 상승세로 출발할 전망입니다…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1442,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-another-positive-start-for-asx-despite-wall-street-collapse-2026-12-07/",
+      "cross_verified": true,
+      "published_at": "2026-12-06T22:11:11.000000Z"
+    },
     {
       "title": "Value Options: Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
       "title_ko": "가치 투자: 투자로 실제로 수익을 냈나요? 버핏의 햄버거 테스트",
@@ -2367,42 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/companies/sheins-slow-india-start-lays-bare-limits-of-ambanis-retail-might/article71745541.ece",
       "cross_verified": true,
       "published_at": "2026-11-26T09:59:44.000000Z"
-    },
-    {
-      "title": "Broadcom: Why The Market Is Wrong To Sell",
-      "title_ko": "브로드컴: 시장이 매도하는 것이 왜 잘못된 판단인가",
-      "snippet": "I reiterate my Buy on Broadcom Inc., with a $385 fair value, down from $442; shares have fallen 20% since July.",
-      "snippet_ko": "브로드컴(Broadcom Inc.)에 대한 ‘매수’ 추천을 재차 강조하며, 공정가치를 442달러에서 385달러로 하향 조정합니다. 주가는 7월 이후 20% 하락했습니다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0531,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972153-broadcom-why-the-market-is-wrong-to-sell",
-      "cross_verified": true,
-      "published_at": "2026-11-26T07:03:40.000000Z"
-    },
-    {
-      "title": "Nasdaq Composite 23,586: Erases Most of a 4.6% Intraday Drop",
-      "title_ko": "나스닥 종합지수 23,586: 장중 4.6% 하락분의 대부분을 만회",
-      "snippet": "The Nasdaq Composite closed at 23,585.80, down 0.62% after a 4.6% intraday drop on core PCE and tariffs. Bull 24,220, bear 22,632 into Friday's half session.",
-      "snippet_ko": "나스닥 종합지수는 핵심 PCE 지표와 관세 문제로 장중 4.6% 하락한 끝에 0.62% 하락한 23,585.80으로 마감했다. 금요일 오전 장까지 강세 목표치는 24,220, 약세 목표치는 22,632이다.",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.5329,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/nasdaq-composite-23585-thanksgiving-after-4-6-percent-intraday-drop-reversal-bull-24220-bear-22632/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T06:53:11.000000Z"
-    },
-    {
-      "title": "Lori Huang’s Nvidia-funded foundation gained about $2.3 billion in a day on Jensen Huang’s return",
-      "title_ko": "로리 황이 설립하고 엔비디아가 자금을 지원하는 재단은 젠슨 황의 복귀 소식에 하루 만에 약 23억 달러의 수익을 올렸다",
-      "snippet": "Most of the foundation's payouts go to a donor-advised fund, and its mandatory giving is set to climb as the stake grows.",
-      "snippet_ko": "재단의 기부금 대부분은 기부자 조언 기금으로 전달되며, 지분 규모가 커짐에 따라 의무 기부액도 증가할 전망이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4589,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/26/jensen-huang-return-lori-huang-foundation-nvidia-stake/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T08:07:00.000000Z"
     }
   ]
 }
