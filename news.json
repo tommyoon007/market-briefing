@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-07T03:11:49.821134+00:00",
+  "updated_at": "2026-12-07T14:57:12.354221+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
+      "title_ko": "인도 중앙은행(RBI)의 레포 금리 인상 이후 주택담보대출 금리가 상승: 어느 은행이 가장 낮은 금리를 제공할까?",
+      "snippet": "Following the RBI's 50-basis-point repo rate hike to 6%, several banks have raised lending benchmarks, potentially increasing home loan EMIs or repayment tenures. Bank of Baroda, PNB and SBI continue to advertise starting rates of 7.40%, 7.45% and 7.50%, respectively.",
+      "snippet_ko": "인도중앙은행(RBI)이 레포 금리를 50베이시스포인트 인상해 6%로 조정한 데 이어, 여러 은행이 대출 기준 금리를 인상함에 따라 주택담보대출의 월 상환액(EMI)이나 상환 기간이 늘어날 가능성이 있습니다. 바로다 은행(Bank of Baroda), PNB, SBI는 각각 7.40%, 7.45%, 7.50%의 시작 금리를 계속 광고하고 있습니다.",
+      "symbol": "",
+      "sentiment_score": 0.3453,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/money/home-loans-get-costlier-after-rbi-repo-rate-hike-which-banks-offer-the-lowest-interest-rates-11796649127576.html",
+      "cross_verified": true,
+      "published_at": "2026-12-07T14:00:01.000000Z"
+    },
+    {
+      "title": "Caldwell Partners International CFO steps down; names interim chief",
+      "title_ko": "콜드웰 파트너스 인터내셔널 CFO 사임…임시 최고경영자 선임",
+      "snippet": "Caldwell Partners International says CFO Shreya Lathia will leave for an outside role; Michael Falagario becomes interim CFO on December 11, 2026.",
+      "snippet_ko": "콜드웰 파트너스 인터내셔널은 최고재무책임자(CFO) 슈레야 라티아가 외부로 자리를 옮기게 될 것이라고 밝혔으며, 마이클 팔라가리오가 2026년 12월 11일부터 임시 CFO를 맡게 된다.",
+      "symbol": "",
+      "sentiment_score": 0.6908,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4679954-caldwell-partners-international-cfo-steps-down-names-interim-chief",
+      "cross_verified": true,
+      "published_at": "2026-12-07T13:57:04.000000Z"
+    },
+    {
+      "title": "Privia Health authorizes $150M share repurchase program",
+      "title_ko": "프리비아 헬스, 1억 5천만 달러 규모의 자사주 매입 프로그램 승인",
+      "snippet": "Privia Health authorizes a $150M share repurchase program and expects to close 2026 with over $550M in cash, no debt and access to $250M in undrawn credit.",
+      "snippet_ko": "프리비아 헬스(Privia Health)는 1억 5천만 달러 규모의 자사주 매입 프로그램을 승인했으며, 2026년 말 기준 5억 5천만 달러 이상의 현금을 보유하고, 부채는 없으며, 2억 5천만 달러의 미사용 신용 한도를 확보할 것으로 전망하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.527,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4679951-privia-health-authorizes-150m-share-repurchase-program",
+      "cross_verified": true,
+      "published_at": "2026-12-07T13:54:27.000000Z"
+    },
     {
       "title": "Uranium Energy: Biggest U.S. Uranium Miner Barely Mines Any Uranium",
       "title_ko": "우라늄 에너지: 미국 최대 우라늄 채굴업체, 우라늄 채굴량이 거의 전무하다",
@@ -1165,45 +1201,45 @@
       "url": "https://seekingalpha.com/article/4969724-assicurazioni-generali-s-p-a-arzgy-analyst-investor-day-transcript",
       "cross_verified": true,
       "published_at": "2026-11-19T01:42:56.000000Z"
-    },
-    {
-      "title": "First Advantage Review 2026: Pricing, Pros & Cons",
-      "title_ko": "First Advantage 2026년 리뷰: 가격, 장점 및 단점",
-      "snippet": "What is First Advantage? A Nasdaq-listed background screening company in Atlanta, founded in 2003. Review: quote-based pricing, pros, cons.",
-      "snippet_ko": "퍼스트 어드밴티지(First Advantage)란 무엇인가? 2003년에 설립된 애틀랜타 소재의 나스닥 상장 신원 조회 전문 기업입니다. 리뷰: 견적 기반 가격 책정, 장점, 단점.",
-      "symbol": "",
-      "sentiment_score": 0.2974,
-      "source": "leadchangegroup.com",
-      "url": "https://leadchangegroup.com/software/first-advantage/",
-      "cross_verified": true,
-      "published_at": "2026-11-18T21:16:45.000000Z"
-    },
-    {
-      "title": "UTG: A 20% Drop Turns A Boring Income Fund Into A Buy",
-      "title_ko": "UTG: 20% 하락으로 지루했던 배당형 펀드가 매수 기회로 변모하다",
-      "snippet": "The bull case for Reaves Utility Income Fund: its 7.9% yield and NAV discount make the 20% drop an attractive entry point as holdings grow earnings.",
-      "snippet_ko": "리브스 유틸리티 인컴 펀드에 대한 강세 전망: 7.9%의 배당 수익률과 순자산가치(NAV) 할인율 덕분에, 보유 종목들의 이익이 증가함에 따라 20% 하락은 매력적인 매수 시점으로 작용한다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969783-utg-20-percent-drop-turns-boring-income-fund-into-buy",
-      "cross_verified": true,
-      "published_at": "2026-11-18T20:56:49.000000Z"
-    },
-    {
-      "title": "Ansa Biotechnologies Raises $71.5M to Expand DNA Synthesis",
-      "title_ko": "안사 바이오테크놀로지스, DNA 합성 사업 확대를 위해 7,150만 달러 조달",
-      "snippet": "Ansa Biotechnologies Raises $71.5M to expand DNA synthesis, manufacturing capacity and support AI-enabled biological research now.",
-      "snippet_ko": "안사 바이오테크놀로지스(Ansa Biotechnologies)가 DNA 합성 및 생산 능력을 확대하고, AI 기반 생물학 연구를 지원하기 위해 7,150만 달러를 조달했다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "ventureburn.com",
-      "url": "https://ventureburn.com/ansa-biotechnologies-raises-71-5m-dna-synthesis/",
-      "cross_verified": true,
-      "published_at": "2026-11-18T20:44:24.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Intel Stock $56: Premarket Drop Breaks Friday’s $57.68 Low",
+      "title_ko": "인텔 주가 56달러: 장전 거래에서 하락하며 금요일 저점인 57.68달러를 하회",
+      "snippet": "INTC traded near $56.19 premarket on 7 December, down 4% and below Friday's $57.68 low as chip stocks slid. Fed and Broadcom Wednesday. Bull $60, bear $54.",
+      "snippet_ko": "12월 7일 장전 거래에서 INTC는 4% 하락한 56.19달러 선에서 거래되었으며, 이는 반도체주 전반의 약세에 따라 금요일 저점인 57.68달러보다 낮은 수준이다. 수요일 연준과 브로드컴 관련 소식. 강세 전망 60달러, 약세 전망 54달러.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.1167,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-56-monday-premarket-drop-breaks-friday-low-bull-60-bear-54/",
+      "cross_verified": true,
+      "published_at": "2026-12-07T13:16:07.000000Z"
+    },
+    {
+      "title": "Dow Jones 50,760: Futures Flat as Nasdaq Drops 1% Into Fed",
+      "title_ko": "다우존스 50,760: 나스닥, 연준 회의 앞두고 1% 하락…선물 시장은 보합세",
+      "snippet": "Dow futures were flat near 50,821 on Monday 7 December while Nasdaq-100 futures fell 1%. Fed decision Wednesday, CPI Thursday. Bull 51,257, bear 50,183.",
+      "snippet_ko": "12월 7일 월요일, 다우 선물은 50,821선에서 보합세를 보인 반면 나스닥-100 선물은 1% 하락했다. 수요일에는 연준의 결정이, 목요일에는 소비자물가지수(CPI) 발표가 예정되어 있다. 강세선 51,257, 약세선 50,183.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.0603,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/",
+      "cross_verified": true,
+      "published_at": "2026-12-07T13:15:13.000000Z"
+    },
+    {
+      "title": "Wall Street Breakfast Podcast: AI Threat Forces Encryption Rethink",
+      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: AI 위협으로 인한 암호화 재검토",
+      "snippet": "Listen below or on the go on Apple Podcasts and SpotifyNSA weighs curbs on AI encryption research as Google and Mozilla move away from P-256.",
+      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요. 구글과 모질라가 P-256을 포기하는 가운데, NSA는 AI 암호화 연구에 대한 규제 방안을 검토하고 있습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2076,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975412-wall-street-breakfast-podcast-ai-threat-forces-encryption-rethink",
+      "cross_verified": true,
+      "published_at": "2026-12-07T13:12:00.000000Z"
+    },
     {
       "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
       "title_ko": "한 AI 헤지펀드가 인텔(INTC)에서 이익을 실현했다. 반등세는 끝난 것일까?",
@@ -2367,42 +2403,6 @@
       "url": "https://fortune.com/2026/11/26/global-stocks-move-upward-despite-shock-warning-from-panmure-liberum-to-sell-all-equities-now/",
       "cross_verified": true,
       "published_at": "2026-11-26T16:47:23.000000Z"
-    },
-    {
-      "title": "AI Bubble Bursts: Welcome To The Bear Market",
-      "title_ko": "AI 버블 붕괴: 약세장에 오신 것을 환영합니다",
-      "snippet": "With tech roughly 20% off its highs, the author favors quality tech at lower valuations, as strong earnings growth supports the case for a recovery.",
-      "snippet_ko": "기술주 가격이 고점 대비 약 20% 하락한 상황에서, 저평가된 우량 기술주를 선호하는 이유는 견조한 실적 성장이 회복세를 뒷받침하고 있기 때문이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.7845,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972329-ai-bubble-bursts-welcome-to-the-bear-market",
-      "cross_verified": true,
-      "published_at": "2026-11-26T16:44:08.000000Z"
-    },
-    {
-      "title": "Bitcoin Back on the Nasdaq Leash as AI Stocks Call the Shots",
-      "title_ko": "AI 관련주가 주도권을 쥐면서 비트코인이 다시 나스닥의 영향권으로 돌아왔다",
-      "snippet": "deVere Group CEO Nigel Green says Bitcoin is trading as an amplified bet on AI, with a 0.67 correlation to the Nasdaq Composite, and why the tie to tech stocks is likely temporary.",
-      "snippet_ko": "deVere Group의 CEO 나이젤 그린은 비트코인이 나스닥 종합지수와 0.67의 상관관계를 보이며, AI에 대한 기대감이 증폭된 형태로 거래되고 있다고 말하며, 기술주와의 이러한 연계가 일시적일 가능성이 높은 이유를 설명했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2859,
-      "source": "investorideas.com",
-      "url": "https://www.investorideas.com/news/2026/cryptocurrency/11261-bitcoin-back-on-the-nasdaq-leash-as-ai-stocks-call-the-shots.asp",
-      "cross_verified": true,
-      "published_at": "2026-11-26T16:44:00.000000Z"
-    },
-    {
-      "title": "Shein’s slow India start lays bare limits of Ambani’s retail might",
-      "title_ko": "Shein의 인도 시장 진출이 더딘 것은 암바니의 소매업 영향력에 한계가 있음을 여실히 드러내고 있다",
-      "snippet": "Shein’s India relaunch under Reliance falters amid supply-chain, leadership, and tech gaps, highlighting Ambani’s limits against a crowded market.",
-      "snippet_ko": "릴라이언스 산하에서 진행된 셰인의 인도 시장 재진출이 공급망, 리더십, 기술 격차로 인해 난항을 겪고 있으며, 이는 경쟁이 치열한 시장에서 암바니의 한계를 여실히 드러내고 있다.",
-      "symbol": "META",
-      "sentiment_score": -0.003,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/companies/sheins-slow-india-start-lays-bare-limits-of-ambanis-retail-might/article71745541.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-26T09:59:44.000000Z"
     }
   ]
 }
