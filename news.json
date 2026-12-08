@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-07T14:57:12.354221+00:00",
+  "updated_at": "2026-12-08T04:53:45.116861+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Caterpillar: Healthy Backlog, Strong Earnings Growth And A Compelling Valuation",
+      "title_ko": "캐터필러: 건실한 수주 잔고, 견실한 실적 성장, 그리고 매력적인 기업 가치",
+      "snippet": "The bull case for Caterpillar: its $78.1 billion backlog and power-generation expansion support earnings growth at a discount to historical valuation.",
+      "snippet_ko": "캐터필러에 대한 강세 전망: 781억 달러 규모의 수주 잔고와 발전 사업 확장이 역사적 평가 대비 할인된 수준에서 수익 성장을 뒷받침하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.8738,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975638-caterpillar-stock-healthy-backlog-strong-earnings-growth-and-compelling-valuation",
+      "cross_verified": true,
+      "published_at": "2026-12-08T04:12:35.000000Z"
+    },
+    {
+      "title": "India’s blue-chip comeback may gather pace after RBI rate hike",
+      "title_ko": "인도 중앙은행(RBI)의 금리 인상 이후 인도 우량주들의 반등세가 가속화될 전망이다",
+      "snippet": "Indian large-caps rally as RBI hike boosts banks, with Nifty 50 leading gains and foreign buying signaling a potential further uptrend.",
+      "snippet_ko": "인도 대형주들이 인도중앙은행(RBI)의 금리 인상으로 은행주가 상승세를 보이면서 반등했으며, 니프티 50 지수가 상승을 주도하고 외국인 매수세가 향후 추가 상승 가능성을 시사하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.6808,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike/article71789884.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-08T03:52:35.000000Z"
+    },
+    {
+      "title": "Citigroup (C) Promotes Five Asia Wealth Management Leaders to Managing Director",
+      "title_ko": "씨티그룹(C), 아시아 자산운용 부문 리더 5명을 상무로 승진시켰다",
+      "snippet": "Citigroup (NYSE: C) announced that it has promoted five senior executives in its Asia wealth management division to managing director. For",
+      "snippet_ko": "씨티그룹(NYSE: C)은 아시아 자산운용 부문의 고위 임원 5명을 상무로 승진시켰다고 발표했다. 이에 따라",
+      "symbol": "",
+      "sentiment_score": 0.5016,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9243561/citigroup-c-promotes-five-asia-wealth-management-leaders-to-managing-director",
+      "cross_verified": true,
+      "published_at": "2026-12-08T03:10:32.000000Z"
+    },
     {
       "title": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
       "title_ko": "인도 중앙은행(RBI)의 레포 금리 인상 이후 주택담보대출 금리가 상승: 어느 은행이 가장 낮은 금리를 제공할까?",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4969926-amd-is-the-potential-winner-from-nvidia-fallout",
       "cross_verified": true,
       "published_at": "2026-11-19T11:45:00.000000Z"
-    },
-    {
-      "title": "Precision Optics Corporation, Inc. (POCI) Q1 2027 Earnings Call Transcript",
-      "title_ko": "프리시전 옵틱스 코퍼레이션(POCI) 2027년 1분기 실적 발표 전화 회의 기록",
-      "snippet": "Precision Optics Corporation, Inc. (POCI) Q1 2027 Earnings Call November 16, 2026 5:00 PM ESTCompany ParticipantsJoseph Forkey - CEO, President, Treasurer...",
-      "snippet_ko": "프리시전 옵틱스 코퍼레이션(POCI) 2027년 1분기 실적 발표 전화회의 2026년 11월 16일 오후 5:00(미국 동부 표준시) 회사 참석자 조셉 포키 - CEO, 사장, 재무이사...",
-      "symbol": "",
-      "sentiment_score": 0.4118,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969881-precision-optics-corporation-inc-poci-q1-2027-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-19T01:52:45.000000Z"
-    },
-    {
-      "title": "Invesco Diversified Dividend Fund Q3 2026 Commentary",
-      "title_ko": "인베스코 다각화 배당 펀드 2026년 3분기 분석 보고서",
-      "snippet": "Invesco Diversified Dividend Fund underperformed the Russell 1000 Value Index in Q3 2026 due to IT underweighting. Read the full quarterly commentary.",
-      "snippet_ko": "인베스코 다각화 배당 펀드는 IT 섹터에 대한 비중을 낮게 유지한 탓에 2026년 3분기 러셀 1000 밸류 지수보다 저조한 성과를 기록했습니다. 분기별 분석 보고서의 전문을 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.2247,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969873-invesco-diversified-dividend-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-11-19T01:44:00.000000Z"
-    },
-    {
-      "title": "Assicurazioni Generali S.p.A. (ARZGY) Analyst/Investor Day Transcript",
-      "title_ko": "Assicurazioni Generali S.p.A. (ARZGY) 애널리스트·투자자 설명회 회의록",
-      "snippet": "Assicurazioni Generali S.p.A. (ARZGY) Analyst/Investor Day November 18, 2026 9:00 AM ESTCompany ParticipantsPhilippe Donnet - MD, Group CEO &...",
-      "snippet_ko": "Assicurazioni Generali S.p.A. (ARZGY) 애널리스트·투자자 설명회 2026년 11월 18일 오전 9:00 (미국 동부 표준시) 회사 참석자: Philippe Donnet - 상무이사, 그룹 CEO 및...",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969724-assicurazioni-generali-s-p-a-arzgy-analyst-investor-day-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-19T01:42:56.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Sassicaia Capital Advisers LLC Acquires New Stake in Lion Group Holding Ltd (LGHL)",
+      "title_ko": "사시카이아 캐피털 어드바이저스(Sassicaia Capital Advisers LLC), 라이온 그룹 홀딩(Lion Group Holding Ltd, LGHL) 지분 추가 취득",
+      "snippet": "A Concentrated New Position in LGHL Sassicaia Capital Advisers LLC (Trades, Portfolio) established a new position in Lion Group Holding Ltd (LGHL) on…",
+      "snippet_ko": "LGHL에 대한 집중적인 신규 포지션: Sassicaia Capital Advisers LLC(거래 내역, 포트폴리오)는 …에 Lion Group Holding Ltd(LGHL)에 대한 신규 포지션을 구축했습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1249,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9243555/sassicaia-capital-advisers-llc-acquires-new-stake-in-lion-group-holding-ltd-lghl",
+      "cross_verified": true,
+      "published_at": "2026-12-08T02:30:41.000000Z"
+    },
+    {
+      "title": "A Look at MP Materials Corp (MP) After 5.4% Decline -- GF Value $53.83 vs Price $37.52",
+      "title_ko": "5.4% 하락한 MP 머티리얼스(MP) 현황 살펴보기 — GF 목표주가 53.83달러 vs 현재 주가 37.52달러",
+      "snippet": "MP Materials Corp (MP) shares fell 5.4% to $37.52, pulling the stock's year-to-date decline to -25.7%. The stock sits near the lower end o",
+      "snippet_ko": "MP 머티리얼스(MP)의 주가는 5.4% 하락한 37.52달러를 기록하며, 올해 들어 누적 하락폭이 -25.7%로 확대됐다. 이 주가는 현재 저점 부근에서",
+      "symbol": "MP",
+      "sentiment_score": 0.4317,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9243497/a-look-at-mp-materials-corp-mp-after-54-decline-gf-value-5383-vs-price-3752",
+      "cross_verified": true,
+      "published_at": "2026-12-08T00:49:27.000000Z"
+    },
+    {
+      "title": "Michael Burry Warns AI Spending Could Hurt Big Tech Valuations (MSFT, AMZN)",
+      "title_ko": "마이클 버리, AI 투자 확대가 대형 기술 기업(MSFT, AMZN)의 기업 가치에 타격을 줄 수 있다고 경고",
+      "snippet": "Michael Burry (Trades, Portfolio), the investor known for predicting the 2008 housing crash, outlined his view that major technology compa",
+      "snippet_ko": "2008년 주택 시장 붕괴를 예측한 것으로 유명한 투자자 마이클 버리(거래 내역, 포트폴리오)는 주요 기술 기업들에 대한 자신의 견해를 다음과 같이 밝혔다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1779,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9243465/michael-burry-warns-ai-spending-could-hurt-big-tech-valuations-msft-amzn",
+      "cross_verified": true,
+      "published_at": "2026-12-08T00:30:34.000000Z"
+    },
+    {
+      "title": "Global Markets Braced for Fed Decision as Nvidia Turmoil and China Trade Data Weigh",
+      "title_ko": "엔비디아의 혼란과 중국 무역 지표가 부담으로 작용하는 가운데, 글로벌 시장은 연준의 결정을 주시하고 있다",
+      "snippet": "Nvidia (NVDA) is currently under significant regulatory and investor scrutiny as its board of directors discusses a potential further delay to its quarterly",
+      "snippet_ko": "엔비디아(NVDA)는 이사회가 분기 실적 발표를 추가로 연기할 가능성을 논의하고 있는 가운데, 현재 규제 당국과 투자자들로부터 상당한 주목을 받고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0274,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-braced-for-fed-decision-as-nvidia-turmoil-and-china-trade-data-weigh/75890/",
+      "cross_verified": true,
+      "published_at": "2026-12-08T02:38:11.000000Z"
+    },
+    {
+      "title": "NVDA, TSLA: Nasdaq Swings Amplified by Leverage, Options and Volatility Funds",
+      "title_ko": "NVDA, TSLA: 레버리지, 옵션 및 변동성 펀드로 인해 나스닥 변동성 확대",
+      "snippet": "The Nasdaq Composite fell 5.3% in one session and then rebounded 6.5% the next, a swing that analysts say has been driven more by market m",
+      "snippet_ko": "나스닥 종합지수는 한 거래일 동안 5.3% 하락했다가 다음 날 6.5% 반등했는데, 애널리스트들은 이러한 등락이 주로 시장의 m에 의해 주도된 것이라고 분석하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4015,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9243553/nvda-tsla-nasdaq-swings-amplified-by-leverage-options-and-volatility-funds",
+      "cross_verified": true,
+      "published_at": "2026-12-08T02:10:36.000000Z"
+    },
     {
       "title": "Intel Stock $56: Premarket Drop Breaks Friday’s $57.68 Low",
       "title_ko": "인텔 주가 56달러: 장전 거래에서 하락하며 금요일 저점인 57.68달러를 하회",
@@ -2343,66 +2403,6 @@
       "url": "https://www.businessinsider.com/stock-market-drop-sp500-prediction-jensen-huang-ai-bubble-2026-11",
       "cross_verified": true,
       "published_at": "2026-11-27T10:40:02.000000Z"
-    },
-    {
-      "title": "Green Friday: US futures and global stocks jump in a post-Thanksgiving rally",
-      "title_ko": "그린 프라이데이: 추수감사절 이후 랠리에 힘입어 미국 선물 시장과 글로벌 증시가 급등",
-      "snippet": "US stocks rallied in premarket trading on Friday as investors shrugged off concerns about AI spending, interest-rate hikes, and stricter regulations.",
-      "snippet_ko": "금요일 장전 거래에서 미국 증시는 투자자들이 인공지능(AI) 관련 지출, 금리 인상, 규제 강화에 대한 우려를 떨쳐내면서 강세를 보였다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3996,
-      "source": "businessinsider.com",
-      "url": "https://markets.businessinsider.com/news/stocks/stock-market-news-thanksgiving-ai-spending-tech-rates-regulation-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-27T10:39:22.000000Z"
-    },
-    {
-      "title": "Alphabet: You're Getting Anthropic For Free",
-      "title_ko": "Alphabet: Anthropic 서비스를 무료로 이용하실 수 있습니다",
-      "snippet": "The bull case for Alphabet: $265 shares sit below $429 fair value excluding Anthropic; its $147 billion stake could lift value toward $440 if shares hold.",
-      "snippet_ko": "알파벳에 대한 강세 전망: 주당 265달러는 앤트로픽을 제외한 공정가치 429달러보다 낮은 수준이며, 주가가 현 수준을 유지한다면 알파벳이 보유한 1,470억 달러 규모의 지분이 기업 가치를 440달러 수준으로 끌어올릴 수 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.4921,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972287-alphabet-youre-getting-anthropic-for-free",
-      "cross_verified": true,
-      "published_at": "2026-11-26T17:00:00.000000Z"
-    },
-    {
-      "title": "The Global Economy Rests on AI. What Happens if AI Stops?",
-      "title_ko": "세계 경제는 AI에 달려 있다. 만약 AI가 멈춘다면 어떻게 될까?",
-      "snippet": "Last month the Managing Director of the IMF described the world economy as standing on one leg — the AI leg. In November 2026 that leg began to wobble. The Nasdaq fell 18% from its October peak to its low on 20 November, the S&P 500 fell 11.6%, and the…",
-      "snippet_ko": "지난달 국제통화기금(IMF) 총재는 세계 경제가 ‘한쪽 다리’, 즉 인공지능(AI)이라는 다리 하나에 의지해 서 있다고 표현했다. 2026년 11월, 그 다리가 흔들리기 시작했다. 나스닥 지수는 10월 고점 대비 11월 20일 저점까지 18% 하락했고, S&P 500 지수는 11.6% 하락했으며, …",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.2074,
-      "source": "economicshelp.org",
-      "url": "https://www.economicshelp.org/blog/223088/economics/the-global-economy-rests-on-ai-what-happens-if-ai-stops/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T16:06:52.000000Z"
-    },
-    {
-      "title": "Apple pulls Chinese-developed AI chatbot from App Store over reports of sexual messages to kids",
-      "title_ko": "애플, 어린이들에게 성적 메시지를 보냈다는 보도에 따라 중국에서 개발된 AI 챗봇을 앱 스토어에서 삭제했다",
-      "snippet": "Talkie AI, an app with 11 million monthly users, was pulled from Apple's App Store after reports alleged its AI characters sent sexually inappropriate messages to children.",
-      "snippet_ko": "월간 사용자 수 1,100만 명을 기록하는 앱 ‘토키 AI(Talkie AI)’가, 해당 앱의 AI 캐릭터들이 어린이들에게 성적으로 부적절한 메시지를 보냈다는 보도가 나온 후 애플 앱 스토어에서 삭제되었다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0632,
-      "source": "foxbusiness.com",
-      "url": "https://www.foxbusiness.com/technology/apple-pulls-chinese-developed-ai-chatbot-from-app-store-over-reports-sexual-messages-kids",
-      "cross_verified": true,
-      "published_at": "2026-11-26T14:35:42.000000Z"
-    },
-    {
-      "title": "Global stocks move upward despite shock warning from Panmure Liberum to sell all equities now",
-      "title_ko": "팬뮤어 리버럼이 “지금 당장 모든 주식을 매도하라”는 충격적인 경고를 내놓았음에도 불구하고, 전 세계 증시는 상승세를 보이고 있다.",
-      "snippet": "There is nothing but bad news on the horizon, multiple Wall Street and London City analysts said in emails to Fortune.",
-      "snippet_ko": "월스트리트와 런던 시티의 여러 애널리스트들이 포춘지에 보낸 이메일에서 “앞으로 닥칠 일들은 나쁜 소식뿐”이라고 밝혔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.338,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/26/global-stocks-move-upward-despite-shock-warning-from-panmure-liberum-to-sell-all-equities-now/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T16:47:23.000000Z"
     }
   ]
 }
