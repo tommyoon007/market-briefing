@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-08T04:53:45.116861+00:00",
+  "updated_at": "2026-12-08T17:58:53.854106+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "John Wiley & Sons: Higher Debt Hasn't Spoiled The Bargain",
+      "title_ko": "존 와일리 앤 선즈: 부채 증가에도 여전히 매력적인 투자 기회",
+      "snippet": "John Wiley & Sons remains a buy, as research growth and attractive valuation outweigh learning weakness, though the higher debt load warrants scrutiny.",
+      "snippet_ko": "존 와일리 앤 선즈(John Wiley & Sons)는 학습 부문의 부진을 상쇄할 만큼 연구 부문의 성장세와 매력적인 기업 가치가 두드러지므로 여전히 매수 추천을 유지하지만, 높은 부채 부담은 주의 깊게 살펴볼 필요가 있다.",
+      "symbol": "",
+      "sentiment_score": 0.2686,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975893-john-wiley-and-sons-higher-debt-hasnt-spoiled-the-bargain",
+      "cross_verified": true,
+      "published_at": "2026-12-08T17:12:04.000000Z"
+    },
+    {
+      "title": "Korn Ferry: Stable Results As AMS Begins Contributing",
+      "title_ko": "콘 페리: AMS의 실적 기여가 시작되면서 안정적인 실적 기록",
+      "snippet": "Korn Ferry stock remains a \"Buy\": Its executive search franchise provides stability, while a $3.3 billion backlog supports revenue visibility.",
+      "snippet_ko": "코른 페리(Korn Ferry) 주식은 여전히 ‘매수’ 등급을 유지하고 있다. 이 회사의 임원 채용 사업이 안정성을 제공하며, 33억 달러 규모의 미수주 물량이 매출 전망의 가시성을 뒷받침하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.5798,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975892-korn-ferry-stable-results-as-ams-begins-contributing",
+      "cross_verified": true,
+      "published_at": "2026-12-08T17:09:29.000000Z"
+    },
+    {
+      "title": "THOR Industries Q1 Review: Further Pain Ahead: No Rush To Buy",
+      "title_ko": "토르 인더스트리스 1분기 실적 분석: 앞으로 더 힘든 시기가 예상됨: 서둘러 매수할 필요 없음",
+      "snippet": "THOR Industries remains unattractive right now due to weakening earnings power, and further estimate cuts could drive new lows before a recovery emerges.",
+      "snippet_ko": "THOR Industries는 현재 수익 창출 능력이 약화되면서 여전히 투자 매력이 떨어지는 상황이며, 실적 전망치가 추가로 하향 조정될 경우 회복세가 나타나기 전에 주가가 사상 최저치를 기록할 수도 있다.",
+      "symbol": "",
+      "sentiment_score": -0.1547,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975886-thor-industries-q1-review-further-pain-ahead-no-rush-to-buy",
+      "cross_verified": true,
+      "published_at": "2026-12-08T17:03:34.000000Z"
+    },
     {
       "title": "Caterpillar: Healthy Backlog, Strong Earnings Growth And A Compelling Valuation",
       "title_ko": "캐터필러: 건실한 수주 잔고, 견실한 실적 성장, 그리고 매력적인 기업 가치",
@@ -1165,45 +1201,81 @@
       "url": "https://seekingalpha.com/article/4970468-natural-grocers-by-vitamin-cottage-inc-2026-q4-results-earnings-call-presentation",
       "cross_verified": true,
       "published_at": "2026-11-20T05:30:45.000000Z"
-    },
-    {
-      "title": "Micron Vs. Sandisk: Stress-Testing The $89 Billion Contract Book For A 2027 NAND Glut",
-      "title_ko": "마이크론 대 샌디스크: 2027년 NAND 공급 과잉을 대비한 890억 달러 규모 수주 잔고에 대한 스트레스 테스트",
-      "snippet": "Analyst rates Micron Technology, Inc. and Sandisk Corporation Hold, favoring MU's durable DRAM/HBM earnings; SNDK margins remain uncertain as NAND supply expands.",
-      "snippet_ko": "한 애널리스트는 마이크론 테크놀로지(Micron Technology, Inc.)와 샌디스크(Sandisk Corporation)에 대해 ‘보유(Hold)’ 등급을 부여하며, MU의 내구성 있는 DRAM/HBM 실적을 긍정적으로 평가했다. 반면 SNDK의 경우 NAND 공급이 확대됨에 따라 마진 전망은 여전히 불확실한 상태다.",
-      "symbol": "",
-      "sentiment_score": 0.5405,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970302-micron-vs-sandisk-stress-testing-the-89-billion-contract-book-for-a-2027-nand-glut",
-      "cross_verified": true,
-      "published_at": "2026-11-19T21:02:39.000000Z"
-    },
-    {
-      "title": "Best PEO Services (2026): 29 Compared",
-      "title_ko": "최고의 PEO 서비스 (2026): 29개 업체 비교",
-      "snippet": "The best PEO services: 29 PEO services compared by verified price ($79–$110/employee/mo), features and integrations. Updated Nov 2026.",
-      "snippet_ko": "최고의 PEO 서비스: 검증된 가격(직원 1인당 월 $79–$110), 기능 및 연동 기능을 기준으로 29개 PEO 서비스를 비교했습니다. 2026년 11월 업데이트.",
-      "symbol": "",
-      "sentiment_score": 0.371,
-      "source": "leadchangegroup.com",
-      "url": "https://leadchangegroup.com/peo-services/",
-      "cross_verified": true,
-      "published_at": "2026-11-19T11:53:26.000000Z"
-    },
-    {
-      "title": "AMD Is The Potential Winner From Nvidia Fallout",
-      "title_ko": "AMD, 엔비디아 사태의 잠재적 수혜자",
-      "snippet": "Advanced Micro Devices expects revenue growth above 80% in 2027, with data centers exceeding 80% of revenue and significant operating margin expansion.",
-      "snippet_ko": "어드밴스드 마이크로 디바이스(AMD)는 2027년에 매출이 80% 이상 증가할 것으로 전망하며, 이 중 데이터 센터 부문이 매출의 80% 이상을 차지하고 영업이익률도 크게 확대될 것으로 내다보고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.2732,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4969926-amd-is-the-potential-winner-from-nvidia-fallout",
-      "cross_verified": true,
-      "published_at": "2026-11-19T11:45:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Buffett's Brand Lessons: Coca-Cola (KO) and Retailers Shift Power",
+      "title_ko": "버핏이 전하는 브랜드 교훈: 코카콜라(KO)와 소매업체들의 권력 이동",
+      "snippet": "Commentary on Warren Buffett's brand-driven investing history renewed attention on the durability of consumer franchises such as The Coca-",
+      "snippet_ko": "워런 버핏의 브랜드 중심 투자 이력에 대한 해설은 코카콜라와 같은 소비자 프랜차이즈의 지속 가능성에 대한 관심을 다시 불러일으켰다.",
+      "symbol": "KO",
+      "sentiment_score": 0.6567,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245309/buffetts-brand-lessons-cocacola-ko-and-retailers-shift-power",
+      "cross_verified": true,
+      "published_at": "2026-12-08T16:51:11.000000Z"
+    },
+    {
+      "title": "Broadcom (AVGO) Q4 Earnings Preview: Morgan Stanley Names Stock Top Chip Pick",
+      "title_ko": "브로드컴(AVGO) 4분기 실적 전망: 모건 스탠리, 해당 종목을 ‘최우수 반도체 종목’으로 선정",
+      "snippet": "Broadcom Inc. (AVGO) went into its fourth-quarter report scheduled for Wednesday, as Morgan Stanley elevated the stock to its top semicond",
+      "snippet_ko": "브로드컴(AVGO)이 수요일로 예정된 4분기 실적 발표를 앞두고 있는 가운데, 모건 스탠리는 이 종목을 자사의 최상위 반도체 종목으로 상향 조정했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.1156,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245165/broadcom-avgo-q4-earnings-preview-morgan-stanley-names-stock-top-chip-pick",
+      "cross_verified": true,
+      "published_at": "2026-12-08T15:57:51.000000Z"
+    },
+    {
+      "title": "Amazon (AMZN) Signs Multi-Year Deal With Star Streamer Kai Cenat",
+      "title_ko": "아마존(AMZN), 인기 스트리머 카이 세나트와 다년 계약 체결",
+      "snippet": "Amazon.com Inc (NASDAQ: AMZN) announced a multi-year partnership with top streamer Kai Cenat, who has more than 97 million followers acros",
+      "snippet_ko": "Amazon.com Inc(나스닥: AMZN)는 전 세계에 9,700만 명 이상의 팔로워를 보유한 유명 스트리머 카이 세나트(Kai Cenat)와 다년간의 파트너십을 체결했다고 발표했다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.2023,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245110/amazon-amzn-signs-multiyear-deal-with-star-streamer-kai-cenat",
+      "cross_verified": true,
+      "published_at": "2026-12-08T15:31:25.000000Z"
+    },
+    {
+      "title": "Stock Market Today: Nasdaq Up 0.5% as Nvidia Rebounds",
+      "title_ko": "오늘 주식 시장: 엔비디아 주가 반등에 나스닥 0.5% 상승",
+      "snippet": "The S&P 500 rose 0.3% and the Nasdaq 0.5% on Dec 8 as Nvidia recovered from a 5.7% drop, with a Fed rate hike expected and its delayed 10-Q due Dec 9.",
+      "snippet_ko": "12월 8일, 연방준비제도(Fed)의 금리 인상 전망과 12월 9일로 예정된 엔비디아의 10-Q 보고서 제출 연기로 인해 엔비디아 주가가 5.7% 하락에서 반등하면서 S&P 500 지수는 0.3%, 나스닥 지수는 0.5% 상승했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2996,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/stock-market-today-nasdaq-and-sp-500-rise-as-nvidia-rebounds-ahead-of-fed-decision/",
+      "cross_verified": true,
+      "published_at": "2026-12-08T16:56:01.000000Z"
+    },
+    {
+      "title": "MSFT Maintained Buy by Tigress Financial, Target Raised to $710",
+      "title_ko": "티그리스 파이낸셜, MSFT에 대해 ‘매수’ 등급 유지… 목표주가 710달러로 상향",
+      "snippet": "Tigress Financial analyst Ivan Feinseth maintained a Buy rating on Microsoft (MSFT) and raised the firm's price target to $710.00 from $690",
+      "snippet_ko": "티그리스 파이낸셜(Tigress Financial)의 애널리스트 이반 파인세스(Ivan Feinseth)는 마이크로소프트(MSFT)에 대한 ‘매수(Buy)’ 투자의견을 유지하면서, 목표 주가를 690달러에서 710.00달러로 상향 조정했다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.293,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245270/msft-maintained-buy-by-tigress-financial-target-raised-to-710",
+      "cross_verified": true,
+      "published_at": "2026-12-08T16:35:49.000000Z"
+    },
+    {
+      "title": "Nvidia: Not Going To Miss Another Deadline (Rating Upgrade)",
+      "title_ko": "엔비디아: 이번에도 마감 기한을 놓치지 않을 것 (투자의견 상향)",
+      "snippet": "The bull case for Nvidia Corporation: its Vera Rubin volume ramp could lift the upcoming print after shares fall 42% QTD, ahead of AI ASIC headwinds in 2027.",
+      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 강세 전망: 베라 루빈(Vera Rubin)의 생산량 확대가 2027년 AI ASIC 관련 역풍을 앞두고, 분기 초 대비 주가가 42% 하락한 상황에서 다가오는 실적 발표를 끌어올릴 수 있을 전망이다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3728,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4975853-nvidia-not-going-to-miss-another-deadline-rating-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-08T15:56:16.000000Z"
+    },
     {
       "title": "Sassicaia Capital Advisers LLC Acquires New Stake in Lion Group Holding Ltd (LGHL)",
       "title_ko": "사시카이아 캐피털 어드바이저스(Sassicaia Capital Advisers LLC), 라이온 그룹 홀딩(Lion Group Holding Ltd, LGHL) 지분 추가 취득",
@@ -2331,78 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-stocks-surge-as-markets-rally-into-the-holiday-weekend/75384/",
       "cross_verified": true,
       "published_at": "2026-11-27T19:07:14.000000Z"
-    },
-    {
-      "title": "Anthropic Stock Jumps 11% to $91.88, Back Above $83 IPO",
-      "title_ko": "앤트로픽 주가 11% 급등해 91.88달러 기록, 공모가 83달러 다시 상회",
-      "snippet": "Anthropic (NASDAQ: ANT) rose 10.98% to $91.88 on Black Friday, reclaiming its $83 IPO price after two closes below it, with a lock-up release due Dec 15.",
-      "snippet_ko": "앤트로픽(나스닥: ANT)은 블랙 프라이데이 당일 10.98% 상승한 91.88달러를 기록하며, 2거래일 연속 공모가인 83달러 아래에서 마감한 후 다시 이 수준을 회복했다. 이 회사의 락업 해제일은 12월 15일이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.296,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/ant-stock-at-91-88-back-above-its-83-ipo-price-on-black-friday/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T18:42:54.000000Z"
-    },
-    {
-      "title": "Global Markets Rally as OPEC+ Signals Stability; ECB Survey Shows Rising Inflation Expectations",
-      "title_ko": "OPEC+가 안정 신호를 보내면서 글로벌 시장이 반등; ECB 조사 결과 인플레이션 기대치 상승",
-      "snippet": "OPEC+ members have reached an agreement in principle to keep oil production targets unchanged for the first quarter of 2027. According to sources familiar",
-      "snippet_ko": "OPEC+ 회원국들은 2027년 1분기 원유 생산 목표를 현행대로 유지하기로 원칙적으로 합의했다. 정통한 소식통에 따르면",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3081,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-rally-as-opec-signals-stability-ecb-survey-shows-rising-inflation-expectations/75355/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T09:38:19.000000Z"
-    },
-    {
-      "title": "Don't Begrudge Anthropic's Millionaires, We Need Many More",
-      "title_ko": "앤트로픽의 백만장자들을 시기하지 마세요. 우리에겐 더 많은 백만장자가 필요합니다.",
-      "snippet": "On November 19, Anthropic, the company behind the Claude AI models, began trading on the Nasdaq at a valuation of about $1.5 trillion. Thousands of its roughly 5,300 employees became millionaires on p",
-      "snippet_ko": "11월 19일, ‘클로드(Claude)’ AI 모델을 개발한 기업인 앤트로픽(Anthropic)이 약 1조 5천억 달러의 기업 가치를 바탕으로 나스닥에 상장했다. 약 5,300명의 직원 중 수천 명이 이 상장으로 백만장자가 되었다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.8625,
-      "source": "realclearmarkets.com",
-      "url": "https://www.realclearmarkets.com/articles/2026/11/27/dont_begrudge_anthropics_millionaires_we_need_many_more_1223634.html",
-      "cross_verified": true,
-      "published_at": "2026-11-27T06:00:00.000000Z"
-    },
-    {
-      "title": "Can Amazon (AMZN) Turn Its AWS Growth Outlook Into Cash?",
-      "title_ko": "아마존(AMZN)은 AWS의 성장 전망을 실제 수익으로 전환할 수 있을까?",
-      "snippet": "Amazon.com, Inc. (NASDAQ:AMZN) is seventh in 10 High-Conviction Stocks Billionaire Philippe Laffont Is Betting On for 2027, as AWS growth expectations put infrastructure spending in focus.",
-      "snippet_ko": "아마존닷컴(Amazon.com, Inc., 나스닥: AMZN)은 AWS의 성장 전망에 힘입어 인프라 지출이 주목받으면서, 억만장자 필립 라퐁(Philippe Laffont)이 2027년을 대비해 주목하는 ‘확신이 강한 10대 종목’ 중 7위를 차지했다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.3818,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/can-amazon-amzn-turn-its-aws-growth-outlook-into-cash-1868734/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T03:52:40.000000Z"
-    },
-    {
-      "title": "Can the AI Mineral Rush Advance a Just Green Transition?",
-      "title_ko": "AI 광물 붐이 공정한 녹색 전환을 촉진할 수 있을까?",
-      "snippet": "Suneeta Kaimal thinks the scales can be tipped away from exploitation and toward equity for mineral-producing countries.",
-      "snippet_ko": "수니타 카이말은 광물 생산국들이 착취에서 벗어나 형평성을 실현할 수 있을 것이라고 생각한다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.765,
-      "source": "project-syndicate.org",
-      "url": "https://www.project-syndicate.org/commentary/ai-mineral-rush-can-advance-just-equitable-transition-by-suneeta-kaimal-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-27T11:45:29.000000Z"
-    },
-    {
-      "title": "Stocks Could Fall 20% As Huang Fails to Revive AI Boom, Research Firm Warns",
-      "title_ko": "리서치 업체, “황 씨가 AI 붐을 되살리지 못할 경우 주가가 20% 하락할 수 있다”고 경고",
-      "snippet": "Capital Economics said it saw the S&P 500 dropping as much as 20% next year as momentum in the AI trade slows.",
-      "snippet_ko": "캐피털 이코노믹스는 AI 관련 주식의 상승세가 주춤해짐에 따라 내년에 S&P 500 지수가 최대 20%까지 하락할 것으로 전망했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5106,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/stock-market-drop-sp500-prediction-jensen-huang-ai-bubble-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-27T10:40:02.000000Z"
     }
   ]
 }
