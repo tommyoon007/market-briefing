@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-08T17:58:53.854106+00:00",
+  "updated_at": "2026-12-09T03:36:11.386529+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+      "title_ko": "연준 결정 앞두고 달러, 21개월 만에 최고치 근접…뉴질랜드 중앙은행 금리 인상 후 키위화 급등",
+      "snippet": "The dollar continues to trade near a 21-month high ahead of the Federal Reserve's interest rate decision. Analysts expect a small rate hike, but the projections could influence currency movements significantly. The Japanese yen has slightly weakened against the dollar, while the euro remains stable. Additionally, the Reserve Bank of New Zealand has raised its cash rate, signaling potential future increases.",
+      "snippet_ko": "연방준비제도(Fed)의 금리 결정이 임박한 가운데, 달러는 21개월 만에 최고치 근처에서 거래를 이어가고 있다. 분석가들은 소폭의 금리 인상을 예상하고 있지만, 이러한 전망은 환율 변동에 상당한 영향을 미칠 수 있다. 일본 엔화는 달러 대비 소폭 약세를 보인 반면, 유로화는 안정적인 흐름을 유지하고 있다. 또한, 뉴질랜드 중앙은행은 기준금리를 인상하며 향후 추가 인상 가능성을 시사했다.",
+      "symbol": "",
+      "sentiment_score": -0.7322,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-09T02:05:08.000000Z"
+    },
+    {
+      "title": "BXMT: Is The Bottom In? Only When A Recession Hits",
+      "title_ko": "BXMT: 바닥을 쳤을까? 경기 침체가 닥쳐야만 알 수 있다",
+      "snippet": "The bear case on Blackstone Mortgage Trust: Q3 loss was $1.95 per share, and 3.9x leverage leaves its CRE loan book exposed to further losses.",
+      "snippet_ko": "블랙스톤 모기지 트러스트에 대한 비관적 전망: 3분기 주당 손실은 1.95달러였으며, 3.9배에 달하는 레버리지로 인해 상업용 부동산(CRE) 대출 포트폴리오가 추가 손실 위험에 노출되어 있다.",
+      "symbol": "",
+      "sentiment_score": -0.7506,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4976066-bxmt-is-the-bottom-in-only-when-a-recession-hits",
+      "cross_verified": true,
+      "published_at": "2026-12-09T01:52:27.000000Z"
+    },
+    {
+      "title": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state – Know why and when they reopen",
+      "title_ko": "오늘 12월 9일 수요일은 공휴일입니다: 이 주 내 SBI, HDFC, ICICI 은행 지점 휴무 – 휴무 사유와 영업 재개 시기를 확인하세요",
+      "snippet": "Bank holiday today: Public and private sector bank branches, including SBI, HDFC, ICICI, Axis Bank, and PNB, are closed in Gangtok, Sikkim, on 9 December for a regional festival. Find out why banks are closed and when branch services will resume.",
+      "snippet_ko": "오늘은 공휴일입니다: 12월 9일, 시킴 주 강토크에서는 지역 축제 개최로 인해 SBI, HDFC, ICICI, Axis Bank, PNB를 포함한 공공 및 민간 은행 지점이 휴무입니다. 은행이 휴무인 이유와 지점 서비스가 언제 재개되는지 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.4019,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/money/personal-finance/bank-holiday-today-9-december-wed-sbi-hdfc-icici-bank-branches-closed-in-this-state-know-why-and-when-they-reopen-11796776980920.html",
+      "cross_verified": true,
+      "published_at": "2026-12-09T01:42:38.000000Z"
+    },
     {
       "title": "John Wiley & Sons: Higher Debt Hasn't Spoiled The Bargain",
       "title_ko": "존 와일리 앤 선즈: 부채 증가에도 여전히 매력적인 투자 기회",
@@ -1165,45 +1201,81 @@
       "url": "https://seekingalpha.com/news/4675376-columbia-seligman-premium-technology-growth-fund-declares-132298-special-dividend",
       "cross_verified": true,
       "published_at": "2026-11-20T22:34:44.000000Z"
-    },
-    {
-      "title": "Sandisk slides 14% amid broad memory sector weakness",
-      "title_ko": "메모리 업계 전반의 부진 속에 샌디스크 주가 14% 하락",
-      "snippet": "Sandisk shares fall 13.9% to $81.31 as memory peers slide about 10%, while the XLK ETF loses nearly 4% and QQQ falls about 2%.",
-      "snippet_ko": "메모리 관련주들이 약 10% 하락하는 가운데 샌디스크 주가는 13.9% 하락한 81.31달러를 기록했으며, XLK ETF는 4% 가까이, QQQ는 약 2% 하락했다.",
-      "symbol": "",
-      "sentiment_score": -0.4215,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4675224-sandisk-slides-14-percent-amid-broad-memory-sector-weakness",
-      "cross_verified": true,
-      "published_at": "2026-11-20T15:59:45.000000Z"
-    },
-    {
-      "title": "HP Inc. Vs. HP Enterprise: What Intel's Earnings Stumble Portends",
-      "title_ko": "HP Inc. 대 HP Enterprise: 인텔의 실적 부진이 시사하는 바",
-      "snippet": "Analyst rates HP Inc a Hold at 10.92x trailing earnings: valuation offsets PC headwinds, though a modest earnings beat could trigger a pullback.",
-      "snippet_ko": "한 애널리스트는 HP Inc에 대해 과거 실적 기준 주가수익비율(PER) 10.92배를 바탕으로 ‘보유(Hold)’ 등급을 부여했다. 기업 가치 평가가 PC 부문의 역풍을 상쇄하고 있지만, 실적이 예상치를 소폭 상회할 경우 주가가 일시적으로 조정될 수 있다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970608-hp-inc-vs-hp-enterprise-what-intel-earnings-stumble-portends",
-      "cross_verified": true,
-      "published_at": "2026-11-20T15:44:03.000000Z"
-    },
-    {
-      "title": "Natural Grocers by Vitamin Cottage, Inc. 2026 Q4 - Results - Earnings Call Presentation",
-      "title_ko": "Natural Grocers by Vitamin Cottage, Inc. 2026년 4분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-11-20. The following slide deck was published by Natural Grocers by Vitamin Cottage, Inc.",
-      "snippet_ko": "2026년 11월 20일. 다음 슬라이드 자료는 Natural Grocers by Vitamin Cottage, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970468-natural-grocers-by-vitamin-cottage-inc-2026-q4-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-11-20T05:30:45.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Meta Platforms (META) Board Removes CTO Andrew Bosworth From Section 16 \"Officer\" Designation",
+      "title_ko": "메타 플랫폼스(META) 이사회, CTO 앤드류 보스워스를 제16조 ‘임원’ 지정 대상에서 제외",
+      "snippet": "Meta Platforms, Inc. (META) disclosed in a Form 8-K filing with the U.S. Securities and Exchange Commission that its Board of Directors has determined…",
+      "snippet_ko": "메타 플랫폼스(Meta Platforms, Inc., META)는 미국 증권거래위원회(SEC)에 제출한 8-K 양식에서 이사회가 다음과 같이 결정했다고 밝혔다…",
+      "symbol": "META",
+      "sentiment_score": 0.3859,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9246223/meta-platforms-meta-board-removes-cto-andrew-bosworth-from-section-16-officer-designation",
+      "cross_verified": true,
+      "published_at": "2026-12-09T00:30:09.000000Z"
+    },
+    {
+      "title": "(GOOGL) Google Unveils Nano Banana 3 AI Image Model for Pro Editing",
+      "title_ko": "(GOOGL) 구글, 전문가용 편집을 위한 AI 이미지 모델 ‘나노 바나나 3’ 공개",
+      "snippet": "Alphabet Inc. (GOOGL) launched Nano Banana 3, its latest image generation model, aimed at professional image editing. Here is what the Gur",
+      "snippet_ko": "알파벳(Alphabet Inc., GOOGL)은 전문적인 이미지 편집을 목표로 한 최신 이미지 생성 모델인 ‘나노 바나나 3(Nano Banana 3)’를 출시했다. 구르(Gur)의 설명은 다음과 같다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3924,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9246080/googl-google-unveils-nano-banana-3-ai-image-model-for-pro-editing",
+      "cross_verified": true,
+      "published_at": "2026-12-08T23:10:47.000000Z"
+    },
+    {
+      "title": "ROYAL BANK OF CANADA Trims Colliers International Group Inc (CIGI) Stake -- Shares Look 39% Undervalued on GF Value",
+      "title_ko": "캐나다 왕립은행(ROYAL BANK OF CANADA), 콜리어스 인터내셔널 그룹(CIGI) 지분 축소 -- GF Value 기준 주가, 39% 저평가된 것으로 분석",
+      "snippet": "A Major Institutional Reduction in CIGI Shares ROYAL BANK OF CANADA (Trades, Portfolio) reduced its position in Colliers International Group Inc (CIGI) on…",
+      "snippet_ko": "CIGI 지분 대폭 감축… 캐나다 왕립은행(ROYAL BANK OF CANADA, 거래 내역, 포트폴리오)은 …에 콜리어스 인터내셔널 그룹(CIGI)의 보유 지분을 줄였습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.3621,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245903/royal-bank-of-canada-trims-colliers-international-group-inc-cigi-stake-shares-look-39-undervalued-on-gf-value",
+      "cross_verified": true,
+      "published_at": "2026-12-08T22:31:47.000000Z"
+    },
+    {
+      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
+      "title_ko": "오늘의 세계 시장: 연준 금리 결정 앞두고 아시아 증시 하락…엔비디아 부진이 투자 심리에 부담",
+      "snippet": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
+      "snippet_ko": "연방준비제도(Fed)의 금리 결정이 임박함에 따라 투자자들이 신중한 태도를 유지하면서 아시아 증시가 하락세를 보이고 있다. 엔비디아의 분기 실적 발표 지연으로 인해 인공지능(AI) 부문에 대한 우려가 지속되고 있다. 나스닥 선물 지수가 하락세를 보이는 가운데, 미국의 주요 반도체 지수도 장중 소폭 하락했다. 뉴질랜드에서는 중앙은행이 조만간 금리 인상을 이어갈 것으로 예상된다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.4404,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-09T00:51:02.000000Z"
+    },
+    {
+      "title": "US Stocks Rise as Nvidia (NVDA) Slides Ahead of Fed Decision",
+      "title_ko": "연준 결정 앞두고 엔비디아(NVDA) 주가가 하락한 가운데 미국 증시 상승",
+      "snippet": "U.S. stocks closed higher as investors weighed a delayed quarterly filing from NVIDIA (NVDA) and an upcoming Federal Reserve policy meetin",
+      "snippet_ko": "투자자들이 엔비디아(NVDA)의 분기 실적 보고서 제출 지연과 다가오는 연방준비제도(Fed) 정책 회의 등을 주시하는 가운데, 미국 증시는 상승 마감했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0626,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245899/us-stocks-rise-as-nvidia-nvda-slides-ahead-of-fed-decision",
+      "cross_verified": true,
+      "published_at": "2026-12-08T22:30:34.000000Z"
+    },
+    {
+      "title": "US Stocks Rebound Ahead of Fed Decision: Tech Leads Gains (MSFT, NVDA)",
+      "title_ko": "연준 결정 앞두고 미국 증시 반등… 기술주 주도 (MSFT, NVDA)",
+      "snippet": "US stocks closed higher after two days of losses, with the Nasdaq leading as investors bought technology and software shares ahead of the",
+      "snippet_ko": "미국 증시는 이틀 연속 하락세를 보인 뒤 상승 마감했으며, 투자자들이 ~을 앞두고 기술주와 소프트웨어주를 매수함에 따라 나스닥이 상승을 주도했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.3377,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9245867/us-stocks-rebound-ahead-of-fed-decision-tech-leads-gains-msft-nvda",
+      "cross_verified": true,
+      "published_at": "2026-12-08T22:10:57.000000Z"
+    },
     {
       "title": "Buffett's Brand Lessons: Coca-Cola (KO) and Retailers Shift Power",
       "title_ko": "버핏이 전하는 브랜드 교훈: 코카콜라(KO)와 소매업체들의 권력 이동",
@@ -2331,78 +2403,6 @@
       "url": "https://seekingalpha.com/article/4972692-roadmap-ahead",
       "cross_verified": true,
       "published_at": "2026-11-28T05:05:00.000000Z"
-    },
-    {
-      "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
-      "title_ko": "월스트리트 주간 전망: 변동성이 큰 주식시장, 다음 시험대로 고용 지표와 금리 전망에 직면",
-      "snippet": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen Huang's reinstatement offered a momentary boost, doubts linger regarding the AI industry's stability.",
-      "snippet_ko": "미국 고용 보고서 발표가 다가오면서 AI 관련주들의 지속적인 등락에 투자자들의 불안감이 고조되고 있다. 다음 주 발표될 것으로 예상되는 노동시장 지표는 연방준비제도(Fed)의 금리 정책에 상당한 영향을 미칠 수 있다. 엔비디아의 젠슨 황 CEO가 복직하면서 일시적인 호재가 되었지만, AI 산업의 안정성에 대한 의구심은 여전히 남아 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.014,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
-      "cross_verified": true,
-      "published_at": "2026-11-28T03:47:47.000000Z"
-    },
-    {
-      "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-      "title_ko": "추수감사절로 인해 거래일이 단축된 이번 주, 월스트리트가 대반등을 펼쳤다",
-      "snippet": "Wall Street staged a strong rebound, with the S&P 500 posting its largest weekly gain in more than a year after last week's historic AI-driven sell-off.",
-      "snippet_ko": "월스트리트가 강력한 반등세를 보였으며, S&P 500 지수는 지난주 인공지능(AI) 관련 매도세 여파로 사상 최대 규모의 급락세를 기록한 후 1년여 만에 가장 큰 주간 상승폭을 기록했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.7192,
-      "source": "foxbusiness.com",
-      "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-      "cross_verified": true,
-      "published_at": "2026-11-28T02:00:10.000000Z"
-    },
-    {
-      "title": "Nasdaq marks best week in 7 months as tech stocks rebound",
-      "title_ko": "기술주 반등에 힘입어 나스닥, 7개월 만에 최고 주간 실적을 기록",
-      "snippet": "The Nasdaq surged Friday for a 6.7% gain over the week – its best week in seven months – as stocks rebounded from a severe slump driven by anxieties around AI spending.",
-      "snippet_ko": "나스닥 지수는 금요일 급등하며 주간 기준 6.7% 상승을 기록, 7개월 만에 가장 좋은 주간 실적을 올렸는데, 이는 인공지능(AI) 관련 지출에 대한 우려로 인한 심각한 침체에서 주가가 반등한 데 따른 것이다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6775,
-      "source": "nypost.com",
-      "url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T20:53:19.000000Z"
-    },
-    {
-      "title": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill?",
-      "title_ko": "아마존의 AWS 순이익이 55% 증가했다. 2,200억 달러 규모의 설비투자 비용을 감당할 수 있을까?",
-      "snippet": "We recently published 10 Stocks That Should Double in 3 Years, where Amazon.com, Inc. (NASDAQ:AMZN) took the 10th spot. A stock can nearly double in three years without tapping into huge market hype.",
-      "snippet_ko": "최근 저희는 ‘3년 안에 주가가 두 배로 오를 것으로 예상되는 10개 종목’을 발표했는데, 아마존닷컴(Amazon.com, Inc., NASDAQ:AMZN)이 10위를 차지했습니다. 주식은 시장의 과열된 열기에 편승하지 않아도 3년 만에 주가가 거의 두 배로 오를 수 있습니다.",
-      "symbol": "AMZN",
-      "sentiment_score": -0.0979,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/amazons-aws-profit-rose-55-can-it-absorb-a-220-billion-capex-bill-1871307/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T19:18:59.000000Z"
-    },
-    {
-      "title": "Top Stock Reports for Alphabet, Meta & Bank of America",
-      "title_ko": "알파벳, 메타, 뱅크 오브 아메리카에 대한 주요 주식 리포트",
-      "snippet": "Top stock reports for Alphabet, Meta and Bank of America spotlight AI-driven growth, advertising gains and rising interest income amid mounting cost pressures.",
-      "snippet_ko": "알파벳, 메타, 뱅크 오브 아메리카에 대한 주요 주식 보고서는 비용 압박이 가중되는 가운데 AI 주도 성장, 광고 수익 증가, 이자 수익 상승을 주목하고 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.267,
-      "source": "zacks.com",
-      "url": "https://www.zacks.com/research-daily/3036261/top-stock-reports-for-alphabet-meta-bank-of-america?cid=CS-ZC-FT-research_daily-3036261",
-      "cross_verified": true,
-      "published_at": "2026-11-27T18:41:00.000000Z"
-    },
-    {
-      "title": "Tech and AI Stocks Surge as Markets Rally into the Holiday Weekend",
-      "title_ko": "연휴를 앞둔 주말을 맞아 시장이 반등하면서 기술주와 AI 관련주가 급등했다",
-      "snippet": "U.S. equity markets showed significant strength during Friday's afternoon trading session, as investors returned from the Thanksgiving holiday with a",
-      "snippet_ko": "추수감사절 연휴를 마치고 투자자들이 복귀하면서 금요일 오후 거래 시간 동안 미국 주식 시장은 상당한 강세를 보였으며,",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2054,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-stocks-surge-as-markets-rally-into-the-holiday-weekend/75384/",
-      "cross_verified": true,
-      "published_at": "2026-11-27T19:07:14.000000Z"
     }
   ]
 }
