@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-09T03:36:11.386529+00:00",
+  "updated_at": "2026-12-09T17:45:45.821223+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
+      "title_ko": "게임스톱, 비트코인 포트폴리오에서 한 발 물러서… 비디오 게임 매출 감소",
+      "snippet": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
+      "snippet_ko": "이 소매업체의 3분기 수집품 매출은 전년 대비 47% 증가했으나, 비디오 게임 부문 매출은 42% 감소했다.",
+      "symbol": "",
+      "sentiment_score": 0.128,
+      "source": "retaildive.com",
+      "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
+      "cross_verified": true,
+      "published_at": "2026-12-09T17:15:00.000000Z"
+    },
+    {
+      "title": "UiPath: The Buying Opportunity I Have Been Waiting For, Booming Profits Ahead (Upgrade)",
+      "title_ko": "UiPath: 제가 기다려온 매수 기회, 앞으로 폭발적인 수익 전망 (업그레이드)",
+      "snippet": "UiPath stock is upgraded to a \"Buy\": The valuation discounts growth uncertainty, while profitability and a strong balance sheet support upside.",
+      "snippet_ko": "UiPath 주식이 ‘매수’로 상향 조정되었습니다: 현재 주가는 성장에 대한 불확실성을 반영하고 있으나, 수익성과 견실한 재무 구조가 주가 상승 여력을 뒷받침하고 있습니다.",
+      "symbol": "",
+      "sentiment_score": 0.6912,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4976324-uipath-the-buying-opportunity-i-have-been-waiting-for-booming-profits-ahead-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-09T16:33:50.000000Z"
+    },
     {
       "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
       "title_ko": "연준 결정 앞두고 달러, 21개월 만에 최고치 근접…뉴질랜드 중앙은행 금리 인상 후 키위화 급등",
@@ -1177,33 +1201,81 @@
       "url": "https://seekingalpha.com/article/4970723-fluent-inc-2026-q3-results-earnings-call-presentation",
       "cross_verified": true,
       "published_at": "2026-11-20T23:03:21.000000Z"
-    },
-    {
-      "title": "Bath & Body Works: Major Deleveraging Unlocks Potential For Double-Digit Returns",
-      "title_ko": "배스 앤 바디 웍스: 대규모 부채 축소로 두 자릿수 수익률 달성 가능성 열려",
-      "snippet": "Bath & Body Works is rated a Strong Buy, as $600 million in free cash flow implies a 16% yield, with a cautious DCF value of $27.94 versus $19.16.",
-      "snippet_ko": "배스 앤 바디 웍스는 ‘강력 매수’ 등급을 받았는데, 6억 달러의 자유 현금 흐름이 16%의 수익률을 시사하며, 보수적으로 산정한 DCF 가치는 27.94달러로 19.16달러보다 높기 때문이다.",
-      "symbol": "",
-      "sentiment_score": 0.3125,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970706-bath-and-body-works-major-deleveraging-unlocks-potential-for-double-digit-returns",
-      "cross_verified": true,
-      "published_at": "2026-11-20T22:41:50.000000Z"
-    },
-    {
-      "title": "Columbia Seligman Premium Technology Growth Fund declares $13.2298 special dividend",
-      "title_ko": "컬럼비아 셀리그먼 프리미엄 테크놀로지 성장 펀드가 13.2298달러의 특별 배당금을 선언했습니다.",
-      "snippet": "Columbia Seligman Premium Technology Growth Fund (STK) declares $13.2298/share special dividend. Payable Dec. 22; for shareholders of record Dec. 2; ex-div Dec.",
-      "snippet_ko": "컬럼비아 셀리그먼 프리미엄 테크놀로지 성장 펀드(STK)가 주당 13.2298달러의 특별 배당금을 선언했습니다. 배당금은 12월 22일에 지급되며, 기준일(12월 2일) 기준 주주에게 지급됩니다. 배당락일은 12월",
-      "symbol": "",
-      "sentiment_score": 0.4019,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4675376-columbia-seligman-premium-technology-growth-fund-declares-132298-special-dividend",
-      "cross_verified": true,
-      "published_at": "2026-11-20T22:34:44.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Global Markets Digest: Record Bond Issuance and Geopolitical Shifts Drive Sentiment",
+      "title_ko": "글로벌 시장 요약: 사상 최대 규모의 채권 발행과 지정학적 변화가 시장 심리를 주도",
+      "snippet": "US investment-grade bond sales reached a historic $2.23 trillion in 2026, surpassing the previous record set during the 2020 pandemic. This surge was largely",
+      "snippet_ko": "2026년 미국의 투자등급 채권 발행 규모는 2조 2,300억 달러라는 사상 최고치를 기록하며, 2020년 팬데믹 기간에 세운 이전 기록을 넘어섰다. 이러한 급증은 주로",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4939,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-digest-record-bond-issuance-and-geopolitical-shifts-drive-sentiment/75990/",
+      "cross_verified": true,
+      "published_at": "2026-12-09T16:38:26.000000Z"
+    },
+    {
+      "title": "Alphabet (GOOG) Unveils Gemini-Powered Agentic Workspace for Google Workspace",
+      "title_ko": "알파벳(GOOG), 구글 워크스페이스용 ‘제미니’ 기반 에이전틱 워크스페이스 공개",
+      "snippet": "Alphabet Inc. (GOOG) announced an \"agentic workspace\" that embeds its Gemini agent and specialized mini agents directly into Google Worksp",
+      "snippet_ko": "알파벳(Alphabet Inc., GOOG)은 자사의 제미니(Gemini) 에이전트와 특수 목적의 미니 에이전트를 구글 워크스페이스(Google Workspace)에 직접 통합한 “에이전트 기반 작업 공간”을 발표했습니다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6291,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9248164/alphabet-goog-unveils-geminipowered-agentic-workspace-for-google-workspace",
+      "cross_verified": true,
+      "published_at": "2026-12-09T16:25:32.000000Z"
+    },
+    {
+      "title": "Alphabet Takes Gemini Business Agent Global, Adds Claude Models (GOOGL)",
+      "title_ko": "알파벳, ‘제미니 비즈니스 에이전트’ 글로벌 서비스 확대… ‘클로드’ 모델 추가 (GOOGL)",
+      "snippet": "Alphabet (GOOGL) expanded its Gemini agent for business to users worldwide across web and mobile, following an enterprise-first rollout bu",
+      "snippet_ko": "알파벳(GOOGL)은 기업용 ‘제미니(Gemini)’ 챗봇을 웹과 모바일 플랫폼을 통해 전 세계 사용자에게 확대 제공했으며, 이는 기업 고객을 우선으로 한 출시 이후 이루어진 조치이다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3416,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9248053/alphabet-takes-gemini-business-agent-global-adds-claude-models-googl",
+      "cross_verified": true,
+      "published_at": "2026-12-09T15:58:03.000000Z"
+    },
+    {
+      "title": "Bank of Canada Hikes Rates to 2.75% Amid Tariff Risks; Nvidia Races to Meet Filing Deadline",
+      "title_ko": "관세 리스크 속 캐나다 중앙은행, 금리 2.75%로 인상… 엔비디아, 제출 마감 기한 맞추기 위해 분주",
+      "snippet": "The Bank of Canada (BoC) increased its policy rate to 2.75% on Wednesday, moving the benchmark into the middle of its \"neutral\" range. This decision",
+      "snippet_ko": "캐나다 중앙은행(BoC)은 수요일 정책 금리를 2.75%로 인상하며, 기준 금리를 ‘중립’ 범위의 중간 수준으로 조정했다. 이번 결정은",
+      "symbol": "NVDA",
+      "sentiment_score": -0.3588,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/bank-of-canada-hikes-rates-to-2-75-amid-tariff-risks-nvidia-races-to-meet-filing-deadline/75986/",
+      "cross_verified": true,
+      "published_at": "2026-12-09T15:08:15.000000Z"
+    },
+    {
+      "title": "Tech and Crypto Lead Gains as Markets Digest Economic Outlook",
+      "title_ko": "시장이 경제 전망을 소화하는 가운데 기술주와 암호화폐가 상승세를 주도",
+      "snippet": "The U.S. stock market opened with a positive bias on Wednesday, December 9th, 2026, as investors navigated a landscape defined by a massive surge in digital",
+      "snippet_ko": "2026년 12월 9일 수요일, 미국 증시는 투자자들이 디지털 분야의 급격한 급등이 특징인 시장 상황을 헤쳐나가면서 상승세로 개장했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.3425,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-crypto-lead-gains-as-markets-digest-economic-outlook/75985/",
+      "cross_verified": true,
+      "published_at": "2026-12-09T15:07:17.000000Z"
+    },
+    {
+      "title": "Sell When Others Are Fearful",
+      "title_ko": "다른 사람들이 두려워할 때 매도하라",
+      "snippet": "The bear case on Nvidia Corporation: an on-time 10-Q may not end scrutiny of material weaknesses and potential circular financing amid market uncertainty.",
+      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 비관적 전망: 시장 불확실성이 지속되는 가운데, 10-Q 보고서를 기한 내에 제출한다고 해도 중대한 취약점과 잠재적인 순환 자금 조달에 대한 면밀한 조사가 끝나지 않을 수도 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2398,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4976272-sell-when-others-are-fearful",
+      "cross_verified": true,
+      "published_at": "2026-12-09T15:04:44.000000Z"
+    },
     {
       "title": "Meta Platforms (META) Board Removes CTO Andrew Bosworth From Section 16 \"Officer\" Designation",
       "title_ko": "메타 플랫폼스(META) 이사회, CTO 앤드류 보스워스를 제16조 ‘임원’ 지정 대상에서 제외",
@@ -2331,78 +2403,6 @@
       "url": "https://financefeeds.com/intel-intc-stock-57-saturday-week-ahead-after-12-percent-weekly-rebound-bull-62-bear-51/",
       "cross_verified": true,
       "published_at": "2026-11-28T13:15:04.000000Z"
-    },
-    {
-      "title": "What Moved Markets This Week",
-      "title_ko": "이번 주 시장을 움직인 요인",
-      "snippet": "U.S. stocks rose this week as Nvidia reinstated Huang as CEO, and October core PCE inflation topped consensus. Read more about this week's major events on Wall Street.",
-      "snippet_ko": "이번 주 미국 증시는 엔비디아가 황 회장을 CEO로 복임시키고, 10월 핵심 PCE 인플레이션이 시장 예상치를 상회하면서 상승세를 보였다. 이번 주 월스트리트의 주요 소식에 대해 자세히 알아보세요.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0609,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972757-what-moved-markets-this-week",
-      "cross_verified": true,
-      "published_at": "2026-11-28T11:41:25.000000Z"
-    },
-    {
-      "title": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus",
-      "title_ko": "이번 주 주목할 만한 기술 관련 뉴스: 엔비디아, 델, 크라우드스트라이크가 주목받고 있다",
-      "snippet": "Tech stocks diverged last week: Global Payments led S&P 500 technology gainers at 16.19%, while AMD fell 13.22%; Nasdaq rose 2.3% Friday.",
-      "snippet_ko": "지난주 기술주들의 주가 흐름은 엇갈렸다. 글로벌 페이먼츠(Global Payments)가 16.19% 상승하며 S&P 500 기술주 중 가장 큰 상승폭을 기록한 반면, AMD는 13.22% 하락했다. 나스닥 지수는 금요일 2.3% 상승했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4677081-notable-tech-headlines-for-the-week-nvidia-dell-and-crowdstrike-in-focus",
-      "cross_verified": true,
-      "published_at": "2026-11-28T15:05:34.000000Z"
-    },
-    {
-      "title": "Dow Jones 50,775: 995 Points Short of a Flat November",
-      "title_ko": "다우존스 50,775: 11월 보합세 달성까지 995포인트 부족",
-      "snippet": "The Dow closed at 50,774.94 on 27 November, up 5.5% for the week but 995 points short of a flat November. Jobs report Friday; bull 51,770, bear 49,595.",
-      "snippet_ko": "다우 지수는 11월 27일 50,774.94로 마감하며 주간 기준으로 5.5% 상승했으나, 11월 전체를 놓고 보면 보합세를 기록하기에는 995포인트가 부족했다. 금요일에는 고용 보고서가 발표될 예정이며, 강세론자들은 51,770, 약세론자들은 49,595를 예상하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.8658,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-50775-saturday-week-ahead-995-points-short-of-flat-november-bull-51770-bear-49595/",
-      "cross_verified": true,
-      "published_at": "2026-11-28T13:16:05.000000Z"
-    },
-    {
-      "title": "OpenAI says Apple pressured suppliers to shun its devices",
-      "title_ko": "오픈AI는 애플이 공급업체들에게 자사 기기를 외면하도록 압력을 가했다고 밝혔다",
-      "snippet": "OpenAI accuses Apple of pressuring suppliers and stifling talent while Apple claims OpenAI stole confidential files in a widening trade secrets fight.",
-      "snippet_ko": "점점 격화되고 있는 영업비밀 분쟁 속에서, 오픈AI는 애플이 공급업체에 압력을 가하고 인재 영입을 방해했다고 비난하는 반면, 애플은 오픈AI가 기밀 파일을 훔쳤다고 주장하고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.345,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/openai-says-apple-pressured-suppliers-to-shun-its-devices/article71753607.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-28T05:00:22.000000Z"
-    },
-    {
-      "title": "HP Telecom's H1 revenue grows 85% to ₹1,800 crores: CEO Garima Mishra",
-      "title_ko": "HP 텔레콤의 상반기 매출, 85% 증가한 ₹1,800 크로어 기록: 가리마 미슈라 CEO",
-      "snippet": "HP Telecom reports an impressive 85% revenue growth in the first half of the fiscal year, reaching ₹1,800 crores. CEO Garima Mishra discusses plans for future growth, partnerships with domestic brands, and expanding market presence in India's tier-2 and tier-3 cities.",
-      "snippet_ko": "HP 텔레콤은 회계연도 상반기 매출이 85%라는 놀라운 성장률을 기록하며 ₹1,800 크로르에 달했다고 밝혔다. 가리마 미슈라 CEO는 향후 성장 계획, 국내 브랜드와의 파트너십, 그리고 인도 2·3선 도시에서의 시장 입지 확대에 대해 설명했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5781,
-      "source": "telecom.economictimes.indiatimes.com",
-      "url": "https://telecom.economictimes.indiatimes.com/news/devices/hp-telecoms-h1-revenue-grows-85-to-1800-crores-ceo-garima-mishra/136236782",
-      "cross_verified": true,
-      "published_at": "2026-11-28T02:33:57.000000Z"
-    },
-    {
-      "title": "The Roadmap Ahead",
-      "title_ko": "앞으로의 로드맵",
-      "snippet": "With the S&P 500 trading near historic valuations, we believe our Global Macro Fund’s long-term track record is particularly relevant today.",
-      "snippet_ko": "S&P 500 지수가 역사적 수준에 근접한 가격으로 거래되고 있는 상황에서, 당사의 글로벌 매크로 펀드가 쌓아온 장기적인 실적 기록이 오늘날 특히 의미가 있다고 생각합니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0677,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972692-roadmap-ahead",
-      "cross_verified": true,
-      "published_at": "2026-11-28T05:05:00.000000Z"
     }
   ]
 }
