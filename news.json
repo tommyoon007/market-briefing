@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-11T01:21:34.725107+00:00",
+  "updated_at": "2026-12-11T17:54:34.035325+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Lululemon (LULU) Stock Is Up 6.9% Today Without Company News",
+      "title_ko": "룰루레몬(LULU) 주가가 회사 관련 소식 없이 오늘 6.9% 상승했다",
+      "snippet": "Lululemon (LULU) stock is up 6.9% today, as of 12:00 p.m. ET on Friday, Dec. 11, without company-specific news, as retail stocks and the broader market…",
+      "snippet_ko": "룰루레몬(LULU) 주가는 12월 11일 금요일 오후 12시(미국 동부 시간) 기준, 회사 관련 특별한 소식 없이도 6.9% 상승했으며, 소매주와 전반적인 시장이…",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9252914/lululemon-lulu-stock-is-up-69-today-without-company-news",
+      "cross_verified": true,
+      "published_at": "2026-12-11T17:00:32.000000Z"
+    },
     {
       "title": "Steel Dynamics Inc (STLD) Stock Down 5.4% but Still Overvalued -- GF Score: 92/100",
       "title_ko": "스틸 다이내믹스(STLD) 주가 5.4% 하락했으나 여전히 고평가 상태 -- GF 점수: 92/100",
@@ -1189,21 +1201,57 @@
       "url": "https://leadchangegroup.com/software/expensify/",
       "cross_verified": true,
       "published_at": "2026-11-22T15:41:42.000000Z"
-    },
-    {
-      "title": "GSIS chief Veloso champions secure investments, nation-building and social dividends at Bloomberg forum",
-      "title_ko": "GSIS의 벨로소 총재, 블룸버그 포럼에서 안전한 투자, 국가 건설 및 사회적 이익 강조",
-      "snippet": "GOVERNMENT Service Insurance System (GSIS) President and General Manager Jose Arnulfo “Wick” A. Veloso underscored the importance of balancing financial growth with social responsibility, emphasizing that the state pension fund’s investment strategies remain anchored on delivering meaningful social dividends to its members, pensioners, and the broader government sector.",
-      "snippet_ko": "정부공무원연금공단(GSIS)의 호세 아르눌포 “윅” A. 벨로소 회장 겸 총괄사장은 재정적 성장과 사회적 책임의 균형을 맞추는 것이 중요함을 강조하며, 국가 연금 기금의 투자 전략은 여전히 가입자, 연금 수급자 및 더 넓은 정부 부문에 의미 있는 사회적 이익을 제공하는 데 중점을 두고 있다고 밝혔다.",
-      "symbol": "",
-      "sentiment_score": 0.296,
-      "source": "manilatimes.net",
-      "url": "https://www.manilatimes.net/2026/11/22/tmt-newswire/gsis-chief-veloso-champions-secure-investments-nation-building-and-social-dividends-at-bloomberg-forum/2475692",
-      "cross_verified": true,
-      "published_at": "2026-11-22T14:12:58.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Lattice Semiconductor (LSCC) Stock Is Up 9.7% Today in Chip Rally",
+      "title_ko": "반도체 시장 상승세에 힘입어 래티스 세미컨덕터(LSCC) 주가가 오늘 9.7% 상승했다",
+      "snippet": "Lattice Semiconductor (LSCC) stock is up 9.7% today, as of 12:00 p.m. ET on Friday, Dec. 11, without company-specific news, as chip stocks rally. Shares…",
+      "snippet_ko": "12월 11일 금요일 오후 12시(미국 동부 시간) 현재, 래티스 세미컨덕터(LSCC) 주가는 회사 관련 별다른 소식 없이도 반도체주 전반의 상승세에 힘입어 9.7% 상승했다. 주가는…",
+      "symbol": "AVGO",
+      "sentiment_score": 0.3884,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9252911/lattice-semiconductor-lscc-stock-is-up-97-today-in-chip-rally",
+      "cross_verified": true,
+      "published_at": "2026-12-11T17:00:25.000000Z"
+    },
+    {
+      "title": "Why Is Alphabet (GOOG) Stock Down Today? AI Weapons Policy Scrutiny",
+      "title_ko": "오늘 알파벳(GOOG) 주가가 하락한 이유는 무엇일까? AI 무기 정책에 대한 비판",
+      "snippet": "Alphabet (GOOG) stock is down 2.8% today, as of 11:45 a.m. ET on Friday, Dec. 11, as an AI safety backlash puts its weapons policy under scrutiny. The…",
+      "snippet_ko": "12월 11일 금요일 오전 11시 45분(미국 동부 시간) 현재, 알파벳(GOOG) 주가는 AI 안전성에 대한 반발로 인해 회사의 무기 정책이 면밀한 조사에 직면하면서 2.8% 하락했다. …",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1263,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9252890/why-is-alphabet-goog-stock-down-today-ai-weapons-policy-scrutiny",
+      "cross_verified": true,
+      "published_at": "2026-12-11T16:45:26.000000Z"
+    },
+    {
+      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
+      "title_ko": "엔비디아 주가 5% 급락… 시가총액 1,750억 달러 증발",
+      "snippet": "Nvidia (NVDA) fell 5.5% to $125.57 on Thursday, losing about $175 billion in market value as a technology-led selloff erased nearly $1.9 trillion from the…",
+      "snippet_ko": "목요일 엔비디아(NVDA) 주가는 5.5% 하락한 125.57달러를 기록했으며, 기술주 중심의 매도세로 인해 시가총액이 약 1,750억 달러 감소하면서…",
+      "symbol": "AAPL",
+      "sentiment_score": -0.0241,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9252476/nvidia-stock-plunges-5-as-175-billion-in-market-value-vanishes",
+      "cross_verified": true,
+      "published_at": "2026-12-11T16:40:57.000000Z"
+    },
+    {
+      "title": "Top strategist Paul Dietrich breaks down how to crash-proof your portfolio as AI fears swirl",
+      "title_ko": "AI에 대한 우려가 확산되는 가운데, 최고 전략가 폴 디트리히가 포트폴리오를 시장 급락으로부터 보호하는 방법을 상세히 설명한다",
+      "snippet": "Wedbush's chief strategist, Paul Dietrich, said the easy days for investors are over, and laid out how they should defend against disaster.",
+      "snippet_ko": "웨드부시의 수석 전략가인 폴 디트리히는 투자자들에게는 이제 순탄한 시절이 끝났다고 말하며, 투자자들이 재앙에 대비해 어떻게 방어해야 하는지 설명했습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3881,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/paul-dietrich-wedbush-ai-bubble-crash-stocks-investing-portfolio-defensive-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-11T17:17:45.000000Z"
+    },
     {
       "title": "Broadcom: Hock Tan Is Bullish On 2029, And So Am I",
       "title_ko": "브로드컴: 홉 탄, 2029년에 대해 낙관적… 나도 마찬가지다",
@@ -2355,54 +2403,6 @@
       "url": "https://www.business-standard.com/companies/news/tata-sons-board-meets-today-as-court-defers-noel-tata-dispute-to-january-126113000141_1.html",
       "cross_verified": true,
       "published_at": "2026-11-30T03:38:10.000000Z"
-    },
-    {
-      "title": "Amazon gears up to sell own AI chips but must persuade companies its silicon is good enough: Report",
-      "title_ko": "아마존, 자체 AI 칩 판매 준비에 박차…하지만 자사 칩의 성능이 충분하다는 점을 기업들에 설득해야 할 전망: 보도에 따르면",
-      "snippet": "In recent months, Amazon has made strides with the software that enables customers to tailor the chips to specific uses — a key hurdle that had been holding the effort ba, a report claimed.",
-      "snippet_ko": "한 보도에 따르면, 최근 몇 달간 아마존은 고객이 칩을 특정 용도에 맞게 맞춤 설정할 수 있게 해주는 소프트웨어 개발에서 큰 진전을 이뤘으며, 이는 그동안 해당 사업을 가로막고 있던 주요 걸림돌이었다고 한다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.7537,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/amazon-gears-up-to-sell-own-ai-chips-but-must-persuade-companies-its-silicon-is-good-enough-report-11796004538820.html",
-      "cross_verified": true,
-      "published_at": "2026-11-30T02:17:45.000000Z"
-    },
-    {
-      "title": "Alphabet Inc (GOOGL) is Officially the #5 Stock Among Hedge Funds",
-      "title_ko": "알파벳(Alphabet Inc, GOOGL)이 헤지펀드 투자 대상 주식 중 공식적으로 5위를 차지했다",
-      "snippet": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Alphabet Inc. (GOOGL) ranks #1.",
-      "snippet_ko": "저희는 방금 ‘헤지펀드들이 가장 많이 보유한 주식 30선’ 분기별 순위를 발표했는데, 알파벳(Alphabet Inc., GOOGL)이 1위를 차지했습니다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3222,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/alphabet-inc-googl-is-officially-the-5-stock-among-hedge-funds-1871641/",
-      "cross_verified": true,
-      "published_at": "2026-11-30T00:56:57.000000Z"
-    },
-    {
-      "title": "Asian shares extend rally as investors eye Nvidia woes, US jobs data",
-      "title_ko": "투자자들이 엔비디아의 부진과 미국 고용 지표를 주시하면서 아시아 증시가 상승세를 이어가고 있다",
-      "snippet": "Asian equities rebounded after a weak month, but investor sentiment remains clouded by concerns over Nvidia's governance and a US jobs report that could influence the Federal Reserve's rate decision",
-      "snippet_ko": "아시아 증시는 부진했던 한 달을 보낸 뒤 반등했으나, 엔비디아의 지배구조에 대한 우려와 연방준비제도(Fed)의 금리 결정에 영향을 미칠 수 있는 미국 고용 보고서로 인해 투자 심리는 여전히 불투명한 상태다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3715,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/asian-shares-extend-rally-as-investors-eye-nvidia-woes-us-jobs-data-126113000060_1.html",
-      "cross_verified": true,
-      "published_at": "2026-11-30T02:51:02.000000Z"
-    },
-    {
-      "title": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend",
-      "title_ko": "IT 대기업들의 H-1B 비자 승인 건수, 17년 만에 최저치 기록… 인포시스만 예외",
-      "snippet": "The US government has clamped down on H-1B, citing alleged misuse by homegrown tech services firms, which send employees to work in client locations across the US on such visas.",
-      "snippet_ko": "미국 정부는 H-1B 비자를 악용했다는 의혹을 제기하며, 이 비자를 통해 직원들을 미국 전역의 고객사 현장에 파견해 근무하게 하는 국내 기술 서비스 기업들에 대한 규제를 강화했다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.0056,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/infosys-h1b-visa-approvals-india-it-companies-11795945465171.html",
-      "cross_verified": true,
-      "published_at": "2026-11-30T00:30:44.000000Z"
     }
   ]
 }
