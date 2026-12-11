@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-10T07:29:06.138682+00:00",
+  "updated_at": "2026-12-11T01:21:34.725107+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Steel Dynamics Inc (STLD) Stock Down 5.4% but Still Overvalued -- GF Score: 92/100",
+      "title_ko": "스틸 다이내믹스(STLD) 주가 5.4% 하락했으나 여전히 고평가 상태 -- GF 점수: 92/100",
+      "snippet": "Steel Dynamics Inc (STLD) shares fell 5.4% to $212.94, a decline that matched the stock's one-week move and deepened its one-month drop of",
+      "snippet_ko": "스틸 다이내믹스(Steel Dynamics Inc, STLD) 주가는 5.4% 하락한 212.94달러를 기록했는데, 이는 지난 1주일간 주가 변동폭과 일치하는 수준이며, 지난 1개월간의 하락폭을 더욱 확대시킨 것이다.",
+      "symbol": "",
+      "sentiment_score": 0.1887,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251574/steel-dynamics-inc-stld-stock-down-54-but-still-overvalued-gf-score-92100",
+      "cross_verified": true,
+      "published_at": "2026-12-11T00:29:11.000000Z"
+    },
+    {
+      "title": "Shinhan Financial Group Co Ltd (SHG) Stock Down 4.2% but Still Overvalued -- GF Score: 65/100",
+      "title_ko": "신한금융그룹(SHG) 주가 4.2% 하락했으나 여전히 고평가 -- GF 점수: 65/100",
+      "snippet": "Shinhan Financial Group Co Ltd (SHG) shares fell 4.2% to $66.30, though the stock remains up 0.3% over one week, 3.7% over one month, and",
+      "snippet_ko": "신한금융그룹(SHG)의 주가는 4.2% 하락한 66.30달러를 기록했으나, 주간 기준으로는 0.3%, 월간 기준으로는 3.7% 상승한 상태이며,",
+      "symbol": "",
+      "sentiment_score": 0.2194,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251571/shinhan-financial-group-co-ltd-shg-stock-down-42-but-still-overvalued-gf-score-65100",
+      "cross_verified": true,
+      "published_at": "2026-12-11T00:26:05.000000Z"
+    },
+    {
+      "title": "Ingersoll Rand Inc (IR) Shares Fall 5.7% -- What GF Score of 90 Tells Investors",
+      "title_ko": "잉거솔 랜드(IR) 주가 5.7% 하락… ‘GF 점수 90’이 투자자들에게 시사하는 바는?",
+      "snippet": "Ingersoll Rand Inc (IR) shares fell 5.7% to $83.11, extending a 6.1% decline over the past week and a 3.2% slide over the past month. The",
+      "snippet_ko": "잉거솔 랜드(IR)의 주가는 5.7% 하락한 83.11달러를 기록하며, 지난주 6.1% 하락과 지난달 3.2% 하락세를 이어갔다. 이",
+      "symbol": "",
+      "sentiment_score": 0.3576,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251568/ingersoll-rand-inc-ir-shares-fall-57-what-gf-score-of-90-tells-investors",
+      "cross_verified": true,
+      "published_at": "2026-12-11T00:23:58.000000Z"
+    },
     {
       "title": "Market Close: ASX edges higher as materials and technology lead the way",
       "title_ko": "장 마감: 원자재·기술주 상승에 힘입어 ASX 소폭 상승",
@@ -1165,45 +1201,81 @@
       "url": "https://www.manilatimes.net/2026/11/22/tmt-newswire/gsis-chief-veloso-champions-secure-investments-nation-building-and-social-dividends-at-bloomberg-forum/2475692",
       "cross_verified": true,
       "published_at": "2026-11-22T14:12:58.000000Z"
-    },
-    {
-      "title": "Yellow Cake Hit A 30% Discount To Its NAV",
-      "title_ko": "옐로우 케이크, 순자산가치 대비 30% 할인된 가격에 거래",
-      "snippet": "The bull case for Yellow Cake: its shares trade at a 30% discount to NAV, offering uranium exposure as nuclear capacity commitments strengthen demand.",
-      "snippet_ko": "옐로우 케이크에 대한 강세 전망: 이 회사의 주가는 순자산가치(NAV) 대비 30% 할인된 수준에서 거래되고 있으며, 원자력 발전 용량 확대로 수요가 증가함에 따라 우라늄 투자 기회를 제공하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.3825,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970898-yellow-cake-stock-hit-a-30-percent-discount-to-its-nav",
-      "cross_verified": true,
-      "published_at": "2026-11-22T04:38:01.000000Z"
-    },
-    {
-      "title": "Atlas Copco: Investors Are Paying Too Much For Quality",
-      "title_ko": "아틀라스 콥코: 투자자들이 품질을 위해 지나치게 높은 대가를 치르고 있다",
-      "snippet": "Analyst rates Atlas Copco a Hold: a 40% valuation premium at 30.8x earnings could limit returns and expose shares to declines.",
-      "snippet_ko": "한 애널리스트가 아틀라스 콥코에 대해 ‘보유(Hold)’ 등급을 부여했다. 주가수익비율(PER)이 30.8배로 40%의 평가 프리미엄이 붙어 있어 수익률이 제한될 수 있으며, 주가가 하락할 위험에 노출될 수 있다.",
-      "symbol": "",
-      "sentiment_score": 0.2011,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970895-atlas-copco-stock-investors-paying-too-much-for-quality",
-      "cross_verified": true,
-      "published_at": "2026-11-22T03:30:50.000000Z"
-    },
-    {
-      "title": "China's $1.7 trillion AI rout turns once-hot tech trade into a losing bet",
-      "title_ko": "1조 7천억 달러 규모의 중국 AI 시장 붕괴로 한때 뜨거운 관심을 받았던 기술 투자가 손실만 남기는 투자로 전락했다",
-      "snippet": "Stocks listed on three tech-focused indexes have shed a combined $1.7 trillion in market value since the end of June, according to data",
-      "snippet_ko": "데이터에 따르면, 3대 기술주 지수에 편입된 종목들의 시가총액은 6월 말 이후 총 1조 7천억 달러가 감소했다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/world-news/china-s-1-7-trillion-ai-rout-turns-once-hot-tech-trade-into-a-losing-bet-126112200085_1.html",
-      "cross_verified": true,
-      "published_at": "2026-11-22T02:31:47.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Broadcom: Hock Tan Is Bullish On 2029, And So Am I",
+      "title_ko": "브로드컴: 홉 탄, 2029년에 대해 낙관적… 나도 마찬가지다",
+      "snippet": "Broadcom is rated a Buy, as it projects ~$230B in FY2028 AI sales and is developing custom chips with all five leading U.S. AI labs.",
+      "snippet_ko": "브로드컴은 2028 회계연도 AI 매출이 약 2,300억 달러에 달할 것으로 전망되며, 미국의 주요 AI 연구소 5곳 모두와 협력해 맞춤형 칩을 개발하고 있어 ‘매수’ 등급을 받았다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.3125,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4976907-broadcom-hock-tan-is-bullish-on-2029-and-so-am-i",
+      "cross_verified": true,
+      "published_at": "2026-12-10T23:21:58.000000Z"
+    },
+    {
+      "title": "Stock Sell-Off Deepens as Fed Signals More Rate Hikes, Pressuring TSLA, ORCL, AAPL",
+      "title_ko": "연준이 추가 금리 인상을 시사하면서 주식 매도세가 심화되고, TSLA, ORCL, AAPL에 압박이 가해지고 있다",
+      "snippet": "U.S. stocks sold off sharply after the Federal Reserve raised interest rates by 25 basis points and signaled that further increases could",
+      "snippet_ko": "연방준비제도(Fed)가 금리를 25베이시스포인트 인상하고 추가 인상 가능성을 시사하자 미국 증시는 급락했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.343,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251286/stock-selloff-deepens-as-fed-signals-more-rate-hikes-pressuring-tsla-orcl-aapl",
+      "cross_verified": true,
+      "published_at": "2026-12-10T22:31:23.000000Z"
+    },
+    {
+      "title": "STATE FARM MUTUAL AUTOMOBILE INSURANCE CO Adds Hagerty Inc (HGTY) Stake -- Shares Look 20% Overvalued on GF Value",
+      "title_ko": "스테이트 팜 뮤추얼 자동차 보험사(STATE FARM MUTUAL AUTOMOBILE INSURANCE CO), 해거티(Hagerty Inc, HGTY) 지분 확보 -- GF Value 기준 주가 20% 과대평가된 것으로 분석",
+      "snippet": "A $67 Million Open-Market Purchase STATE FARM MUTUAL AUTOMOBILE INSURANCE CO (Trades, Portfolio) disclosed an addition to its position in Hagerty Inc…",
+      "snippet_ko": "6,700만 달러 규모의 공개시장 매입 스테이트 팜 뮤추얼 자동차 보험사(STATE FARM MUTUAL AUTOMOBILE INSURANCE CO, 거래 내역, 포트폴리오)는 해거티(Hagerty Inc)에 대한 보유 지분을 추가했다고 밝혔다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2023,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251285/state-farm-mutual-automobile-insurance-co-adds-hagerty-inc-hgty-stake-shares-look-20-overvalued-on-gf-value",
+      "cross_verified": true,
+      "published_at": "2026-12-10T22:31:18.000000Z"
+    },
+    {
+      "title": "Microsoft (MSFT) President Warns AI Risks Could Trigger Infrastructure Attack",
+      "title_ko": "마이크로소프트(MSFT) 사장, AI 위험이 인프라 공격을 촉발할 수 있다고 경고",
+      "snippet": "Microsoft (NASDAQ: MSFT) President Brad Smith warned that artificial intelligence poses urgent, present-day risks, including a possible cy",
+      "snippet_ko": "마이크로소프트(나스닥: MSFT)의 브래드 스미스 사장은 인공지능이 사이버 공격 가능성을 포함해 시급하고 현실적인 위험을 초래한다고 경고했다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.0484,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251554/microsoft-msft-president-warns-ai-risks-could-trigger-infrastructure-attack",
+      "cross_verified": true,
+      "published_at": "2026-12-11T00:12:34.000000Z"
+    },
+    {
+      "title": "US Stocks Slide as AI Worries Resurface; Nvidia (NVDA) Falls",
+      "title_ko": "AI에 대한 우려가 재부상하며 미국 증시 하락… 엔비디아(NVDA) 주가 하락",
+      "snippet": "U.S. stocks sold off sharply as renewed concerns about artificial intelligence and a hotter-than-expected inflation report strengthened ex",
+      "snippet_ko": "인공지능에 대한 우려가 다시 고조되고, 예상보다 높은 인플레이션 지표가 발표되면서 미국 증시가 급락했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0596,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9251418/us-stocks-slide-as-ai-worries-resurface-nvidia-nvda-falls",
+      "cross_verified": true,
+      "published_at": "2026-12-10T23:10:46.000000Z"
+    },
+    {
+      "title": "Market Open: ASX facing volatile start after Wall Street falls",
+      "title_ko": "장 개장: 월가 하락 여파로 ASX, 변동성 큰 출발 예상",
+      "snippet": "The ASX is facing a potentially volatile start on Friday after Wall…",
+      "snippet_ko": "월스트리트의 움직임에 따라 ASX는 금요일 개장 초반 변동성이 커질 가능성이 있다…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4572,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-asx-facing-volatile-start-after-wall-street-falls-2026-12-11/",
+      "cross_verified": true,
+      "published_at": "2026-12-10T22:08:25.000000Z"
+    },
     {
       "title": "Who is Raj Hazra? Indian-origin tech leader betting on quantum computing to transform drug discovery",
       "title_ko": "라지 하즈라는 누구인가? 신약 개발의 패러다임을 바꾸기 위해 양자 컴퓨팅에 주목하는 인도계 기술 리더",
@@ -2331,78 +2403,6 @@
       "url": "https://www.livemint.com/companies/infosys-h1b-visa-approvals-india-it-companies-11795945465171.html",
       "cross_verified": true,
       "published_at": "2026-11-30T00:30:44.000000Z"
-    },
-    {
-      "title": "Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal",
-      "title_ko": "젠슨 황의 증언이 진행되는 가운데, 스페이스X와 테슬라가 계약 체결을 눈앞에 두면서 기술주들은 ‘진실의 순간’을 맞이하고 있다",
-      "snippet": "Huang is due for a serious grilling on Capitol Hill where he will testify behind closed doors on Tuesday and in open session on Thursday.",
-      "snippet_ko": "황 씨는 화요일 비공개 청문회와 목요일 공개 청문회에서 증언할 예정이며, 의회에서 강도 높은 심문을 받게 될 전망이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2197,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
-      "cross_verified": true,
-      "published_at": "2026-11-30T00:10:44.000000Z"
-    },
-    {
-      "title": "A Chip Shot From the 200-Day: Can Santa Deliver?",
-      "title_ko": "200일 이동평균선에서 칩 샷: 산타가 선물을 가져다줄 수 있을까?",
-      "snippet": "The AI trade is showing signs of life, the major averages have bounced sharply, and the S&P 500 is approaching a critical technical inflection point. The bounce off the November 20 lows has been impressive, led largely by some of the more beaten-down names in the AI and mega-cap universe. Nvidia has rallied 20.9 percent…",
-      "snippet_ko": "AI 관련주가 활기를 되찾는 조짐을 보이고 있으며, 주요 지수들은 급반등했고, S&P 500 지수는 기술적 관점에서 중요한 전환점에 다가가고 있습니다. 지난 11월 20일 저점에서 시작된 반등세는 인상적이었으며, 이는 주로 AI 및 초대형주 부문에서 상대적으로 큰 타격을 입었던 종목들이 주도했다. 엔비디아는 20.9% 급등했다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1113,
-      "source": "global-macro-monitor.com",
-      "url": "https://global-macro-monitor.com/2026/11/29/a-chip-shot-from-the-200-day-can-santa-deliver/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T22:44:46.000000Z"
-    },
-    {
-      "title": "Value Options: Can Nvidia Keep Its Margins When Its Customers Build Their Own Chips?",
-      "title_ko": "가치 분석: 고객사가 자체 칩을 개발할 경우 엔비디아는 마진을 유지할 수 있을까?",
-      "snippet": "During their recent episode of the Value Options Podcast, Travis and Carlisle discussed: Can Nvidia Sustain Its Margins as Big Tech Builds Its Own Chips? Are Apple, Costco and Walmart Becoming Overval",
-      "snippet_ko": "최근 방송된 ‘Value Options 팟캐스트’에서 트래비스와 칼라일은 다음과 같은 주제를 다뤘습니다. ‘빅테크 기업들이 자체 칩을 개발하는 상황에서 엔비디아가 마진을 유지할 수 있을까?’, ‘애플, 코스트코, 월마트의 주가가 과대평가되고 있는 것일까?’",
-      "symbol": "AAPL",
-      "sentiment_score": 0.7202,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/11/value-options-can-nvidia-keep-its-margins-when-its-customers-build-their-own-chips/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T20:33:19.000000Z"
-    },
-    {
-      "title": "VALUE: After Hours (S08 E40): Raoul Pal: \"Economic History Is Over.\" The Exponential Age Has Begun",
-      "title_ko": "VALUE: After Hours (시즌 8, 40화): 라울 팔: “경제사의 시대는 끝났다.” 기하급수적 시대가 시작되었다",
-      "snippet": "During their recent episode, Tobias Carlisle and Raoul Pal discussed: Raoul Pal’s Everything Code: How Debt and Currency Debasement Drive Markets How AI and Robotics Could Transform Investing Bitcoin",
-      "snippet_ko": "최근 방송에서 토비아스 칼라일(Tobias Carlisle)과 라울 팔(Raoul Pal)은 다음과 같은 주제를 다뤘습니다: 라울 팔의 『Everything Code: 부채와 통화 가치 하락이 시장을 움직이는 방식』, AI와 로봇공학이 투자와 비트코인을 어떻게 변화시킬 수 있는지",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6438,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/11/value-after-hours-s08-e18-4/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T20:32:58.000000Z"
-    },
-    {
-      "title": "“Most value creation is in private markets\"",
-      "title_ko": "“가치 창출의 대부분은 사모 시장에서 이루어집니다”",
-      "snippet": "Hamilton Lane managing director direct equity team Jay Rosenberger explains how stock market volatility affects private markets, which sectors look promising, and why M&A activity will pick up and warns that investors without exposure to private markets will miss opportunities”",
-      "snippet_ko": "해밀턴 레인(Hamilton Lane)의 다이렉트 에쿼티 팀 전무이사 제이 로젠버거는 주식 시장의 변동성이 사모 시장에 어떤 영향을 미치는지, 어떤 부문이 유망한지, 그리고 M&A 활동이 왜 활성화될 것인지에 대해 설명하며, 사모 시장에 투자하지 않은 투자자들은 기회를 놓치게 될 것이라고 경고했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.6411,
-      "source": "en.globes.co.il",
-      "url": "https://en.globes.co.il/en/article-most-value-creation-is-in-private-markets-1001565385",
-      "cross_verified": true,
-      "published_at": "2026-11-29T13:42:00.000000Z"
-    },
-    {
-      "title": "Intel Stock $57.40: Down 12.7% in November Into Month-End",
-      "title_ko": "인텔 주가 57.40달러: 11월 들어 월말까지 12.7% 하락",
-      "snippet": "Intel (INTC) closed at $57.40 on 27 November, up 11.9 percent for the week but down 12.7 percent in November. Marvell and jobs data this week; bull $62.50, bear $51.28.",
-      "snippet_ko": "인텔(INTC)은 11월 27일 종가 57.40달러를 기록했으며, 주간 기준 11.9% 상승했으나 11월 한 달 동안은 12.7% 하락했다. 이번 주에는 마벨(Marvell) 실적 발표와 고용 지표가 예정되어 있다. 강세 전망가는 62.50달러, 약세 전망가는 51.28달러다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1424,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-57-sunday-week-ahead-down-12-7-percent-in-november-bull-62-bear-51/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T13:14:11.000000Z"
     }
   ]
 }
