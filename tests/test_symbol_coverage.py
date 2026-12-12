@@ -29,8 +29,8 @@ import collect_news  # noqa: E402
 EXPECTED = [
     "AAPL", "MSFT", "SMH", "GOOGL", "AMZN", "SOXX", "META", "MSTR",
     "DIS", "MRK", "NVDA", "AVGO", "V", "MA", "INTC", "KO",
-    "MORT", "BMNR", "MP", "AMSC", "GFUZ", "DKNG", "XRPN", "PLTR",
-    "MCD", "NFLX", "DJT", "CEG", "BWXT", "ROBO",
+    "OXY", "BMNR", "MP", "AMSC", "GFUZ", "DKNG", "XRPN", "PLTR",
+    "NFLX", "DJT", "CEG", "BWXT", "ROBO",
 ]
 
 REMOVED = ["TSLA", "AMADA", "USD", "KRW"]
