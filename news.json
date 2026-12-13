@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-12T09:18:25.833114+00:00",
+  "updated_at": "2026-12-13T01:55:12.193062+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
+      "title_ko": "RTL Group S.A. (RGLXY), TF1 SA, Métropole Télévision S.A. - M&A 콜 - 슬라이드쇼",
+      "snippet": "2026-12-12. The following slide deck was published by RTL Group S.A.",
+      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 RTL Group S.A.에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow",
+      "cross_verified": true,
+      "published_at": "2026-12-12T23:13:49.000000Z"
+    },
+    {
+      "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
+      "title_ko": "DLH 홀딩스(주) 2026년 4분기 - 실적 - 실적 발표회 프레젠테이션",
+      "snippet": "2026-12-12. The following slide deck was published by DLH Holdings Corp.",
+      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 DLH 홀딩스(주)에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation",
+      "cross_verified": true,
+      "published_at": "2026-12-12T23:08:49.000000Z"
+    },
+    {
+      "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
+      "title_ko": "세키스이 하우스 주식회사 2027년 3분기 - 실적 - 실적 설명회 발표 자료",
+      "snippet": "2026-12-12. The following slide deck was published by Sekisui House, Ltd.",
+      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 세키스이 하우스 주식회사에서 발간한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation",
+      "cross_verified": true,
+      "published_at": "2026-12-12T23:08:39.000000Z"
+    },
     {
       "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
       "title_ko": "2026-27 과세연도 급여 및 DA 체불금 감면 계산기: 제157조(구 제89조(1)) 및 양식 39(구 10E) 설명",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/news/4675959-hpe-targets-fy-2027-eps-of-5_05-5_35-and-at-least-5_5b-in-free-cash-flow-driven-by-27",
       "cross_verified": true,
       "published_at": "2026-11-24T04:22:23.000000Z"
-    },
-    {
-      "title": "Hewlett Packard Enterprise Company (HPE) Q4 2026 Earnings Call Transcript",
-      "title_ko": "휴렛 팩커드 엔터프라이즈(HPE) 2026년 4분기 실적 발표 전화 회의 기록",
-      "snippet": "Hewlett Packard Enterprise Company (HPE) Q4 2026 Earnings Call November 23, 2026 5:00 PM ESTCompany ParticipantsDave Rubin - Head of Investor...",
-      "snippet_ko": "휴렛 팩커드 엔터프라이즈(HPE) 2026년 4분기 실적 발표 전화회의, 2026년 11월 23일 오후 5:00(미국 동부 표준시) 회사 측 참석자: 데이브 루빈 - 투자자 관계 책임자...",
-      "symbol": "",
-      "sentiment_score": 0.4501,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971244-hewlett-packard-enterprise-company-hpe-q4-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-24T04:21:16.000000Z"
-    },
-    {
-      "title": "Columbia Convertible Securities Fund Q3 2026 Commentary",
-      "title_ko": "컬럼비아 변환형 증권 펀드 2026년 3분기 분석 보고서",
-      "snippet": "Columbia Convertible Securities Fund returned -6.35% in Q3 2026, trailing its benchmark. Read the full quarterly portfolio recap and outlook.",
-      "snippet_ko": "컬럼비아 컨버터블 증권 펀드는 2026년 3분기에 -6.35%의 수익률을 기록하며 벤치마크를 하회했습니다. 분기별 포트폴리오 요약 및 전망 전문을 확인해 보세요.",
-      "symbol": "",
-      "sentiment_score": 0.6222,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971290-columbia-convertible-securities-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-11-24T04:15:00.000000Z"
-    },
-    {
-      "title": "GLO: Discount Gets Even Wider, Still Remaining On The Sidelines",
-      "title_ko": "GLO: 할인 폭이 더욱 확대되었으나, 여전히 관망세 유지",
-      "snippet": "Clough Global Opportunities Fund remains a CEF I would continue to avoid, even as its discount goes deeper.",
-      "snippet_ko": "클라우프 글로벌 오퍼튜니티 펀드는 할인율이 더욱 확대되고 있음에도 불구하고, 제가 계속해서 피해야 할 CEF로 남아 있습니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4970972-glo-discount-gets-even-wider-still-remaining-on-the-sidelines",
-      "cross_verified": true,
-      "published_at": "2026-11-23T05:22:01.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AVGO Stock Jumps 8.7% to $350.80 After $35.4B Q4 Revenue",
+      "title_ko": "AVGO 주가, 4분기 매출 354억 달러 기록에 8.7% 급등해 350.80달러 기록",
+      "snippet": "Broadcom shares rose 8.72% to $350.80 on Dec 11 as AI chip revenue hit $22.3B, up 245%. JPMorgan lifts its target to $600; stock is still 27% below June.",
+      "snippet_ko": "12월 11일, 브로드컴의 주가는 AI 칩 매출이 245% 증가한 223억 달러를 기록함에 따라 8.72% 상승한 350.80달러를 기록했다. JP모건은 목표 주가를 600달러로 상향 조정했으나, 주가는 여전히 6월 대비 27% 낮은 수준이다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4456,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/avgo-stock-rises-8-7-to-350-80-extending-four-day-winning-streak/",
+      "cross_verified": true,
+      "published_at": "2026-12-12T20:47:39.000000Z"
+    },
+    {
+      "title": "Broadcom: Brace For A Bigger 2027",
+      "title_ko": "브로드컴: 2027년에는 더 큰 성장을 기대하라",
+      "snippet": "Broadcom is rated Buy, as its fiscal 2027 AI revenue outlook rises to $125 billion, with around $34 billion planned for shareholder returns.",
+      "snippet_ko": "브로드컴은 2027 회계연도 AI 매출 전망치가 1,250억 달러로 상승하고, 이 중 약 340억 달러를 주주 환원에 할당할 계획인 만큼 ‘매수’ 등급을 받았다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977382-broadcom-brace-for-bigger-2027",
+      "cross_verified": true,
+      "published_at": "2026-12-12T17:00:00.000000Z"
+    },
+    {
+      "title": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
+      "title_ko": "이번 주 주목할 만한 기술 관련 주요 뉴스: 엔비디아, 브로드컴, 어도비가 주목받고 있다",
+      "snippet": "Tech headlines: Broadcom revenue rises 97% to $35.4B, while Adobe's FY2027 outlook misses estimates.",
+      "snippet_ko": "기술 분야 주요 뉴스: 브로드컴의 매출이 97% 증가한 354억 달러를 기록한 반면, 어도비의 2027 회계연도 실적 전망치는 시장 예상치를 하회했다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.1405,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus",
+      "cross_verified": true,
+      "published_at": "2026-12-12T15:10:06.000000Z"
+    },
+    {
+      "title": "Liquidity Flows Are Weighing on the S&P 500 and the Stock Market",
+      "title_ko": "유동성 흐름이 S&P 500 지수와 주식 시장에 부담을 주고 있다",
+      "snippet": "The S&P 500 dropped 3% this week. Discover insights on the market trends and technical patterns impacting the index.",
+      "snippet_ko": "S&P 500 지수는 이번 주 3% 하락했습니다. 이 지수에 영향을 미치는 시장 동향과 기술적 패턴에 대한 분석을 확인해 보세요.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4404,
+      "source": "mottcapitalmanagement.com",
+      "url": "https://mottcapitalmanagement.com/liquidity-flows-are-weighing-on-the-sp-500-and-the-stock-market/",
+      "cross_verified": true,
+      "published_at": "2026-12-12T18:42:45.000000Z"
+    },
+    {
+      "title": "What Moved Markets This Week",
+      "title_ko": "이번 주 시장을 움직인 요인",
+      "snippet": "U.S. stocks fell sharply this week amid renewed inflation fears and concerns related to AI capital expenditure. Read more about this week's major events on Wall Street.",
+      "snippet_ko": "이번 주 미국 증시는 인플레이션에 대한 우려가 다시 고조되고 인공지능(AI) 관련 설비 투자에 대한 우려가 제기되면서 급락했습니다. 이번 주 월스트리트의 주요 사건들에 대해 자세히 알아보세요.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.0751,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977362-what-moved-markets-this-week",
+      "cross_verified": true,
+      "published_at": "2026-12-12T11:45:51.000000Z"
+    },
     {
       "title": "\"Zero Moat\": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95%",
       "title_ko": "\"제로 모트\": 주요 고객사들이 신형 모델에 대한 지출을 95%나 줄이면서 OpenAI의 매출 목표 달성률이 42%나 미달",
@@ -2343,66 +2403,6 @@
       "url": "https://financefeeds.com/dow-jones-50935-wednesday-first-session-after-buffett-six-straight-gains-bull-51770-bear-50019/",
       "cross_verified": true,
       "published_at": "2026-12-02T06:53:18.000000Z"
-    },
-    {
-      "title": "Intel Stock $62.54: INTC Slips 3% Overnight After Marvell",
-      "title_ko": "인텔 주가 62.54달러: 마벨 소식 이후 INTC, 밤사이 3% 하락",
-      "snippet": "Intel closed at $62.54, up 5.64% and its best close since 30 October, then slipped to $60.48 overnight after Marvell. Bull $65.76, bear $59.20.",
-      "snippet_ko": "인텔은 5.64% 상승한 62.54달러로 장을 마감하며 10월 30일 이후 최고 종가를 기록했으나, 마벨 관련 소식이 전해진 후 밤사이 60.48달러로 하락했다. 강세 목표가 65.76달러, 약세 목표가 59.20달러.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0307,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-62-wednesday-slips-overnight-after-marvell-bull-65-bear-59/",
-      "cross_verified": true,
-      "published_at": "2026-12-02T06:52:35.000000Z"
-    },
-    {
-      "title": "Intel Stock $59.20: 10% November Loss, Marvell Up Tonight",
-      "title_ko": "인텔 주가 59.20달러: 11월 10% 하락, 마벨은 오늘 밤 상승세",
-      "snippet": "Intel closed at $59.20 on 30 November, up 3.14%, ending November down 10%. Micron at UBS and Marvell's results set Tuesday's tone. Bull $62.50, bear $54.47.",
-      "snippet_ko": "인텔 주가는 11월 30일 59.20달러로 마감하며 3.14% 상승했으나, 11월 한 달 동안은 10% 하락했다. 화요일 시장의 분위기는 UBS의 마이크론과 마벨의 실적 발표가 주도했다. 강세 전망가는 62.50달러, 약세 전망가는 54.47달러다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0725,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-59-tuesday-after-10-percent-november-loss-marvell-tonight-bull-62-bear-54/",
-      "cross_verified": true,
-      "published_at": "2026-12-01T06:51:22.000000Z"
-    },
-    {
-      "title": "MU Stock $690: Micron Speaks at UBS Before Marvell Results",
-      "title_ko": "MU 주가 690달러: 마벨 실적 발표를 앞두고 마이크론, UBS에서 발표",
-      "snippet": "Micron closed at $690.46 on 30 November, up 6.73%, but fell 22% in November. Management speaks at UBS today and Marvell reports tonight. Bull $721, bear $647.",
-      "snippet_ko": "마이크론은 11월 30일 690.46달러로 장을 마감하며 6.73% 상승했으나, 11월 한 달 동안은 22% 하락했다. 오늘 경영진이 UBS에서 발표를 할 예정이며, 마벨은 오늘 밤 실적을 발표한다. 강세 전망 721달러, 약세 전망 647달러.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0554,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/micron-mu-stock-690-tuesday-ubs-fireside-chat-marvell-results-tonight-bull-721-bear-647/",
-      "cross_verified": true,
-      "published_at": "2026-12-01T06:51:07.000000Z"
-    },
-    {
-      "title": "Rising tech stocks help Wall Street trim its big November loss",
-      "title_ko": "기술주 상승에 힘입어 월스트리트가 11월의 큰 손실을 일부 만회했다",
-      "snippet": "Rising technology stocks on Monday are helping a mixed US market trim its losses for a manic November that was marred by Wall Street’s sharpest swings in years. The S&P 500 added 0.7 per cent and is on track for its first two-day winning streak in three weeks. Gains for companies like Broadcom and Micron Technology drove the Nasdaq composite up a market-leading 1.3 per cent, as of 2:01 p.m. Eastern time, while the Dow Jones Industrial Average was up 129 points, or 0.3 per cent.",
-      "snippet_ko": "월요일 기술주 상승세가 혼조세를 보이는 미국 증시의 손실을 줄여주고 있다. 지난 11월은 월스트리트가 수년 만에 가장 큰 변동성을 보이며 혼란스러운 한 달이었다. S&P 500 지수는 0.7% 상승했으며, 3주 만에 처음으로 2일 연속 상승세를 기록할 전망이다. 동부 시간 기준 오후 2시 1분 현재, 브로드컴(Broadcom)과 마이크론 테크놀로지(Micron Technology) 등의 주가 상승에 힘입어 나스닥 종합지수는 시장 최고 상승률인 1.3%를 기록한 반면, 다우존스 산업평균지수는 129포인트(0.3%) 상승했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.1356,
-      "source": "jamaica-gleaner.com",
-      "url": "https://jamaica-gleaner.com/article/business/20261201/rising-tech-stocks-help-wall-street-trim-its-big-november-loss",
-      "cross_verified": true,
-      "published_at": "2026-12-01T06:09:44.000000Z"
-    },
-    {
-      "title": "Dow Jones 50,824: First December Session After a 1.8% Drop",
-      "title_ko": "다우존스 50,824: 1.8% 하락 후 첫 12월 거래일",
-      "snippet": "The Dow closed at 50,823.73 on 30 November, up 0.10%, ending November down 1.8%. Futures flat; Salesforce Wednesday, payrolls Friday. Bull 51,770, bear 50,019.",
-      "snippet_ko": "다우 지수는 11월 30일 0.10% 상승한 50,823.73으로 마감했으며, 11월 한 달 동안은 1.8% 하락했다. 선물 시장은 보합세를 보였으며, 수요일에는 세일즈포스 실적 발표, 금요일에는 고용통계가 예정되어 있다. 강세 목표치는 51,770, 약세 목표치는 50,019이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0363,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-50824-tuesday-first-december-session-after-1-8-percent-november-drop-bull-51770-bear-50019/",
-      "cross_verified": true,
-      "published_at": "2026-12-01T06:51:49.000000Z"
     }
   ]
 }
