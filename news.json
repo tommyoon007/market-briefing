@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-13T01:55:12.193062+00:00",
+  "updated_at": "2026-12-13T15:47:38.313536+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Abercrombie is bringing back a brand it shut down 17 years ago, and shoppers could pay up to $550",
+      "title_ko": "애버크롬비는 17년 전 문을 닫았던 브랜드를 다시 부활시키며, 소비자들은 최대 550달러를 지불해야 할 수도 있다",
+      "snippet": "Abercrombie took nearly $130 million in charges to close Ruehl's 29 stores. The revival is an online womenswear line priced from $120 to $550.",
+      "snippet_ko": "애버크롬비는 루엘(Ruehl)의 29개 매장을 폐쇄하는 과정에서 약 1억 3천만 달러의 비용을 계상했다. ‘리바이벌(Revival)’은 120달러에서 550달러 사이의 가격대로 구성된 온라인 여성복 라인이다.",
+      "symbol": "",
+      "sentiment_score": 0.4065,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/13/abercrombie-ruehl-brand-revival-premium-womenswear/",
+      "cross_verified": true,
+      "published_at": "2026-12-13T14:18:00.000000Z"
+    },
     {
       "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
       "title_ko": "RTL Group S.A. (RGLXY), TF1 SA, Métropole Télévision S.A. - M&A 콜 - 슬라이드쇼",
@@ -1189,21 +1201,81 @@
       "url": "https://seekingalpha.com/article/4971506-the-j-m-smucker-company-sjm-q2-2027-earnings-call-transcript",
       "cross_verified": true,
       "published_at": "2026-11-24T17:01:44.000000Z"
-    },
-    {
-      "title": "HPE targets FY 2027 EPS of $5.05-$5.35 and at least $5.5B in free cash flow driven by 27%-35% revenue growth",
-      "title_ko": "HPE는 매출 27%~35% 성장에 힘입어 2027 회계연도 주당 순이익(EPS)을 5.05~5.35달러, 자유 현금 흐름을 최소 55억 달러로 목표하고 있다.",
-      "snippet": "HPE forecasts 27% to 35% FY27 revenue growth and $5.05 to $5.35 EPS; it expects component shortages into at least the second half of calendar 2028.",
-      "snippet_ko": "HPE는 2027 회계연도 매출이 27%에서 35% 성장하고 주당 순이익(EPS)이 5.05달러에서 5.35달러에 달할 것으로 전망하며, 부품 부족 현상은 적어도 2028년 하반기까지 이어질 것으로 예상하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.7096,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4675959-hpe-targets-fy-2027-eps-of-5_05-5_35-and-at-least-5_5b-in-free-cash-flow-driven-by-27",
-      "cross_verified": true,
-      "published_at": "2026-11-24T04:22:23.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Intel Stock $54.65: 62% Below High Before Micron Week",
+      "title_ko": "인텔 주가 54.65달러: 마이크론 관련 소식이 나오기 전 최고가 대비 62% 하락",
+      "snippet": "Intel stock closed at $54.65, down 6.6% on the week and 62% below its 52-week high. Oracle and Micron set the tone. Bull $60, bear $51.",
+      "snippet_ko": "인텔 주가는 54.65달러로 마감했으며, 이는 전주 대비 6.6% 하락한 수준이자 52주 최고가보다 62% 낮은 가격이다. 오라클과 마이크론이 시장 분위기를 주도했다. 강세 전망가는 60달러, 약세 전망가는 51달러다.",
+      "symbol": "INTC",
+      "sentiment_score": 0.0,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/intel-intc-stock-55-sunday-62-percent-below-52-week-high-bull-60-bear-51/",
+      "cross_verified": true,
+      "published_at": "2026-12-13T13:15:58.000000Z"
+    },
+    {
+      "title": "Sandisk Stock $85.59: Week Ahead of Micron’s Results",
+      "title_ko": "샌디스크 주가 85.59달러: 마이크론 실적 발표를 일주일 앞둔 시점",
+      "snippet": "Sandisk stock closed at $85.59 after a 16.5% weekly drop. Micron reports Thursday 17 Dec, the next read on flash prices. Bull $102, bear $74.",
+      "snippet_ko": "샌디스크 주가는 주간 16.5% 하락한 후 85.59달러에 장을 마감했다. 마이크론은 12월 17일 목요일에 플래시 메모리 가격에 대한 다음 전망치를 발표할 예정이다. 강세 전망 102달러, 약세 전망 74달러.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.2486,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/sandisk-sndk-stock-86-sunday-week-ahead-of-micron-results-bull-102-bear-74/",
+      "cross_verified": true,
+      "published_at": "2026-12-13T13:15:24.000000Z"
+    },
+    {
+      "title": "Investor Who Passed on Anthropic Before IPO Says He Has No Regrets",
+      "title_ko": "상장 전 앤트로픽 투자를 거절한 투자자, “후회 없다”고 밝혀",
+      "snippet": "Luke Hallard didn't invest in Anthropic before its record-breaking IPO this year. He says he has no regrets.",
+      "snippet_ko": "루크 할라드는 올해 앤트로픽이 사상 최대 규모의 기업공개(IPO)를 하기 전까지 이 회사에 투자하지 않았다. 그는 후회하지 않는다고 말한다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.2732,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/investor-passed-on-anthropic-before-ipo-has-no-regrets-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-13T10:31:14.000000Z"
+    },
+    {
+      "title": "U.S. IPOs Hit a Record $230 Billion in 2026. Two Companies Raised 68% of It. The Number of IPOs Is Down 36%.",
+      "title_ko": "2026년 미국 기업공개(IPO) 규모는 사상 최대인 2,300억 달러를 기록했다. 이 중 두 기업이 전체의 68%를 조달했다. 기업공개 건수는 36% 감소했다.",
+      "snippet": "Dan Primack recently posted two numbers that point in opposite directions. Thanks to SpaceX and Anthropic, U.S. IPO proceeds hit an all-time record of $230 billion, up more than 5x from the year be…",
+      "snippet_ko": "댄 프리맥은 최근 서로 상반된 추세를 보여주는 두 가지 수치를 공개했습니다. 스페이스X와 앤트로픽 덕분에 미국의 기업공개(IPO) 조달액은 전년 대비 5배 이상 증가한 2,300억 달러로 사상 최고치를 기록했습니다…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.8271,
+      "source": "saastr.com",
+      "url": "https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/",
+      "cross_verified": true,
+      "published_at": "2026-12-13T15:00:15.000000Z"
+    },
+    {
+      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+      "title_ko": "유가가 하락하고 AI 관련주들이 안정세를 보이면서, 월스트리트가 전 세계적인 매도세를 막아냈습니다. 적어도 당분간은 말이죠.",
+      "snippet": "The US stock market held firmer Friday following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence (AI) data centres. The S&P 500 added 0.3 per cent, coming off its 2.9 per cent pummelling from the day before. The Dow Jones Industrial Average dipped 154 points, or 0.3 per cent, and the Nasdaq composite climbed 1.1 per cent.",
+      "snippet_ko": "미국 증시는 전날의 급락세 이후 금요일 소폭 반등했다. 유가 하락과 더불어 인공지능(AI) 데이터 센터 확충과 관련된 종목들의 안정세가 증시 상승을 뒷받침했다. S&P 500 지수는 전날 2.9% 급락한 데 이어 0.3% 상승했다. 다우존스 산업평균지수는 154포인트(0.3%) 하락했고, 나스닥 종합지수는 1.1% 상승했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4264,
+      "source": "jamaica-gleaner.com",
+      "url": "https://jamaica-gleaner.com/article/business/20261213/wall-street-halts-global-sell-after-oil-prices-drop-and-ai-stocks",
+      "cross_verified": true,
+      "published_at": "2026-12-13T06:06:13.000000Z"
+    },
+    {
+      "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
+      "title_ko": "코어위브, 나스닥 100 지수에서 제외… 시가총액 650억 달러 증발: 이 AI 클라우드 기업에 무슨 문제가 있는 걸까?",
+      "snippet": "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about customer concentration and the AI infrastructure sector.",
+      "snippet_ko": "코어위브(CoreWeave)의 주가가 나스닥 100 지수 편출 가능성, 막대한 부채와 이자 비용, 내부자 매도, 고객 집중도 및 AI 인프라 부문에 대한 우려 등으로 인해 급락했다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1849,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
+      "cross_verified": true,
+      "published_at": "2026-12-13T02:30:38.000000Z"
+    },
     {
       "title": "AVGO Stock Jumps 8.7% to $350.80 After $35.4B Q4 Revenue",
       "title_ko": "AVGO 주가, 4분기 매출 354억 달러 기록에 8.7% 급등해 350.80달러 기록",
@@ -2331,78 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9237349/bitcoin-plunges-9-on-quantum-computing-security-fears",
       "cross_verified": true,
       "published_at": "2026-12-03T12:10:47.000000Z"
-    },
-    {
-      "title": "Dow Jones 51,257: Futures Fall After Seventh Straight Gain",
-      "title_ko": "다우존스 51,257: 7일 연속 상승 후 선물 지수 하락",
-      "snippet": "The Dow closed at 51,257.32 for a seventh straight gain; futures fell 1.06 percent on 3 December as Salesforce slid 9 percent. Bull 51,770, bear 50,019.",
-      "snippet_ko": "다우 지수는 51,257.32로 마감하며 7일 연속 상승세를 이어갔다. 12월 3일, 세일즈포스가 9% 하락함에 따라 선물 지수는 1.06% 하락했다. 강세선 51,770, 약세선 50,019.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0258,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-51257-thursday-futures-fall-after-seventh-straight-gain-bull-51770-bear-50019/",
-      "cross_verified": true,
-      "published_at": "2026-12-03T13:19:31.000000Z"
-    },
-    {
-      "title": "Shein India Unit Generates 4.4 Million Rupees In Revenue",
-      "title_ko": "Shein 인도 지사, 440만 루피 매출 달성",
-      "snippet": "Reliance’s partnership with the fast-fashion brand faces weak adoption as monthly active users trail Myntra’s 100 million.",
-      "snippet_ko": "릴라이언스와 이 패스트패션 브랜드 간의 제휴는 월간 활성 사용자 수가 마이트라(Myntra)의 1억 명에 미치지 못하면서 저조한 반응을 보이고 있다.",
-      "symbol": "META",
-      "sentiment_score": 0.5803,
-      "source": "retailnews.asia",
-      "url": "https://retailnews.asia/shein-india-unit-generates-4-4-million-rupees-in-revenue",
-      "cross_verified": true,
-      "published_at": "2026-12-02T09:42:07.000000Z"
-    },
-    {
-      "title": "Mastercard: Resilient Fundamentals And An Increasingly Powerful Growth Engine",
-      "title_ko": "마스터카드: 탄탄한 기초 체력과 점점 더 강력해지는 성장 동력",
-      "snippet": "Mastercard Incorporated remains a Buy, with its current valuation offering a good margin of safety, though the stock is approaching fair value.",
-      "snippet_ko": "마스터카드(Mastercard Incorporated)는 여전히 ‘매수’ 추천을 유지하며, 주가가 공정가치에 근접하고 있음에도 불구하고 현재의 평가 수준은 충분한 안전 마진을 제공하고 있다.",
-      "symbol": "MA",
-      "sentiment_score": 0.802,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4973863-mastercard-resilient-fundamentals-increasingly-powerful-growth-engine",
-      "cross_verified": true,
-      "published_at": "2026-12-02T08:34:39.000000Z"
-    },
-    {
-      "title": "(META) Meta Builds IRL App for Discovering Local Events",
-      "title_ko": "(META) 메타, 지역 행사 정보를 찾아볼 수 있는 IRL 앱 개발",
-      "snippet": "Meta Platforms (NASDAQ: META) disclosed that it is developing IRL, a local event discovery app that is already listed on Apple's App Store",
-      "snippet_ko": "메타 플랫폼스(나스닥: META)는 이미 애플 앱 스토어에 등록된 지역 행사 검색 앱인 ‘IRL’을 개발 중이라고 밝혔다.",
-      "symbol": "META",
-      "sentiment_score": 0.0,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9234463/meta-meta-builds-irl-app-for-discovering-local-events",
-      "cross_verified": true,
-      "published_at": "2026-12-02T07:14:40.000000Z"
-    },
-    {
-      "title": "(AMZN) Amazon Unveils Ergo Open-Weight AI Model to Challenge Rivals",
-      "title_ko": "(AMZN) 아마존, 경쟁사들에 맞서기 위해 ‘Ergo’ 오픈-웨이트 AI 모델 공개",
-      "snippet": "Amazon.com Inc. (NASDAQ: AMZN) announced Ergo, an open-weight reasoning model meant to compete with popular open-source AI alternatives, a",
-      "snippet_ko": "아마존닷컴(Amazon.com Inc., 나스닥: AMZN)은 인기 있는 오픈소스 AI 대안들과 경쟁하기 위해 고안된 개방형 추론 모델인 ‘Ergo’를 발표했으며, 이는",
-      "symbol": "AMZN",
-      "sentiment_score": 0.3513,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9234460/amzn-amazon-unveils-ergo-openweight-ai-model-to-challenge-rivals",
-      "cross_verified": true,
-      "published_at": "2026-12-02T07:10:48.000000Z"
-    },
-    {
-      "title": "Dow Jones 50,935: Wall Street’s First Session After Buffett",
-      "title_ko": "다우존스 50,935: 버핏 이후 첫 거래일인 월가",
-      "snippet": "The Dow closed at 50,935.33, a sixth straight gain, before Berkshire announced Warren Buffett's death. Futures, Salesforce tonight, payrolls Friday; bull 51,770, bear 50,019.",
-      "snippet_ko": "버크셔가 워런 버핏의 사망 소식을 발표하기 전, 다우 지수는 50,935.33으로 마감하며 6일 연속 상승세를 이어갔다. 오늘 밤은 선물 시장, 세일즈포스 실적 발표, 금요일은 고용통계 발표가 예정되어 있다. 강세 전망치는 51,770, 약세 전망치는 50,019이다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.169,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-50935-wednesday-first-session-after-buffett-six-straight-gains-bull-51770-bear-50019/",
-      "cross_verified": true,
-      "published_at": "2026-12-02T06:53:18.000000Z"
     }
   ]
 }
