@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-13T15:47:38.313536+00:00",
+  "updated_at": "2026-12-14T06:15:44.202298+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "TransAlta Corporation 5.3% CUM PFD G declares CAD 0.4233 dividend",
+      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation) 5.3% CUM PFD G, 0.4233 캐나다 달러 배당금 선언",
+      "snippet": "TransAlta Corporation 5.3% CUM PFD G declares a CAD 0.4233 quarterly dividend, payable March 31; March 1 is the record and ex-dividend date.",
+      "snippet_ko": "TransAlta Corporation 5.3% CUM PFD G는 3월 31일에 지급될 분기 배당금으로 0.4233 캐나다 달러를 선언했으며, 3월 1일이 배당 기준일 및 배당락일입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4681967-transalta-corporation-53-cum-pfd-g-declares-cad-04233-dividend",
+      "cross_verified": true,
+      "published_at": "2026-12-14T05:02:08.000000Z"
+    },
+    {
+      "title": "TransAlta Corporation CUM RED PFD D declares CAD 0.355 dividend",
+      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation)의 CUM RED PFD D가 0.355 캐나다 달러의 배당금을 선언했습니다.",
+      "snippet": "TransAlta Corporation CUM RED PFD D declares a CAD 0.355/share quarterly dividend, payable March 31; record and ex-dividend dates are March 1.",
+      "snippet_ko": "TransAlta Corporation의 CUM RED PFD D는 주당 0.355 캐나다 달러의 분기 배당금을 선언했으며, 지급일은 3월 31일입니다. 배당 기준일 및 배당락일은 3월 1일입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4681965-transalta-corporation-cum-red-pfd-d-declares-cad-0355-dividend",
+      "cross_verified": true,
+      "published_at": "2026-12-14T05:00:50.000000Z"
+    },
+    {
+      "title": "TransAlta Corporation PFD-C declares CAD 0.3659 dividend",
+      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation)의 PFD-C가 0.3659 캐나다 달러의 배당금을 선언했습니다.",
+      "snippet": "TransAlta Corporation PFD-C declares a CAD 0.3659 quarterly dividend per share, payable March 31; March 1 is the record and ex-dividend date.",
+      "snippet_ko": "TransAlta Corporation PFD-C는 주당 0.3659 캐나다 달러의 분기 배당금을 선언했으며, 지급일은 3월 31일입니다. 배당 기준일 및 배당락일은 3월 1일입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4681964-transalta-corporation-pfd-c-declares-cad-03659-dividend",
+      "cross_verified": true,
+      "published_at": "2026-12-14T05:00:06.000000Z"
+    },
     {
       "title": "Abercrombie is bringing back a brand it shut down 17 years ago, and shoppers could pay up to $550",
       "title_ko": "애버크롬비는 17년 전 문을 닫았던 브랜드를 다시 부활시키며, 소비자들은 최대 550달러를 지불해야 할 수도 있다",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/news/4676420-cleanspark-outlines-sandersville-first-data-hall-delivery-in-4q-2027-while-progressing-2_3b",
       "cross_verified": true,
       "published_at": "2026-11-25T01:22:20.000000Z"
-    },
-    {
-      "title": "Compass Minerals projects $270M FY2027 adjusted EBITDA midpoint supported by ~12% higher highway pricing",
-      "title_ko": "컴패스 미네랄스는 고속도로 통행료 약 12% 인상에 힘입어 2027 회계연도 조정 EBITDA 중간치를 2억 7천만 달러로 전망하고 있다.",
-      "snippet": "Compass Minerals' fiscal 2026 adjusted EBITDA rose 18% to $235 million; its fiscal 2027 adjusted EBITDA midpoint is $270 million on 12% fewer Salt tons.",
-      "snippet_ko": "컴패스 미네랄스의 2026 회계연도 조정 EBITDA는 18% 증가한 2억 3,500만 달러를 기록했으며, 2027 회계연도 조정 EBITDA의 중간값은 소금 생산량이 12% 감소한 가운데 2억 7,000만 달러로 전망된다.",
-      "symbol": "",
-      "sentiment_score": 0.3182,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4676285-compass-minerals-projects-270m-fy2027-adjusted-ebitda-midpoint-supported-by-12-percent-higher",
-      "cross_verified": true,
-      "published_at": "2026-11-24T17:02:56.000000Z"
-    },
-    {
-      "title": "Smucker expects Uncrustables to grow about 10% as it maintains $1.1B free cash flow outlook",
-      "title_ko": "스머커는 11억 달러의 자유 현금 흐름 전망치를 유지하면서 ‘언크러스터블스’ 매출이 약 10% 성장할 것으로 전망하고 있다.",
-      "snippet": "J. M.",
-      "snippet_ko": "J. M.",
-      "symbol": "",
-      "sentiment_score": 0.4755,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4676284-smucker-expects-uncrustables-to-grow-about-10-percent-as-it-maintains-1_1b-free-cash-flow",
-      "cross_verified": true,
-      "published_at": "2026-11-24T17:02:51.000000Z"
-    },
-    {
-      "title": "The J. M. Smucker Company (SJM) Q2 2027 Earnings Call Transcript",
-      "title_ko": "J. M. 스머커 컴퍼니(SJM) 2027년 2분기 실적 발표 전화 회의 기록",
-      "snippet": "The J. M.",
-      "snippet_ko": "J. M.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971506-the-j-m-smucker-company-sjm-q2-2027-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-24T17:01:44.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Microsoft (MSFT) Urges Faster Federal AI Safety Rules to Build Public Trust",
+      "title_ko": "마이크로소프트(MSFT), 대중의 신뢰 구축을 위해 연방 정부의 AI 안전 규정 조속한 제정을 촉구",
+      "snippet": "Microsoft (NASDAQ: MSFT) President and Vice Chair Brad Smith warned that public distrust of artificial intelligence could limit the techno",
+      "snippet_ko": "마이크로소프트(나스닥: MSFT)의 브래드 스미스 사장 겸 부회장은 인공지능에 대한 대중의 불신이 이 기술의 발전을 저해할 수 있다고 경고했다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.4281,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9254279/microsoft-msft-urges-faster-federal-ai-safety-rules-to-build-public-trust",
+      "cross_verified": true,
+      "published_at": "2026-12-14T04:51:26.000000Z"
+    },
+    {
+      "title": "(MSFT) Microsoft Azure Outage Disrupts Storage Services Across Multiple Regions",
+      "title_ko": "(MSFT) 마이크로소프트 애저 서비스 중단으로 여러 지역의 스토리지 서비스에 차질 발생",
+      "snippet": "Microsoft (NASDAQ: MSFT) reported a sudden outage on its Azure cloud platform that disrupted storage infrastructure in several regions and",
+      "snippet_ko": "마이크로소프트(NASDAQ: MSFT)는 자사의 Azure 클라우드 플랫폼에서 갑작스러운 서비스 중단이 발생해 여러 지역의 스토리지 인프라에 차질이 빚어졌다고 밝혔으며,",
+      "symbol": "MSFT",
+      "sentiment_score": 0.3889,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9254276/msft-microsoft-azure-outage-disrupts-storage-services-across-multiple-regions",
+      "cross_verified": true,
+      "published_at": "2026-12-14T03:30:43.000000Z"
+    },
+    {
+      "title": "Asian markets bounce after Wall Street rebound eases AI-led sell-off fears",
+      "title_ko": "월가 반등으로 AI 관련 매도 물결에 대한 우려가 누그러지자 아시아 증시가 반등했다",
+      "snippet": "Yet, tech sentiment is set to be tested by earnings from Oracle and Micron Technology while Nvidia gets another chapter as US Commerce Secretary Howard Lutnick testifies to Congress on Thursday",
+      "snippet_ko": "그러나 오라클과 마이크론 테크놀로지의 실적 발표로 기술주 시장에 대한 투자 심리가 시험대에 오를 전망이며, 목요일 하워드 루트닉 미국 상무장관이 의회에서 증언함에 따라 엔비디아 관련 소식도 새로운 국면을 맞이할 것으로 보인다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0222,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-14T02:38:55.000000Z"
+    },
+    {
+      "title": "From origin to UK atomic: Tracking cyberattacks and outages",
+      "title_ko": "발생지부터 영국 원자력 시설까지: 사이버 공격 및 서비스 중단 사태 추적",
+      "snippet": "Global AI-fueled cyberattacks disrupt energy, finance, and critical services worldwide, highlighting escalating outages, data leaks, and security gaps.",
+      "snippet_ko": "전 세계적으로 AI를 활용한 사이버 공격이 에너지, 금융 및 핵심 서비스를 마비시키고 있으며, 이로 인해 서비스 중단, 데이터 유출 및 보안 취약점이 점점 더 심각해지고 있음을 드러내고 있다.",
+      "symbol": "V",
+      "sentiment_score": -0.1527,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-14T03:59:57.000000Z"
+    },
+    {
+      "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
+      "title_ko": "오늘의 글로벌 시장: 아시아 증시 반등, 중앙은행과 엔비디아에 시선 집중",
+      "snippet": "Asian stocks rose Monday after US gains as investors awaited central-bank decisions and technology earnings. Three major central banks were expected to raise rates by 25 basis points this week. Oracle and Micron results, along with congressional testimony on Nvidia, could sway tech sentiment. Oil steadied after last week's decline; Treasury yields held and the dollar remained firm. Japan's manufacturing confidence reached its highest level since 1991.",
+      "snippet_ko": "월요일 아시아 증시는 미국 증시의 상승세를 이어가며 상승세를 보였는데, 이는 투자자들이 중앙은행의 결정과 기술주 실적 발표를 기다리고 있기 때문이다. 주요 3개 중앙은행이 이번 주 금리를 25베이시스포인트 인상할 것으로 예상된다. 오라클과 마이크론의 실적 발표와 엔비디아에 대한 의회 증언이 기술주 투자 심리에 영향을 미칠 수 있다. 지난주 하락세를 보인 원유 가격은 안정세를 보였으며, 국채 수익률은 보합세를 유지했고 달러화는 강세를 이어갔다. 일본의 제조업 신뢰 지수는 1991년 이후 최고치를 기록했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5485,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-14T00:51:09.000000Z"
+    },
     {
       "title": "Intel Stock $54.65: 62% Below High Before Micron Week",
       "title_ko": "인텔 주가 54.65달러: 마이크론 관련 소식이 나오기 전 최고가 대비 62% 하락",
@@ -2343,66 +2403,6 @@
       "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
       "cross_verified": true,
       "published_at": "2026-12-04T07:34:19.000000Z"
-    },
-    {
-      "title": "Global Markets Retreat as AI Growth Fears Resurface; Kioxia Announces JPY 2.2 Trillion Buyback",
-      "title_ko": "AI 성장에 대한 우려가 재부상하며 글로벌 시장 하락… 키옥시아, 2.2조 엔 규모의 자사주 매입 발표",
-      "snippet": "Global technology stocks faced a sharp correction on Friday following reports that OpenAI is significantly trailing its internal revenue targets. The",
-      "snippet_ko": "오픈AI가 내부 매출 목표를 크게 밑돌고 있다는 보도가 나온 후, 금요일 전 세계 기술주들이 급격한 조정 국면을 맞이했다. 이",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5423,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-retreat-as-ai-growth-fears-resurface-kioxia-announces-jpy-2-2-trillion-buyback/75722/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T07:08:23.000000Z"
-    },
-    {
-      "title": "Dow Jones 51,157: OpenAI Report Hits Futures Before Payrolls",
-      "title_ko": "다우존스 51,157: 고용통계 발표 전, 오픈AI 보고서가 선물 시장에 타격",
-      "snippet": "The Dow closed at 51,156.87 on 3 December, ending a seven-day streak. Futures slip 0.5% on the OpenAI report before November payrolls. Bull 51,770, bear 50,183.",
-      "snippet_ko": "다우 지수는 12월 3일 51,156.87로 마감하며 7일 연속 상승세를 마감했다. 11월 고용통계 발표를 앞두고 오픈AI 관련 소식에 선물 지수가 0.5% 하락했다. 강세권 51,770, 약세권 50,183.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1589,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-51157-friday-futures-slip-openai-report-before-jobs-report-bull-51770-bear-50183/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T06:50:04.000000Z"
-    },
-    {
-      "title": "GOOG Stock $285: Alphabet Extends Wednesday’s 2.7% Drop",
-      "title_ko": "GOOG 주가 285달러: 알파벳, 수요일 2.7% 하락세 이어가",
-      "snippet": "GOOG was $284.59 premarket on 3 December, down 1.4 percent after a 2.7 percent drop on Wednesday. Bull $298, bear $272, Baird target $383, sources inside.",
-      "snippet_ko": "12월 3일 장전 거래에서 GOOG 주가는 284.59달러를 기록했으며, 수요일 2.7% 하락에 이어 이날도 1.4% 하락했다. 강세 전망가는 298달러, 약세 전망가는 272달러이며, 베어드(Baird)의 목표가는 383달러로 내부 소식통이 전했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.309,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/alphabet-goog-stock-285-thursday-extends-wednesday-drop-bull-298-bear-272/",
-      "cross_verified": true,
-      "published_at": "2026-12-03T13:19:34.000000Z"
-    },
-    {
-      "title": "Intel Stock $60: INTC After Report of Tesla Chip Talks",
-      "title_ko": "인텔 주가 60달러: 테슬라 칩 협력 논의 보도 이후 INTC 주가 동향",
-      "snippet": "Intel stock was $59.97 premarket on 3 December after a report of Tesla AI chip talks and a 3.3 percent drop. Bull $63.09, bear $57.40, sources inside.",
-      "snippet_ko": "테슬라와의 AI 칩 협상 소식이 전해지고 주가가 3.3% 하락한 후, 12월 3일 인텔 주가는 장전 거래에서 59.97달러를 기록했다. 내부 소식통에 따르면 강세 전망가는 63.09달러, 약세 전망가는 57.40달러다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0243,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-60-thursday-after-tesla-chip-talks-report-bull-63-bear-57/",
-      "cross_verified": true,
-      "published_at": "2026-12-03T13:19:28.000000Z"
-    },
-    {
-      "title": "Bitcoin Plunges 9% on Quantum Computing Security Fears",
-      "title_ko": "양자 컴퓨팅에 대한 보안 우려로 비트코인 9% 급락",
-      "snippet": "Bitcoin fell more than 9% to near $53,000 as investors questioned whether future quantum computers could threaten the cryptography that se",
-      "snippet_ko": "투자자들이 미래의 양자 컴퓨터가 현재 사용되고 있는 암호화 방식을 위협할 수 있을지 의문을 제기함에 따라 비트코인 가격은 9% 이상 하락해 5만 3천 달러 선까지 떨어졌다.",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.6597,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9237349/bitcoin-plunges-9-on-quantum-computing-security-fears",
-      "cross_verified": true,
-      "published_at": "2026-12-03T12:10:47.000000Z"
     }
   ]
 }
