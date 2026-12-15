@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-14T06:15:44.202298+00:00",
+  "updated_at": "2026-12-15T04:48:20.151307+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "NextEra Energy: The Stock Sold Off With The Neoclouds, But The Earnings Are Already Signed",
+      "title_ko": "넥스트에라 에너지: 주가는 네오클라우드의 영향으로 급락했으나, 실적은 이미 확정된 상태다",
+      "snippet": "The bull case for NextEra Energy: 21.6 GW is signed or operating, representing 91.9% of expected FY26-FY27 renewables capacity.",
+      "snippet_ko": "넥스트에라 에너지(NextEra Energy)에 대한 낙관적 전망: 21.6 GW 규모의 프로젝트가 계약 체결되었거나 가동 중이며, 이는 2026~2027 회계연도 예상 재생에너지 설비 용량의 91.9%를 차지한다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977826-nextera-energy-stock-sold-off-with-neoclouds-earnings-already-signed",
+      "cross_verified": true,
+      "published_at": "2026-12-15T03:18:02.000000Z"
+    },
     {
       "title": "TransAlta Corporation 5.3% CUM PFD G declares CAD 0.4233 dividend",
       "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation) 5.3% CUM PFD G, 0.4233 캐나다 달러 배당금 선언",
@@ -1189,21 +1201,81 @@
       "url": "https://seekingalpha.com/article/4971643-ryman-healthcare-limited-ryhty-q2-2027-earnings-call-transcript",
       "cross_verified": true,
       "published_at": "2026-11-25T01:31:22.000000Z"
-    },
-    {
-      "title": "Cleanspark outlines Sandersville first data hall delivery in 4Q 2027 while progressing $2.3B nonrecourse funding",
-      "title_ko": "클린스파크, 2027년 4분기 샌더스빌 첫 데이터 센터 완공 계획 발표… 23억 달러 규모의 비구상 자금 조달 진행 중",
-      "snippet": "CleanSpark closed $2.3 billion in nonrecourse financing for Sandersville, with its first data hall on schedule for Q4 2027; Texas exclusivity has expired.",
-      "snippet_ko": "클린스파크(CleanSpark)는 샌더스빌(Sandersville) 프로젝트를 위해 23억 달러 규모의 비구상권 자금 조달을 완료했으며, 이곳의 첫 번째 데이터 센터는 2027년 4분기에 예정대로 완공될 예정이다. 한편, 텍사스주에 대한 독점권은 만료되었다.",
-      "symbol": "",
-      "sentiment_score": -0.2168,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4676420-cleanspark-outlines-sandersville-first-data-hall-delivery-in-4q-2027-while-progressing-2_3b",
-      "cross_verified": true,
-      "published_at": "2026-11-25T01:22:20.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "G20 leaders warn of AI catastrophe, cybersecurity risks as Trump backs US AI push",
+      "title_ko": "G20 정상들, AI 재앙과 사이버 보안 위험 경고… 트럼프, 미국의 AI 추진 지지",
+      "snippet": "G20 leaders warn of AI catastrophe, cybersecurity threats and risks, calling for safeguards as Trump pushes US dominance in the artificial intelligence race.",
+      "snippet_ko": "G20 정상들은 인공지능(AI) 대재앙과 사이버 보안 위협 및 위험에 대해 경고하며, 트럼프 대통령이 인공지능 경쟁에서 미국의 주도권을 강화하려는 가운데 이에 대한 안전장치를 마련할 것을 촉구했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.0047,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/news/world/g20-leaders-warn-of-ai-catastrophe-as-trump-pushes-us-dominance-in-technology-race/article71816359.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-15T03:18:23.000000Z"
+    },
+    {
+      "title": "Apple delays watch AI listening features indefinitely amid privacy concerns",
+      "title_ko": "애플, 개인정보 보호 우려로 인해 워치 AI 청취 기능을 무기한 연기",
+      "snippet": "Company has postponed public rollout of Siri Recap and Live Rewind, which can record conversations and generate summaries or transcripts, following concerns over privacy and the tech's effectiveness",
+      "snippet_ko": "이 회사는 대화 내용을 녹음하고 요약본이나 대본을 생성할 수 있는 ‘Siri Recap’과 ‘Live Rewind’ 기능의 공개 출시를, 개인정보 보호 문제와 해당 기술의 효과성에 대한 우려가 제기됨에 따라 연기했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2677,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/technology/tech-news/apple-delays-watch-ai-listening-features-indefinitely-amid-privacy-concerns-126121500160_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-15T03:14:44.000000Z"
+    },
+    {
+      "title": "Apple (AAPL) Launches Apple Intelligence in China with Alibaba Qwen Support",
+      "title_ko": "애플(AAPL), 알리바바의 ‘Qwen’을 지원하는 ‘Apple Intelligence’를 중국에서 출시",
+      "snippet": "Apple Inc. (AAPL) officially rolled out Apple Intelligence in China, bringing its first wave of core AI features to iPhone, iPad, and Mac",
+      "snippet_ko": "애플(Apple Inc., AAPL)이 중국에서 ‘애플 인텔리전스(Apple Intelligence)’를 공식 출시하며, 아이폰, 아이패드, 맥에 첫 번째 핵심 AI 기능들을 선보였다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6399,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9256100/apple-aapl-launches-apple-intelligence-in-china-with-alibaba-qwen-support",
+      "cross_verified": true,
+      "published_at": "2026-12-15T03:10:53.000000Z"
+    },
+    {
+      "title": "Asian stocks near 3-week low as Oracle results fail to ease AI concerns",
+      "title_ko": "오라클의 실적 발표에도 AI에 대한 우려가 가라앉지 않으면서 아시아 증시가 3주 만에 최저치에 근접했다",
+      "snippet": "MSCI's Asia-Pacific index fell 1.4% to its lowest since November 25, while South Korea's Kospi dropped 2.4%; Nvidia's 3.1% decline dragged Wall Street lower overnight",
+      "snippet_ko": "MSCI 아시아·태평양 지수는 1.4% 하락하며 11월 25일 이후 최저치를 기록한 반면, 한국의 코스피는 2.4% 하락했다. 엔비디아 주가가 3.1% 하락하면서 지난밤 월가 증시도 하락세를 보였다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0404,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-15T03:23:53.000000Z"
+    },
+    {
+      "title": "Stocks to Watch: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
+      "title_ko": "주목할 종목: L&T, 아폴로 병원, 해피스트 마인즈, 페드뱅크, 울트라테크",
+      "snippet": "Buzzing stocks: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech, Acme Solar, PNC Infratech, Dynacons",
+      "snippet_ko": "주목받는 종목: L&T, 아폴로 병원, 해피스트 마인즈, 페드뱅크, 울트라테크, 아크메 솔라, PNC 인프라테크, 다이나콘스",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4766,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-15T02:15:38.000000Z"
+    },
+    {
+      "title": "VOO vs. SPY vs. IVV: Which S&P 500 ETF Should You Own? – The Singaporean Investor",
+      "title_ko": "VOO vs. SPY vs. IVV: 어떤 S&P 500 ETF를 매수해야 할까? – 싱가포르 투자자",
+      "snippet": "VOO, SPY, and IVV all track the same S&P 500 Index, but how do they differ, and which ETF is more suitable for your investment objectives? In this post, I compare the 3 popular ETFs in terms of their expense ratios, historical investment returns, and trading liquidity, while highlighting important tax considerations that Singaporean investors should be aware of before making an investment decision.",
+      "snippet_ko": "VOO, SPY, IVV는 모두 동일한 S&P 500 지수를 추종하지만, 이들 간에는 어떤 차이가 있으며, 여러분의 투자 목표에 더 적합한 ETF는 무엇일까요? 이 글에서는 이 3가지 인기 ETF를 운용보수, 과거 투자 수익률, 거래 유동성 측면에서 비교하고, 싱가포르 투자자들이 투자 결정을 내리기 전에 알아두어야 할 중요한 세금 관련 사항도 함께 살펴보겠습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.4708,
+      "source": "thesingaporeaninvestor.sg",
+      "url": "https://www.thesingaporeaninvestor.sg/2026/12/15/voo-vs-spy-vs-ivv-which-sp-500-etf-should-you-own/",
+      "cross_verified": true,
+      "published_at": "2026-12-15T00:54:46.000000Z"
+    },
     {
       "title": "Microsoft (MSFT) Urges Faster Federal AI Safety Rules to Build Public Trust",
       "title_ko": "마이크로소프트(MSFT), 대중의 신뢰 구축을 위해 연방 정부의 AI 안전 규정 조속한 제정을 촉구",
@@ -2331,78 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9240425/sit-investment-associates-inc-adds-509429-shares-of-virtus-global-multi-sector-income-fund-vgi",
       "cross_verified": true,
       "published_at": "2026-12-04T16:30:58.000000Z"
-    },
-    {
-      "title": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
-      "title_ko": "주식 시장 리뷰: 엔비디아·오픈AI 실적 발표로 나스닥, 주간 상승폭 대폭 축소…사이버보안주 강세",
-      "snippet": "The stock market indexes rose for the week, but the S&P 500 and Nasdaq lost key levels Friday on OpenAI and Nvidia news.",
-      "snippet_ko": "이번 주 주식 시장 지수는 상승세를 보였으나, 금요일 오픈AI와 엔비디아 관련 소식에 힘입어 S&P 500 지수와 나스닥 지수는 주요 지지선을 하회했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5994,
-      "source": "investors.com",
-      "url": "https://www.investors.com/news/stock-market-review-nasdaq-slashes-weekly-gains-on-nvidia-openai-reports-cybersecurity-strong/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T17:03:17.000000Z"
-    },
-    {
-      "title": "Oracle Stock and CoreWeave Hit Hard By OpenAI Fears. Here's Why.",
-      "title_ko": "오라클과 코어위브, 오픈AI 관련 우려로 큰 타격. 그 이유는 다음과 같습니다.",
-      "snippet": "Oracle stock tumbled about 8% after a report that OpenAI's growth is stalling. It was also a bad day for CoreWeave and Anthropic.",
-      "snippet_ko": "오라클 주가는 오픈AI의 성장세가 주춤하고 있다는 보도가 나온 후 약 8% 급락했다. 코어위브와 앤트로픽에게도 힘든 하루였다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.128,
-      "source": "investors.com",
-      "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T16:46:41.000000Z"
-    },
-    {
-      "title": "Semiconductor Rebound Outlook Amid AI Spending Concerns (NVDA, MU)",
-      "title_ko": "AI 투자 우려 속 반도체 시장 반등 전망 (NVDA, MU)",
-      "snippet": "A research note argued that semiconductor stocks may rebound before year-end after a steep sell-off, with the Philadelphia Semiconductor I",
-      "snippet_ko": "한 리서치 노트는 반도체주가 급락세를 보인 후 연말 전에 반등할 가능성이 있다고 주장했으며, 필라델피아 반도체 지수 I",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.1059,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9239632/semiconductor-rebound-outlook-amid-ai-spending-concerns-nvda-mu",
-      "cross_verified": true,
-      "published_at": "2026-12-04T07:11:25.000000Z"
-    },
-    {
-      "title": "\"From Bad To Worse\": OpenAI Stuck At $50 Billion, 20% Below Its Own Q4 Target, As GPT-6.2 Disappoints And Token Prices Crater",
-      "title_ko": "\"나쁜 상황이 더 나빠졌다\": GPT-6.2의 부진과 토큰 가격 폭락으로 OpenAI, 500억 달러에 머물러… 자체 4분기 목표치보다 20% 낮은 수준",
-      "snippet": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-      "snippet_ko": "ZeroHedge - 시간이 충분히 길어지면, 모든 사람의 생존율은 0으로 떨어진다",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3927,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/bad-worse-openai-stuck-50-billion-20-below-its-own-q4-target-gpt-62-disappoints-and-token",
-      "cross_verified": true,
-      "published_at": "2026-12-04T05:06:36.000000Z"
-    },
-    {
-      "title": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
-      "title_ko": "앤트로픽, 나스닥 100 지수 편입: 인공지능 기업, 애플·엔비디아 등 기술 대기업들과 어깨를 나란히 하며 명문 대열에 합류",
-      "snippet": "Anthropic debuted on Nasdaq at $83 per share, raising about $81.3 billion, and will join the Nasdaq 100 on December 21. Index-tracking funds could bring billions in new demand.",
-      "snippet_ko": "앤트로픽은 주당 83달러에 나스닥에 상장하며 약 813억 달러를 조달했으며, 12월 21일 나스닥 100 지수에 편입될 예정이다. 지수 추종 펀드들이 수십억 달러 규모의 새로운 수요를 창출할 것으로 보인다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.3488,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/news/anthropic-to-join-nasdaq-100-artificial-intelligence-company-goes-elite-along-with-tech-giants-like-apple-nvidia-11796357821545.html",
-      "cross_verified": true,
-      "published_at": "2026-12-04T04:23:37.000000Z"
-    },
-    {
-      "title": "Inside Razorpay’s IPO: Major Shareholders, Stake Sales, And Leadership",
-      "title_ko": "Razorpay의 기업공개(IPO) 속사정: 주요 주주, 지분 매각, 경영진",
-      "snippet": "Razorpay's OFS will see several existing investors, including Tiger Global, Ribbit Capital, Matrix Partners India (Z47) and Viggo Investment, pare their stakes",
-      "snippet_ko": "Razorpay의 OFS를 통해 타이거 글로벌, 리빗 캐피털, 매트릭스 파트너스 인디아(Z47), 비고 인베스트먼트 등 여러 기존 투자자들이 지분을 축소할 전망이다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.2184,
-      "source": "inc42.com",
-      "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T07:34:19.000000Z"
     }
   ]
 }
