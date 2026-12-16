@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-16T15:14:12.845324+00:00",
+  "updated_at": "2026-12-16T22:58:25.301211+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "HEICO Corporation (HEI) Q4 2026 Earnings Call Transcript",
+      "title_ko": "HEICO Corporation (HEI) 2026년 4분기 실적 발표 전화 회의 기록",
+      "snippet": "HEICO Corporation (HEI) Q4 2026 Earnings Call December 16, 2026 9:00 AM ESTCompany ParticipantsVictor Mendelson - Co-CEO, Co-President & Co-ChairmanEric...",
+      "snippet_ko": "HEICO Corporation (HEI) 2026년 4분기 실적 발표 전화회의 2026년 12월 16일 오전 9:00 (미국 동부 표준시) 회사 참석자 빅터 멘델슨 - 공동 CEO, 공동 사장 및 공동 회장 에릭...",
+      "symbol": "",
+      "sentiment_score": 0.0766,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978357-heico-corporation-hei-q4-2026-earnings-call-transcript",
+      "cross_verified": true,
+      "published_at": "2026-12-16T21:49:55.000000Z"
+    },
     {
       "title": "Even After Restructuring, PBT Land and Minerals Is Still Not A Buy",
       "title_ko": "구조조정 이후에도 PBT Land and Minerals는 여전히 매수할 만한 종목이 아니다",
@@ -1189,21 +1201,57 @@
       "url": "https://seekingalpha.com/article/4972202-invesco-small-cap-value-fund-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-11-26T09:20:00.000000Z"
-    },
-    {
-      "title": "Dell: Asymmetric Return Profile (Rating Upgrade)",
-      "title_ko": "델: 비대칭 수익률 전망 (신용등급 상향)",
-      "snippet": "Dell Technologies is rated a Strong Buy at 9.7x forward earnings, with asymmetric returns as AI server revenue could hit $78 billion this fiscal year.",
-      "snippet_ko": "델 테크놀로지스는 향후 주당순이익(EPS)의 9.7배에 해당하는 주가수익비율(PER)을 기록하며 ‘강력 매수’ 등급을 받았으며, 이번 회계연도에 AI 서버 매출이 780억 달러에 달할 것으로 예상됨에 따라 비대칭적인 수익이 기대됩니다.",
-      "symbol": "",
-      "sentiment_score": 0.8934,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972060-dell-asymmetric-return-profile-rating-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-11-25T23:26:50.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Market Open: Cautious opening forecast for ASX after US recovery",
+      "title_ko": "시장 개장: 미국 증시 반등에 힘입어 ASX, 신중한 출발 전망",
+      "snippet": "ASX futures are pointing to a slightly weaker opening at the time…",
+      "snippet_ko": "현재 ASX 선물 지수는 개장 시 소폭 약세를 보일 것으로 예상되고 있습니다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1865,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-cautious-opening-forecast-for-asx-after-us-recovery-2026-12-17/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T22:11:59.000000Z"
+    },
+    {
+      "title": "SpaceX AI Chip With Broadcom Could Cut Nvidia Use: Reuters",
+      "title_ko": "브로드컴과 협력한 스페이스X의 AI 칩, 엔비디아 사용 비중 줄일 수 있어: 로이터",
+      "snippet": "A SpaceX AI chip is in development with Broadcom, Reuters reported, with production as early as mid-2028 after SpaceX leased up to $51.3B of Nvidia GPUs.",
+      "snippet_ko": "로이터 통신에 따르면, 스페이스X가 브로드컴과 함께 AI 칩을 개발 중이며, 스페이스X가 엔비디아 GPU를 최대 513억 달러 규모로 임대한 데 이어 이 칩은 빠르면 2028년 중반부터 양산될 전망이다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1693,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T21:49:44.000000Z"
+    },
+    {
+      "title": "Semis Shrug Off a 4.89% 10-Year Yield as QQQ Gains 2%",
+      "title_ko": "QQQ가 2% 상승하는 가운데, 반도체주들은 10년물 국채 수익률 4.89%에도 아랑곳하지 않았다",
+      "snippet": "Wednesday's tape did a fast U-turn. Chips went from the penalty box to the front of the line, and QQQ closed up 1.98% at 638.94. That beat SPY, which finished up 1.10% at 696.15 after trading as high as 698.62. The Russell gained 0.8%, and the Dow lagged with a…",
+      "snippet_ko": "수요일 증시는 급격한 반전을 보였다. 반도체주가 부진한 종목에서 선두 주자로 부상했고, QQQ는 1.98% 상승한 638.94로 장을 마감했다. 이는 SPY를 앞선 성과로, SPY는 장중 최고 698.62까지 올랐다가 1.10% 상승한 696.15로 마감했다. 러셀 지수는 0.8% 상승한 반면, 다우 지수는 뒤처지며…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2832,
+      "source": "upsidetrader.com",
+      "url": "https://www.upsidetrader.com/2026/12/16/semis-shrug-off-a-4-89-10-year-yield-as-qqq-gains-2/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T21:39:51.000000Z"
+    },
+    {
+      "title": "Market Resilience: Tech and Healthcare Lead Gains Amid Federal Reserve Anticipation",
+      "title_ko": "시장 회복력: 연방준비제도(Fed)의 정책 방향에 대한 기대감 속에 기술주와 헬스케어주가 상승을 주도",
+      "snippet": "U.S. equity markets showed modest resilience on Wednesday, December 16, 2026, as investors navigated a landscape of shifting bond yields and corporate",
+      "snippet_ko": "2026년 12월 16일 수요일, 미국 주식 시장은 투자자들이 변동하는 채권 수익률과 기업 실적이라는 환경 속에서 대응해 나가는 가운데 소폭의 회복세를 보였다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2708,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-resilience-tech-and-healthcare-lead-gains-amid-federal-reserve-anticipation/76365/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T21:07:12.000000Z"
+    },
     {
       "title": "Nasdaq Composite 23,106: First Death Cross Since April 2025",
       "title_ko": "나스닥 종합지수 23,106: 2025년 4월 이후 첫 데스 크로스",
@@ -2355,54 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
       "cross_verified": true,
       "published_at": "2026-12-05T16:28:35.000000Z"
-    },
-    {
-      "title": "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us",
-      "title_ko": "엔비디아: 지난 10년 동안 가장 큰 가격 오판은 우리에게 기대감을 불러일으켜야 한다",
-      "snippet": "Nvidia is a Buy, as it has suffered its lowest valuation in the past 10 years amid the ongoing tensions, yet fundamentals remain incredibly resilient.",
-      "snippet_ko": "엔비디아는 지속적인 긴장 국면 속에서 지난 10년 만에 최저 수준의 기업 가치를 기록하고 있지만, 펀더멘털은 여전히 놀라울 정도로 탄탄하므로 ‘매수’를 권합니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0903,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975130-nvidia-biggest-mispricing-in-past-10-years-should-excite-us",
-      "cross_verified": true,
-      "published_at": "2026-12-05T13:49:51.000000Z"
-    },
-    {
-      "title": "How Silicon Valley uses ‘effective altruism’ for moral laundering",
-      "title_ko": "실리콘밸리가 ‘효과적 이타주의’를 이용해 도덕적 세탁을 하는 방법",
-      "snippet": "Note to effective altruists: you didn’t invent cost-effective philanthropy.",
-      "snippet_ko": "효과적 이타주의자들에게 드리는 말씀: 비용 효율적인 자선 활동을 여러분이 처음 고안한 것은 아닙니다.",
-      "symbol": "NFLX",
-      "sentiment_score": 0.34,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/12/05/silicon-valley-effective-altruism-moral-laundering/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T13:30:00.000000Z"
-    },
-    {
-      "title": "Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down",
-      "title_ko": "이것이 AI 버블의 종말의 서막일까? – 탑다운 경제학",
-      "snippet": "Now that the AI bubble shows signs of deflating, I break out the stock-bubble math.",
-      "snippet_ko": "AI 버블이 사그라들 조짐을 보이니, 이제 주식 버블을 분석하는 수학적 공식을 꺼내 보겠습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.8207,
-      "source": "economicsfromthetopdown.com",
-      "url": "https://economicsfromthetopdown.com/2026/12/05/is-this-the-beginning-of-the-end-of-the-ai-bubble/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T11:44:15.000000Z"
-    },
-    {
-      "title": "What Moved Markets This Week",
-      "title_ko": "이번 주 시장을 움직인 요인",
-      "snippet": "U.S. stocks had a turbulent week, with the major indexes ending nearly flat amid a rocky tech and AI trade. Read more about this week's major events on Wall Street.",
-      "snippet_ko": "미국 증시는 격동의 한 주를 보냈으며, 기술주와 AI 관련 종목의 등락이 심한 가운데 주요 지수들은 거의 보합세로 마감했습니다. 이번 주 월스트리트의 주요 사건들에 대해 자세히 알아보세요.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.1251,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975111-what-moved-markets-this-week",
-      "cross_verified": true,
-      "published_at": "2026-12-05T11:39:46.000000Z"
     }
   ]
 }
