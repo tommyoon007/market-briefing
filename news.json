@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-15T04:48:20.151307+00:00",
+  "updated_at": "2026-12-16T02:07:35.711416+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "American Eagle Outfitters Inc (AEO) Shares Fall 3.7% -- What GF Score of 82 Tells Investors",
+      "title_ko": "아메리칸 이글 아웃피터스(AEO) 주가 3.7% 하락… GF 점수 82점이 투자자들에게 시사하는 바는?",
+      "snippet": "American Eagle Outfitters Inc (AEO) shares fell 3.7% to $18.72, extending a weak stretch that has pushed the stock down 6.5% over one week",
+      "snippet_ko": "아메리칸 이글 아웃피터스(AEO)의 주가는 3.7% 하락한 18.72달러를 기록하며, 지난 일주일 동안 주가가 6.5% 하락한 약세 흐름을 이어갔다.",
+      "symbol": "",
+      "sentiment_score": 0.3181,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9258402/american-eagle-outfitters-inc-aeo-shares-fall-37-what-gf-score-of-82-tells-investors",
+      "cross_verified": true,
+      "published_at": "2026-12-16T01:21:17.000000Z"
+    },
+    {
+      "title": "Is Thor Industries Inc (THO) a Bargain After 3.9% Drop? GF Value Says Undervalued",
+      "title_ko": "3.9% 하락한 토르 인더스트리즈(THO)는 매수 기회일까? GF 밸류, “저평가됐다”고 분석",
+      "snippet": "Thor Industries Inc (THO) shares fell 3.9% to $60.97, extending a sharp decline that has pushed the stock down 10.4% over the past week an",
+      "snippet_ko": "토르 인더스트리즈(THO) 주가는 3.9% 하락한 60.97달러를 기록하며, 지난 일주일 동안 주가를 10.4%나 떨어뜨린 급락세를 이어갔고",
+      "symbol": "",
+      "sentiment_score": 0.3031,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9258401/is-thor-industries-inc-tho-a-bargain-after-39-drop-gf-value-says-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-16T01:20:15.000000Z"
+    },
+    {
+      "title": "Is Hayward Holdings Inc (HAYW) a Bargain After 3.7% Drop? GF Value Says Undervalued",
+      "title_ko": "3.7% 하락한 헤이워드 홀딩스(HAYW)는 매수 기회일까? GF 밸류, “저평가됐다”고 분석",
+      "snippet": "Hayward Holdings Inc (HAYW) shares fell 3.7% to $15.23, extending a 1-week decline of 7.9% and a 1-month slide of 7.4%. The stock sits in",
+      "snippet_ko": "헤이워드 홀딩스(HAYW) 주가는 3.7% 하락한 15.23달러를 기록하며, 지난 1주일간 7.9%, 지난 1개월간 7.4%의 하락세를 이어갔다. 이 주식은 현재",
+      "symbol": "",
+      "sentiment_score": 0.4619,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9258400/is-hayward-holdings-inc-hayw-a-bargain-after-37-drop-gf-value-says-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-16T01:19:14.000000Z"
+    },
     {
       "title": "NextEra Energy: The Stock Sold Off With The Neoclouds, But The Earnings Are Already Signed",
       "title_ko": "넥스트에라 에너지: 주가는 네오클라우드의 영향으로 급락했으나, 실적은 이미 확정된 상태다",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4971865-mpc-container-ships-asa-mpzzf-q3-2026-earnings-call-transcript",
       "cross_verified": true,
       "published_at": "2026-11-25T13:01:22.000000Z"
-    },
-    {
-      "title": "How Hershey strategized its brand film to be more than a 90-minute ad",
-      "title_ko": "허쉬가 브랜드 영상을 단순한 90분짜리 광고 그 이상의 것으로 만들기 위해 어떤 전략을 세웠는지",
-      "snippet": "The film, in theaters Wednesday, has earned strong customer and retail support, CEO Kirk Tanner said on a recent earnings call.",
-      "snippet_ko": "커크 태너 CEO는 최근 실적 발표 전화 회의에서, 수요일 개봉한 이 영화가 관객과 소매업체로부터 강력한 지지를 얻고 있다고 밝혔다.",
-      "symbol": "",
-      "sentiment_score": 0.5666,
-      "source": "marketingdive.com",
-      "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
-      "cross_verified": true,
-      "published_at": "2026-11-25T13:00:00.000000Z"
-    },
-    {
-      "title": "Greenhaven Road Partners Fund Q2 2026 Shareholder Letter",
-      "title_ko": "그린헤이븐 로드 파트너스 펀드 2026년 2분기 주주 서한",
-      "snippet": "Greenhaven Road Partners Fund gained ~18% this quarter, avoiding the AI trade. Read the full letter for insights on Liquidia, Constellation Software, and SpaceX.",
-      "snippet_ko": "그린헤이븐 로드 파트너스 펀드는 이번 분기에 약 18%의 수익률을 기록하며 AI 관련 매수 열풍을 피했습니다. 리퀴디아, 콘스텔레이션 소프트웨어, 스페이스X에 대한 심층 분석은 전체 투자 서한을 참고하시기 바랍니다.",
-      "symbol": "",
-      "sentiment_score": 0.8689,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971662-greenhaven-road-partners-fund-q2-2026-shareholder-letter",
-      "cross_verified": true,
-      "published_at": "2026-11-25T01:35:00.000000Z"
-    },
-    {
-      "title": "Ryman Healthcare Limited (RYHTY) Q2 2027 Earnings Call Transcript",
-      "title_ko": "라이먼 헬스케어 리미티드(RYHTY) 2027년 2분기 실적 발표 전화 회의 기록",
-      "snippet": "Ryman Healthcare Limited (RYHTY) Q2 2027 Earnings Call November 24, 2026 5:00 PM ESTCompany ParticipantsNaomi James - Chief Executive OfficerMatthew Prior -...",
-      "snippet_ko": "라이먼 헬스케어 리미티드(RYHTY) 2027년 2분기 실적 발표 전화회의 2026년 11월 24일 오후 5:00(미국 동부 표준시) 회사 참가자 나오미 제임스 - 최고경영자 매튜 프라이어 -...",
-      "symbol": "",
-      "sentiment_score": 0.455,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971643-ryman-healthcare-limited-ryhty-q2-2027-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-25T01:31:22.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Mercor Breach Reportedly Hits OpenAI, Google Data; Google Halts Work (GOOG)",
+      "title_ko": "메르코르(Mercor) 해킹 사건, 오픈AI·구글 데이터 유출로 알려짐… 구글, 업무 중단 (GOOG)",
+      "snippet": "Reports citing several people with knowledge of the matter said data labeling startup Mercor had suffered a significant security breach th",
+      "snippet_ko": "이 사안에 정통한 여러 관계자의 말을 인용한 보도에 따르면, 데이터 라벨링 스타트업인 머코르(Mercor)가 심각한 보안 침해 사고를 겪었으며…",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.3088,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9258242/mercor-breach-reportedly-hits-openai-google-data-google-halts-work-goog",
+      "cross_verified": true,
+      "published_at": "2026-12-15T23:50:53.000000Z"
+    },
+    {
+      "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
+      "title_ko": "AI에 대한 우려가 주식 시장을 강타하면서 다우지수가 2026년 들어 하락세로 돌아섰다",
+      "snippet": "The Dow Jones Industrial Average on Tuesday fell into the red for 2026 – down more than 1% so far this year – as AI anxieties continued to hammer the stock market.",
+      "snippet_ko": "화요일 다우존스 산업평균지수는 인공지능(AI)에 대한 우려가 주식 시장을 계속해서 강타하면서 2026년 들어 처음으로 하락세로 돌아섰으며, 올해 들어 현재까지 1% 이상 하락했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.3819,
+      "source": "nypost.com",
+      "url": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/",
+      "cross_verified": true,
+      "published_at": "2026-12-15T22:30:58.000000Z"
+    },
+    {
+      "title": "This Is The Truth About Gold And The US Dollar",
+      "title_ko": "금과 미국 달러에 대한 진실은 바로 이것입니다",
+      "snippet": "This Is The Truth About Gold And The US Dollar This is the truth about gold and the US dollar. Simple Facts, Serious Conviction December 16 (King World News)...",
+      "snippet_ko": "금과 미국 달러에 대한 진실 이것이 바로 금과 미국 달러에 대한 진실입니다. 간단한 사실, 확고한 신념 12월 16일 (킹 월드 뉴스)...",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6862,
+      "source": "kingworldnews.com",
+      "url": "https://kingworldnews.com/this-is-the-truth-about-gold-and-the-us-dollar/",
+      "cross_verified": true,
+      "published_at": "2026-12-15T19:12:40.000000Z"
+    },
+    {
+      "title": "Nvidia: Once-In-A-Decade Opportunity",
+      "title_ko": "엔비디아: 10년에 한 번 찾아오는 기회",
+      "snippet": "Nvidia is a Strong Buy, as shares trade at 12.5x forward earnings after an almost 50% sell-off, and AWS plans 2 million additional GPUs in 2027–2028.",
+      "snippet_ko": "엔비디아는 주가가 거의 50%나 급락한 후 미래 예상 이익 대비 12.5배 수준에서 거래되고 있으며, AWS가 2027~2028년에 GPU 200만 대를 추가로 도입할 계획인 만큼 ‘강력 매수’ 추천을 받는다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3383,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity",
+      "cross_verified": true,
+      "published_at": "2026-12-15T23:11:31.000000Z"
+    },
+    {
+      "title": "Market Open: ASX to face selling pressure at the opening",
+      "title_ko": "장 개장: ASX, 개장 초반 매도 압력에 직면할 전망",
+      "snippet": "The ASX looks set for another negative open after global markets moved…",
+      "snippet_ko": "세계 증시가 움직인 가운데, ASX는 또다시 하락세로 장을 시작할 것으로 보입니다…",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0548,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-asx-to-face-selling-pressure-at-the-opening-2026-12-16/",
+      "cross_verified": true,
+      "published_at": "2026-12-15T22:11:11.000000Z"
+    },
     {
       "title": "G20 leaders warn of AI catastrophe, cybersecurity risks as Trump backs US AI push",
       "title_ko": "G20 정상들, AI 재앙과 사이버 보안 위험 경고… 트럼프, 미국의 AI 추진 지지",
@@ -2343,66 +2403,6 @@
       "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
       "cross_verified": true,
       "published_at": "2026-12-04T23:28:43.000000Z"
-    },
-    {
-      "title": "Nvidia misses quarterly filing deadline for first time in 20 years amid Jensen Huang controversy",
-      "title_ko": "젠슨 황 관련 논란 속에서 엔비디아가 20년 만에 처음으로 분기 보고서 제출 기한을 지키지 못했다",
-      "snippet": "Nvidia missed its quarterly filing deadline for the first time in nearly 20 years, saying it expects to submit the report by Wednesday.",
-      "snippet_ko": "엔비디아는 거의 20년 만에 처음으로 분기 보고서 제출 기한을 지키지 못했으나, 수요일까지 보고서를 제출할 예정이라고 밝혔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0914,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html",
-      "cross_verified": true,
-      "published_at": "2026-12-05T01:42:43.000000Z"
-    },
-    {
-      "title": "(NVDA) Leads Tech Selloff as Dow Drops Nearly 400 Points",
-      "title_ko": "(NVDA)가 기술주 매도세를 주도하며 다우지수가 400포인트 가까이 하락했다",
-      "snippet": "U.S. stocks closed lower as the Dow Jones Industrial Average fell nearly 400 points and the Nasdaq dropped more than 2%, with NVIDIA (NVDA",
-      "snippet_ko": "다우존스 산업평균지수가 400포인트 가까이 하락하고 나스닥 지수가 2% 이상 떨어지면서 미국 증시는 하락 마감했다. 엔비디아(NVDA)는",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0474,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9240925/nvda-leads-tech-selloff-as-dow-drops-nearly-400-points",
-      "cross_verified": true,
-      "published_at": "2026-12-04T23:30:39.000000Z"
-    },
-    {
-      "title": "Tech and Semi Sell-Off Drags Nasdaq Lower Following November Jobs Report",
-      "title_ko": "11월 고용 보고서 발표 후 기술주와 반도체주 매도세로 나스닥 지수 하락",
-      "snippet": "U.S. equity markets are experiencing a bifurcated session this Friday, December 4th, 2026, as investors digest a pivotal November nonfarm payrolls report and",
-      "snippet_ko": "2026년 12월 4일 금요일, 미국 주식 시장은 투자자들이 11월 비농업 부문 고용 보고서를 소화하는 가운데 혼조세를 보이고 있으며,",
-      "symbol": "AVGO",
-      "sentiment_score": 0.178,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-semi-sell-off-drags-nasdaq-lower-following-november-jobs-report/75749/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T17:07:14.000000Z"
-    },
-    {
-      "title": "AMD Stock Drops 9% as OpenAI Revenue Falls 20% Short of Internal Target",
-      "title_ko": "오픈AI 매출이 내부 목표치보다 20% 미달하면서 AMD 주가가 9% 하락했다",
-      "snippet": "AMD was among the hardest-hit major semiconductor stocks. It had fallen about 6% by 5:30 a.m. ET, compared with premarket declines of approximately 3.5% for",
-      "snippet_ko": "AMD는 타격을 가장 심하게 입은 주요 반도체 종목 중 하나였다. 동부 표준시 오전 5시 30분 기준 주가는 약 6% 하락했는데, 이는 장전 거래에서 약 3.5% 하락했던 것에 비해",
-      "symbol": "AVGO",
-      "sentiment_score": 0.4939,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/amd-stock-drops-9-as-openai-revenue-falls-20-short-of-internal-target/",
-      "cross_verified": true,
-      "published_at": "2026-12-04T16:36:33.000000Z"
-    },
-    {
-      "title": "SIT Investment Associates Inc Adds 509,429 Shares of Virtus Global Multi Sector Income Fund (VGI)",
-      "title_ko": "SIT Investment Associates Inc, 버투스 글로벌 멀티 섹터 인컴 펀드(VGI) 주식 509,429주를 추가 매입",
-      "snippet": "A Closer Look at the Latest VGI Purchase SIT Investment Associates Inc has increased its stake in Virtus Global Multi Sector Income Fund (VGI), according…",
-      "snippet_ko": "VGI의 최근 매입 사례 심층 분석: SIT Investment Associates Inc는 Virtus Global Multi Sector Income Fund(VGI)에 대한 지분을 늘렸다고…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6916,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9240425/sit-investment-associates-inc-adds-509429-shares-of-virtus-global-multi-sector-income-fund-vgi",
-      "cross_verified": true,
-      "published_at": "2026-12-04T16:30:58.000000Z"
     }
   ]
 }
