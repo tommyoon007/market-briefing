@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-16T02:07:35.711416+00:00",
+  "updated_at": "2026-12-16T15:14:12.845324+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Even After Restructuring, PBT Land and Minerals Is Still Not A Buy",
+      "title_ko": "구조조정 이후에도 PBT Land and Minerals는 여전히 매수할 만한 종목이 아니다",
+      "snippet": "PBT Land and Minerals' restructuring adds a cost-free 15% Waddell NRI, less favorable than the former 75% NPI at high oil prices.",
+      "snippet_ko": "PBT Land and Minerals의 구조조정을 통해 비용 부담 없이 Waddell의 순수익(NRI) 15%를 추가로 확보하게 되었으나, 이는 유가가 높았을 때의 기존 순이익(NPI) 75%에 비해 덜 유리한 조건이다.",
+      "symbol": "",
+      "sentiment_score": 0.2732,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4977684-even-after-restructuring-pbt-land-and-minerals-still-not-a-buy",
+      "cross_verified": true,
+      "published_at": "2026-12-16T14:15:00.000000Z"
+    },
+    {
+      "title": "These 10 materials stocks are the sector's best performers heading into year-end",
+      "title_ko": "연말을 앞두고 이 10개 소재주들이 해당 업종에서 가장 뛰어난 성과를 보이고 있다",
+      "snippet": "Materion leads 2026 materials stocks with a 59.33% year-to-date gain; Nucor follows at 47.69%, and Nucor and Reliance have Strong Buy Quant ratings.",
+      "snippet_ko": "마테리온(Materion)은 연초 대비 59.33%의 상승률을 기록하며 2026년 소재주 중 선두를 달리고 있으며, 누코어(Nucor)가 47.69%로 그 뒤를 잇고 있습니다. 또한 누코어와 릴라이언스(Reliance)는 퀀트 평가에서 ‘강력 매수(Strong Buy)’ 등급을 받았습니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4683328-these-10-materials-stocks-are-the-sectors-best-performers-heading-into-year-end",
+      "cross_verified": true,
+      "published_at": "2026-12-16T14:11:12.000000Z"
+    },
+    {
+      "title": "Jabil Inc. 2027 Q1 - Results - Earnings Call Presentation",
+      "title_ko": "Jabil Inc. 2027년 1분기 - 실적 - 실적 발표회 프레젠테이션",
+      "snippet": "2026-12-16. The following slide deck was published by Jabil Inc.",
+      "snippet_ko": "2026년 12월 16일. 다음 슬라이드 자료는 Jabil Inc.에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978289-jabil-inc-2027-q1-results-earnings-call-presentation",
+      "cross_verified": true,
+      "published_at": "2026-12-16T14:01:42.000000Z"
+    },
     {
       "title": "American Eagle Outfitters Inc (AEO) Shares Fall 3.7% -- What GF Score of 82 Tells Investors",
       "title_ko": "아메리칸 이글 아웃피터스(AEO) 주가 3.7% 하락… GF 점수 82점이 투자자들에게 시사하는 바는?",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4972060-dell-asymmetric-return-profile-rating-upgrade",
       "cross_verified": true,
       "published_at": "2026-11-25T23:26:50.000000Z"
-    },
-    {
-      "title": "Dell: Someone Is Very Wrong (Rating Upgrade)",
-      "title_ko": "델: 누군가가 크게 잘못 알고 있다 (신용등급 상향)",
-      "snippet": "Dell Technologies Inc. is rated a Strong Buy at 9.3x FY27 guided EPS; its $25 billion buyback & rising earnings estimates suggest most downside is priced in.",
-      "snippet_ko": "델 테크놀로지스(Dell Technologies Inc.)는 2027 회계연도 예상 주당순이익(EPS) 기준 9.3배의 주가수익비율(PER)을 기록하며 ‘강력 매수(Strong Buy)’ 등급을 받았다. 250억 달러 규모의 자사주 매입 계획과 상승세에 있는 실적 전망을 고려할 때, 주가에 이미 대부분의 하락 요인이 반영된 것으로 보인다.",
-      "symbol": "",
-      "sentiment_score": 0.6369,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972056-dell-someone-is-very-wrong-rating-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-11-25T23:03:49.000000Z"
-    },
-    {
-      "title": "Coca-Cola CFO John Murphy to retire. Here's his career advice after nearly 40 years",
-      "title_ko": "코카콜라 최고재무책임자(CFO) 존 머피가 은퇴한다. 약 40년에 걸친 경력을 바탕으로 그가 전하는 커리어 조언은 다음과 같다.",
-      "snippet": "David Elkins, EVP and CFO of Bristol Myers Squibb, was appointed the next CFO of Coca-Cola.",
-      "snippet_ko": "브리스톨-마이어스 스큅의 부사장 겸 최고재무책임자(CFO)인 데이비드 엘킨스가 코카콜라의 차기 최고재무책임자(CFO)로 임명되었다.",
-      "symbol": "",
-      "sentiment_score": 0.5719,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/25/coca-cola-cfo-john-murphy-retire-career-advice/",
-      "cross_verified": true,
-      "published_at": "2026-11-25T13:37:06.000000Z"
-    },
-    {
-      "title": "MPC Container Ships ASA (MPZZF) Q3 2026 Earnings Call Transcript",
-      "title_ko": "MPC Container Ships ASA (MPZZF) 2026년 3분기 실적 발표 전화 회의 기록",
-      "snippet": "MPC Container Ships ASA (MPZZF) Q3 2026 Earnings Call November 25, 2026 2:00 AM ESTCompany ParticipantsConstantin Baack - Chief Executive OfficerMoritz...",
-      "snippet_ko": "MPC Container Ships ASA (MPZZF) 2026년 3분기 실적 발표 컨퍼런스 콜, 2026년 11월 25일 오전 2:00 (미국 동부 표준시) 회사 참가자 콘스탄틴 바크(Constantin Baack) - 최고경영자(CEO) 모리츠...",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971865-mpc-container-ships-asa-mpzzf-q3-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-11-25T13:01:22.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Nasdaq Composite 23,106: First Death Cross Since April 2025",
+      "title_ko": "나스닥 종합지수 23,106: 2025년 4월 이후 첫 데스 크로스",
+      "snippet": "The Nasdaq Composite closed at 23,106.43, is down for 2026 and has formed a death cross. What followed the last four, plus retail sales. Bull 24,063, bear 22,618.",
+      "snippet_ko": "나스닥 종합지수는 23,106.43으로 장을 마감했으며, 2026년 들어 하락세를 보이고 있고 데스 크로스가 형성되었습니다. 지난 4번의 움직임에 이어 소매 판매 지표가 발표되었습니다. 강세선 24,063, 약세선 22,618.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.0599,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-composite-23106-wednesday-first-death-cross-since-april-2025-bull-24063-bear-22618/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T13:35:25.000000Z"
+    },
+    {
+      "title": "Nuclear Power Plant Cost: Model Price, Bill and Power Price",
+      "title_ko": "원자력 발전소 비용: 모델 가격, 청구액 및 전력 가격",
+      "snippet": "What a nuclear power plant costs: EIA's US$8,255/kW model, Vogtle's estimate above US$30 billion, the SMR budget, and what uranium holders should watch.",
+      "snippet_ko": "원자력 발전소 건설 비용: EIA의 8,255달러/kW 모델, 300억 달러를 상회하는 보글(Vogtle) 발전소 추정 비용, 소형 원자로(SMR) 예산, 그리고 우라늄 보유자들이 주목해야 할 점.",
+      "symbol": "BWXT",
+      "sentiment_score": -0.1541,
+      "source": "equedia.com",
+      "url": "https://equedia.com/nuclear-power-plant-cost",
+      "cross_verified": true,
+      "published_at": "2026-12-16T13:30:17.000000Z"
+    },
+    {
+      "title": "Wall Street Breakfast Podcast: Nvidia Shares Fall 51% From Peak",
+      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: 엔비디아 주가, 최고치 대비 51% 하락",
+      "snippet": "Listen below or on the go on Apple Podcasts and Spotify! Nvidia shares are down 51% from their peak as scrutiny of CEO Jensen Huang deepens.",
+      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요! 젠슨 황 CEO에 대한 비판이 거세지면서 엔비디아 주가는 최고점 대비 51% 하락했습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.0742,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978268-wall-street-breakfast-podcast-nvidia-shares-fall-51-percent-from-peak",
+      "cross_verified": true,
+      "published_at": "2026-12-16T13:25:00.000000Z"
+    },
+    {
+      "title": "SpaceX Stock $149: 6 Straight Gains, Flight 16 Licensed",
+      "title_ko": "스페이스X 주가 149달러: 6일 연속 상승, 16차 비행 허가 획득",
+      "snippet": "SPCX closed at $149.25, up 16.4% in six sessions, and the FAA has licensed Starship Flight 16 for Sunday. What it means for holders. Bull $159, bear $139.",
+      "snippet_ko": "SPCX는 149.25달러에 장을 마감하며 6거래일 동안 16.4% 상승했고, 미국 연방항공청(FAA)은 일요일 예정된 스타십 16호 비행에 대한 허가를 승인했습니다. 이는 보유자들에게 어떤 의미일까요? 강세 전망 159달러, 약세 전망 139달러.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4381,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T13:35:17.000000Z"
+    },
+    {
+      "title": "MU Stock $779: Chip Rally One Day Before Q1 Results",
+      "title_ko": "MU 주가 779달러: 1분기 실적 발표 하루 전 반도체주 상승세",
+      "snippet": "MU stock is up about 4.8% before the open, one day before Micron's Q1 results. Options estimates, the last eight reactions, bull $806, bear $738.",
+      "snippet_ko": "마이크론(MU) 주가는 1분기 실적 발표를 하루 앞둔 가운데, 장 개시 전 약 4.8% 상승했다. 옵션 시장 예상치는 최근 8차례의 반응 패턴을 바탕으로 강세론자 806달러, 약세론자 738달러로 나타났다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1069,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-779-wednesday-chip-rally-one-day-before-q1-results-bull-806-bear-738/",
+      "cross_verified": true,
+      "published_at": "2026-12-16T13:35:10.000000Z"
+    },
     {
       "title": "Mercor Breach Reportedly Hits OpenAI, Google Data; Google Halts Work (GOOG)",
       "title_ko": "메르코르(Mercor) 해킹 사건, 오픈AI·구글 데이터 유출로 알려짐… 구글, 업무 중단 (GOOG)",
@@ -2343,66 +2403,6 @@
       "url": "https://seekingalpha.com/article/4975111-what-moved-markets-this-week",
       "cross_verified": true,
       "published_at": "2026-12-05T11:39:46.000000Z"
-    },
-    {
-      "title": "GOOGL: YouTube Ends Subscription Payouts for Fully AI-Generated Music",
-      "title_ko": "GOOGL: 유튜브, AI로 완전히 생성된 음악에 대한 구독 수익 지급 중단",
-      "snippet": "YouTube, the video platform owned by Alphabet (GOOGL), said it will stop sharing subscription revenue from music that is entirely generate",
-      "snippet_ko": "알파벳(GOOGL)이 소유한 동영상 플랫폼 유튜브는 전적으로 생성된 음악에 대한 구독 수익 분배를 중단하겠다고 밝혔다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3862,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241406/googl-youtube-ends-subscription-payouts-for-fully-aigenerated-music",
-      "cross_verified": true,
-      "published_at": "2026-12-05T06:50:33.000000Z"
-    },
-    {
-      "title": "Nvidia Stock $138.81: First Late 10-Q Since 2006, Due Dec 9",
-      "title_ko": "엔비디아 주가 138.81달러: 2006년 이후 처음으로 10-Q 보고서 제출이 지연, 12월 9일 마감",
-      "snippet": "Updated 5 December 2026. Nvidia (NASDAQ: NVDA) closed at $138.81 on Friday 4 December, down 7.81 percent, as reports spread that it would miss the deadline",
-      "snippet_ko": "2026년 12월 5일 업데이트. 엔비디아(나스닥: NVDA)는 12월 4일 금요일, 마감 시점에 138.81달러를 기록하며 7.81% 하락했는데, 이는 마감 기한을 지키지 못할 것이라는 보도가 확산되면서 발생한 것이다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1987,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/nvidia-nvda-stock-138-saturday-after-late-10-q-filing-material-weakness-bull-151-bear-125/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T06:51:02.000000Z"
-    },
-    {
-      "title": "America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's \"Treasury-Equity Substitution Trap\"",
-      "title_ko": "미국의 ‘과도한 특권’이 이제 나스닥에 걸린 내기가 되었다: 크레디 아그리콜의 “국채-주식 대체 함정” 속으로",
-      "snippet": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-      "snippet_ko": "ZeroHedge - 시간이 충분히 길어지면, 모든 사람의 생존율은 0으로 떨어진다",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3247,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/americas-exorbitant-privilege-now-bet-nasdaq-inside-credit-agricoles-treasury-equity",
-      "cross_verified": true,
-      "published_at": "2026-12-05T01:00:00.000000Z"
-    },
-    {
-      "title": "Amazon (AMZN) Completes $13 Billion Convertible Senior Notes Offering",
-      "title_ko": "아마존(AMZN), 130억 달러 규모의 전환형 선순위 채권 발행 완료",
-      "snippet": "Amazon.com, Inc. (AMZN) announced the completion of its previously announced private unregistered offering of $13 billion aggregate principal amount of…",
-      "snippet_ko": "Amazon.com, Inc. (AMZN)는 앞서 발표한 총 원금 130억 달러 규모의 비공개 미등록 사모 발행이 완료되었다고 발표했습니다…",
-      "symbol": "AMZN",
-      "sentiment_score": 0.0,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241033/amazon-amzn-completes-13-billion-convertible-senior-notes-offering",
-      "cross_verified": true,
-      "published_at": "2026-12-05T00:30:07.000000Z"
-    },
-    {
-      "title": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
-      "title_ko": "알파벳: 시장은 여전히 더 이상 존재하지 않는 검색 기업으로 이 회사를 평가하고 있다",
-      "snippet": "Alphabet Inc.'s Cloud revenue rose 103% in Q3, with a $561B backlog, while Search revenue growth slowed to 12% and spending turned free cash flow negative.",
-      "snippet_ko": "알파벳(Alphabet Inc.)의 3분기 클라우드 매출은 103% 증가했으며, 미수주액은 5,610억 달러를 기록했지만, 검색 부문 매출 성장률은 12%로 둔화되었고, 지출로 인해 자유 현금 흐름이 마이너스로 전환되었다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.4059,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
-      "cross_verified": true,
-      "published_at": "2026-12-04T23:28:43.000000Z"
     }
   ]
 }
