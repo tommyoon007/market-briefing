@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-16T22:58:25.301211+00:00",
+  "updated_at": "2026-12-17T05:25:58.994406+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Indian IT stocks outperform Asian peers by widest margin since 2000; Accenture results in focus",
+      "title_ko": "인도 IT주, 2000년 이후 가장 큰 격차로 아시아 동종 업종주보다 우수한 실적 기록…액센츄어 실적에 이목 집중",
+      "snippet": "Indian IT stocks surge for biggest quarterly outperformance since 2000; Accenture results could signpost demand and rally sustainability.",
+      "snippet_ko": "인도 IT주, 2000년 이후 최대 분기별 초과수익률 기록하며 급등… 액센츄어의 실적은 수요 동향과 상승세의 지속 가능성을 가늠해 줄 수 있다.",
+      "symbol": "",
+      "sentiment_score": 0.1981,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/indian-it-stocks-set-for-biggest-quarterly-outperformance-since-2000-will-accenture-results-sustain-rally/article71825509.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-17T04:20:07.000000Z"
+    },
+    {
+      "title": "Share Buybacks Continue To Support The Bull Case For Farmers & Merchants Bancorp",
+      "title_ko": "자사주 매입이 파머스 앤 머천츠 뱅코프에 대한 강세 전망을 계속해서 뒷받침하고 있다",
+      "snippet": "The bull case for Farmers & Merchants Bancorp: Q3 EPS rose 8.3%, with a 1.20% deposit cost supporting a 4.24% net interest margin.",
+      "snippet_ko": "파머스 앤 머천츠 뱅코프(Farmers & Merchants Bancorp)에 대한 긍정적 전망: 3분기 주당순이익(EPS)이 8.3% 증가했으며, 1.20%의 예금 비용이 4.24%의 순이자마진을 뒷받침했다.",
+      "symbol": "",
+      "sentiment_score": 0.4159,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978485-share-buybacks-continue-to-support-bull-case-for-farmers-and-merchants-bancorp",
+      "cross_verified": true,
+      "published_at": "2026-12-17T04:16:59.000000Z"
+    },
     {
       "title": "HEICO Corporation (HEI) Q4 2026 Earnings Call Transcript",
       "title_ko": "HEICO Corporation (HEI) 2026년 4분기 실적 발표 전화 회의 기록",
@@ -1177,33 +1201,69 @@
       "url": "https://seekingalpha.com/news/4676908-sierra-madre-targets-1200-to-1500-tonnes-per-day-by-q3-next-year-while-advancing-30000-meter",
       "cross_verified": true,
       "published_at": "2026-11-26T19:02:25.000000Z"
-    },
-    {
-      "title": "AI stock jitters put Wall Street’s once-reliable carry trade under pressure",
-      "title_ko": "AI 관련주 변동성으로 인해 한때 안정적이었던 월가의 캐리 트레이드가 압박을 받고 있다",
-      "snippet": "Wall Street’s carry trade faces rising volatility and political risks as investors reassess returns and prepare for a more uncertain 2027.",
-      "snippet_ko": "투자자들이 수익률을 재평가하고 불확실성이 커질 것으로 예상되는 2027년을 대비함에 따라, 월스트리트의 캐리 트레이드는 변동성 확대와 정치적 위험에 직면해 있다.",
-      "symbol": "",
-      "sentiment_score": 0.3262,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/cracks-in-ai-stocks-weaken-wall-streets-once-reliable-carry-trade/article71745337.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-26T09:46:34.000000Z"
-    },
-    {
-      "title": "Invesco Small Cap Value Fund Q3 2026 Commentary",
-      "title_ko": "인베스코 소형주 가치형 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "Stock selection in IT drove much of the fund's underperformance in the third quarter due to weakness across semiconductor holdings.",
-      "snippet_ko": "IT 부문의 종목 선정은 반도체 보유 종목 전반에 걸친 부진으로 인해 3분기 펀드의 저조한 성과에 큰 영향을 미쳤다.",
-      "symbol": "",
-      "sentiment_score": 0.2247,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972202-invesco-small-cap-value-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-11-26T09:20:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Elon Musk denies report of SpaceX-Broadcom AI chip development plans",
+      "title_ko": "일론 머스크, 스페이스X와 브로드컴의 AI 칩 개발 계획 보도 부인",
+      "snippet": "Broadcom shares trimmed gains to 0.9% in overnight trading session from about 1.3% before the denial. SpaceX maintained its gain of about 0.7%",
+      "snippet_ko": "브로드컴 주가는 부인 발표 전 약 1.3%였던 상승폭이 야간 거래 세션에서 0.9%로 축소되었다. 스페이스X는 약 0.7%의 상승폭을 유지했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3538,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/elon-musk-denies-report-of-spacex-broadcom-ai-chip-development-plans-126121700176_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-17T04:02:50.000000Z"
+    },
+    {
+      "title": "Nvidia (NVDA) Shares Rebound as CEO Conduct Probes and Chip Export Concerns Grow",
+      "title_ko": "엔비디아(NVDA) 주가, CEO에 대한 조사 진행 및 반도체 수출 우려 고조 속 반등",
+      "snippet": "NVIDIA Corp (NASDAQ: NVDA) shares rose 3.4% to $123.28, but the chipmaker remains under pressure from a widening set of investigations int",
+      "snippet_ko": "엔비디아(NVIDIA Corp, 나스닥: NVDA) 주가는 3.4% 상승한 123.28달러를 기록했으나, 이 반도체 제조사는 확대되고 있는 일련의 조사로 인해 여전히 압박을 받고 있다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.0367,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9260688/nvidia-nvda-shares-rebound-as-ceo-conduct-probes-and-chip-export-concerns-grow",
+      "cross_verified": true,
+      "published_at": "2026-12-17T01:11:35.000000Z"
+    },
+    {
+      "title": "Asia Markets Rise as Australian Unemployment Dips to 4.8%; Luxury Retailers Pivot Amid Chinese Spending Slump",
+      "title_ko": "호주 실업률이 4.8%로 하락하며 아시아 증시 상승… 중국 소비 위축 속 명품 소매업체들 사업 방향 전환",
+      "snippet": "The Australian labor market delivered a complex set of data for November, with the unemployment rate dropping to 4.8%, down from 4.9% in the previous month.",
+      "snippet_ko": "호주 노동시장은 11월 들어 복합적인 지표를 보였으며, 실업률은 전월의 4.9%에서 4.8%로 하락했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.2023,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/asia-markets-rise-as-australian-unemployment-dips-to-4-8-luxury-retailers-pivot-amid-chinese-spending-slump/76376/",
+      "cross_verified": true,
+      "published_at": "2026-12-17T00:38:24.000000Z"
+    },
+    {
+      "title": "Where to invest in 2027? Arun Poddar favours banks, pharma, capital goods and defence - The Economic Times",
+      "title_ko": "2027년에는 어디에 투자해야 할까? 아룬 포다르는 은행, 제약, 자본재, 방위 산업을 선호한다 - 더 이코노믹 타임즈",
+      "snippet": "In this edition of ETMarkets Smart Talk, we speak with Arun Poddar, CEO, Choice International Limited, about his market outlook for 2027, why he favours banking, pharmaceuticals, capital goods and defence, and how investors should approach equities, fixed income and gold in an evolving market environment. We also discuss the biggest investment mistakes of 2026, the outlook for foreign investor flows, and how investors can position their portfolios for the opportunities and risks ahead.",
+      "snippet_ko": "이번 ETMarkets Smart Talk에서는 Choice International Limited의 CEO인 아룬 포다르(Arun Poddar) 씨와 함께 2027년 시장 전망, 그가 은행, 제약, 자본재 및 방위 산업을 선호하는 이유, 그리고 변화하는 시장 환경에서 투자자들이 주식, 채권 및 금에 어떻게 접근해야 하는지에 대해 이야기를 나눕니다. 또한 2026년의 가장 큰 투자 실수, 외국인 투자 자금 유입 전망, 그리고 투자자들이 다가올 기회와 위험에 대비해 포트폴리오를 어떻게 구성해야 하는지에 대해서도 논의합니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2375,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-where-to-invest-in-2027-arun-poddar-favours-banks-pharma-capital-goods-and-defence/articleshow/136795396.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-17T03:30:00.000000Z"
+    },
+    {
+      "title": "AI helped the economy weather 2026. Next year could be different.",
+      "title_ko": "AI 덕분에 경제는 2026년을 무사히 넘길 수 있었다. 내년에는 상황이 달라질 수도 있다.",
+      "snippet": "Artificial intelligence businesses have provided the economy a big economic boost this year. In 2027, can the technology deliver on its promise?",
+      "snippet_ko": "올해 인공지능 관련 기업들은 경제에 큰 활력을 불어넣었습니다. 2027년이 되면 이 기술이 기대에 부응할 수 있을까요?",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1509,
+      "source": "csmonitor.com",
+      "url": "https://www.csmonitor.com/Business/2026/1216/ai-economy-growth-layoffs-2027?icid=rss",
+      "cross_verified": true,
+      "published_at": "2026-12-16T22:12:36.000000Z"
+    },
     {
       "title": "Market Open: Cautious opening forecast for ASX after US recovery",
       "title_ko": "시장 개장: 미국 증시 반등에 힘입어 ASX, 신중한 출발 전망",
@@ -2343,66 +2403,6 @@
       "url": "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/",
       "cross_verified": true,
       "published_at": "2026-12-06T02:51:08.000000Z"
-    },
-    {
-      "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-      "title_ko": "유능한 투자자 자문사인 ROSEN, 알파벳(Alphabet Inc.) 투자자들에게 증권 집단소송에 대비해 변호사를 선임할 것을 권고 - GOOGL, GOOG, GOOGM, GOOGN",
-      "snippet": "New York, New York--(Newsfile Corp. - December 5, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit...",
-      "snippet_ko": "뉴욕, 뉴욕--(Newsfile Corp. - 2026년 12월 5일) - 배경: 글로벌 투자자 권리 전문 로펌인 로젠 로펌(Rosen Law Firm)이 집단 소송을 제기한다고 발표했습니다...",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.2809,
-      "source": "markets.businessinsider.com",
-      "url": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-      "cross_verified": true,
-      "published_at": "2026-12-05T18:19:00.000000Z"
-    },
-    {
-      "title": "Weekend Market Report: Four Days of Gains, One Bad Headline, and We’re Back to Square One",
-      "title_ko": "주말 시장 보고서: 4일 연속 상승, 악재 한 건, 그리고 다시 원점으로",
-      "snippet": "The Week in One Sentence For four days, the bulls had the ball. SPY climbed above 739 by midweek, chips ran hard, and the AI trade looked like it was healing from November's beating. Then the Wall Street Journal published a story about OpenAI's revenue Thursday night, and by…",
-      "snippet_ko": "한 문장으로 보는 이번 주: 4일 동안 강세장이 주도권을 쥐고 있었습니다. SPY는 주중 중반에 739를 넘어섰고, 주식 시장은 활기를 띠었으며, AI 관련 종목들은 지난 11월의 타격에서 회복되는 듯 보였습니다. 그러다 목요일 밤 《월스트리트저널》이 OpenAI의 매출에 관한 기사를 보도했고, 그 결과…",
-      "symbol": "AVGO",
-      "sentiment_score": 0.206,
-      "source": "upsidetrader.com",
-      "url": "https://www.upsidetrader.com/2026/12/05/weekend-market-report-four-days-of-gains-one-bad-headline-and-were-back-to-square-one/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T20:27:22.000000Z"
-    },
-    {
-      "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
-      "title_ko": "내부자 거래: 알파벳, 코노코필립스, 테이크투 인터랙티브 등 주목할 만한 기업들",
-      "snippet": "This week, insider trades were seen across firms, including Alphabet (GOOGL), ConocoPhillips (COP) and Take-Two Interactive Software (TTWO). The following transactions took place between November 30 and December 4.",
-      "snippet_ko": "이번 주에는 알파벳(GOOGL), 코노코필립스(COP), 테이크투 인터랙티브 소프트웨어(TTWO)를 비롯한 여러 기업에서 내부자 거래가 포착되었습니다. 다음 거래들은 11월 30일부터 12월 4일 사이에 이루어졌습니다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.148,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names",
-      "cross_verified": true,
-      "published_at": "2026-12-05T16:03:00.000000Z"
-    },
-    {
-      "title": "India has been a great story for the last few years: Coca-Cola Global CFO",
-      "title_ko": "지난 몇 년간 인도는 놀라운 성공 스토리를 써 내려왔습니다: 코카콜라 글로벌 최고재무책임자(CFO)",
-      "snippet": "Coca-Cola highlights India’s growth, competitive market, and HCCH IPO progress, emphasizing ₹10-pack strategy and franchise expansion.",
-      "snippet_ko": "코카콜라는 인도의 성장세와 경쟁이 치열한 시장, HCCH의 기업공개(IPO) 진행 상황을 강조하며, ₹10 팩 전략과 프랜차이즈 확장에 중점을 두고 있다.",
-      "symbol": "KO",
-      "sentiment_score": 0.4404,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/companies/india-has-been-a-great-story-for-the-last-few-years-coca-cola-global-cfo/article71781276.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-05T16:00:55.000000Z"
-    },
-    {
-      "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
-      "title_ko": "크립토의 파편 속에서, 월스트리트 기술 붐에 대한 경고",
-      "snippet": "Bitcoin crash highlights crypto’s security risks and AI-fueled tech volatility impacting Wall Street’s fragile digital-economy outlook.",
-      "snippet_ko": "비트코인 폭락은 암호화폐의 보안 위험과 AI로 인한 기술 시장의 변동성이 월가의 취약한 디지털 경제 전망에 미치는 영향을 여실히 드러내고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.522,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-05T16:28:35.000000Z"
     }
   ]
 }
