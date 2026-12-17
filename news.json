@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-17T12:44:20.127472+00:00",
+  "updated_at": "2026-12-17T18:53:53.420729+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "The Fintech News Network",
+      "title_ko": "핀테크 뉴스 네트워크",
+      "snippet": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets.",
+      "snippet_ko": "FF 뉴스는 결제, 인슈어테크, 트레이드테크 및 자본 시장을 다루는 핀테크 뉴스 네트워크입니다.",
+      "symbol": "",
+      "sentiment_score": 0.1779,
+      "source": "fintechf.com",
+      "url": "https://ffnews.com/news/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-ban-d87cba57",
+      "cross_verified": true,
+      "published_at": "2026-12-17T18:07:42.000000Z"
+    },
+    {
+      "title": "Alector (ALEC) Stock Rallies 12% as Neurodegeneration Pipeline Draws Renewed Interest",
+      "title_ko": "신경퇴행성 질환 파이프라인에 대한 관심이 다시 고조되면서 알렉터(ALEC) 주가가 12% 급등했다",
+      "snippet": "Alector Inc. (ALEC) rallied 12% on Thursday, trading near $3.40 after gaining about $0.37 on the day. The move came after a roughly 5% sli",
+      "snippet_ko": "알렉터(Alector Inc., ALEC)의 주가는 목요일 12% 급등하며, 당일 약 0.37달러 상승한 후 3.40달러 선에서 거래되었다. 이러한 움직임은 약 5% 하락한 뒤 나타난 것이다.",
+      "symbol": "",
+      "sentiment_score": 0.2508,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262303/alector-alec-stock-rallies-12-as-neurodegeneration-pipeline-draws-renewed-interest",
+      "cross_verified": true,
+      "published_at": "2026-12-17T18:01:03.000000Z"
+    },
+    {
+      "title": "COMPASS Pathways (CMPS) Jumps 14% on Plan to Donate COMP360 to VA",
+      "title_ko": "COMPASS Pathways(CMPS), COMP360을 미 재향군인청(VA)에 기부할 계획 발표에 주가가 14% 급등",
+      "snippet": "COMPASS Pathways (CMPS) shares rose 14% after the company announced plans to donate its COMP360 psilocybin to the U.S. Department of Veter",
+      "snippet_ko": "COMPASS Pathways(CMPS)의 주가는 회사가 자사의 COMP360 실로시빈을 미국 농무부에 기증할 계획을 발표한 후 14% 상승했다.",
+      "symbol": "",
+      "sentiment_score": 0.3037,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262255/compass-pathways-cmps-jumps-14-on-plan-to-donate-comp360-to-va",
+      "cross_verified": true,
+      "published_at": "2026-12-17T17:56:59.000000Z"
+    },
     {
       "title": "Toro Issues First Fiscal 2027 Adjusted EPS Guidance on Wednesday",
       "title_ko": "토로, 수요일 2027 회계연도 첫 조정 주당순이익(EPS) 전망치 발표",
@@ -1165,45 +1201,81 @@
       "url": "https://seekingalpha.com/article/4972520-alico-forget-earnings-focus-on-acreage",
       "cross_verified": true,
       "published_at": "2026-11-27T13:17:48.000000Z"
-    },
-    {
-      "title": "Li Auto: Revenues Turnaround In Q3, But Risks Persist",
-      "title_ko": "리오토: 3분기 매출 반등했으나 위험 요인은 여전",
-      "snippet": "Analyst rates Li Auto a Hold as revenue growth turns around and margins stay stable; weakness in China's consumer economy and EV market could derail it.",
-      "snippet_ko": "매출 성장세가 반전되고 마진이 안정적인 가운데, 애널리스트는 리오토에 대해 ‘보유(Hold)’ 등급을 부여했으나, 중국 소비 경기와 전기차 시장의 부진이 이 같은 추세를 저해할 수 있다고 지적했다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972517-li-auto-revenues-turnaround-in-q3-but-risks-persist",
-      "cross_verified": true,
-      "published_at": "2026-11-27T13:04:51.000000Z"
-    },
-    {
-      "title": "Huntington Bancshares Preferreds Rating Updates",
-      "title_ko": "헌팅턴 뱅크셰어스 우선주 신용등급 업데이트",
-      "snippet": "Huntington Bancshares Incorporated preferred HBANP is a Buy, as its 4.5% coupon suggests it could be called last, despite a lower yield than HBANM and HBANZ.",
-      "snippet_ko": "헌팅턴 뱅크셰어스(Huntington Bancshares Incorporated)의 우선주 HBANP는 매수 추천입니다. 이 종목의 4.5% 쿠폰 금리 덕분에 HBANM 및 HBANZ보다 수익률은 낮지만, 가장 마지막에 상환될 가능성이 높기 때문입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4971883-huntington-bancshares-preferreds-rating-updates",
-      "cross_verified": true,
-      "published_at": "2026-11-27T13:00:00.000000Z"
-    },
-    {
-      "title": "America's Weapons \"Cupboard\" Will Soon Be Full, Trump Says",
-      "title_ko": "트럼프, “미국의 무기 ‘창고’가 곧 가득 찰 것”이라고 말해",
-      "snippet": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-      "snippet_ko": "ZeroHedge - 시간이 충분히 길어지면, 모든 사람의 생존율은 0으로 떨어진다",
-      "symbol": "",
-      "sentiment_score": 0.4404,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/military/americas-weapons-cupboard-will-soon-be-full-trump-says-buy-beaten-down-missile-stocks",
-      "cross_verified": true,
-      "published_at": "2026-11-26T19:20:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Rumble (RUM) Stock Is Up 11.9% Today: Rides AI Stock Rally",
+      "title_ko": "럼블(RUM) 주가, 오늘 11.9% 상승: AI 관련주 상승세에 편승",
+      "snippet": "Rumble (RUM) stock is up 11.9% today, as of 11:30 a.m. ET on Thursday, Dec. 17, as AI stocks rallied, with no company-specific news. Shares of RUM Group…",
+      "snippet_ko": "12월 17일 목요일 오전 11시 30분(미국 동부 시간) 현재, 럼블(RUM) 주가는 AI 관련주들이 강세를 보이면서 기업별 특정한 소식 없이 오늘 11.9% 상승했습니다. RUM 그룹의 주가는…",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.5017,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262071/rumble-rum-stock-is-up-119-today-rides-ai-stock-rally",
+      "cross_verified": true,
+      "published_at": "2026-12-17T16:30:23.000000Z"
+    },
+    {
+      "title": "Alphabet: Negative Free Cash Flow Is A Gift",
+      "title_ko": "알파벳: 마이너스 자유 현금 흐름은 오히려 축복이다",
+      "snippet": "The bull case for Alphabet: $561 billion cloud backlog supports $200 billion in AI CapEx, with over half expected to be recognized within two years.",
+      "snippet_ko": "알파벳에 대한 낙관론: 5,610억 달러 규모의 클라우드 수주 잔고가 2,000억 달러 규모의 AI 자본지출을 뒷받침하며, 이 중 절반 이상이 향후 2년 이내에 매출로 인식될 것으로 예상된다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.493,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
+      "cross_verified": true,
+      "published_at": "2026-12-17T16:20:35.000000Z"
+    },
+    {
+      "title": "Wells Fargo Lowers INTC Price Target to $50 from $80",
+      "title_ko": "웰스 파고, INTC 목표주가 80달러에서 50달러로 하향 조정",
+      "snippet": "Wells Fargo analyst Joe Quatrochi lowered his price target on Intel Corp. (NASDAQ: INTC) to $50.00 from $80.00, a 37.5% reduction, while m",
+      "snippet_ko": "웰스 파고의 애널리스트 조 콰트로키는 인텔(NASDAQ: INTC)의 목표 주가를 80.00달러에서 50.00달러로 하향 조정했는데, 이는 37.5% 하락한 수치이며, 한편 m",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6306,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262002/wells-fargo-lowers-intc-price-target-to-50-from-80",
+      "cross_verified": true,
+      "published_at": "2026-12-17T16:00:53.000000Z"
+    },
+    {
+      "title": "Tech Sector Surge Propels Markets as Nasdaq Gains Nearly 4% Midday",
+      "title_ko": "기술주 급등에 힘입어 시장 상승세… 나스닥, 정오 기준 4% 가까이 상승",
+      "snippet": "The U.S. stock market is experiencing a powerful rally during midday trading this Thursday, December 17th, 2026. Investor sentiment has shifted into high",
+      "snippet_ko": "2026년 12월 17일 목요일 정오 거래 시간대에 미국 증시는 강력한 반등세를 보이고 있습니다. 투자 심리는 낙관적인 국면으로 전환되었으며",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1502,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-surge-propels-markets-as-nasdaq-gains-nearly-4-midday/76415/",
+      "cross_verified": true,
+      "published_at": "2026-12-17T17:07:12.000000Z"
+    },
+    {
+      "title": "Senseonics (SENS) Stock Jumps 10.2% Today",
+      "title_ko": "센소닉스(SENS) 주가, 오늘 10.2% 급등",
+      "snippet": "Senseonics (SENS) stock is up 10.2% today, as of 12:00 p.m. ET on Thursday, Dec. 17, without company-specific news as the broad market rallied. Shares…",
+      "snippet_ko": "12월 17일 목요일 오후 12시(미국 동부 시간) 현재, 센소닉스(SENS) 주가는 시장 전반의 상승세에 힘입어 회사 관련 별다른 소식 없이 오늘 10.2% 상승했다. 주가는…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0987,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262134/senseonics-sens-stock-jumps-102-today",
+      "cross_verified": true,
+      "published_at": "2026-12-17T17:00:23.000000Z"
+    },
+    {
+      "title": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
+      "title_ko": "나스닥 지수가 3% 상승하는 가운데 엔비디아, AMD, 델이 광범위한 시장 상승세를 주도했다",
+      "snippet": "Technology shares powered a broad advance across U.S. markets on Thursday, putting the Nasdaq ahead of the other major indexes. At 10:00 a.m. ET, the…",
+      "snippet_ko": "목요일 미국 증시에서는 기술주들이 상승세를 주도하며 나스닥 지수가 다른 주요 지수들을 앞질렀다. 동부 표준시 오전 10시 기준, …",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3987,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261818/nvidia-amd-and-dell-lead-broad-market-rally-as-nasdaq-climbs-3",
+      "cross_verified": true,
+      "published_at": "2026-12-17T16:30:58.000000Z"
+    },
     {
       "title": "What State Street Tech Select SPDR (XLK) Sold: Apple Leads on Dec. 15",
       "title_ko": "스테이트 스트리트 테크 셀렉트 SPDR(XLK)이 매도한 종목: 12월 15일, 애플이 선두",
@@ -2331,78 +2403,6 @@
       "url": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/",
       "cross_verified": true,
       "published_at": "2026-12-07T13:15:13.000000Z"
-    },
-    {
-      "title": "Wall Street Breakfast Podcast: AI Threat Forces Encryption Rethink",
-      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: AI 위협으로 인한 암호화 재검토",
-      "snippet": "Listen below or on the go on Apple Podcasts and SpotifyNSA weighs curbs on AI encryption research as Google and Mozilla move away from P-256.",
-      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요. 구글과 모질라가 P-256을 포기하는 가운데, NSA는 AI 암호화 연구에 대한 규제 방안을 검토하고 있습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2076,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975412-wall-street-breakfast-podcast-ai-threat-forces-encryption-rethink",
-      "cross_verified": true,
-      "published_at": "2026-12-07T13:12:00.000000Z"
-    },
-    {
-      "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
-      "title_ko": "한 AI 헤지펀드가 인텔(INTC)에서 이익을 실현했다. 반등세는 끝난 것일까?",
-      "snippet": "We recently published our list of Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 10 Stock Picks, and Intel Corporation (NASDAQ:INTC) came in at No. 9.",
-      "snippet_ko": "최근 저희는 ‘인사이드 월스트리트(Inside Wall Street)’가 선정한 가장 빠르게 성장하는 AI 헤지펀드인 ‘밸류 얼라인드 리서치 어드바이저스(Value Aligned Research Advisors)’의 주요 주식 10선 목록을 발표했는데, 인텔(NASDAQ:INTC)이 9위를 차지했습니다.",
-      "symbol": "INTC",
-      "sentiment_score": 0.4542,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/an-ai-hedge-fund-took-profits-on-intel-intc-is-the-comeback-over-1874790/",
-      "cross_verified": true,
-      "published_at": "2026-12-07T01:05:02.000000Z"
-    },
-    {
-      "title": "NVDA Slides Over 7% as Dow Drops 400 Points and Nasdaq Falls 2%",
-      "title_ko": "다우 지수가 400포인트, 나스닥 지수가 2% 하락하면서 NVDA 주가가 7% 이상 급락했다",
-      "snippet": "U.S. stocks closed lower as technology shares sold off sharply, with NVIDIA Corp (NVDA) plunging more than 7% and the Nasdaq falling over",
-      "snippet_ko": "기술주들이 급락하면서 미국 증시는 하락 마감했으며, 엔비디아(NVDA)는 7% 이상 폭락했고 나스닥 지수는",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0276,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241525/nvda-slides-over-7-as-dow-drops-400-points-and-nasdaq-falls-2",
-      "cross_verified": true,
-      "published_at": "2026-12-06T22:30:35.000000Z"
-    },
-    {
-      "title": "Market Open: Another positive start for ASX despite Wall Street collapse",
-      "title_ko": "시장 개장: 월가 폭락에도 불구하고 ASX는 또다시 상승세로 출발",
-      "snippet": "The ASX faces another positive start today after some markets finished Friday…",
-      "snippet_ko": "일부 시장이 금요일 장을 마감한 가운데, ASX는 오늘 또다시 상승세로 출발할 전망입니다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1442,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-another-positive-start-for-asx-despite-wall-street-collapse-2026-12-07/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T22:11:11.000000Z"
-    },
-    {
-      "title": "Value Options: Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
-      "title_ko": "가치 투자: 투자로 실제로 수익을 냈나요? 버핏의 햄버거 테스트",
-      "snippet": "During their recent episode of the Value Options Podcast, Travis and Carlisle discussed: Warren Buffett’s Investing Legacy: The Power of Compounding and Integrity Rising Interest Rates and Inflation:",
-      "snippet_ko": "최근 방송된 ‘Value Options 팟캐스트’에서 트래비스와 칼라일은 다음과 같은 주제를 다뤘습니다. 워런 버핏의 투자 유산: 복리의 힘과 정직성, 금리 상승과 인플레이션:",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6413,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/12/value-options-did-your-investment-actually-make-money-buffetts-hamburger-test/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T20:52:29.000000Z"
-    },
-    {
-      "title": "Nasdaq 100 Week Ahead: Fed Wednesday, Nvidia’s Late 10-Q and Broadcom’s Results",
-      "title_ko": "나스닥 100, 이번 주 전망: 수요일 연준 회의, 엔비디아의 10-Q 보고서 지연 제출 및 브로드컴 실적 발표",
-      "snippet": "Nasdaq-100 futures will provide an early indication of sentiment when trading resumes ahead of Monday's session, although Wednesday's announcements could",
-      "snippet_ko": "나스닥-100 선물은 월요일 장 개시를 앞두고 거래가 재개될 때 시장 심리를 가늠할 수 있는 초기 지표가 될 것이지만, 수요일의 발표 내용은",
-      "symbol": "AVGO",
-      "sentiment_score": 0.303,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T18:46:33.000000Z"
     }
   ]
 }
