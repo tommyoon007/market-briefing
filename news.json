@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-17T05:25:58.994406+00:00",
+  "updated_at": "2026-12-17T12:44:20.127472+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Toro Issues First Fiscal 2027 Adjusted EPS Guidance on Wednesday",
+      "title_ko": "토로, 수요일 2027 회계연도 첫 조정 주당순이익(EPS) 전망치 발표",
+      "snippet": "The Toro Co (TTC) on Wednesday guided fiscal 2027 adjusted EPS to $4.90 to $5.20, the first guidance for that period. The company did not provide a prior…",
+      "snippet_ko": "토로(TTC)는 수요일 2027 회계연도 조정 주당순이익(EPS) 전망치를 4.90달러에서 5.20달러로 제시했으며, 이는 해당 기간에 대한 첫 번째 전망치다. 회사는 이전에…",
+      "symbol": "",
+      "sentiment_score": 0.3125,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261323/toro-issues-first-fiscal-2027-adjusted-eps-guidance-on-wednesday",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:30:12.000000Z"
+    },
+    {
+      "title": "Array Digital (AD) Holder Urges Strategic Review After $1.5B Verizon Spectrum Sale",
+      "title_ko": "Array Digital(AD) 지분 보유사, 버라이즌에 15억 달러 규모 주파수 매각 후 전략적 재검토 촉구",
+      "snippet": "A major shareholder of Array Digital Infrastructure Inc. (AD) pressed the board to pursue a long-term strategy for public shareholders aft",
+      "snippet_ko": "Array Digital Infrastructure Inc. (AD)의 한 대주주는 이사회에 일반 주주들을 위한 장기 전략을 추진할 것을 촉구했다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261318/array-digital-ad-holder-urges-strategic-review-after-15b-verizon-spectrum-sale",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:25:28.000000Z"
+    },
     {
       "title": "Indian IT stocks outperform Asian peers by widest margin since 2000; Accenture results in focus",
       "title_ko": "인도 IT주, 2000년 이후 가장 큰 격차로 아시아 동종 업종주보다 우수한 실적 기록…액센츄어 실적에 이목 집중",
@@ -1177,33 +1201,81 @@
       "url": "https://www.zerohedge.com/military/americas-weapons-cupboard-will-soon-be-full-trump-says-buy-beaten-down-missile-stocks",
       "cross_verified": true,
       "published_at": "2026-11-26T19:20:00.000000Z"
-    },
-    {
-      "title": "U.S. Markets Pause for Thanksgiving Holiday as Investors Eye December Catalysts",
-      "title_ko": "투자자들이 12월의 주요 변수들을 주시하는 가운데, 미국 증시는 추수감사절 연휴를 맞아 휴장한다",
-      "snippet": "U.S. equity markets are closed today, Thursday, November 26th, 2026, in observance of the Thanksgiving Day holiday. There is no regular trading session at the",
-      "snippet_ko": "2026년 11월 26일 목요일, 미국 주식 시장은 추수감사절 휴일을 맞아 휴장합니다. 이날은 정규 거래 세션이 없으며,",
-      "symbol": "",
-      "sentiment_score": 0.3365,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/u-s-markets-pause-for-thanksgiving-holiday-as-investors-eye-december-catalysts/75329/",
-      "cross_verified": true,
-      "published_at": "2026-11-26T19:07:07.000000Z"
-    },
-    {
-      "title": "Sierra Madre targets 1,200 to 1,500 tonnes per day by Q3 next year while advancing 30,000-meter East District drilling",
-      "title_ko": "시에라 마드레는 내년 3분기까지 일일 1,200~1,500톤 생산을 목표로 하는 한편, 30,000미터 규모의 이스트 지구 시추 작업을 진행 중이다.",
-      "snippet": "Sierra Madre Gold and Silver milled nearly 51,000 tonnes in Q3, cut cash costs 15%, and targets 1,200-1,500 tonnes per day by Q3 2027.",
-      "snippet_ko": "시에라 마드레 골드 앤 실버는 3분기에 약 51,000톤을 제련했으며, 현금 비용을 15% 절감했고, 2027년 3분기까지 일일 1,200~1,500톤 생산을 목표로 하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.5719,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4676908-sierra-madre-targets-1200-to-1500-tonnes-per-day-by-q3-next-year-while-advancing-30000-meter",
-      "cross_verified": true,
-      "published_at": "2026-11-26T19:02:25.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "What State Street Tech Select SPDR (XLK) Sold: Apple Leads on Dec. 15",
+      "title_ko": "스테이트 스트리트 테크 셀렉트 SPDR(XLK)이 매도한 종목: 12월 15일, 애플이 선두",
+      "snippet": "State Street Technology Select Sector SPDR ETF (XLK) extended a run of one-sided ETF activity, with no positions increased and all 76 decreased in…",
+      "snippet_ko": "스테이트 스트리트 테크놀로지 셀렉트 섹터 SPDR ETF(XLK)는 포지션을 늘린 종목이 하나도 없고, 76개 종목 전부가 감소하는 등 일방적인 ETF 흐름이 이어졌습니다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.4446,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261308/what-state-street-tech-select-spdr-xlk-sold-apple-leads-on-dec-15",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:05:08.000000Z"
+    },
+    {
+      "title": "ProShares UltraPro QQQ (TQQQ) Adds Apple and Microsoft on Dec. 15",
+      "title_ko": "ProShares UltraPro QQQ(TQQQ), 12월 15일 애플과 마이크로소프트 편입",
+      "snippet": "ProShares UltraPro QQQ (TQQQ) was the sole fund in Tuesday's session's ETF activity, buying $202.4 million in stocks and selling nothing. The fund…",
+      "snippet_ko": "ProShares UltraPro QQQ(TQQQ)는 화요일 장중 ETF 거래에서 유일하게 움직임을 보인 펀드로, 2억 240만 달러 상당의 주식을 매수하고 매도는 전혀 하지 않았다. 이 펀드는…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.4097,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261307/proshares-ultrapro-qqq-tqqq-adds-apple-and-microsoft-on-dec-15",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:05:00.000000Z"
+    },
+    {
+      "title": "iShares Russell 1000 Value ETF (IWD) Sells Amazon and Apple on Tuesday",
+      "title_ko": "iShares 러셀 1000 밸류 ETF(IWD), 화요일 아마존과 애플 지분 매각",
+      "snippet": "IShares Russell 1000 Value ETF (IWD) recorded $329.0 million in gross ETF activity in Tuesday's session, with net selling of $314.8 million against $80.21…",
+      "snippet_ko": "iShares 러셀 1000 밸류 ETF(IWD)는 화요일 장에서 총 3억 2,900만 달러의 ETF 거래량을 기록했으며, 8,021달러에 대한 순매도액은 3억 1,480만 달러를 기록했습니다…",
+      "symbol": "AMZN",
+      "sentiment_score": 0.4146,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261299/ishares-russell-1000-value-etf-iwd-sells-amazon-and-apple-on-tuesday",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:04:17.000000Z"
+    },
+    {
+      "title": "Tech Surge and Crypto Rally Propel Markets Higher Amid Semiconductor Strength",
+      "title_ko": "반도체 호조에 힘입어 기술주 급등과 암호화폐 상승세가 시장 상승을 견인하고 있다",
+      "snippet": "The U.S. stock market is showing robust gains this Thursday, December 17th, 2026, as a powerful rally in the technology and semiconductor sectors provides a",
+      "snippet_ko": "2026년 12월 17일 목요일, 미국 증시는 기술주와 반도체 부문의 강력한 반등에 힘입어 견조한 상승세를 보이고 있습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4192,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-surge-and-crypto-rally-propel-markets-higher-amid-semiconductor-strength/76394/",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:07:14.000000Z"
+    },
+    {
+      "title": "State Street Financial Select SPDR (XLF) Buys $25.3 Million More BRK.B on Dec. 15",
+      "title_ko": "스테이트 스트리트 파이낸셜 셀렉트 SPDR(XLF), 12월 15일 BRK.B를 2,530만 달러어치 추가 매수",
+      "snippet": "ETF activity was one-sided on Tuesday: State Street Financial Select Sector SPDR ETF (XLF) was among the funds buying, with 77 positions increased and…",
+      "snippet_ko": "화요일 ETF 거래는 일방적인 양상을 보였습니다. 스테이트 스트리트 파이낸셜 셀렉트 섹터 SPDR ETF(XLF)는 매수세를 보인 펀드 중 하나로, 77건의 포지션이 증가했으며…",
+      "symbol": "V",
+      "sentiment_score": 0.4109,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261309/state-street-financial-select-spdr-xlf-buys-253-million-more-brkb-on-dec-15",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:05:13.000000Z"
+    },
+    {
+      "title": "ETF Activity: IVV Leads With $7.66 Billion Inflow on Dec. 15",
+      "title_ko": "ETF 동향: 12월 15일, IVV가 76억 6천만 달러의 자금 유입으로 선두를 달렸다",
+      "snippet": "ETF activity was positive on Tuesday, with 409 ETFs reporting and a net estimated flow of $12.66 billion. IVV drew the largest estimated inflow at $7.66…",
+      "snippet_ko": "화요일 ETF 시장은 긍정적인 흐름을 보였으며, 409개 ETF가 실적을 보고했고 순유입액은 126억 6천만 달러로 추정되었습니다. IVV는 76억 6천만 달러로 가장 큰 추정 유입액을 기록했습니다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5712,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9261248/etf-activity-ivv-leads-with-766-billion-inflow-on-dec-15",
+      "cross_verified": true,
+      "published_at": "2026-12-17T11:00:11.000000Z"
+    },
     {
       "title": "Elon Musk denies report of SpaceX-Broadcom AI chip development plans",
       "title_ko": "일론 머스크, 스페이스X와 브로드컴의 AI 칩 개발 계획 보도 부인",
@@ -2331,78 +2403,6 @@
       "url": "https://financefeeds.com/nasdaq-100-week-ahead-fed-wednesday-nvidias-late-10-q-and-broadcoms-results/",
       "cross_verified": true,
       "published_at": "2026-12-06T18:46:33.000000Z"
-    },
-    {
-      "title": "Palantir Stock Falls 2.1% to $178: $20.4M Insider Sales",
-      "title_ko": "팔란티어 주가 2.1% 하락해 178달러 기록: 내부자 매도액 2,040만 달러",
-      "snippet": "Palantir closed at $177.92, down 2.12%, as AI stocks sank and Nvidia lost 7.8%. Inside the $20.4M of insider sales and a Seeking Alpha downgrade.",
-      "snippet_ko": "AI 관련주들이 하락세를 보이고 엔비디아가 7.8% 하락한 가운데, 팔란티어는 2.12% 하락한 177.92달러에 장을 마감했다. 내부자 매도액 2,040만 달러와 시킹 알파의 등급 하향 조정에 대한 소식도 전해졌다.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.277,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/palantir-stock-falls-2-1-to-178-amid-ai-sell-off-and-downgrade/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T17:01:09.000000Z"
-    },
-    {
-      "title": "Warren Buffett bought 5% of Disney in 1966 and sold too soon. He later helped it buy ABC and ESPN",
-      "title_ko": "워런 버핏은 1966년에 디즈니 지분 5%를 매입했으나 너무 일찍 매도했다. 이후 그는 디즈니가 ABC와 ESPN을 인수하는 데 힘을 보탰다.",
-      "snippet": "Warren Buffett saw Disney as a bargain in 1966, sold early, then returned as a seller when Disney paid $19 billion for Capital Cities/ABC and ESPN.",
-      "snippet_ko": "워런 버핏은 1966년 디즈니 주식을 저평가된 기회로 보고 매수했다가 조기에 매도했고, 이후 디즈니가 캐피털 시티즈/ABC와 ESPN을 190억 달러에 인수했을 때 다시 매도자로 돌아왔다.",
-      "symbol": "DIS",
-      "sentiment_score": -0.0903,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/12/06/warren-buffett-disney-stake-capital-cities-abc/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T11:08:00.000000Z"
-    },
-    {
-      "title": "MU Stock $727.08: Fed and Broadcom Both on Wednesday",
-      "title_ko": "MU 주가 727.08달러: 연방준비제도(Fed)와 브로드컴, 모두 수요일",
-      "snippet": "Micron closed at $727.08, up 12.4% on the week. The Fed and Broadcom's results both land Wednesday 9 Dec, before MU reports 17 Dec. Bull $761, bear $690.",
-      "snippet_ko": "마이크론은 주간 12.4% 상승한 727.08달러에 장을 마감했다. 연방준비제도(Fed)와 브로드컴의 실적 발표는 모두 12월 9일 수요일에 예정되어 있으며, MU의 실적 발표는 12월 17일에 있을 예정이다. 강세 전망가는 761달러, 약세 전망가는 690달러다.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.0293,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/micron-mu-stock-727-sunday-fed-and-broadcom-results-wednesday-bull-761-bear-690/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T06:51:43.000000Z"
-    },
-    {
-      "title": "Apple fans wish company went further with new Product(RED) line",
-      "title_ko": "애플 팬들은 회사가 새로운 Product(RED) 라인을 더 확장했으면 좋겠다고 바란다",
-      "snippet": "Apple revives Product(RED) with subtler red editions amid dwindling AIDS funding, sparking praise and criticisms from fans.",
-      "snippet_ko": "에이즈 지원 자금이 줄어들고 있는 가운데, 애플이 좀 더 은은한 붉은색 에디션을 선보이며 ‘Product(RED)’를 부활시켰고, 이에 팬들로부터 찬사와 비판이 엇갈리고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2368,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-06T04:45:49.000000Z"
-    },
-    {
-      "title": "CoreWeave (CRWV): $4.3B Delayed Draw Term Loan Fuels AI Compute Expansion",
-      "title_ko": "CoreWeave (CRWV): 43억 달러 규모의 지연 인출형 기간 대출, AI 컴퓨팅 확장 가속화",
-      "snippet": "CoreWeave Inc. (NASDAQ: CRWV) secured a $4.3 billion delayed draw term loan to meet demand from contracted customers and fund further expa",
-      "snippet_ko": "CoreWeave Inc. (나스닥: CRWV)는 계약 고객들의 수요를 충족하고 추가 확장에 필요한 자금을 조달하기 위해 43억 달러 규모의 지연 인출형 기간 대출을 확보했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6597,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241460/coreweave-crwv-43b-delayed-draw-term-loan-fuels-ai-compute-expansion",
-      "cross_verified": true,
-      "published_at": "2026-12-06T06:52:45.000000Z"
-    },
-    {
-      "title": "Global Risk Monitor: Week in Review – December 4",
-      "title_ko": "글로벌 리스크 모니터: 주간 리뷰 – 12월 4일",
-      "snippet": "Bitcoin Crashes: Is Santa Bringing a Margin Call? Global Macro Monitor | The Week Ahead | December 6, 2026 Wall Street may be dreaming of a Santa Claus rally, but Bitcoin is delivering a rather different Christmas message this weekend. Bitcoin plunged below $42,000 on Saturday, touching approximately $40,800 before recovering toward $45,000. Concerns over…",
-      "snippet_ko": "비트코인 폭락: 산타가 마진 콜을 가져올까? 글로벌 매크로 모니터 | 이번 주 전망 | 2026년 12월 6일 월스트리트는 ‘산타클로스 랠리’를 꿈꾸고 있을지 모르지만, 비트코인은 이번 주말 다소 다른 크리스마스 메시지를 전하고 있다. 비트코인은 토요일 42,000달러 아래로 급락해 약 40,800달러까지 떨어졌다가 45,000달러 선으로 반등했다. …에 대한 우려로 인해…",
-      "symbol": "NVDA",
-      "sentiment_score": -0.3992,
-      "source": "global-macro-monitor.com",
-      "url": "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T02:51:08.000000Z"
     }
   ]
 }
