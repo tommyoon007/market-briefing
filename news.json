@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17T18:53:53.420729+00:00",
+  "updated_at": "2026-12-17T23:28:42.723556+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Micron Q1: Another Solid Report",
+      "title_ko": "마이크론 1분기 실적: 또 한 번의 견실한 실적 발표",
+      "snippet": "Micron Technology is rated a Buy, as the fiscal Q1 revenue and earnings beat on pricing power, with record results expected and share buybacks underway.",
+      "snippet_ko": "마이크론 테크놀로지는 가격 결정력을 바탕으로 1분기 매출과 이익이 시장 예상을 상회했으며, 사상 최대 실적이 예상되고 자사주 매입이 진행 중이어서 ‘매수’ 등급을 받았다.",
+      "symbol": "",
+      "sentiment_score": 0.7003,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978798-micron-q1-another-solid-report",
+      "cross_verified": true,
+      "published_at": "2026-12-17T22:45:16.000000Z"
+    },
     {
       "title": "The Fintech News Network",
       "title_ko": "핀테크 뉴스 네트워크",
@@ -1189,21 +1201,57 @@
       "url": "https://seekingalpha.com/article/4972642-costco-id-rather-spend-1000-on-black-friday-than-buy-its-stock",
       "cross_verified": true,
       "published_at": "2026-11-27T20:04:18.000000Z"
-    },
-    {
-      "title": "Alico: Forget The Earnings, Focus On The Acreage",
-      "title_ko": "알리코: 실적은 잊고, 경작 면적에 주목하라",
-      "snippet": "Alico (ALCO) stock is a buy, as land sales support a $47.13-per-share valuation, or 26.4% upside, without assuming tremendous development success.",
-      "snippet_ko": "Alico(ALCO) 주식은 매수할 만한 종목입니다. 토지 매각 실적이 주당 47.13달러의 기업 가치를 뒷받침하고 있으며, 이는 개발 사업이 엄청난 성공을 거둘 것이라는 가정을 하지 않더라도 26.4%의 상승 여력을 의미합니다.",
-      "symbol": "",
-      "sentiment_score": -0.1132,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972520-alico-forget-earnings-focus-on-acreage",
-      "cross_verified": true,
-      "published_at": "2026-11-27T13:17:48.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
+      "title_ko": "아마존을 겨냥한 뉴욕시의 배달 규제 법안이 어떻게 전국적인 모델이 될 수 있을지",
+      "snippet": "New York City's Delivery Protection Act would regulate Amazon package deliveries and curb subcontracted drivers. Amazon says compliance could raise consumer costs.",
+      "snippet_ko": "뉴욕시의 ‘배송 보호법’은 아마존 택배 배송을 규제하고 하청 운전기사 활용을 제한할 전망이다. 아마존 측은 이 법을 준수할 경우 소비자 비용이 증가할 수 있다고 밝혔다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.7925,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
+      "cross_verified": true,
+      "published_at": "2026-12-17T22:37:06.000000Z"
+    },
+    {
+      "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
+      "title_ko": "루트닉이 젠슨 황을 옹호하자 투자자들이 AI 및 기술주 매수로 다시 몰리면서 다우지수가 1,000포인트 급등했다",
+      "snippet": "Stocks soared Thursday as investors rushed back to the tech and AI trade, emboldened by reports of multibillion-dollar AI financing deals and Commerce Secretary Howard Lutnick’s surprising defense of Nvidia CEO Jensen Huang.",
+      "snippet_ko": "목요일, 수십억 달러 규모의 AI 투자 거래 소식과 하워드 루트닉 상무장관이 엔비디아의 젠슨 황 CEO를 뜻밖에도 옹호한 데 힘입어 투자자들이 기술주와 AI 관련 종목으로 다시 몰려들면서 주가가 급등했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1979,
+      "source": "nypost.com",
+      "url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/",
+      "cross_verified": true,
+      "published_at": "2026-12-17T22:36:29.000000Z"
+    },
+    {
+      "title": "Market Open: ASX set to end the week in a positive mood",
+      "title_ko": "시장 개장: ASX, 이번 주를 긍정적인 분위기 속에서 마감할 전망",
+      "snippet": "The ASX is tipped for a firmer start today following Wall Street’s…",
+      "snippet_ko": "월스트리트의 움직임에 힘입어 오늘 ASX는 강세로 출발할 것으로 전망됩니다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.7493,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-asx-set-to-end-the-week-in-a-positive-mood-2026-12-18/",
+      "cross_verified": true,
+      "published_at": "2026-12-17T22:12:27.000000Z"
+    },
+    {
+      "title": "Palantir Technologies (PLTR) Up 6.5% and Still Undervalued",
+      "title_ko": "팔란티어 테크놀로지스(PLTR), 6.5% 상승했으나 여전히 저평가 상태",
+      "snippet": "Palantir Technologies Inc (PLTR) shares rose 6.5% to $194.80, extending a 1-week gain of 7.7% and a 1-month gain of 24.4%. The stock…",
+      "snippet_ko": "팔란티어 테크놀로지스(PLTR)의 주가는 6.5% 상승한 194.80달러를 기록하며, 지난 1주일간 7.7%, 지난 1개월간 24.4%의 상승세를 이어갔다. 이 주식은…",
+      "symbol": "PLTR",
+      "sentiment_score": 0.5004,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262656/palantir-technologies-pltr-up-65-and-still-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-17T22:14:20.000000Z"
+    },
     {
       "title": "Rumble (RUM) Stock Is Up 11.9% Today: Rides AI Stock Rally",
       "title_ko": "럼블(RUM) 주가, 오늘 11.9% 상승: AI 관련주 상승세에 편승",
@@ -2355,54 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9243465/michael-burry-warns-ai-spending-could-hurt-big-tech-valuations-msft-amzn",
       "cross_verified": true,
       "published_at": "2026-12-08T00:30:34.000000Z"
-    },
-    {
-      "title": "Global Markets Braced for Fed Decision as Nvidia Turmoil and China Trade Data Weigh",
-      "title_ko": "엔비디아의 혼란과 중국 무역 지표가 부담으로 작용하는 가운데, 글로벌 시장은 연준의 결정을 주시하고 있다",
-      "snippet": "Nvidia (NVDA) is currently under significant regulatory and investor scrutiny as its board of directors discusses a potential further delay to its quarterly",
-      "snippet_ko": "엔비디아(NVDA)는 이사회가 분기 실적 발표를 추가로 연기할 가능성을 논의하고 있는 가운데, 현재 규제 당국과 투자자들로부터 상당한 주목을 받고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0274,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-braced-for-fed-decision-as-nvidia-turmoil-and-china-trade-data-weigh/75890/",
-      "cross_verified": true,
-      "published_at": "2026-12-08T02:38:11.000000Z"
-    },
-    {
-      "title": "NVDA, TSLA: Nasdaq Swings Amplified by Leverage, Options and Volatility Funds",
-      "title_ko": "NVDA, TSLA: 레버리지, 옵션 및 변동성 펀드로 인해 나스닥 변동성 확대",
-      "snippet": "The Nasdaq Composite fell 5.3% in one session and then rebounded 6.5% the next, a swing that analysts say has been driven more by market m",
-      "snippet_ko": "나스닥 종합지수는 한 거래일 동안 5.3% 하락했다가 다음 날 6.5% 반등했는데, 애널리스트들은 이러한 등락이 주로 시장의 m에 의해 주도된 것이라고 분석하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4015,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9243553/nvda-tsla-nasdaq-swings-amplified-by-leverage-options-and-volatility-funds",
-      "cross_verified": true,
-      "published_at": "2026-12-08T02:10:36.000000Z"
-    },
-    {
-      "title": "Intel Stock $56: Premarket Drop Breaks Friday’s $57.68 Low",
-      "title_ko": "인텔 주가 56달러: 장전 거래에서 하락하며 금요일 저점인 57.68달러를 하회",
-      "snippet": "INTC traded near $56.19 premarket on 7 December, down 4% and below Friday's $57.68 low as chip stocks slid. Fed and Broadcom Wednesday. Bull $60, bear $54.",
-      "snippet_ko": "12월 7일 장전 거래에서 INTC는 4% 하락한 56.19달러 선에서 거래되었으며, 이는 반도체주 전반의 약세에 따라 금요일 저점인 57.68달러보다 낮은 수준이다. 수요일 연준과 브로드컴 관련 소식. 강세 전망 60달러, 약세 전망 54달러.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.1167,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-56-monday-premarket-drop-breaks-friday-low-bull-60-bear-54/",
-      "cross_verified": true,
-      "published_at": "2026-12-07T13:16:07.000000Z"
-    },
-    {
-      "title": "Dow Jones 50,760: Futures Flat as Nasdaq Drops 1% Into Fed",
-      "title_ko": "다우존스 50,760: 나스닥, 연준 회의 앞두고 1% 하락…선물 시장은 보합세",
-      "snippet": "Dow futures were flat near 50,821 on Monday 7 December while Nasdaq-100 futures fell 1%. Fed decision Wednesday, CPI Thursday. Bull 51,257, bear 50,183.",
-      "snippet_ko": "12월 7일 월요일, 다우 선물은 50,821선에서 보합세를 보인 반면 나스닥-100 선물은 1% 하락했다. 수요일에는 연준의 결정이, 목요일에는 소비자물가지수(CPI) 발표가 예정되어 있다. 강세선 51,257, 약세선 50,183.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.0603,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/",
-      "cross_verified": true,
-      "published_at": "2026-12-07T13:15:13.000000Z"
     }
   ]
 }
