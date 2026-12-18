@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-17T23:28:42.723556+00:00",
+  "updated_at": "2026-12-18T04:51:34.952064+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SCHG: Irrational AI Sell-Off Creates Unique Opportunity",
+      "title_ko": "SCHG: 비이성적인 AI 매도 물결이 독특한 투자 기회를 창출하다",
+      "snippet": "Schwab U.S. Large-Cap Growth ETF is an accumulation opportunity after falling 15% from its latest one-year high.",
+      "snippet_ko": "슈왑 미국 대형주 성장형 ETF는 최근 1년 최고가 대비 15% 하락한 만큼 매수 기회가 되고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.6877,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4978856-schg-irrational-ai-sell-off-creates-unique-opportunity",
+      "cross_verified": true,
+      "published_at": "2026-12-18T03:56:49.000000Z"
+    },
     {
       "title": "Micron Q1: Another Solid Report",
       "title_ko": "마이크론 1분기 실적: 또 한 번의 견실한 실적 발표",
@@ -1189,21 +1201,81 @@
       "url": "https://seekingalpha.com/article/4972645-kre-regional-banks-offer-diversification-in-an-ai-dominated-world",
       "cross_verified": true,
       "published_at": "2026-11-27T21:08:32.000000Z"
-    },
-    {
-      "title": "Costco: I'd Rather Spend $1,000 On Black Friday Than Buy Its Stock",
-      "title_ko": "코스트코: 코스트코 주식을 사는 것보다 블랙 프라이데이에 1,000달러를 쓰는 편이 낫다",
-      "snippet": "Analyst sees Costco Wholesale Corp. as overpriced at 47x earnings, with a 6.5% estimated return offering little risk upside versus Treasuries and the S&P 500.",
-      "snippet_ko": "한 애널리스트는 코스트코 홀세일(Costco Wholesale Corp.)의 주가수익비율(PER)이 47배로 과대평가되었다고 보고 있으며, 예상 수익률 6.5%는 미국 국채나 S&P 500 지수에 비해 상승 여력이 거의 없다고 분석했다.",
-      "symbol": "",
-      "sentiment_score": 0.7311,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972642-costco-id-rather-spend-1000-on-black-friday-than-buy-its-stock",
-      "cross_verified": true,
-      "published_at": "2026-11-27T20:04:18.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Tata, Reliance, Adani and Birla: The big corporate battles shaping 2027",
+      "title_ko": "타타, 릴라이언스, 아다니, 비를라: 2027년을 좌우할 대기업 간 경쟁",
+      "snippet": "A defining 2026 for India's giants—Tata governance battles, Ambani's IPO surge, Adani's rebound, and Birla's expansion set to shape policy and growth.",
+      "snippet_ko": "인도 대기업들에게 결정적인 해가 될 2026년—타타 그룹의 경영권 분쟁, 암바니 그룹의 IPO 급등, 아다니 그룹의 반등, 그리고 비를라 그룹의 확장세가 정책과 성장의 향방을 좌우할 전망이다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.4588,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/economy/tatas-year-to-forget-ambani-and-adani-emerge-stronger/article71829713.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-18T04:23:18.000000Z"
+    },
+    {
+      "title": "Too Late to Buy DraftKings (DKNG) After 8.2% Rally?",
+      "title_ko": "8.2% 급등한 지금, 드래프트킹스(DKNG) 매수는 이미 늦은 걸까?",
+      "snippet": "DraftKings Inc (DKNG) shares rose 8.2% to $16.98, extending a 1-week gain of 2.7%. The stock still sits near the bottom of its 52-week…",
+      "snippet_ko": "드래프트킹스(DraftKings Inc, DKNG) 주가는 8.2% 상승한 16.98달러를 기록하며, 지난 1주일간 2.7%의 상승세를 이어갔다. 이 주가는 여전히 52주 최저치 근처에 머물러 있다…",
+      "symbol": "DKNG",
+      "sentiment_score": 0.2991,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262965/too-late-to-buy-draftkings-dkng-after-82-rally",
+      "cross_verified": true,
+      "published_at": "2026-12-18T01:17:32.000000Z"
+    },
+    {
+      "title": "BWX Technologies (BWXT) Jumps 3.5%, GF Score 92/100",
+      "title_ko": "BWX 테크놀로지스(BWXT) 주가 3.5% 급등, GF 점수 92/100",
+      "snippet": "BWX Technologies Inc (BWXT) shares rose 3.5% to close at $133.09, extending a 1-week gain of 5.4% and a 1-month gain of 12.3%. The stock…",
+      "snippet_ko": "BWX 테크놀로지스(BWXT) 주가는 3.5% 상승해 133.09달러에 장을 마감하며, 지난 1주일간 5.4%, 지난 1개월간 12.3%의 상승세를 이어갔다. 이 종목은…",
+      "symbol": "BWXT",
+      "sentiment_score": 0.5727,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9262928/bwx-technologies-bwxt-jumps-35-gf-score-92100",
+      "cross_verified": true,
+      "published_at": "2026-12-18T00:45:37.000000Z"
+    },
+    {
+      "title": "Sensex, Nifty slip after higher open; IndiGo falls 3.26%",
+      "title_ko": "센섹스·니프티, 상승 출발 후 하락… 인디고 3.26% 하락",
+      "snippet": "IndiGo tumbles as Sensex, Nifty slip after higher open; mixed global cues, rising crude, and rate-watch eyes on RBI, ITs, and financials.",
+      "snippet_ko": "인디고 주가가 급락한 가운데, 센섹스와 니프티 지수는 상승 출발 후 하락세를 보였다. 글로벌 시장의 혼조세, 원유 가격 상승, 그리고 인도 중앙은행(RBI)과 IT·금융주에 대한 금리 동향에 대한 관심이 쏠리고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4824,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-after-higher-open-indigo-falls-326/article71829770.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-18T04:13:17.000000Z"
+    },
+    {
+      "title": "Stock Market Today Live Updates: Markets turn red in early trade, Sensex down 282 points, Nifty below 25,600",
+      "title_ko": "오늘 주식시장 실시간 속보: 장 초반 시장 하락세, 센섹스 지수 282포인트 하락, 니프티 지수 25,600선 아래로",
+      "snippet": "Indian markets are set for a positive opening on Friday after recent consolidation, although rising crude prices remain a concern. Foreign and domest",
+      "snippet_ko": "최근 횡보세를 보인 후, 금요일 인도 증시는 상승세로 출발할 전망이지만, 원유 가격 상승은 여전히 우려 요인으로 남아 있다. 외국인 및 국내",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6124,
+      "source": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-18-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136838494.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-18T03:21:07.000000Z"
+    },
+    {
+      "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+      "title_ko": "주목할 종목: OYO, 타타 모터스 PV, IT 부문, BSE 및 아다니 엔터프라이즈",
+      "snippet": "Stocks to watch today: BSE announced upward revisions to transaction charges on its Sensex and Bankex options contracts, bringing them in line with the charges by the National Stock Exchange (NSE).",
+      "snippet_ko": "오늘 주목할 종목: BSE는 Sensex 및 Bankex 옵션 계약에 대한 거래 수수료를 상향 조정한다고 발표했으며, 이를 통해 수수료를 국립증권거래소(NSE)의 수수료 수준과 동일하게 맞췄다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3459,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-18T02:28:16.000000Z"
+    },
     {
       "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
       "title_ko": "아마존을 겨냥한 뉴욕시의 배달 규제 법안이 어떻게 전국적인 모델이 될 수 있을지",
@@ -2331,78 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9245110/amazon-amzn-signs-multiyear-deal-with-star-streamer-kai-cenat",
       "cross_verified": true,
       "published_at": "2026-12-08T15:31:25.000000Z"
-    },
-    {
-      "title": "Stock Market Today: Nasdaq Up 0.5% as Nvidia Rebounds",
-      "title_ko": "오늘 주식 시장: 엔비디아 주가 반등에 나스닥 0.5% 상승",
-      "snippet": "The S&P 500 rose 0.3% and the Nasdaq 0.5% on Dec 8 as Nvidia recovered from a 5.7% drop, with a Fed rate hike expected and its delayed 10-Q due Dec 9.",
-      "snippet_ko": "12월 8일, 연방준비제도(Fed)의 금리 인상 전망과 12월 9일로 예정된 엔비디아의 10-Q 보고서 제출 연기로 인해 엔비디아 주가가 5.7% 하락에서 반등하면서 S&P 500 지수는 0.3%, 나스닥 지수는 0.5% 상승했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2996,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/stock-market-today-nasdaq-and-sp-500-rise-as-nvidia-rebounds-ahead-of-fed-decision/",
-      "cross_verified": true,
-      "published_at": "2026-12-08T16:56:01.000000Z"
-    },
-    {
-      "title": "MSFT Maintained Buy by Tigress Financial, Target Raised to $710",
-      "title_ko": "티그리스 파이낸셜, MSFT에 대해 ‘매수’ 등급 유지… 목표주가 710달러로 상향",
-      "snippet": "Tigress Financial analyst Ivan Feinseth maintained a Buy rating on Microsoft (MSFT) and raised the firm's price target to $710.00 from $690",
-      "snippet_ko": "티그리스 파이낸셜(Tigress Financial)의 애널리스트 이반 파인세스(Ivan Feinseth)는 마이크로소프트(MSFT)에 대한 ‘매수(Buy)’ 투자의견을 유지하면서, 목표 주가를 690달러에서 710.00달러로 상향 조정했다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.293,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245270/msft-maintained-buy-by-tigress-financial-target-raised-to-710",
-      "cross_verified": true,
-      "published_at": "2026-12-08T16:35:49.000000Z"
-    },
-    {
-      "title": "Nvidia: Not Going To Miss Another Deadline (Rating Upgrade)",
-      "title_ko": "엔비디아: 이번에도 마감 기한을 놓치지 않을 것 (투자의견 상향)",
-      "snippet": "The bull case for Nvidia Corporation: its Vera Rubin volume ramp could lift the upcoming print after shares fall 42% QTD, ahead of AI ASIC headwinds in 2027.",
-      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 강세 전망: 베라 루빈(Vera Rubin)의 생산량 확대가 2027년 AI ASIC 관련 역풍을 앞두고, 분기 초 대비 주가가 42% 하락한 상황에서 다가오는 실적 발표를 끌어올릴 수 있을 전망이다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3728,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975853-nvidia-not-going-to-miss-another-deadline-rating-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-12-08T15:56:16.000000Z"
-    },
-    {
-      "title": "Sassicaia Capital Advisers LLC Acquires New Stake in Lion Group Holding Ltd (LGHL)",
-      "title_ko": "사시카이아 캐피털 어드바이저스(Sassicaia Capital Advisers LLC), 라이온 그룹 홀딩(Lion Group Holding Ltd, LGHL) 지분 추가 취득",
-      "snippet": "A Concentrated New Position in LGHL Sassicaia Capital Advisers LLC (Trades, Portfolio) established a new position in Lion Group Holding Ltd (LGHL) on…",
-      "snippet_ko": "LGHL에 대한 집중적인 신규 포지션: Sassicaia Capital Advisers LLC(거래 내역, 포트폴리오)는 …에 Lion Group Holding Ltd(LGHL)에 대한 신규 포지션을 구축했습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1249,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9243555/sassicaia-capital-advisers-llc-acquires-new-stake-in-lion-group-holding-ltd-lghl",
-      "cross_verified": true,
-      "published_at": "2026-12-08T02:30:41.000000Z"
-    },
-    {
-      "title": "A Look at MP Materials Corp (MP) After 5.4% Decline -- GF Value $53.83 vs Price $37.52",
-      "title_ko": "5.4% 하락한 MP 머티리얼스(MP) 현황 살펴보기 — GF 목표주가 53.83달러 vs 현재 주가 37.52달러",
-      "snippet": "MP Materials Corp (MP) shares fell 5.4% to $37.52, pulling the stock's year-to-date decline to -25.7%. The stock sits near the lower end o",
-      "snippet_ko": "MP 머티리얼스(MP)의 주가는 5.4% 하락한 37.52달러를 기록하며, 올해 들어 누적 하락폭이 -25.7%로 확대됐다. 이 주가는 현재 저점 부근에서",
-      "symbol": "MP",
-      "sentiment_score": 0.4317,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9243497/a-look-at-mp-materials-corp-mp-after-54-decline-gf-value-5383-vs-price-3752",
-      "cross_verified": true,
-      "published_at": "2026-12-08T00:49:27.000000Z"
-    },
-    {
-      "title": "Michael Burry Warns AI Spending Could Hurt Big Tech Valuations (MSFT, AMZN)",
-      "title_ko": "마이클 버리, AI 투자 확대가 대형 기술 기업(MSFT, AMZN)의 기업 가치에 타격을 줄 수 있다고 경고",
-      "snippet": "Michael Burry (Trades, Portfolio), the investor known for predicting the 2008 housing crash, outlined his view that major technology compa",
-      "snippet_ko": "2008년 주택 시장 붕괴를 예측한 것으로 유명한 투자자 마이클 버리(거래 내역, 포트폴리오)는 주요 기술 기업들에 대한 자신의 견해를 다음과 같이 밝혔다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1779,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9243465/michael-burry-warns-ai-spending-could-hurt-big-tech-valuations-msft-amzn",
-      "cross_verified": true,
-      "published_at": "2026-12-08T00:30:34.000000Z"
     }
   ]
 }
