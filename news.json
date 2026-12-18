@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-18T12:22:18.708772+00:00",
+  "updated_at": "2026-12-18T18:43:27.145342+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Oshkosh: 'Buy' This Bargain Before The Earnings Recovery",
+      "title_ko": "오시코시: 실적 회복 전에 이 ‘저가 매물’을 매수하라",
+      "snippet": "Oshkosh stock is a \"Buy\" for patient investors: Manufacturing constraints, not weakening demand, are depressing near-term earnings.",
+      "snippet_ko": "오슈코시 주식은 인내심 있는 투자자들에게 ‘매수’ 추천입니다. 단기 실적 부진은 수요 약세가 아닌 생산 제약 때문인 것으로 보입니다.",
+      "symbol": "",
+      "sentiment_score": 0.3272,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979019-oshkosh-buy-this-bargain-before-the-earnings-recovery",
+      "cross_verified": true,
+      "published_at": "2026-12-18T17:30:00.000000Z"
+    },
+    {
+      "title": "Mission Produce: Q4 Beat Cannot Hide Weak Cash Flow And 2027 Headwinds (Downgrade)",
+      "title_ko": "미션 프로듀스: 4분기 실적 호조도 취약한 현금 흐름과 2027년의 역풍을 가릴 수 없다 (등급 하향)",
+      "snippet": "The bear case on Mission Produce, Inc.: $16.5 million in full-year free cash flow and 2027 farm, harvest and cost headwinds threaten its valuation.",
+      "snippet_ko": "미션 프로듀스(Mission Produce, Inc.)에 대한 약세 전망: 연간 자유 현금 흐름이 1,650만 달러에 그칠 전망이며, 2027년 농장 운영, 수확 및 비용 측면에서 예상되는 역풍이 기업 가치 평가를 위협하고 있다.",
+      "symbol": "",
+      "sentiment_score": -0.0735,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979039-mission-produce-q4-beat-cannot-hide-weak-cash-flow-and-2027-headwinds-downgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-18T17:22:40.000000Z"
+    },
+    {
+      "title": "[DowJonesToday]Dow Jones Surges Toward 50,000 Milestone Following Cooling Inflation Data",
+      "title_ko": "[DowJonesToday] 인플레이션 지표가 완화되자 다우존스 지수가 5만 포인트라는 이정표를 향해 급등",
+      "snippet": "The Dow Jones Industrial Average (^DJI) was up 821.33 (1.68%) points today, surging toward the historic 50,000 milestone as investor optimism reached a fever",
+      "snippet_ko": "다우존스 산업평균지수(^DJI)는 오늘 821.33포인트(1.68%) 상승하며, 투자자들의 낙관론이 최고조에 달함에 따라 역사적인 5만 포인트라는 이정표를 향해 급등했다.",
+      "symbol": "",
+      "sentiment_score": 0.6748,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-surges-toward-50000-milestone-following-cooling-inflation-data/76478/",
+      "cross_verified": true,
+      "published_at": "2026-12-18T17:09:25.000000Z"
+    },
     {
       "title": "SCCO Upgraded to Neutral by JPMorgan; Target $151",
       "title_ko": "JPMorgan, SCCO의 투자 등급을 ‘중립’으로 상향 조정… 목표주가 151달러",
@@ -1165,45 +1201,81 @@
       "url": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/",
       "cross_verified": true,
       "published_at": "2026-11-28T15:00:02.000000Z"
-    },
-    {
-      "title": "Société Générale: French Political Risk Overshadows Improving Fundamentals",
-      "title_ko": "소시에테 제네랄: 개선되는 펀더멘털보다 프랑스 정치 리스크가 더 큰 부담으로 작용",
-      "snippet": "Société Générale is rated a Buy, seeing significant upside as Q3 net profit rose 24.1% and nine-month RoTE reached 12.3%.",
-      "snippet_ko": "소시에테 제네랄은 ‘매수’ 등급을 받았으며, 3분기 순이익이 24.1% 증가했고 9개월 누적 RoTE가 12.3%를 기록함에 따라 상당한 상승 여력이 있는 것으로 평가된다.",
-      "symbol": "",
-      "sentiment_score": -0.1406,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972771-societe-generale-french-political-risk-overshadows-improving-fundamentals",
-      "cross_verified": true,
-      "published_at": "2026-11-28T14:57:18.000000Z"
-    },
-    {
-      "title": "The State Of REITs: November 2026 Edition",
-      "title_ko": "REIT 현황: 2026년 11월호",
-      "snippet": "REITs returned 0.94% in October after three losing months, led by large caps at 5.73%; advertising and self-storage gained 12.31% and 11.62%.",
-      "snippet_ko": "REIT는 3개월 연속 하락세를 보인 뒤 10월에 0.94%의 수익률을 기록했으며, 대형주가 5.73%로 가장 높은 상승률을 보였고, 광고 및 셀프 스토리지 부문은 각각 12.31%와 11.62% 상승했다.",
-      "symbol": "",
-      "sentiment_score": 0.8957,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972700-the-state-of-reits-november-2026-edition",
-      "cross_verified": true,
-      "published_at": "2026-11-28T06:41:08.000000Z"
-    },
-    {
-      "title": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
-      "title_ko": "AXT Inc. (AXTI), 시장 최대의 수혜주 대열에 합류",
-      "snippet": "AXT Inc. (NASDAQ:AXTI) is one of the 10 Stocks Outshining Wall Street's Biggest Winners.",
-      "snippet_ko": "AXT Inc. (나스닥:AXTI)는 월스트리트의 최고 상승주들을 능가하는 10대 종목 중 하나입니다.",
-      "symbol": "",
-      "sentiment_score": 0.4767,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/axt-inc-axti-joins-the-markets-biggest-winners-1871426/",
-      "cross_verified": true,
-      "published_at": "2026-11-28T06:23:50.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "(GOOGL) Google Unveils Helium Model to Cut Coding Costs",
+      "title_ko": "(GOOGL) 구글, 코딩 비용 절감을 위한 ‘헬륨’ 모델 공개",
+      "snippet": "Alphabet Inc. (GOOGL) launched Gemini Helium, an AI model that the company says cuts costs by 20% to 30% on certain coding tasks as it…",
+      "snippet_ko": "알파벳(Alphabet Inc., GOOGL)은 특정 코딩 작업에서 비용을 20%에서 30%까지 절감해 준다고 밝힌 AI 모델 ‘제미니 헬륨(Gemini Helium)’을 출시했으며…",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1439,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9264465/googl-google-unveils-helium-model-to-cut-coding-costs",
+      "cross_verified": true,
+      "published_at": "2026-12-18T16:52:06.000000Z"
+    },
+    {
+      "title": "AMZN Plans 007 First Light Sequel with IO Interactive",
+      "title_ko": "AMZN, IO 인터랙티브와 함께 ‘007 퍼스트 라이트’ 속편 제작 계획",
+      "snippet": "IO Interactive and Amazon MGM Studios confirmed a follow-up to the action-adventure title 007 First Light, a development that matters for…",
+      "snippet_ko": "IO Interactive와 Amazon MGM Studios는 액션 어드벤처 게임 ‘007 First Light’의 후속작 출시를 공식 발표했으며, 이는…에 있어 중요한 소식입니다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.2787,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9264462/amzn-plans-007-first-light-sequel-with-io-interactive",
+      "cross_verified": true,
+      "published_at": "2026-12-18T16:51:16.000000Z"
+    },
+    {
+      "title": "Global Trade and Tech Shifts: Canada Expands Russia Sanctions While GM Pivots on China",
+      "title_ko": "세계 무역 및 기술 변화: 캐나다는 러시아 제재를 확대하는 한편, GM은 중국 전략을 재조정하고 있다",
+      "snippet": "Canada has moved to further isolate the Russian economy by expanding tariffs on specific steel and aluminum imports. This escalation aligns with broader G7",
+      "snippet_ko": "캐나다는 특정 철강 및 알루미늄 수입품에 대한 관세를 확대함으로써 러시아 경제를 더욱 고립시키려는 조치를 취했다. 이러한 조치는 G7의 광범위한 조치와 일치한다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1752,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-trade-and-tech-shifts-canada-expands-russia-sanctions-while-gm-pivots-on-china/76475/",
+      "cross_verified": true,
+      "published_at": "2026-12-18T16:38:25.000000Z"
+    },
+    {
+      "title": "US Markets Rally as Senate Passes Landmark 2026 Farm Bill",
+      "title_ko": "상원이 획기적인 2026년 농업법을 통과시키자 미국 증시가 급등했다",
+      "snippet": "US stocks continued their upward trajectory on Friday, December 18, 2026, as the S&P 500 (SPY) and Nasdaq 100 (QQQ) built on momentum from the best",
+      "snippet_ko": "2026년 12월 18일 금요일, S&P 500(SPY)과 나스닥 100(QQQ)이 사상 최고치를 기록한 데 따른 상승세를 이어가며 미국 증시는 상승세를 지속했다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.16,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
+      "cross_verified": true,
+      "published_at": "2026-12-18T16:08:15.000000Z"
+    },
+    {
+      "title": "Asian shares rise as Nvidia fuels gains in US technology stocks – Thailand Business News",
+      "title_ko": "엔비디아가 미국 기술주 상승을 이끈 가운데 아시아 증시 상승 – 태국 비즈니스 뉴스",
+      "snippet": "Asian tech rally lifts Nikkei as BOJ rate rise weighs on yen Asian shares extended the U.S. technology rally on Friday, with Japan’s Nikkei climbing as much as",
+      "snippet_ko": "일본은행의 금리 인상이 엔화 약세를 부추기면서 아시아 기술주 강세가 닛케이 지수를 끌어올렸다. 금요일 아시아 증시는 미국 기술주 강세를 이어갔으며, 일본 닛케이 지수는 한때",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2128,
+      "source": "thailand-business-news.com",
+      "url": "https://www.thailand-business-news.com/news/346578-asian-shares-rise-as-nvidia-fuels-gains-in-us-technology-stocks",
+      "cross_verified": true,
+      "published_at": "2026-12-18T15:55:42.000000Z"
+    },
+    {
+      "title": "Same Shock, Different Conclusions",
+      "title_ko": "같은 충격, 다른 결론",
+      "snippet": "Our baseline therefore remains that yesterday's hike was the last of this cycle, although the probability of another increase in March has risen, as our ECB watcher Bas van Geffen notes in his post-me",
+      "snippet_ko": "따라서 우리의 기본 전망은 어제의 금리 인상이 이번 사이클의 마지막이었다는 점이지만, ECB 전문가인 바스 반 게펜(Bas van Geffen)이 회의 후 게시한 글에서 언급했듯이 3월에 추가 인상이 있을 가능성은 높아졌다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.128,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
+      "cross_verified": true,
+      "published_at": "2026-12-18T15:55:00.000000Z"
+    },
     {
       "title": "SK Hynix Stock After Micron's $63.6B Quarter",
       "title_ko": "마이크론의 636억 달러 분기 실적 발표 이후 SK하이닉스 주가",
@@ -2331,78 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/bank-of-canada-hikes-rates-to-2-75-amid-tariff-risks-nvidia-races-to-meet-filing-deadline/75986/",
       "cross_verified": true,
       "published_at": "2026-12-09T15:08:15.000000Z"
-    },
-    {
-      "title": "Tech and Crypto Lead Gains as Markets Digest Economic Outlook",
-      "title_ko": "시장이 경제 전망을 소화하는 가운데 기술주와 암호화폐가 상승세를 주도",
-      "snippet": "The U.S. stock market opened with a positive bias on Wednesday, December 9th, 2026, as investors navigated a landscape defined by a massive surge in digital",
-      "snippet_ko": "2026년 12월 9일 수요일, 미국 증시는 투자자들이 디지털 분야의 급격한 급등이 특징인 시장 상황을 헤쳐나가면서 상승세로 개장했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3425,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-crypto-lead-gains-as-markets-digest-economic-outlook/75985/",
-      "cross_verified": true,
-      "published_at": "2026-12-09T15:07:17.000000Z"
-    },
-    {
-      "title": "Sell When Others Are Fearful",
-      "title_ko": "다른 사람들이 두려워할 때 매도하라",
-      "snippet": "The bear case on Nvidia Corporation: an on-time 10-Q may not end scrutiny of material weaknesses and potential circular financing amid market uncertainty.",
-      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 비관적 전망: 시장 불확실성이 지속되는 가운데, 10-Q 보고서를 기한 내에 제출한다고 해도 중대한 취약점과 잠재적인 순환 자금 조달에 대한 면밀한 조사가 끝나지 않을 수도 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2398,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976272-sell-when-others-are-fearful",
-      "cross_verified": true,
-      "published_at": "2026-12-09T15:04:44.000000Z"
-    },
-    {
-      "title": "Meta Platforms (META) Board Removes CTO Andrew Bosworth From Section 16 \"Officer\" Designation",
-      "title_ko": "메타 플랫폼스(META) 이사회, CTO 앤드류 보스워스를 제16조 ‘임원’ 지정 대상에서 제외",
-      "snippet": "Meta Platforms, Inc. (META) disclosed in a Form 8-K filing with the U.S. Securities and Exchange Commission that its Board of Directors has determined…",
-      "snippet_ko": "메타 플랫폼스(Meta Platforms, Inc., META)는 미국 증권거래위원회(SEC)에 제출한 8-K 양식에서 이사회가 다음과 같이 결정했다고 밝혔다…",
-      "symbol": "META",
-      "sentiment_score": 0.3859,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9246223/meta-platforms-meta-board-removes-cto-andrew-bosworth-from-section-16-officer-designation",
-      "cross_verified": true,
-      "published_at": "2026-12-09T00:30:09.000000Z"
-    },
-    {
-      "title": "(GOOGL) Google Unveils Nano Banana 3 AI Image Model for Pro Editing",
-      "title_ko": "(GOOGL) 구글, 전문가용 편집을 위한 AI 이미지 모델 ‘나노 바나나 3’ 공개",
-      "snippet": "Alphabet Inc. (GOOGL) launched Nano Banana 3, its latest image generation model, aimed at professional image editing. Here is what the Gur",
-      "snippet_ko": "알파벳(Alphabet Inc., GOOGL)은 전문적인 이미지 편집을 목표로 한 최신 이미지 생성 모델인 ‘나노 바나나 3(Nano Banana 3)’를 출시했다. 구르(Gur)의 설명은 다음과 같다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3924,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9246080/googl-google-unveils-nano-banana-3-ai-image-model-for-pro-editing",
-      "cross_verified": true,
-      "published_at": "2026-12-08T23:10:47.000000Z"
-    },
-    {
-      "title": "ROYAL BANK OF CANADA Trims Colliers International Group Inc (CIGI) Stake -- Shares Look 39% Undervalued on GF Value",
-      "title_ko": "캐나다 왕립은행(ROYAL BANK OF CANADA), 콜리어스 인터내셔널 그룹(CIGI) 지분 축소 -- GF Value 기준 주가, 39% 저평가된 것으로 분석",
-      "snippet": "A Major Institutional Reduction in CIGI Shares ROYAL BANK OF CANADA (Trades, Portfolio) reduced its position in Colliers International Group Inc (CIGI) on…",
-      "snippet_ko": "CIGI 지분 대폭 감축… 캐나다 왕립은행(ROYAL BANK OF CANADA, 거래 내역, 포트폴리오)은 …에 콜리어스 인터내셔널 그룹(CIGI)의 보유 지분을 줄였습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.3621,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245903/royal-bank-of-canada-trims-colliers-international-group-inc-cigi-stake-shares-look-39-undervalued-on-gf-value",
-      "cross_verified": true,
-      "published_at": "2026-12-08T22:31:47.000000Z"
-    },
-    {
-      "title": "Global Market Today: Asian stocks fall ahead of Fed rate decision; Nvidia woes weigh on sentiment",
-      "title_ko": "오늘의 세계 시장: 연준 금리 결정 앞두고 아시아 증시 하락…엔비디아 부진이 투자 심리에 부담",
-      "snippet": "Asian stocks are experiencing a decline as investors remain cautious ahead of the Federal Reserve's decision on interest rates. Nvidia's delayed quarterly filing is causing ongoing concerns regarding the artificial intelligence sector. While Nasdaq futures indicate losses, a key US semiconductor index also fell slightly during trading. In New Zealand, the central bank is expected to continue raising interest rates soon.",
-      "snippet_ko": "연방준비제도(Fed)의 금리 결정이 임박함에 따라 투자자들이 신중한 태도를 유지하면서 아시아 증시가 하락세를 보이고 있다. 엔비디아의 분기 실적 발표 지연으로 인해 인공지능(AI) 부문에 대한 우려가 지속되고 있다. 나스닥 선물 지수가 하락세를 보이는 가운데, 미국의 주요 반도체 지수도 장중 소폭 하락했다. 뉴질랜드에서는 중앙은행이 조만간 금리 인상을 이어갈 것으로 예상된다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.4404,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-09T00:51:02.000000Z"
     }
   ]
 }
