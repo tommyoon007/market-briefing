@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-18T04:51:34.952064+00:00",
+  "updated_at": "2026-12-18T12:22:18.708772+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SCCO Upgraded to Neutral by JPMorgan; Target $151",
+      "title_ko": "JPMorgan, SCCO의 투자 등급을 ‘중립’으로 상향 조정… 목표주가 151달러",
+      "snippet": "JPMorgan raised its rating on Southern Copper (NYSE: SCCO) to Neutral from Underweight and trimmed its price target to $151 from $154.…",
+      "snippet_ko": "JPMorgan은 Southern Copper(NYSE: SCCO)에 대한 투자의견을 ‘Underweight’에서 ‘Neutral’로 상향 조정하고, 목표 주가를 154달러에서 151달러로 하향 조정했다.…",
+      "symbol": "",
+      "sentiment_score": 0.1317,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9263890/scco-upgraded-to-neutral-by-jpmorgan-target-151",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:27:34.000000Z"
+    },
+    {
+      "title": "ENSG Declares 6.75-Cent Quarterly Dividend",
+      "title_ko": "ENSG, 분기 배당금 6.75센트 발표",
+      "snippet": "The Ensign Group Inc (ENSG) approved a quarterly cash dividend of 6.75 cents per common share. At a price of $194.11, GuruFocus data…",
+      "snippet_ko": "엔사인 그룹(ENSG)은 보통주 1주당 6.75센트의 분기 현금 배당금을 승인했습니다. 주가 194.11달러를 기준으로, GuruFocus 데이터에 따르면…",
+      "symbol": "",
+      "sentiment_score": 0.8555,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9263889/ensg-declares-675cent-quarterly-dividend",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:27:10.000000Z"
+    },
     {
       "title": "SCHG: Irrational AI Sell-Off Creates Unique Opportunity",
       "title_ko": "SCHG: 비이성적인 AI 매도 물결이 독특한 투자 기회를 창출하다",
@@ -1177,33 +1201,69 @@
       "url": "https://www.insidermonkey.com/news/axt-inc-axti-joins-the-markets-biggest-winners-1871426/",
       "cross_verified": true,
       "published_at": "2026-11-28T06:23:50.000000Z"
-    },
-    {
-      "title": "SanDisk (SNDK) Just Unleashed Another Massive Rally",
-      "title_ko": "샌디스크(SNDK)가 또 한 번의 대폭등세를 기록했습니다",
-      "snippet": "SanDisk Corp. (NASDAQ:SNDK) is one of the 10 Stocks Outshining Wall Street's Biggest Winners.",
-      "snippet_ko": "샌디스크(SanDisk Corp., 나스닥: SNDK)는 월스트리트의 최대 수혜주들을 능가하는 10대 종목 중 하나입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/sandisk-sndk-just-unleashed-another-massive-rally-1871416/",
-      "cross_verified": true,
-      "published_at": "2026-11-28T06:14:28.000000Z"
-    },
-    {
-      "title": "KRE: Regional Banks Offer Diversification In An AI-Dominated World",
-      "title_ko": "KRE: AI가 주도하는 세상에서 지역 은행이 제공하는 투자 다각화",
-      "snippet": "Analyst reiterates a Buy on KRE at roughly 11x forward earnings, with 2027 earnings growth likely and upside if EPS estimates keep rising.",
-      "snippet_ko": "한 애널리스트는 KRE에 대해 향후 주당순이익(EPS)의 약 11배 수준에서 ‘매수’ 의견을 재확인했으며, 2027년 수익 성장이 예상되고 EPS 추정치가 계속 상승할 경우 추가 상승 여력이 있을 것으로 전망했다.",
-      "symbol": "",
-      "sentiment_score": 0.5106,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972645-kre-regional-banks-offer-diversification-in-an-ai-dominated-world",
-      "cross_verified": true,
-      "published_at": "2026-11-27T21:08:32.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "SK Hynix Stock After Micron's $63.6B Quarter",
+      "title_ko": "마이크론의 636억 달러 분기 실적 발표 이후 SK하이닉스 주가",
+      "snippet": "SK Hynix stock swung between a 3.5% gain and a 2.5% loss in Seoul after Micron's $63.6 billion quarter, then closed flat at 1,225,000 won.",
+      "snippet_ko": "마이크론이 636억 달러의 분기 실적을 발표한 후, 서울 증시에서 SK하이닉스 주가는 3.5% 상승과 2.5% 하락 사이를 오가다 1,225,000원에 보합으로 마감했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2689,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/sk-hynix-stock-micron-record-quarter/",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:29:57.000000Z"
+    },
+    {
+      "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
+      "title_ko": "올해 비트코인 가격이 50% 하락했음에도 불구하고 인도 암호화폐 거래소들은 여전히 긍정적인 전망을 보이고 있다",
+      "snippet": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
+      "snippet_ko": "비트코인은 12월 3일 14% 가까이 하락해 약 50,800달러를 기록했으며, 12월 5일에는 약 40,900달러까지 떨어지며 2024년 1월 이후 최저치를 기록했다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.6808,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:07:22.000000Z"
+    },
+    {
+      "title": "SPYV Sells $18.6M of Apple (AAPL) on Wednesday",
+      "title_ko": "SPYV, 수요일 애플(AAPL) 주식 1,860만 달러어치 매도",
+      "snippet": "State Street SPDR Portfolio S&P 500 Value ETF (SPYV) was the sole fund in this ETF activity, with $223.7 million in gross trades on Wednesday, Dec. 16…",
+      "snippet_ko": "스테이트 스트리트 SPDR 포트폴리오 S&P 500 밸류 ETF(SPYV)는 12월 16일 수요일 총 거래액 2억 2,370만 달러를 기록하며, 이날 ETF 거래에서 유일하게 거래된 펀드였습니다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.321,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9263876/spyv-sells-186m-of-apple-aapl-on-wednesday",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:03:45.000000Z"
+    },
+    {
+      "title": "Why Nvidia's biggest bear is betting its stock will bounce back",
+      "title_ko": "엔비디아의 최대 비관론자가 왜 주가가 반등할 것이라고 내다보는가",
+      "snippet": "Michael Burry from \"The Big Short\" was loudly skeptical of Nvidia, but now he says it could be a \"contrarian value play.\"",
+      "snippet_ko": "영화 ‘더 빅 쇼트’에 등장한 마이클 버리는 엔비디아에 대해 공개적으로 회의적인 입장을 보였으나, 이제는 이 회사가 “역발상 가치 투자 대상”이 될 수 있다고 말하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0766,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/michael-burry-nvidia-stock-big-short-ai-jensen-huang-substack-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:26:22.000000Z"
+    },
+    {
+      "title": "QQQM Buys $352.5M of Honeywell (HON) on Dec. 16",
+      "title_ko": "QQQM, 12월 16일 허니웰(HON) 주식 3억 5,250만 달러어치 매수",
+      "snippet": "Invesco NASDAQ 100 ETF (QQQM) recorded a net $326.3 million bought on Wednesday, with $378.7 million in gross ETF activity across 101 positions. The fund…",
+      "snippet_ko": "인베스코 나스닥 100 ETF(QQQM)는 수요일 3억 2,630만 달러의 순매수 기록을 보였으며, 101개 종목에 걸친 ETF 총 거래액은 3억 7,870만 달러를 기록했습니다. 이 펀드는…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5468,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9263872/qqqm-buys-3525m-of-honeywell-hon-on-dec-16",
+      "cross_verified": true,
+      "published_at": "2026-12-18T11:03:32.000000Z"
+    },
     {
       "title": "Tata, Reliance, Adani and Birla: The big corporate battles shaping 2027",
       "title_ko": "타타, 릴라이언스, 아다니, 비를라: 2027년을 좌우할 대기업 간 경쟁",
@@ -2343,66 +2403,6 @@
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
       "cross_verified": true,
       "published_at": "2026-12-09T00:51:02.000000Z"
-    },
-    {
-      "title": "US Stocks Rise as Nvidia (NVDA) Slides Ahead of Fed Decision",
-      "title_ko": "연준 결정 앞두고 엔비디아(NVDA) 주가가 하락한 가운데 미국 증시 상승",
-      "snippet": "U.S. stocks closed higher as investors weighed a delayed quarterly filing from NVIDIA (NVDA) and an upcoming Federal Reserve policy meetin",
-      "snippet_ko": "투자자들이 엔비디아(NVDA)의 분기 실적 보고서 제출 지연과 다가오는 연방준비제도(Fed) 정책 회의 등을 주시하는 가운데, 미국 증시는 상승 마감했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0626,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245899/us-stocks-rise-as-nvidia-nvda-slides-ahead-of-fed-decision",
-      "cross_verified": true,
-      "published_at": "2026-12-08T22:30:34.000000Z"
-    },
-    {
-      "title": "US Stocks Rebound Ahead of Fed Decision: Tech Leads Gains (MSFT, NVDA)",
-      "title_ko": "연준 결정 앞두고 미국 증시 반등… 기술주 주도 (MSFT, NVDA)",
-      "snippet": "US stocks closed higher after two days of losses, with the Nasdaq leading as investors bought technology and software shares ahead of the",
-      "snippet_ko": "미국 증시는 이틀 연속 하락세를 보인 뒤 상승 마감했으며, 투자자들이 ~을 앞두고 기술주와 소프트웨어주를 매수함에 따라 나스닥이 상승을 주도했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3377,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245867/us-stocks-rebound-ahead-of-fed-decision-tech-leads-gains-msft-nvda",
-      "cross_verified": true,
-      "published_at": "2026-12-08T22:10:57.000000Z"
-    },
-    {
-      "title": "Buffett's Brand Lessons: Coca-Cola (KO) and Retailers Shift Power",
-      "title_ko": "버핏이 전하는 브랜드 교훈: 코카콜라(KO)와 소매업체들의 권력 이동",
-      "snippet": "Commentary on Warren Buffett's brand-driven investing history renewed attention on the durability of consumer franchises such as The Coca-",
-      "snippet_ko": "워런 버핏의 브랜드 중심 투자 이력에 대한 해설은 코카콜라와 같은 소비자 프랜차이즈의 지속 가능성에 대한 관심을 다시 불러일으켰다.",
-      "symbol": "KO",
-      "sentiment_score": 0.6567,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245309/buffetts-brand-lessons-cocacola-ko-and-retailers-shift-power",
-      "cross_verified": true,
-      "published_at": "2026-12-08T16:51:11.000000Z"
-    },
-    {
-      "title": "Broadcom (AVGO) Q4 Earnings Preview: Morgan Stanley Names Stock Top Chip Pick",
-      "title_ko": "브로드컴(AVGO) 4분기 실적 전망: 모건 스탠리, 해당 종목을 ‘최우수 반도체 종목’으로 선정",
-      "snippet": "Broadcom Inc. (AVGO) went into its fourth-quarter report scheduled for Wednesday, as Morgan Stanley elevated the stock to its top semicond",
-      "snippet_ko": "브로드컴(AVGO)이 수요일로 예정된 4분기 실적 발표를 앞두고 있는 가운데, 모건 스탠리는 이 종목을 자사의 최상위 반도체 종목으로 상향 조정했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.1156,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245165/broadcom-avgo-q4-earnings-preview-morgan-stanley-names-stock-top-chip-pick",
-      "cross_verified": true,
-      "published_at": "2026-12-08T15:57:51.000000Z"
-    },
-    {
-      "title": "Amazon (AMZN) Signs Multi-Year Deal With Star Streamer Kai Cenat",
-      "title_ko": "아마존(AMZN), 인기 스트리머 카이 세나트와 다년 계약 체결",
-      "snippet": "Amazon.com Inc (NASDAQ: AMZN) announced a multi-year partnership with top streamer Kai Cenat, who has more than 97 million followers acros",
-      "snippet_ko": "Amazon.com Inc(나스닥: AMZN)는 전 세계에 9,700만 명 이상의 팔로워를 보유한 유명 스트리머 카이 세나트(Kai Cenat)와 다년간의 파트너십을 체결했다고 발표했다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.2023,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9245110/amazon-amzn-signs-multiyear-deal-with-star-streamer-kai-cenat",
-      "cross_verified": true,
-      "published_at": "2026-12-08T15:31:25.000000Z"
     }
   ]
 }
