@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-19T11:45:52.883615+00:00",
+  "updated_at": "2026-12-19T16:50:14.759849+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Franklin Equity Income Fund Q3 2026 Commentary",
+      "title_ko": "프랭클린 에쿼티 인컴 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "Franklin Equity Income Fund rose 1.2% in Q3 2026, trailing the Russell 1000 Value Index. Read the full commentary for top contributors and outlook.",
+      "snippet_ko": "프랭클린 에쿼티 인컴 펀드는 2026년 3분기에 1.2% 상승했으나, 러셀 1000 밸류 지수에는 미치지 못했습니다. 주요 성과 요인과 전망에 대한 자세한 내용은 전체 해설을 참조하십시오.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979206-franklin-equity-income-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-19T15:45:00.000000Z"
+    },
+    {
+      "title": "Top 5 flexi-cap mutual funds reshuffle portfolios in November 2026: What they bought and sold",
+      "title_ko": "2026년 11월, 상위 5개 플렉시캡 뮤추얼 펀드의 포트폴리오 재편: 매수 및 매도 내역",
+      "snippet": "Performance data also highlights differences among the five schemes. HDFC Flexi Cap Fund delivered the highest five-year return of 18.36%, followed by ICICI Prudential Flexi Cap Fund at 15.49%",
+      "snippet_ko": "성과 데이터는 또한 5개 펀드 간의 차이점을 잘 보여줍니다. HDFC 플렉시 캡 펀드가 18.36%로 5년 수익률 1위를 기록했으며, ICICI 프루덴셜 플렉시 캡 펀드가 15.49%로 그 뒤를 이었습니다.",
+      "symbol": "",
+      "sentiment_score": 0.2904,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/money/personal-finance/top-5-flexi-cap-mutual-funds-reshuffle-portfolios-in-november-2026-what-they-bought-and-sold-11797690870694.html",
+      "cross_verified": true,
+      "published_at": "2026-12-19T14:54:45.000000Z"
+    },
+    {
+      "title": "Clear Secure: Strong Member Growth And Enterprise Wins",
+      "title_ko": "Clear Secure: 회원 수 급증 및 기업 고객 확보",
+      "snippet": "The bull case for Clear Secure (YOU): Q3 revenue grew 28%, and CLEAR1, a CMS contract and healthcare cross-selling support grew at 15.6x FY26 FCF.",
+      "snippet_ko": "Clear Secure(YOU)에 대한 긍정적 전망: 3분기 매출이 28% 증가했으며, CMS 계약 및 의료 분야 교차 판매 지원 서비스인 CLEAR1은 2026 회계연도 자유현금흐름(FCF) 대비 15.6배의 성장률을 기록했다.",
+      "symbol": "",
+      "sentiment_score": 0.7437,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979193-clear-secure-strong-member-growth-and-enterprise-wins",
+      "cross_verified": true,
+      "published_at": "2026-12-19T14:40:09.000000Z"
+    },
     {
       "title": "BrewDog owner Tilray Brands to acquire Carlsberg’s Canadian business",
       "title_ko": "브루독(BrewDog)의 모회사인 틸레이 브랜즈(Tilray Brands), 칼스버그(Carlsberg)의 캐나다 사업부 인수",
@@ -1165,45 +1201,33 @@
       "url": "https://www.livemint.com/companies/centrica-issues-jobs-warning-as-uk-rejects-gas-storage-deal-11795989038623.html",
       "cross_verified": true,
       "published_at": "2026-11-29T21:50:38.000000Z"
-    },
-    {
-      "title": "The 10 Cheapest Large-Cap Stocks This Week",
-      "title_ko": "이번 주 가장 저렴한 대형주 10종목",
-      "snippet": "This week’s Acquirer’s Multiple® Large-Cap screen remains dominated by energy companies, which account for six of the 10 cheapest stocks . Equinor (EQNR) retains first place, followed by Petrobras (PB",
-      "snippet_ko": "이번 주 ‘Acquirer’s Multiple®’ 대형주 선별 결과에서는 여전히 에너지 기업들이 주를 이루고 있으며, 가장 저렴한 10개 종목 중 6개가 에너지 기업이다. 에퀴노르(EQNR)가 1위를 유지했고, 그 뒤를 페트로브라스(PB)가 이었다.",
-      "symbol": "",
-      "sentiment_score": 0.6908,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/11/the-10-cheapest-large-cap-stocks-this-week-5/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T20:34:11.000000Z"
-    },
-    {
-      "title": "TimesSquare International Small Cap Strategy Q3 2026 Commentary",
-      "title_ko": "타임스스퀘어 인터내셔널 소형주 전략 2026년 3분기 분석 보고서",
-      "snippet": "During this quarter, the International Small Cap strategy underperformed the MSCI EAFE Small Cap Index.",
-      "snippet_ko": "이번 분기 동안, 국제 소형주 전략은 MSCI EAFE 소형주 지수보다 저조한 성과를 기록했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.5859,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972849-timessquare-international-small-cap-strategy-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-11-29T15:24:00.000000Z"
-    },
-    {
-      "title": "Why SocGen says stocks won't see a sustained rally until March",
-      "title_ko": "소시에테 제네랄이 3월까지는 주가가 지속적인 상승세를 보이지 않을 것이라고 말하는 이유",
-      "snippet": "Investors shouldn't expect a lasting stock rally until next March, with coming Fed rate hikes standing in the way of a new bull run, SocGen said.",
-      "snippet_ko": "소시에테 제네랄(SocGen)은 다가오는 연준의 금리 인상이 새로운 강세장의 발목을 잡을 것으로 보아, 투자자들은 내년 3월까지는 지속적인 주가 상승세를 기대해서는 안 된다고 밝혔다.",
-      "symbol": "",
-      "sentiment_score": 0.2303,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
-      "cross_verified": true,
-      "published_at": "2026-11-29T15:10:01.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Dow Jones 49,575: Week Ahead After a 1,860-Point Rebound",
+      "title_ko": "다우존스 49,575: 1,860포인트 반등 이후의 이번 주 전망",
+      "snippet": "The Dow closed at 49,574.63 on Friday, about 1,860 points above Tuesday's close. Christmas week: PCE Wednesday, early close Thursday. Bull 50,700, bear 48,600.",
+      "snippet_ko": "다우 지수는 금요일 49,574.63으로 마감했으며, 이는 화요일 종가보다 약 1,860포인트 높은 수준이다. 크리스마스 주간: 수요일 PCE 지표 발표, 목요일 조기 장 마감. 강세권 50,700, 약세권 48,600.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2384,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-49575-saturday-week-ahead-after-1860-point-rebound-bull-50700-bear-48600/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T13:19:51.000000Z"
+    },
+    {
+      "title": "AMD Stock $513: Week Ahead After a 23% Three-Day Rally",
+      "title_ko": "AMD 주가 513달러: 3일간 23% 급등 이후의 이번 주 전망",
+      "snippet": "AMD closed at $512.84, up 23.3% in three sessions on China chip hopes US officials have not confirmed. Week ahead and levels: bull $650, bear $454.",
+      "snippet_ko": "AMD는 중국 반도체 관련 기대감에 힘입어 3거래일 동안 23.3% 상승한 512.84달러에 장을 마감했다. 다만 미국 당국은 이러한 기대감을 확인하지 않았다. 향후 일주일 전망 및 주요 가격대: 강세권 650달러, 약세권 454달러.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3095,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-513-saturday-week-ahead-after-23-percent-three-day-rally-bull-650-bear-454/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T13:20:52.000000Z"
+    },
     {
       "title": "Anthropic Tops $2 Trillion as Shares Hit Record High",
       "title_ko": "앤트로픽, 주가 사상 최고치 기록하며 시가총액 2조 달러 돌파",
@@ -2379,30 +2403,6 @@
       "url": "https://seekingalpha.com/article/4976907-broadcom-hock-tan-is-bullish-on-2029-and-so-am-i",
       "cross_verified": true,
       "published_at": "2026-12-10T23:21:58.000000Z"
-    },
-    {
-      "title": "Stock Sell-Off Deepens as Fed Signals More Rate Hikes, Pressuring TSLA, ORCL, AAPL",
-      "title_ko": "연준이 추가 금리 인상을 시사하면서 주식 매도세가 심화되고, TSLA, ORCL, AAPL에 압박이 가해지고 있다",
-      "snippet": "U.S. stocks sold off sharply after the Federal Reserve raised interest rates by 25 basis points and signaled that further increases could",
-      "snippet_ko": "연방준비제도(Fed)가 금리를 25베이시스포인트 인상하고 추가 인상 가능성을 시사하자 미국 증시는 급락했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.343,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251286/stock-selloff-deepens-as-fed-signals-more-rate-hikes-pressuring-tsla-orcl-aapl",
-      "cross_verified": true,
-      "published_at": "2026-12-10T22:31:23.000000Z"
-    },
-    {
-      "title": "STATE FARM MUTUAL AUTOMOBILE INSURANCE CO Adds Hagerty Inc (HGTY) Stake -- Shares Look 20% Overvalued on GF Value",
-      "title_ko": "스테이트 팜 뮤추얼 자동차 보험사(STATE FARM MUTUAL AUTOMOBILE INSURANCE CO), 해거티(Hagerty Inc, HGTY) 지분 확보 -- GF Value 기준 주가 20% 과대평가된 것으로 분석",
-      "snippet": "A $67 Million Open-Market Purchase STATE FARM MUTUAL AUTOMOBILE INSURANCE CO (Trades, Portfolio) disclosed an addition to its position in Hagerty Inc…",
-      "snippet_ko": "6,700만 달러 규모의 공개시장 매입 스테이트 팜 뮤추얼 자동차 보험사(STATE FARM MUTUAL AUTOMOBILE INSURANCE CO, 거래 내역, 포트폴리오)는 해거티(Hagerty Inc)에 대한 보유 지분을 추가했다고 밝혔다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2023,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251285/state-farm-mutual-automobile-insurance-co-adds-hagerty-inc-hgty-stake-shares-look-20-overvalued-on-gf-value",
-      "cross_verified": true,
-      "published_at": "2026-12-10T22:31:18.000000Z"
     }
   ]
 }
