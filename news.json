@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:50:14.759849+00:00",
+  "updated_at": "2026-12-19T21:04:51.344134+00:00",
   "status": "ok",
   "market_news": [
     {
@@ -1205,6 +1205,66 @@
   ],
   "portfolio_news": [
     {
+      "title": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume",
+      "title_ko": "애플 주가, 평소 거래량의 3.4배에 달하는 거래량 속에서 2.75% 상승한 337.76달러 기록",
+      "snippet": "AAPL closed at $337.76 on Dec 18 as 146M shares traded, recovering 41% of its six-day loss amid quadruple witching and the Nasdaq-100 rebalance.",
+      "snippet_ko": "AAPL은 12월 18일 1억 4,600만 주가 거래된 가운데 337.76달러에 장을 마감했으며, ‘쿼드러플 위칭’과 나스닥 100 지수 재조정 속에서 지난 6일간 기록한 손실의 41%를 만회했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.0787,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/apple-stock-up-2-75-to-337-76-on-146-million-shares-two-days-after-a-sixth-straight-loss/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T19:02:40.000000Z"
+    },
+    {
+      "title": "What Moved Markets This Week",
+      "title_ko": "이번 주 시장을 움직인 요인",
+      "snippet": "Wall Street's main averages recovered from a weak start and advanced by week's end, while the technology sector reversed losses to post a 6% gain.",
+      "snippet_ko": "월스트리트의 주요 지수들은 약세로 출발했으나 주 후반에 반등해 상승 마감한 반면, 기술주 부문은 하락세를 만회하며 6% 상승을 기록했다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.102,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979213-what-moved-markets-this-week",
+      "cross_verified": true,
+      "published_at": "2026-12-19T19:00:28.000000Z"
+    },
+    {
+      "title": "Global Tensions and Tech Disruptions: US Defense Bill Stalls Amid Iran Conflict",
+      "title_ko": "세계적 긴장과 기술 분야의 혼란: 이란 갈등 속 미국 국방 예산안 표류",
+      "snippet": "The $1.15 trillion National Defense Authorization Act (NDAA) is on the verge of failing for the first time in 65 years. The legislative impasse stems from a",
+      "snippet_ko": "1조 1,500억 달러 규모의 ‘국방수권법(NDAA)’이 65년 만에 처음으로 부결될 위기에 처해 있다. 이러한 입법 교착 상태는",
+      "symbol": "AAPL",
+      "sentiment_score": -0.3938,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-tensions-and-tech-disruptions-us-defense-bill-stalls-amid-iran-conflict/76516/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T18:38:12.000000Z"
+    },
+    {
+      "title": "Broadcom Stock Ex-Dividend Dec 21: $0.72 Payout at $391",
+      "title_ko": "브로드컴 주식, 12월 21일 배당락일: 주가 391달러 기준 0.72달러 배당",
+      "snippet": "AVGO closed at $391.05 before Monday's ex-dividend date. The raised $0.72 dividend yields 0.74% as Musk denies a reported SpaceX AI chip deal.",
+      "snippet_ko": "AVGO는 월요일 배당락일 전 $391.05에 장을 마감했다. 배당금이 $0.72로 인상되면서 배당수익률은 0.74%를 기록했으며, 머스크는 보도된 스페이스X의 AI 칩 계약설을 부인했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.115,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/broadcom-stock-at-391-goes-ex-dividend-monday-the-0-72-payout-after-musks-spacex-chip-denial/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T18:05:44.000000Z"
+    },
+    {
+      "title": "Amazon Stock and Nvidia’s 364-Day Payment Terms: What the FT Report Says About AI Chip Buying",
+      "title_ko": "아마존 주식과 엔비디아의 364일 결제 조건: FT 보도가 AI 칩 구매에 대해 시사하는 점",
+      "snippet": "Amazon stock (NASDAQ: AMZN) closed at $264.38 on Friday, December 18, gaining 1.91% and extending its weekly advance to 4.75%, as investors continued to",
+      "snippet_ko": "아마존 주가(나스닥: AMZN)는 12월 18일 금요일 264.38달러로 장을 마감하며 1.91% 상승했고, 주간 상승폭은 4.75%로 확대되었는데, 이는 투자자들이 계속해서",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4909,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amazon-stock-and-nvidias-364-day-payment-terms-what-the-ft-report-says-about-ai-chip-buying/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T17:08:42.000000Z"
+    },
+    {
       "title": "Dow Jones 49,575: Week Ahead After a 1,860-Point Rebound",
       "title_ko": "다우존스 49,575: 1,860포인트 반등 이후의 이번 주 전망",
       "snippet": "The Dow closed at 49,574.63 on Friday, about 1,860 points above Tuesday's close. Christmas week: PCE Wednesday, early close Thursday. Bull 50,700, bear 48,600.",
@@ -2343,66 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9253331/a-look-at-netflix-inc-nflx-after-32-gain-gf-value-10640-vs-price-6189",
       "cross_verified": true,
       "published_at": "2026-12-11T22:10:28.000000Z"
-    },
-    {
-      "title": "Lattice Semiconductor (LSCC) Stock Is Up 9.7% Today in Chip Rally",
-      "title_ko": "반도체 시장 상승세에 힘입어 래티스 세미컨덕터(LSCC) 주가가 오늘 9.7% 상승했다",
-      "snippet": "Lattice Semiconductor (LSCC) stock is up 9.7% today, as of 12:00 p.m. ET on Friday, Dec. 11, without company-specific news, as chip stocks rally. Shares…",
-      "snippet_ko": "12월 11일 금요일 오후 12시(미국 동부 시간) 현재, 래티스 세미컨덕터(LSCC) 주가는 회사 관련 별다른 소식 없이도 반도체주 전반의 상승세에 힘입어 9.7% 상승했다. 주가는…",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3884,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9252911/lattice-semiconductor-lscc-stock-is-up-97-today-in-chip-rally",
-      "cross_verified": true,
-      "published_at": "2026-12-11T17:00:25.000000Z"
-    },
-    {
-      "title": "Why Is Alphabet (GOOG) Stock Down Today? AI Weapons Policy Scrutiny",
-      "title_ko": "오늘 알파벳(GOOG) 주가가 하락한 이유는 무엇일까? AI 무기 정책에 대한 비판",
-      "snippet": "Alphabet (GOOG) stock is down 2.8% today, as of 11:45 a.m. ET on Friday, Dec. 11, as an AI safety backlash puts its weapons policy under scrutiny. The…",
-      "snippet_ko": "12월 11일 금요일 오전 11시 45분(미국 동부 시간) 현재, 알파벳(GOOG) 주가는 AI 안전성에 대한 반발로 인해 회사의 무기 정책이 면밀한 조사에 직면하면서 2.8% 하락했다. …",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1263,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9252890/why-is-alphabet-goog-stock-down-today-ai-weapons-policy-scrutiny",
-      "cross_verified": true,
-      "published_at": "2026-12-11T16:45:26.000000Z"
-    },
-    {
-      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
-      "title_ko": "엔비디아 주가 5% 급락… 시가총액 1,750억 달러 증발",
-      "snippet": "Nvidia (NVDA) fell 5.5% to $125.57 on Thursday, losing about $175 billion in market value as a technology-led selloff erased nearly $1.9 trillion from the…",
-      "snippet_ko": "목요일 엔비디아(NVDA) 주가는 5.5% 하락한 125.57달러를 기록했으며, 기술주 중심의 매도세로 인해 시가총액이 약 1,750억 달러 감소하면서…",
-      "symbol": "AAPL",
-      "sentiment_score": -0.0241,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9252476/nvidia-stock-plunges-5-as-175-billion-in-market-value-vanishes",
-      "cross_verified": true,
-      "published_at": "2026-12-11T16:40:57.000000Z"
-    },
-    {
-      "title": "Top strategist Paul Dietrich breaks down how to crash-proof your portfolio as AI fears swirl",
-      "title_ko": "AI에 대한 우려가 확산되는 가운데, 최고 전략가 폴 디트리히가 포트폴리오를 시장 급락으로부터 보호하는 방법을 상세히 설명한다",
-      "snippet": "Wedbush's chief strategist, Paul Dietrich, said the easy days for investors are over, and laid out how they should defend against disaster.",
-      "snippet_ko": "웨드부시의 수석 전략가인 폴 디트리히는 투자자들에게는 이제 순탄한 시절이 끝났다고 말하며, 투자자들이 재앙에 대비해 어떻게 방어해야 하는지 설명했습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3881,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/paul-dietrich-wedbush-ai-bubble-crash-stocks-investing-portfolio-defensive-2026-12",
-      "cross_verified": true,
-      "published_at": "2026-12-11T17:17:45.000000Z"
-    },
-    {
-      "title": "Broadcom: Hock Tan Is Bullish On 2029, And So Am I",
-      "title_ko": "브로드컴: 홉 탄, 2029년에 대해 낙관적… 나도 마찬가지다",
-      "snippet": "Broadcom is rated a Buy, as it projects ~$230B in FY2028 AI sales and is developing custom chips with all five leading U.S. AI labs.",
-      "snippet_ko": "브로드컴은 2028 회계연도 AI 매출이 약 2,300억 달러에 달할 것으로 전망되며, 미국의 주요 AI 연구소 5곳 모두와 협력해 맞춤형 칩을 개발하고 있어 ‘매수’ 등급을 받았다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3125,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976907-broadcom-hock-tan-is-bullish-on-2029-and-so-am-i",
-      "cross_verified": true,
-      "published_at": "2026-12-10T23:21:58.000000Z"
     }
   ]
 }
