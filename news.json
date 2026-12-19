@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-19T04:42:58.457229+00:00",
+  "updated_at": "2026-12-19T11:45:52.883615+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "BrewDog owner Tilray Brands to acquire Carlsberg’s Canadian business",
+      "title_ko": "브루독(BrewDog)의 모회사인 틸레이 브랜즈(Tilray Brands), 칼스버그(Carlsberg)의 캐나다 사업부 인수",
+      "snippet": "The approximately 174,408-square-foot Ontario facility has annual brewing capacity of 680,128 hectolitres and annual packaging capacity of approximately 1.27",
+      "snippet_ko": "약 174,408제곱피트 규모의 온타리오 시설은 연간 양조 생산 능력이 680,128헥토리터이며, 연간 포장 생산 능력은 약 1.27",
+      "symbol": "",
+      "sentiment_score": 0.3748,
+      "source": "retailtimes.co.uk",
+      "url": "https://retailtimes.co.uk/brewdog-owner-tilray-brands-to-acquire-carlsbergs-canadian-business/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T10:18:01.000000Z"
+    },
+    {
+      "title": "QQQM: Innovation For The Long Term",
+      "title_ko": "QQQM: 장기적인 관점에서의 혁신",
+      "snippet": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
+      "snippet_ko": "인베스코 나스닥 100 ETF는 나스닥 100 지수에 편입된 혁신적인 기업들에 대한 투자 기회를 제공합니다.",
+      "symbol": "",
+      "sentiment_score": 0.2247,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979166-qqqm-innovation-for-long-term",
+      "cross_verified": true,
+      "published_at": "2026-12-19T09:25:00.000000Z"
+    },
     {
       "title": "Nomura Natural Resources Fund Q3 2026 Commentary",
       "title_ko": "노무라 천연자원 펀드 2026년 3분기 분석 보고서",
@@ -1177,33 +1201,69 @@
       "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
       "cross_verified": true,
       "published_at": "2026-11-29T15:10:01.000000Z"
-    },
-    {
-      "title": "From SpaceX to Jersey Mike’s, companies are finally taking retail investors seriously",
-      "title_ko": "스페이스X부터 저지 마이크스까지, 기업들은 마침내 개인 투자자들을 진지하게 받아들이기 시작했다",
-      "snippet": "Everyday investors are getting a bigger slice of IPOs as companies look for shareholders willing to stick around.",
-      "snippet_ko": "기업들이 장기적으로 투자해 줄 주주들을 찾으면서, 일반 투자자들이 기업공개(IPO)에서 차지하는 비중이 점점 커지고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.6124,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/11/29/rise-of-retail-investors-ipo-market-spacex-robinhood-wall-street-investment-banks/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T15:00:00.000000Z"
-    },
-    {
-      "title": "Binance widens stock trading in push into traditional finance",
-      "title_ko": "바이낸스, 전통 금융 시장 진출을 위해 주식 거래 서비스 확대",
-      "snippet": "Binance expands into traditional finance with HK stock/ETF trading, signaling crypto-to-mainstream market convergence.",
-      "snippet_ko": "바이낸스가 홍콩 주식 및 ETF 거래를 통해 전통 금융 분야로 사업을 확장하며, 암호화폐와 주류 시장의 융합을 예고하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.5423,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance/article71757064.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-29T06:33:28.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Anthropic Tops $2 Trillion as Shares Hit Record High",
+      "title_ko": "앤트로픽, 주가 사상 최고치 기록하며 시가총액 2조 달러 돌파",
+      "snippet": "Anthropic shares closed at a record, lifting its value above $2 trillion. Its Nasdaq-100 entry will add exposure for funds tracking the index.",
+      "snippet_ko": "앤트로픽의 주가는 사상 최고치를 기록하며 시가총액이 2조 달러를 넘어섰다. 이 회사가 나스닥-100 지수에 편입됨에 따라 해당 지수를 추종하는 펀드들의 투자 비중이 확대될 전망이다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.5574,
+      "source": "investitin.com",
+      "url": "https://investitin.com/anthropic-tops-2-trillion-as-shares-hit-record-high/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T09:05:13.000000Z"
+    },
+    {
+      "title": "Wall Street’s value trade faces shakeup in best year since 2000",
+      "title_ko": "2000년 이후 최고의 한 해를 보내고 있는 월스트리트의 가치주 투자에 큰 변화가 예상된다",
+      "snippet": "Value investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment strategies amid the artificial intelligence boom and evolving corporate valuations.",
+      "snippet_ko": "가치 투자가 2000년 이후 가장 호조를 보이고 있는 가운데, S&P 다우존스 지수와 FTSE 러셀은 주식 분류 방식을 재검토하고 있다. 제안된 변경 사항은 인공지능 붐과 기업 가치 평가 방식의 변화 속에서 기술주 비중, 지수 구성 및 투자 전략을 재편할 수 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.5841,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-19T09:00:05.000000Z"
+    },
+    {
+      "title": "GOOG Stock $278.61: 9% Off Its Low Into Christmas Week",
+      "title_ko": "GOOG 주가 278.61달러: 크리스마스 주간을 앞두고 저점 대비 9% 하락",
+      "snippet": "GOOG closed at $278.61, 8.9% above its 52-week low, after a 5% weekly gain. Christmas week: Nasdaq-100 changes Monday, PCE Wednesday. Bull $300, bear $262.",
+      "snippet_ko": "GOOG는 주간 5% 상승세를 기록한 후 278.61달러에 장을 마감했으며, 이는 52주 최저가보다 8.9% 높은 수준이다. 크리스마스 주간: 월요일 나스닥-100 지수 변동, 수요일 PCE 지표 발표. 강세 전망 300달러, 약세 전망 262달러.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3245,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/alphabet-goog-stock-278-saturday-week-ahead-after-rebound-from-52-week-low-bull-300-bear-262/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T08:01:08.000000Z"
+    },
+    {
+      "title": "Nasdaq 100 at 27,827: Annual Reshuffle Takes Effect Monday",
+      "title_ko": "나스닥 100 지수 27,827: 연례 구성 재편, 월요일부터 적용",
+      "snippet": "The Nasdaq 100 closed at 27,826.76, up 7.1% from its post-Fed low. Anthropic, GM, Hilton, Kimberly-Clark and Medline join Monday. Bull 28,600, bear 27,406.",
+      "snippet_ko": "나스닥 100 지수는 연방준비제도(Fed) 회의 직후 기록한 저점 대비 7.1% 상승한 27,826.76으로 장을 마감했다. 앤트로픽, GM, 힐튼, 킴벌리-클라크, 메드라인이 월요일에 편입된다. 강세 목표치는 28,600, 약세 목표치는 27,406이다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0129,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-100-27827-saturday-week-ahead-annual-reconstitution-monday-bull-28600-bear-27406/",
+      "cross_verified": true,
+      "published_at": "2026-12-19T08:01:27.000000Z"
+    },
+    {
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "title_ko": "일본은행의 금리 인상 이후 주가가 1% 이상 급등했고, 엔화 가치는 일시적으로 강세를 보였다",
+      "snippet": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan’s rate hike strengthened the yen; the dollar advanced against currencies. Treasury yields edged higher, oil prices diverged and gold declined amid policy and economic uncertainty.",
+      "snippet_ko": "금요일 미국 증시는 기술주 반등에 힘입어 상승세를 이어가며 주간 상승폭을 확대했다. 나스닥 지수는 3거래일 동안 7.7% 상승했으며, 반도체주는 매수세가 다시 살아나면서 15% 이상 급등했다. 마이크론은 실적이 예상치를 상회했음에도 불구하고 수출 규제, 중국 시장의 부진, 데이터센터 규제 강화 등을 이유로 주가가 하락했다. 일본의 금리 인상으로 엔화 가치가 강세를 보였고, 달러는 다른 통화에 대해 상승세를 기록했다. 정책 및 경제 불확실성 속에서 국채 수익률은 소폭 상승했고, 유가는 엇갈린 흐름을 보였으며 금값은 하락했다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2808,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-19T04:13:14.000000Z"
+    },
     {
       "title": "Amazon plans to back nuclear project at Vistra's Pennsylvania plant",
       "title_ko": "아마존, 비스트라(Vistra)의 펜실베이니아 발전소 원자력 프로젝트 지원 계획",
@@ -2343,66 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9251285/state-farm-mutual-automobile-insurance-co-adds-hagerty-inc-hgty-stake-shares-look-20-overvalued-on-gf-value",
       "cross_verified": true,
       "published_at": "2026-12-10T22:31:18.000000Z"
-    },
-    {
-      "title": "Microsoft (MSFT) President Warns AI Risks Could Trigger Infrastructure Attack",
-      "title_ko": "마이크로소프트(MSFT) 사장, AI 위험이 인프라 공격을 촉발할 수 있다고 경고",
-      "snippet": "Microsoft (NASDAQ: MSFT) President Brad Smith warned that artificial intelligence poses urgent, present-day risks, including a possible cy",
-      "snippet_ko": "마이크로소프트(나스닥: MSFT)의 브래드 스미스 사장은 인공지능이 사이버 공격 가능성을 포함해 시급하고 현실적인 위험을 초래한다고 경고했다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.0484,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251554/microsoft-msft-president-warns-ai-risks-could-trigger-infrastructure-attack",
-      "cross_verified": true,
-      "published_at": "2026-12-11T00:12:34.000000Z"
-    },
-    {
-      "title": "US Stocks Slide as AI Worries Resurface; Nvidia (NVDA) Falls",
-      "title_ko": "AI에 대한 우려가 재부상하며 미국 증시 하락… 엔비디아(NVDA) 주가 하락",
-      "snippet": "U.S. stocks sold off sharply as renewed concerns about artificial intelligence and a hotter-than-expected inflation report strengthened ex",
-      "snippet_ko": "인공지능에 대한 우려가 다시 고조되고, 예상보다 높은 인플레이션 지표가 발표되면서 미국 증시가 급락했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0596,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251418/us-stocks-slide-as-ai-worries-resurface-nvidia-nvda-falls",
-      "cross_verified": true,
-      "published_at": "2026-12-10T23:10:46.000000Z"
-    },
-    {
-      "title": "Market Open: ASX facing volatile start after Wall Street falls",
-      "title_ko": "장 개장: 월가 하락 여파로 ASX, 변동성 큰 출발 예상",
-      "snippet": "The ASX is facing a potentially volatile start on Friday after Wall…",
-      "snippet_ko": "월스트리트의 움직임에 따라 ASX는 금요일 개장 초반 변동성이 커질 가능성이 있다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4572,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-asx-facing-volatile-start-after-wall-street-falls-2026-12-11/",
-      "cross_verified": true,
-      "published_at": "2026-12-10T22:08:25.000000Z"
-    },
-    {
-      "title": "Who is Raj Hazra? Indian-origin tech leader betting on quantum computing to transform drug discovery",
-      "title_ko": "라지 하즈라는 누구인가? 신약 개발의 패러다임을 바꾸기 위해 양자 컴퓨팅에 주목하는 인도계 기술 리더",
-      "snippet": "Indian-origin technology executive Raj Hazra, CEO of Quantinuum, believes fault-tolerant quantum computers could arrive much sooner than expected. He is betting on the technology to accelerate drug discovery, reduce development costs and transform industries ranging from healthcare to energy.",
-      "snippet_ko": "인도계 기술 경영자이자 퀀티넘(Quantinuum)의 CEO인 라지 하즈라(Raj Hazra)는 내결함성 양자 컴퓨터가 예상보다 훨씬 빨리 등장할 수 있을 것이라고 믿고 있다. 그는 이 기술이 신약 개발을 가속화하고, 개발 비용을 절감하며, 의료에서 에너지에 이르는 다양한 산업을 혁신할 것이라고 내다보고 있다.",
-      "symbol": "INTC",
-      "sentiment_score": 0.0,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/people/who-is-raj-hazra-indian-origin-tech-leader-betting-on-quantum-computing-to-transform-drug-discovery-11796876979601.html",
-      "cross_verified": true,
-      "published_at": "2026-12-10T04:46:39.000000Z"
-    },
-    {
-      "title": "Sensex, Nifty see modest gains after US Fed move, IT stocks weigh on sentiment",
-      "title_ko": "미국 연방준비제도(Fed)의 조치 이후 센섹스·니프티 지수가 소폭 상승했으나, IT주 부진이 시장 심리를 짓누르고 있다",
-      "snippet": "Sensex, Nifty inch higher as Fed hikes rates; ITs weigh on mood amid mixed global cues and Nvidia/Broadcom signals.",
-      "snippet_ko": "연준의 금리 인상에 따라 센섹스와 니프티 지수가 소폭 상승했으나, 혼재된 글로벌 시장 신호와 엔비디아·브로드컴 관련 소식에 힘입어 IT주가 시장 심리를 짓누르고 있다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.2327,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-see-modest-gains-after-us-fed-move-it-stocks-weigh-on-sentiment/article71798309.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-10T04:25:50.000000Z"
     }
   ]
 }
