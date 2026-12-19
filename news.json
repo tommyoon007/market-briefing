@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-18T23:28:37.793996+00:00",
+  "updated_at": "2026-12-19T04:42:58.457229+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Nomura Natural Resources Fund Q3 2026 Commentary",
+      "title_ko": "노무라 천연자원 펀드 2026년 3분기 분석 보고서",
+      "snippet": "Nomura Natural Resources Fund 3Q26 commentary covers energy disruptions, Fed rate hikes, and commodity trends. Read the full quarterly review.",
+      "snippet_ko": "노무라 천연자원 펀드의 2026년 3분기 분석 보고서에서는 에너지 공급 차질, 연준의 금리 인상, 원자재 동향 등을 다루고 있습니다. 분기별 리뷰 전문을 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.6809,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979134-nomura-natural-resources-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-19T03:35:00.000000Z"
+    },
+    {
+      "title": "Franklin International Growth Equity ADR SMA Composite Q3 2026 Commentary",
+      "title_ko": "프랭클린 인터내셔널 성장주 주식 ADR SMA 종합 지수 2026년 3분기 분석 보고서",
+      "snippet": "Franklin International Growth Equity ADR SMA Q3 2026 commentary highlights market divergence and AI-driven outlook. Read the full performance review.",
+      "snippet_ko": "프랭클린 인터내셔널 그로스 에쿼티 ADR SMA 2026년 3분기 분석 보고서에서는 시장의 양극화와 AI 주도 전망을 강조하고 있습니다. 전체 성과 리뷰를 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979132-franklin-international-growth-equity-adr-sma-composite-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-19T03:25:00.000000Z"
+    },
     {
       "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
       "title_ko": "한 애널리스트는 이 TSX 상장주가 최근 주가가 요동쳤음에도 불구하고 75%의 상승 여력이 있을 수 있다고 밝혔다",
@@ -1177,33 +1201,57 @@
       "url": "https://www.thehindubusinessline.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance/article71757064.ece",
       "cross_verified": true,
       "published_at": "2026-11-29T06:33:28.000000Z"
-    },
-    {
-      "title": "8th Pay Commission: ₹2.4-3 lakh crore expenditure — Here's how much 8th CPC could cost the Indian government",
-      "title_ko": "제8차 급여위원회: 2.4~3 라크 크로르 루피의 지출 — 제8차 급여위원회가 인도 정부에 얼마나 많은 비용을 초래할지 살펴보자",
-      "snippet": "8th Pay Commission: Implementation of the 8th CPC could add between ₹2.4 lakh crore to 3 lakh crore to the Indian government's additional expenditure burden in FY28, according to research reports.",
-      "snippet_ko": "제8차 급여위원회: 연구 보고서에 따르면, 제8차 급여위원회(CPC)의 시행으로 인해 2028 회계연도에 인도 정부의 추가 지출 부담이 2.4 lakh crore에서 3 lakh crore까지 늘어날 수 있는 것으로 나타났다.",
-      "symbol": "",
-      "sentiment_score": 0.0772,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/money/8th-pay-commission-rs-2-4-trillion-3-lakh-crore-additional-expenditure-how-much-8th-cpc-could-cost-the-indian-government-11795925019719.html",
-      "cross_verified": true,
-      "published_at": "2026-11-29T06:29:30.000000Z"
-    },
-    {
-      "title": "What Is It, Vs VOO & iShares, 4 Examples",
-      "title_ko": "이 상품이란 무엇인가, VOO 및 iShares와의 비교, 4가지 예시",
-      "snippet": "Guide to what is SPDR. Here, we explain the concept along with its differences with VOO and iShares and its examples.",
-      "snippet_ko": "SPDR에 대한 안내. 여기서는 SPDR의 개념과 VOO 및 iShares와의 차이점, 그리고 구체적인 사례를 설명합니다.",
-      "symbol": "",
-      "sentiment_score": 0.2123,
-      "source": "wallstreetmojo.com",
-      "url": "https://www.wallstreetmojo.com/spdr/",
-      "cross_verified": true,
-      "published_at": "2026-11-29T05:30:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Amazon plans to back nuclear project at Vistra's Pennsylvania plant",
+      "title_ko": "아마존, 비스트라(Vistra)의 펜실베이니아 발전소 원자력 프로젝트 지원 계획",
+      "snippet": "The proposed reactors at Vistra's Pennsylvania plant will have a combined capacity of up to 960 MW and use X-Energy's next-gen technology, as tech giants seek reliable electricity for data centres",
+      "snippet_ko": "기술 대기업들이 데이터 센터에 공급할 안정적인 전력을 확보하기 위해 나서는 가운데, 비스트라(Vistra)의 펜실베이니아 발전소에 건설될 예정인 원자로들은 총 용량이 최대 960MW에 달하며 X-Energy의 차세대 기술을 적용할 예정이다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.2809,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-19T03:07:12.000000Z"
+    },
+    {
+      "title": "Berkshire Hathaway Adds Delta Air Lines (DAL) Stake",
+      "title_ko": "버크셔 해서웨이, 델타항공(DAL) 지분 추가 확보",
+      "snippet": "Berkshire Hathaway Inc (Trades, Portfolio) continued to build its position in Delta Air Lines Inc (DAL) on Dec. 18, 2026, purchasing an additional…",
+      "snippet_ko": "버크셔 해서웨이(Berkshire Hathaway Inc, 거래 내역, 포트폴리오)는 2026년 12월 18일 델타 항공(Delta Air Lines Inc, DAL)에 대한 지분을 계속 확대하며, 추가로…를 매입했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5313,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9265140/berkshire-hathaway-adds-delta-air-lines-dal-stake",
+      "cross_verified": true,
+      "published_at": "2026-12-19T02:31:44.000000Z"
+    },
+    {
+      "title": "Teacher Retirement System OF Texas Trims Pershing Square (PSUS)",
+      "title_ko": "텍사스 교사 퇴직 연금 제도, 퍼싱 스퀘어(PSUS) 지분 축소",
+      "snippet": "In a modest portfolio adjustment, the TEACHER RETIREMENT SYSTEM OF TEXAS (Trades, Portfolio) reduced its position in Pershing Square USA Ltd (PSUS) on…",
+      "snippet_ko": "소폭의 포트폴리오 조정 과정에서, 텍사스 교사 퇴직 연금 제도(Trades, Portfolio)는 …에 퍼싱 스퀘어 USA Ltd(PSUS)에 대한 보유 지분을 줄였습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6808,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9265064/teacher-retirement-system-of-texas-trims-pershing-square-psus",
+      "cross_verified": true,
+      "published_at": "2026-12-19T00:31:23.000000Z"
+    },
+    {
+      "title": "AI Optimism Fuels Wall Street Rally as Consumer Sentiment Hits 10-Month High",
+      "title_ko": "소비자 심리가 10개월 만에 최고치를 기록하면서 AI에 대한 낙관론이 월가 상승세를 이끌고 있다",
+      "snippet": "Wall Street extended its powerful rebound on Friday, driven by renewed AI optimism and strong corporate developments. The S&P 500 (SPY) rose 1.5% during",
+      "snippet_ko": "금요일 월스트리트는 인공지능(AI)에 대한 낙관론이 다시 고조되고 기업 실적 호조에 힘입어 강력한 반등세를 이어갔다. S&P 500 지수(SPY)는 이날 1.5% 상승하며",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1977,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-optimism-fuels-wall-street-rally-as-consumer-sentiment-hits-10-month-high/76494/",
+      "cross_verified": true,
+      "published_at": "2026-12-18T22:38:12.000000Z"
+    },
     {
       "title": "Tech Sector Drifts Lower as Markets Digest Earnings and Treasury Yield Stability",
       "title_ko": "시장 참가자들이 기업 실적과 국채 수익률 안정세를 소화하는 가운데 기술주 부문이 소폭 하락세를 보였다",
@@ -2355,54 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-see-modest-gains-after-us-fed-move-it-stocks-weigh-on-sentiment/article71798309.ece",
       "cross_verified": true,
       "published_at": "2026-12-10T04:25:50.000000Z"
-    },
-    {
-      "title": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
-      "title_ko": "인텔(INTC), 바클레이즈 제24회 연례 글로벌 기술 컨퍼런스에서 발표: 발표록",
-      "snippet": "Intel Corporation (INTC) Barclays 24th Annual Global Technology Conference December 9, 2026 3:50 PM ESTCompany ParticipantsDavid Zinsner - Executive VP, CFO...",
-      "snippet_ko": "인텔 코퍼레이션(INTC), 바클레이즈 제24회 연례 글로벌 기술 컨퍼런스, 2026년 12월 9일 오후 3시 50분(미국 동부 표준시) 참가 기업 임원: 데이비드 진스너 - 전무이사 겸 최고재무책임자(CFO)...",
-      "symbol": "INTC",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976485-intel-corporation-intc-presents-at-barclays-24th-annual-global-technology-conference",
-      "cross_verified": true,
-      "published_at": "2026-12-10T04:15:29.000000Z"
-    },
-    {
-      "title": "US Stocks Surge in Asia Debut as NYSE and Nasdaq Extend Trading Hours",
-      "title_ko": "뉴욕증권거래소(NYSE)와 나스닥이 거래 시간을 연장함에 따라 아시아 시장에서 첫 선을 보인 미국 주가가 급등했다",
-      "snippet": "The New York Stock Exchange (ICE) and Nasdaq (NDAQ) have officially extended their trading hours to 23 hours a day, five days a week, a move designed to",
-      "snippet_ko": "뉴욕증권거래소(ICE)와 나스닥(NDAQ)은 거래 시간을 주 5일, 하루 23시간으로 공식적으로 연장했는데, 이는",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4103,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-stocks-surge-in-asia-debut-as-nyse-and-nasdaq-extend-trading-hours/76020/",
-      "cross_verified": true,
-      "published_at": "2026-12-10T03:38:20.000000Z"
-    },
-    {
-      "title": "Asian stocks mixed as investors weigh Fed rate hike, Nvidia results",
-      "title_ko": "투자자들이 연준의 금리 인상과 엔비디아의 실적 발표를 주시하면서 아시아 증시는 혼조세를 보였다",
-      "snippet": "MSCI's Asia-Pacific index rises 0.8 per cent, led by South Korea, while US stock futures fall 0.6 per cent as investors assess AI chipmakers' outlooks after the Fed's 25-basis-point rate hike",
-      "snippet_ko": "연준의 25베이시스포인트 금리 인상 이후 투자자들이 AI 칩 제조사들의 전망을 평가하는 가운데, 한국 증시의 상승에 힘입어 MSCI 아시아·태평양 지수는 0.8% 상승한 반면, 미국 주식 선물은 0.6% 하락했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.2884,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-10T03:37:04.000000Z"
-    },
-    {
-      "title": "US stocks fall as US Federal Reserve signals two more rate hikes in 2027",
-      "title_ko": "미 연방준비제도(Fed)가 2027년에 두 차례 더 금리 인상을 시사함에 따라 미국 증시가 하락했다",
-      "snippet": "S&P 500 dropped 0.8 per cent and Dow Jones lost 402 points after Fed officials signalled further tightening; Petco shares tumbled 23.2 per cent on weak profit outlook",
-      "snippet_ko": "연준 관계자들이 추가 긴축 신호를 보내자 S&P 500 지수는 0.8% 하락했고, 다우존스 지수는 402포인트 떨어졌다; 펫코(Petco) 주가는 부진한 실적 전망에 23.2% 급락했다",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0322,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/us-stocks-fall-as-us-federal-reserve-signals-two-more-rate-hikes-in-2027-126121000010_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-10T02:13:51.000000Z"
     }
   ]
 }
