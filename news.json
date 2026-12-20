@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-19T21:04:51.344134+00:00",
+  "updated_at": "2026-12-20T00:38:08.248474+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
+      "title_ko": "크리스탈 바이오테크(Krystal Biotech, Inc., KRYS), 헤일리-헤일리병 치료제 KB111의 HALITE-1 임상시험 결과 및 향후 계획 논의 - 슬라이드쇼",
+      "snippet": "2026-12-19. The following slide deck was published by Krystal Biotech, Inc.",
+      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Krystal Biotech, Inc.에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
+      "cross_verified": true,
+      "published_at": "2026-12-19T23:15:58.000000Z"
+    },
+    {
+      "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
+      "title_ko": "메트로 AG 2026년 4분기 - 실적 - 실적 발표회 프레젠테이션",
+      "snippet": "2026-12-19. The following slide deck was published by Metro AG in conjunction with their 2026 Q4 earnings call.",
+      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Metro AG가 2026년 4분기 실적 발표와 함께 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation",
+      "cross_verified": true,
+      "published_at": "2026-12-19T23:13:31.000000Z"
+    },
+    {
+      "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
+      "title_ko": "Arrowhead Pharmaceuticals, Inc. (ARWR)의 ARO-ALK7 병용 연구 데이터 및 ARO-INHBE 비만 임상시험 설계 - 슬라이드쇼",
+      "snippet": "2026-12-19. The following slide deck was published by Arrowhead Pharmaceuticals, Inc.",
+      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Arrowhead Pharmaceuticals, Inc.에서 공개한 것입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity",
+      "cross_verified": true,
+      "published_at": "2026-12-19T23:10:35.000000Z"
+    },
     {
       "title": "Franklin Equity Income Fund Q3 2026 Commentary",
       "title_ko": "프랭클린 에쿼티 인컴 펀드 2026년 3분기 투자 동향 보고서",
@@ -1165,45 +1201,21 @@
       "url": "https://seekingalpha.com/article/4972927-abbott-laboratories-stock-libres-slowdown-is-priced-in-but-not-the-spin-off",
       "cross_verified": true,
       "published_at": "2026-11-30T06:21:43.000000Z"
-    },
-    {
-      "title": "Market Close: ASX 200 extends rebound as technology and resources lead",
-      "title_ko": "장 마감: 기술주와 자원주가 주도하며 ASX 200 지수 반등세 이어가",
-      "snippet": "The Australian sharemarket started the week on a strong note, with technology…",
-      "snippet_ko": "호주 증시는 이번 주 초반 강세를 보이며 출발했는데, 기술주…",
-      "symbol": "",
-      "sentiment_score": 0.1755,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-close-asx-200-extends-rebound-as-technology-and-resources-leadmarket-close-2026-11-30/",
-      "cross_verified": true,
-      "published_at": "2026-11-30T06:15:20.000000Z"
-    },
-    {
-      "title": "Indian bonds sink as traders fear larger move in RBI policy",
-      "title_ko": "거래자들이 인도 중앙은행(RBI)의 정책에 더 큰 변화가 있을 것을 우려하면서 인도 채권 가격이 급락했다",
-      "snippet": "Indian government bonds fall as traders fear a 50-bps RBI hike, with yields climbing and GDP data in focus.",
-      "snippet_ko": "거래자들이 인도 중앙은행(RBI)의 50bp 금리 인상을 우려함에 따라 인도 국채 가격이 하락했고, 이에 따라 수익률은 상승했으며 GDP 지표에 관심이 쏠리고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/indian-bonds-sink-as-traders-fear-larger-move-in-rbi-policy/article71759916.ece",
-      "cross_verified": true,
-      "published_at": "2026-11-30T06:00:41.000000Z"
-    },
-    {
-      "title": "Centrica Issues Jobs Warning as UK Rejects Gas-Storage Deal",
-      "title_ko": "영국, 가스 저장 시설 계약 거부함에 따라 센트리카, 고용 경보 발령",
-      "snippet": "Centrica Plc told staff it’s seeking urgent talks with the UK government after the latter rejected a short-term arrangement for supporting its biggest gas storage site this winter, placing jobs at risk.",
-      "snippet_ko": "센트리카(Centrica Plc)는 영국 정부가 올겨울 자사의 최대 가스 저장 시설을 지원하기 위한 단기 조치를 거부함에 따라, 직원들의 일자리가 위태로워진 상황에서 영국 정부와 긴급 협의를 추진 중이라고 밝혔다.",
-      "symbol": "",
-      "sentiment_score": -0.4493,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/centrica-issues-jobs-warning-as-uk-rejects-gas-storage-deal-11795989038623.html",
-      "cross_verified": true,
-      "published_at": "2026-11-29T21:50:38.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+      "title_ko": "이번 주 주요 소식: 루트닉 증언, 뉴욕시의 아마존 대응, 최신 경제 지표",
+      "snippet": "Oracle and Micron reported quarterly results, Howard Lutnick testified on the Hill and new economic data showed a mixed picture as the year drew to a close.",
+      "snippet_ko": "연말이 다가오면서 오라클과 마이크론이 분기 실적을 발표했고, 하워드 루트닉이 의회에서 증언했으며, 새로운 경제 지표들은 엇갈린 양상을 보였다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2023,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
+      "cross_verified": true,
+      "published_at": "2026-12-19T21:35:30.000000Z"
+    },
     {
       "title": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume",
       "title_ko": "애플 주가, 평소 거래량의 3.4배에 달하는 거래량 속에서 2.75% 상승한 337.76달러 기록",
@@ -2391,18 +2403,6 @@
       "url": "https://seekingalpha.com/article/4977250-netflix-wall-street-is-counting-views-im-counting-cash",
       "cross_verified": true,
       "published_at": "2026-12-11T23:24:59.000000Z"
-    },
-    {
-      "title": "A Look at Netflix Inc (NFLX) After 3.2% Gain -- GF Value $106.40 vs Price $61.89",
-      "title_ko": "3.2% 상승한 넷플릭스(NFLX) 현황 살펴보기 — GF 밸류 $106.40 vs 현재 주가 $61.89",
-      "snippet": "Netflix Inc (NFLX) shares rose 3.2% to $61.89, extending a 1-week gain of 6.7%. The stock remains well below its recent highs, with a 1-mo",
-      "snippet_ko": "넷플릭스(NFLX) 주가는 3.2% 상승한 61.89달러를 기록하며, 지난 1주일간 6.7%의 상승세를 이어갔다. 이 주가는 최근 고점보다 여전히 훨씬 낮은 수준이며, 지난 1개월 동안",
-      "symbol": "NFLX",
-      "sentiment_score": 0.7479,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9253331/a-look-at-netflix-inc-nflx-after-32-gain-gf-value-10640-vs-price-6189",
-      "cross_verified": true,
-      "published_at": "2026-12-11T22:10:28.000000Z"
     }
   ]
 }
