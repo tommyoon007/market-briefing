@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-20T07:49:27.887413+00:00",
+  "updated_at": "2026-12-20T14:13:55.519253+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Trump Submits “Comprehensive” Election Fraud and Foreign Interference Report",
+      "title_ko": "트럼프, “포괄적인” 선거 사기 및 외국 개입 보고서 제출",
+      "snippet": "President Donald Trump announced on Sunday, December 20, 2026, that his administration has officially submitted a report regarding election fraud and foreign",
+      "snippet_ko": "도널드 트럼프 대통령은 2026년 12월 20일 일요일, 자신의 행정부가 선거 사기 및 외국 세력과 관련된 보고서를 공식적으로 제출했다고 발표했습니다.",
+      "symbol": "",
+      "sentiment_score": 0.6597,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-submits-comprehensive-election-fraud-and-foreign-interference-report/76538/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T13:08:17.000000Z"
+    },
+    {
+      "title": "Virtu Financial: A Growing Trading Franchise At 7x Earnings",
+      "title_ko": "버추 파이낸셜: 수익의 7배에 달하는 성장 중인 트레이딩 사업",
+      "snippet": "The bull case for Virtu Financial: its shares trade at 7x earnings, while Q3 market-making income fell just 4% amid cooler US equity volumes.",
+      "snippet_ko": "버추 파이낸셜에 대한 낙관론: 이 회사의 주가는 주당순이익(EPS)의 7배 수준에서 거래되고 있으며, 미국 주식 거래량이 주춤한 가운데 3분기 시장조성 수익은 4% 감소에 그쳤다.",
+      "symbol": "",
+      "sentiment_score": 0.2696,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979222-virtu-financial-a-growing-trading-franchise-at-seven-times-earnings",
+      "cross_verified": true,
+      "published_at": "2026-12-20T13:00:00.000000Z"
+    },
+    {
+      "title": "Banks step up CD borrowings despite rising costs as liquidity tightens",
+      "title_ko": "유동성 긴축으로 비용이 상승하고 있음에도 불구하고 은행들은 CD 차입을 확대하고 있다",
+      "snippet": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY, as borrowing costs rose and liquidity tightened",
+      "snippet_ko": "차입 비용이 상승하고 유동성이 위축됨에 따라, 은행들은 12월 15일로 끝난 2주 동안 예금증서를 통해 8,822.9억 루피를 조달했으며, 이는 전년 동기 대비 약 47% 증가한 수치다.",
+      "symbol": "",
+      "sentiment_score": 0.6486,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-20T12:44:53.000000Z"
+    },
     {
       "title": "Total Recall: The growing problem of faulty goods",
       "title_ko": "‘토탈 리콜’: 결함 제품의 심각해지는 문제",
@@ -1165,45 +1201,45 @@
       "url": "https://seekingalpha.com/news/4677772-ishares-core-us-aggregate-bond-etf-declares-monthly-distribution-of-03410",
       "cross_verified": true,
       "published_at": "2026-12-01T09:40:42.000000Z"
-    },
-    {
-      "title": "Bloom Energy Stock Jumps 18% as SpaceX Filing Lists 4.3 GW of Its Fuel Cells",
-      "title_ko": "스페이스X가 제출한 서류에 블룸 에너지의 연료전지 4.3GW가 포함되면서 블룸 에너지 주가가 18% 급등했다",
-      "snippet": "Bloom Energy stock closed up 18% at $192.42 after a SpaceX Texas permit listed 4.3 GW of its fuel cells. What the filing means, risks and Q3 numbers.",
-      "snippet_ko": "스페이스X의 텍사스주 허가 신청서에 블룸 에너지의 연료전지 4.3GW가 기재된 후, 블룸 에너지 주가는 18% 상승한 192.42달러로 장을 마감했다. 이번 신청서의 의미, 위험 요인 및 3분기 실적에 대해 살펴본다.",
-      "symbol": "",
-      "sentiment_score": 0.2416,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
-      "cross_verified": true,
-      "published_at": "2026-12-01T09:14:00.000000Z"
-    },
-    {
-      "title": "Sol-Gel Technologies Ltd. (SLGL) Discusses Positive Phase III Results for Patidegib Gel in Gorlin Syndrome Transcript",
-      "title_ko": "솔-젤 테크놀로지스(Sol-Gel Technologies Ltd., SLGL), 고를린 증후군 치료제 ‘파티데기브 젤’의 긍정적인 3상 임상시험 결과에 대해 논의한 회의록",
-      "snippet": "Sol-Gel Technologies Ltd. (SLGL) Discusses Positive Phase III Results for Patidegib Gel in Gorlin Syndrome November 30, 2026 8:00 AM ESTCompany...",
-      "snippet_ko": "솔-젤 테크놀로지스(Sol-Gel Technologies Ltd., SLGL), 고를린 증후군 치료제 ‘파티데기브 젤’의 긍정적인 3상 임상시험 결과에 대해 논의 2026년 11월 30일 오전 8:00(미국 동부 표준시) 회사...",
-      "symbol": "",
-      "sentiment_score": 0.5574,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4973141-sol-gel-technologies-ltd-slgl-discusses-positive-phase-iii-results-for-patidegib-gel-in",
-      "cross_verified": true,
-      "published_at": "2026-11-30T20:01:20.000000Z"
-    },
-    {
-      "title": "Franklin Federal Intermediate-Term Tax-Free Income Fund Q3 2026 Commentary",
-      "title_ko": "프랭클린 연방 중기 무과세 소득 펀드 2026년 3분기 분석 보고서",
-      "snippet": "Over the quarter, Franklin Federal Intermediate-Term Tax-Free Income Fund fared better than its benchmark, the Bloomberg Municipal 1-15 Year Index.",
-      "snippet_ko": "이번 분기 동안 프랭클린 연방 중기 면세 소득 펀드는 벤치마크인 블룸버그 지방채 1~15년 지수보다 더 좋은 성과를 거두었습니다.",
-      "symbol": "",
-      "sentiment_score": 0.8591,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4973197-franklin-federal-intermediate-term-tax-free-income-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-11-30T19:27:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "OpenAI Faces Harsher Lending Demands as Solvency Concerns Mount",
+      "title_ko": "지급 능력에 대한 우려가 커지면서 OpenAI, 더 엄격한 대출 조건에 직면",
+      "snippet": "Lenders are tightening the screws on OpenAI as the company faces a deepening financial squeeze and growing skepticism regarding its path to profitability.",
+      "snippet_ko": "오픈AI가 재정적 압박이 심화되고 수익성 달성 경로에 대한 회의론이 커지는 가운데, 대출 기관들이 오픈AI에 대한 압박을 강화하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4851,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/openai-faces-harsher-lending-demands-as-solvency-concerns-mount/76535/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T11:38:10.000000Z"
+    },
+    {
+      "title": "Global Experts Urge Governments to “Game-Plan” for AI-Driven Tax Revenue Collapse",
+      "title_ko": "전 세계 전문가들, 정부에 AI로 인한 세수 급감에 대비한 ‘대비책’ 마련 촉구",
+      "snippet": "Global experts and economists are sounding the alarm on a potential \"fiscal cliff\" as the AI revolution threatens to permanently displace human",
+      "snippet_ko": "AI 혁명으로 인해 인간이 영구적으로 대체될 위기에 처함에 따라, 전 세계 전문가들과 경제학자들은 잠재적인 ‘재정 절벽’에 대해 경종을 울리고 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6597,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-experts-urge-governments-to-game-plan-for-ai-driven-tax-revenue-collapse/76531/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T08:38:11.000000Z"
+    },
+    {
+      "title": "Wall Street Week Ahead",
+      "title_ko": "월스트리트 주간 전망",
+      "snippet": "Investors face a holiday-shortened week with November core PCE data due Wednesday, a potentially historic SpaceX launch and Nasdaq 100 changes.",
+      "snippet_ko": "투자자들은 휴일로 인해 거래일이 줄어든 이번 주를 맞이하게 되며, 수요일에는 11월 핵심 PCE 지표 발표, 역사적인 기록이 될 수도 있는 스페이스X의 발사, 그리고 나스닥 100 지수 구성 종목 변경 등이 예정되어 있습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.06,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979274-wall-street-week-ahead",
+      "cross_verified": true,
+      "published_at": "2026-12-20T11:32:20.000000Z"
+    },
     {
       "title": "GOOG Stock $278.61: Helium AI Undercuts Rivals by 25%",
       "title_ko": "GOOG 주가 278.61달러: 헬륨 AI, 경쟁사보다 25% 저렴한 가격 제시",
@@ -2367,42 +2403,6 @@
       "url": "https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus",
       "cross_verified": true,
       "published_at": "2026-12-12T15:10:06.000000Z"
-    },
-    {
-      "title": "Liquidity Flows Are Weighing on the S&P 500 and the Stock Market",
-      "title_ko": "유동성 흐름이 S&P 500 지수와 주식 시장에 부담을 주고 있다",
-      "snippet": "The S&P 500 dropped 3% this week. Discover insights on the market trends and technical patterns impacting the index.",
-      "snippet_ko": "S&P 500 지수는 이번 주 3% 하락했습니다. 이 지수에 영향을 미치는 시장 동향과 기술적 패턴에 대한 분석을 확인해 보세요.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4404,
-      "source": "mottcapitalmanagement.com",
-      "url": "https://mottcapitalmanagement.com/liquidity-flows-are-weighing-on-the-sp-500-and-the-stock-market/",
-      "cross_verified": true,
-      "published_at": "2026-12-12T18:42:45.000000Z"
-    },
-    {
-      "title": "What Moved Markets This Week",
-      "title_ko": "이번 주 시장을 움직인 요인",
-      "snippet": "U.S. stocks fell sharply this week amid renewed inflation fears and concerns related to AI capital expenditure. Read more about this week's major events on Wall Street.",
-      "snippet_ko": "이번 주 미국 증시는 인플레이션에 대한 우려가 다시 고조되고 인공지능(AI) 관련 설비 투자에 대한 우려가 제기되면서 급락했습니다. 이번 주 월스트리트의 주요 사건들에 대해 자세히 알아보세요.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.0751,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977362-what-moved-markets-this-week",
-      "cross_verified": true,
-      "published_at": "2026-12-12T11:45:51.000000Z"
-    },
-    {
-      "title": "\"Zero Moat\": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95%",
-      "title_ko": "\"제로 모트\": 주요 고객사들이 신형 모델에 대한 지출을 95%나 줄이면서 OpenAI의 매출 목표 달성률이 42%나 미달",
-      "snippet": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-      "snippet_ko": "ZeroHedge - 시간이 충분히 길어지면, 모든 사람의 생존율은 0으로 떨어진다",
-      "symbol": "MSFT",
-      "sentiment_score": 0.214,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/technology/zero-moat-openai-42-behind-its-business-revenue-target-top-customers-slash-spending-its",
-      "cross_verified": true,
-      "published_at": "2026-12-12T04:41:28.000000Z"
     }
   ]
 }
