@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-20T14:13:55.519253+00:00",
+  "updated_at": "2026-12-20T19:53:11.791151+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks",
+      "title_ko": "사티아 나델라는 AI 사이버 공격에 대응하는 비용을 절감할 수 있는 방안을 제시했다",
+      "snippet": "In an X post on Sunday, Microsoft CEO Satya Nadella published an essay saying the \" floor for cyberattacks has fallen\" as AI advances.",
+      "snippet_ko": "지난 일요일 X에 게시된 글에서 마이크로소프트의 사티아 나델라 CEO는 AI가 발전함에 따라 “사이버 공격의 문턱이 낮아졌다”고 밝힌 에세이를 게재했다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-20T18:47:13.000000Z"
+    },
+    {
+      "title": "The Secret to Getting Through to Your Multigenerational Team",
+      "title_ko": "다세대 팀과 소통하는 비결",
+      "snippet": "Build stronger connections across Multigenerational team by adapting communication, and understanding different perspectives.",
+      "snippet_ko": "소통 방식을 조정하고 서로 다른 관점을 이해함으로써, 여러 세대가 함께 구성된 팀 내에서 더 끈끈한 유대감을 형성하십시오.",
+      "symbol": "",
+      "sentiment_score": -0.0679,
+      "source": "europeanbusinessreview.com",
+      "url": "https://www.europeanbusinessreview.com/the-secret-to-getting-through-to-your-multigenerational-team/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T17:37:59.000000Z"
+    },
+    {
+      "title": "Nomura Real Estate Securities Fund Q3 2026 Commentary",
+      "title_ko": "노무라 부동산 증권 펀드 2026년 3분기 분석 보고서",
+      "snippet": "For 3Q26, Nomura Real Estate Securities Fund (the",
+      "snippet_ko": "26년 3분기 기준, 노무라 부동산 증권 펀드(이하",
+      "symbol": "",
+      "sentiment_score": 0.6809,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979292-nomura-real-estate-securities-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-20T17:29:00.000000Z"
+    },
     {
       "title": "Trump Submits “Comprehensive” Election Fraud and Foreign Interference Report",
       "title_ko": "트럼프, “포괄적인” 선거 사기 및 외국 개입 보고서 제출",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4973903-hecla-mining-company-hl-presents-at-28th-annual-scotiabank-mining-conference-slideshow",
       "cross_verified": true,
       "published_at": "2026-12-02T10:03:00.000000Z"
-    },
-    {
-      "title": "Uniti Group Inc. (UNIT) Presents at The BofA Securities Leveraged Finance Conference Transcript",
-      "title_ko": "유니티 그룹(Uniti Group Inc., UNIT), BofA 증권 레버리지 파이낸스 컨퍼런스에서 발표: 발표록",
-      "snippet": "Uniti Group Inc. (UNIT) The BofA Securities Leveraged Finance Conference December 1, 2026 4:50 PM ESTCompany ParticipantsPaul Bullington - Senior EVP, CFO...",
-      "snippet_ko": "유니티 그룹(Uniti Group Inc., UNIT) BofA 증권 레버리지 파이낸스 컨퍼런스 2026년 12월 1일 오후 4시 50분(미국 동부 표준시) 참가 기업 대표 폴 불링턴(Paul Bullington) - 수석 부사장 겸 최고재무책임자(CFO)...",
-      "symbol": "",
-      "sentiment_score": 0.2452,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4973748-uniti-group-inc-unit-presents-at-the-bofa-securities-leveraged-finance-conference-transcript",
-      "cross_verified": true,
-      "published_at": "2026-12-02T09:53:51.000000Z"
-    },
-    {
-      "title": "Cisco Duo Review 2026: Pricing, Pros & Cons",
-      "title_ko": "Cisco Duo 2026년 리뷰: 가격, 장점 및 단점",
-      "snippet": "Cisco Duo review: from $3/user/mo, 4 plans. Verified specs, pros and cons, LeadChange Score 8.6/10 in Identity & Access Management.",
-      "snippet_ko": "Cisco Duo 리뷰: 사용자당 월 3달러부터, 4가지 요금제. 검증된 사양, 장단점, 신원 및 접근 관리 부문에서 LeadChange 점수 8.6/10.",
-      "symbol": "",
-      "sentiment_score": 0.322,
-      "source": "leadchangegroup.com",
-      "url": "https://leadchangegroup.com/software/cisco-duo/",
-      "cross_verified": true,
-      "published_at": "2026-12-01T09:54:35.000000Z"
-    },
-    {
-      "title": "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3410",
-      "title_ko": "iShares Core U.S. Aggregate Bond ETF가 월 배당금 0.3410달러를 확정했습니다.",
-      "snippet": "iShares Core U.S. Aggregate Bond ETF (AGG) declares a $0.3410 distribution, with a 4.98% 30-day SEC yield as of Nov.",
-      "snippet_ko": "iShares Core U.S. Aggregate Bond ETF(AGG)는 0.3410달러의 배당금을 발표했으며, 11월 기준 30일 SEC 수익률은 4.98%입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4677772-ishares-core-us-aggregate-bond-etf-declares-monthly-distribution-of-03410",
-      "cross_verified": true,
-      "published_at": "2026-12-01T09:40:42.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "(GOOGL) Alphabet Pays Only $362M in EU Taxes Outside Ireland",
+      "title_ko": "(GOOGL) 알파벳, 아일랜드 이외 지역에서 EU 세금으로 3억 6,200만 달러만 납부",
+      "snippet": "Reporting showed that Alphabet Inc. (GOOGL) paid just $362 million in income taxes across the European Union outside Ireland in 2025…",
+      "snippet_ko": "보도에 따르면, 알파벳(Alphabet Inc., GOOGL)은 2025년 아일랜드를 제외한 유럽연합 전역에서 단 3억 6,200만 달러의 소득세를 납부한 것으로 나타났다…",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1313,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9265347/googl-alphabet-pays-only-362m-in-eu-taxes-outside-ireland",
+      "cross_verified": true,
+      "published_at": "2026-12-20T15:10:40.000000Z"
+    },
+    {
+      "title": "Trump Accounts: How to Claim $1,000 + Free SpaceX Shares",
+      "title_ko": "트럼프 계정: 1,000달러와 무료 스페이스X 주식을 받는 방법",
+      "snippet": "Most Trump Accounts are still unclaimed. How to claim your child's $1,000, the SpaceX shares Musk says go out Tuesday, and what $1,000 became in 18 years.",
+      "snippet_ko": "대부분의 트럼프 계정은 아직 수령되지 않은 상태입니다. 자녀의 1,000달러를 수령하는 방법, 머스크가 화요일에 지급될 것이라고 밝힌 스페이스X 주식, 그리고 1,000달러가 18년 만에 얼마나 불어났는지 알아보세요.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6249,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/trump-accounts-claim-1000-free-spacex-shares-tuesday/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T14:01:53.000000Z"
+    },
+    {
+      "title": "Tech Stocks Lead Weekend Rebound as Nvidia Regulatory Fears Ease",
+      "title_ko": "엔비디아에 대한 규제 우려가 완화되면서 기술주들이 주말 반등을 주도했다",
+      "snippet": "The financial markets are entering a short Christmas week with a focus on recovery after a volatile November. Nvidia (NVDA) remains the primary driver of",
+      "snippet_ko": "금융 시장은 변동성이 컸던 11월을 뒤로하고 회복세에 주목하는 가운데, 짧은 크리스마스 주간을 맞이하고 있다. 엔비디아(NVDA)는 여전히 주요 성장 동력으로 남아 있으며",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2817,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-stocks-lead-weekend-rebound-as-nvidia-regulatory-fears-ease/76543/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T16:38:21.000000Z"
+    },
+    {
+      "title": "Jensen Huang Net Worth Back at $123.5B as Nvidia Rebounds",
+      "title_ko": "엔비디아 주가 반등에 힘입어 젠슨 황의 순자산이 1,235억 달러로 회복",
+      "snippet": "Jensen Huang's net worth is back at $123.5 billion, up $15.3 billion since December 17, as Nvidia's board tells Congress why it reinstated him as CEO.",
+      "snippet_ko": "엔비디아 이사회가 의회에 젠슨 황을 CEO로 복임시킨 이유를 설명하는 가운데, 그의 순자산은 12월 17일 이후 153억 달러 증가해 다시 1,235억 달러를 기록했습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3426,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/jensen-huang-is-worth-123-5-billion-again-as-nvidias-board-explains-why-it-took-him-back/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T16:15:45.000000Z"
+    },
+    {
+      "title": "PORTFOLIO UPDATE: +319%",
+      "title_ko": "포트폴리오 업데이트: +319%",
+      "snippet": "Weekly portfolio review, last week’s five buys, watchlist updates.",
+      "snippet_ko": "주간 포트폴리오 검토, 지난주 매수한 5종목, 관심 종목 목록 업데이트.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.112,
+      "source": "austin.substack.com",
+      "url": "https://austin.substack.com/p/portfolio-update-319",
+      "cross_verified": true,
+      "published_at": "2026-12-20T13:21:06.000000Z"
+    },
     {
       "title": "OpenAI Faces Harsher Lending Demands as Solvency Concerns Mount",
       "title_ko": "지급 능력에 대한 우려가 커지면서 OpenAI, 더 엄격한 대출 조건에 직면",
@@ -2343,66 +2403,6 @@
       "url": "https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/",
       "cross_verified": true,
       "published_at": "2026-12-13T15:00:15.000000Z"
-    },
-    {
-      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-      "title_ko": "유가가 하락하고 AI 관련주들이 안정세를 보이면서, 월스트리트가 전 세계적인 매도세를 막아냈습니다. 적어도 당분간은 말이죠.",
-      "snippet": "The US stock market held firmer Friday following its sell-off from the day before. Easing oil prices helped support it, along with stability for stocks tied to the build-out of artificial intelligence (AI) data centres. The S&P 500 added 0.3 per cent, coming off its 2.9 per cent pummelling from the day before. The Dow Jones Industrial Average dipped 154 points, or 0.3 per cent, and the Nasdaq composite climbed 1.1 per cent.",
-      "snippet_ko": "미국 증시는 전날의 급락세 이후 금요일 소폭 반등했다. 유가 하락과 더불어 인공지능(AI) 데이터 센터 확충과 관련된 종목들의 안정세가 증시 상승을 뒷받침했다. S&P 500 지수는 전날 2.9% 급락한 데 이어 0.3% 상승했다. 다우존스 산업평균지수는 154포인트(0.3%) 하락했고, 나스닥 종합지수는 1.1% 상승했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.4264,
-      "source": "jamaica-gleaner.com",
-      "url": "https://jamaica-gleaner.com/article/business/20261213/wall-street-halts-global-sell-after-oil-prices-drop-and-ai-stocks",
-      "cross_verified": true,
-      "published_at": "2026-12-13T06:06:13.000000Z"
-    },
-    {
-      "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
-      "title_ko": "코어위브, 나스닥 100 지수에서 제외… 시가총액 650억 달러 증발: 이 AI 클라우드 기업에 무슨 문제가 있는 걸까?",
-      "snippet": "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about customer concentration and the AI infrastructure sector.",
-      "snippet_ko": "코어위브(CoreWeave)의 주가가 나스닥 100 지수 편출 가능성, 막대한 부채와 이자 비용, 내부자 매도, 고객 집중도 및 AI 인프라 부문에 대한 우려 등으로 인해 급락했다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1849,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
-      "cross_verified": true,
-      "published_at": "2026-12-13T02:30:38.000000Z"
-    },
-    {
-      "title": "AVGO Stock Jumps 8.7% to $350.80 After $35.4B Q4 Revenue",
-      "title_ko": "AVGO 주가, 4분기 매출 354억 달러 기록에 8.7% 급등해 350.80달러 기록",
-      "snippet": "Broadcom shares rose 8.72% to $350.80 on Dec 11 as AI chip revenue hit $22.3B, up 245%. JPMorgan lifts its target to $600; stock is still 27% below June.",
-      "snippet_ko": "12월 11일, 브로드컴의 주가는 AI 칩 매출이 245% 증가한 223억 달러를 기록함에 따라 8.72% 상승한 350.80달러를 기록했다. JP모건은 목표 주가를 600달러로 상향 조정했으나, 주가는 여전히 6월 대비 27% 낮은 수준이다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.4456,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/avgo-stock-rises-8-7-to-350-80-extending-four-day-winning-streak/",
-      "cross_verified": true,
-      "published_at": "2026-12-12T20:47:39.000000Z"
-    },
-    {
-      "title": "Broadcom: Brace For A Bigger 2027",
-      "title_ko": "브로드컴: 2027년에는 더 큰 성장을 기대하라",
-      "snippet": "Broadcom is rated Buy, as its fiscal 2027 AI revenue outlook rises to $125 billion, with around $34 billion planned for shareholder returns.",
-      "snippet_ko": "브로드컴은 2027 회계연도 AI 매출 전망치가 1,250억 달러로 상승하고, 이 중 약 340억 달러를 주주 환원에 할당할 계획인 만큼 ‘매수’ 등급을 받았다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977382-broadcom-brace-for-bigger-2027",
-      "cross_verified": true,
-      "published_at": "2026-12-12T17:00:00.000000Z"
-    },
-    {
-      "title": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
-      "title_ko": "이번 주 주목할 만한 기술 관련 주요 뉴스: 엔비디아, 브로드컴, 어도비가 주목받고 있다",
-      "snippet": "Tech headlines: Broadcom revenue rises 97% to $35.4B, while Adobe's FY2027 outlook misses estimates.",
-      "snippet_ko": "기술 분야 주요 뉴스: 브로드컴의 매출이 97% 증가한 354억 달러를 기록한 반면, 어도비의 2027 회계연도 실적 전망치는 시장 예상치를 하회했다.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.1405,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus",
-      "cross_verified": true,
-      "published_at": "2026-12-12T15:10:06.000000Z"
     }
   ]
 }
