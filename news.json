@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-20T00:38:08.248474+00:00",
+  "updated_at": "2026-12-20T07:49:27.887413+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Total Recall: The growing problem of faulty goods",
+      "title_ko": "‘토탈 리콜’: 결함 제품의 심각해지는 문제",
+      "snippet": "The number of product recalls has risen sharply this year, presenting problems for consumers, retailers and manufacturers, writes Adam Maguire.",
+      "snippet_ko": "아담 매과이어는 올해 제품 리콜 건수가 급증하면서 소비자, 소매업체, 제조업체 모두에게 문제가 되고 있다고 전한다.",
+      "symbol": "",
+      "sentiment_score": 0.0386,
+      "source": "rte.ie",
+      "url": "https://www.rte.ie/news/business/2026/1220/1603459-recall-fault-consumer/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T07:00:00.000000Z"
+    },
     {
       "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
       "title_ko": "크리스탈 바이오테크(Krystal Biotech, Inc., KRYS), 헤일리-헤일리병 치료제 KB111의 HALITE-1 임상시험 결과 및 향후 계획 논의 - 슬라이드쇼",
@@ -1189,21 +1201,57 @@
       "url": "https://seekingalpha.com/article/4973197-franklin-federal-intermediate-term-tax-free-income-fund-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-11-30T19:27:00.000000Z"
-    },
-    {
-      "title": "Abbott Laboratories: Libre's Slowdown Is Priced In, But Not The Spin-Off",
-      "title_ko": "애보트 래버러토리스: 리브레의 성장 둔화는 주가에 이미 반영되었으나, 분사 계획은 그렇지 않다",
-      "snippet": "Abbott Laboratories is a Buy with a $117.93 target, implying a 11.5% total return including dividends, above the 9.2% cost of equity.",
-      "snippet_ko": "애보트 래버러토리스는 ‘매수’ 등급이며, 목표 주가는 117.93달러로, 배당금을 포함한 총 수익률이 11.5%에 달해 자기자본비용인 9.2%를 상회합니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4972927-abbott-laboratories-stock-libres-slowdown-is-priced-in-but-not-the-spin-off",
-      "cross_verified": true,
-      "published_at": "2026-11-30T06:21:43.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "GOOG Stock $278.61: Helium AI Undercuts Rivals by 25%",
+      "title_ko": "GOOG 주가 278.61달러: 헬륨 AI, 경쟁사보다 25% 저렴한 가격 제시",
+      "snippet": "GOOG closed at $278.61 as Google launched Gemini Helium, priced 25% below rival AI models. Cash flow is the worry. Bull $290, bear $259.",
+      "snippet_ko": "구글이 경쟁사 AI 모델보다 25% 저렴한 가격으로 ‘제미니 헬륨’을 출시한 가운데, GOOG 주가는 278.61달러에 장을 마감했다. 현금 흐름이 우려된다. 강세 전망 290달러, 약세 전망 259달러.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.0738,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/alphabet-goog-stock-278-sunday-gemini-helium-undercuts-rivals-christmas-week-bull-290-bear-259/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T06:53:46.000000Z"
+    },
+    {
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "title_ko": "미국 증시는 3일 연속 상승 마감했으나, 마이크론의 부진이 반도체주 상승세를 저해했다",
+      "snippet": "US stocks ended higher for a third straight session, with all 11 S&P 500 sectors advancing",
+      "snippet_ko": "미국 증시는 3거래일 연속 상승 마감했으며, S&P 500 지수를 구성하는 11개 부문 모두가 상승세를 보였다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2066,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-20T03:58:13.000000Z"
+    },
+    {
+      "title": "With AI, I See A Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+      "title_ko": "“AI를 통해 인도의 창업 황금기를 전망한다”: 칸왈 레키",
+      "snippet": "Kanwal Rekhi sees AI ushering in a golden age of Indian entrepreneurship, with opportunities in enterprise AI and local solutions",
+      "snippet_ko": "칸왈 레키는 AI가 인도 기업가 정신의 황금기를 열 것으로 전망하며, 기업용 AI와 현지 맞춤형 솔루션 분야에서 기회가 있을 것으로 보고 있다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.5209,
+      "source": "inc42.com",
+      "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T03:30:22.000000Z"
+    },
+    {
+      "title": "Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One",
+      "title_ko": "앤트로픽 주가 155달러: 나스닥 100 지수 신규 편입 종목 35개 중 12개, 상장 첫날 상승",
+      "snippet": "Anthropic joins the Nasdaq-100 on Monday from a record $155.07. Only 12 of 35 recent additions rose on day one. Bull $170, bear $144.",
+      "snippet_ko": "앤트로픽은 월요일 사상 최고가인 155.07달러를 기록한 가운데 나스닥 100 지수에 편입된다. 최근 편입된 35개 종목 중 첫날 상승한 종목은 12개에 불과했다. 강세 전망 170달러, 약세 전망 144달러.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2263,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/anthropic-ant-stock-155-sunday-12-of-35-nasdaq-100-additions-rose-day-one-bull-170-bear-144/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T06:53:12.000000Z"
+    },
     {
       "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
       "title_ko": "이번 주 주요 소식: 루트닉 증언, 뉴욕시의 아마존 대응, 최신 경제 지표",
@@ -2355,54 +2403,6 @@
       "url": "https://www.zerohedge.com/technology/zero-moat-openai-42-behind-its-business-revenue-target-top-customers-slash-spending-its",
       "cross_verified": true,
       "published_at": "2026-12-12T04:41:28.000000Z"
-    },
-    {
-      "title": "Best Buy (BBY) Nominates Starbucks CTO Anand Varadarajan to Board of Directors",
-      "title_ko": "베스트바이(BBY), 스타벅스 최고기술책임자(CTO) 아난드 바라다라잔을 이사회 이사로 지명",
-      "snippet": "Best Buy Co., Inc. (BBY) announced that its Board of Directors has approved and designated Anand Varadarajan as a nominee for election as a director at…",
-      "snippet_ko": "베스트바이(Best Buy Co., Inc., BBY)는 이사회가 아난드 바라다라잔(Anand Varadarajan)을 …의 이사 선출 후보자로 승인하고 지명했다고 발표했습니다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.3175,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9253706/best-buy-bby-nominates-starbucks-cto-anand-varadarajan-to-board-of-directors",
-      "cross_verified": true,
-      "published_at": "2026-12-12T03:30:07.000000Z"
-    },
-    {
-      "title": "Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100",
-      "title_ko": "상원, 1,730억 달러 규모의 예산안 통과로 정부 셧다운 위기 모면… 앤트로픽, 나스닥-100 지수에 편입",
-      "snippet": "The US Senate cleared a critical funding measure late Friday, hours before the midnight deadline, to prevent a federal government shutdown. The bill, which",
-      "snippet_ko": "미국 상원은 금요일 늦은 밤, 자정 마감 시한을 몇 시간 앞두고 연방 정부 셧다운을 막기 위한 중요한 예산 법안을 통과시켰다. 이 법안은",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2191,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/senate-averts-shutdown-with-173b-funding-bill-anthropic-joins-nasdaq-100/76136/",
-      "cross_verified": true,
-      "published_at": "2026-12-12T02:38:15.000000Z"
-    },
-    {
-      "title": "US Equities Rebound on Falling Oil Prices as AI Spending Fears Hit Global Tech – Thailand Business News",
-      "title_ko": "유가 하락에 힘입어 미국 주식 반등… AI 투자 우려로 글로벌 기술주 타격 – 태국 비즈니스 뉴스",
-      "snippet": "US stocks pared back some of this week's steep losses on Friday after a sharp drop in crude oil prices eased immediate inflation concerns, even as heavy technol",
-      "snippet_ko": "금요일, 원유 가격의 급락으로 당장의 인플레이션 우려가 완화되면서 미국 증시는 이번 주 기록한 큰 폭의 하락폭을 일부 만회했으나, 기술주 부문의 큰 폭의 하락에도 불구하고…",
-      "symbol": "NVDA",
-      "sentiment_score": -0.3121,
-      "source": "thailand-business-news.com",
-      "url": "https://www.thailand-business-news.com/markets/345376-us-equities-rebound-on-falling-oil-prices-as-ai-spending-fears-hit-global-tech",
-      "cross_verified": true,
-      "published_at": "2026-12-12T05:50:14.000000Z"
-    },
-    {
-      "title": "Netflix: Wall Street Is Counting Views - I'm Counting Cash",
-      "title_ko": "넷플릭스: 월스트리트는 조회수를 세고 있지만, 나는 현금을 세고 있다",
-      "snippet": "The bull case for Netflix, Inc.: Q4 top-10 viewing hours fell 23%, but international regions contribute over 56% of revenue; valuation is 15x cash flow.",
-      "snippet_ko": "넷플릭스(Netflix, Inc.)에 대한 낙관적 전망: 4분기 상위 10개 콘텐츠의 시청 시간이 23% 감소했으나, 해외 지역이 매출의 56% 이상을 차지하고 있으며, 기업 가치는 현금 흐름의 15배 수준이다.",
-      "symbol": "NFLX",
-      "sentiment_score": 0.2294,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977250-netflix-wall-street-is-counting-views-im-counting-cash",
-      "cross_verified": true,
-      "published_at": "2026-12-11T23:24:59.000000Z"
     }
   ]
 }
