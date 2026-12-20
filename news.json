@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-20T19:53:11.791151+00:00",
+  "updated_at": "2026-12-20T23:16:08.776448+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "The 10 Cheapest Large-Cap Stocks This Week",
+      "title_ko": "이번 주 가장 저렴한 대형주 10종목",
+      "snippet": "This week's Acquirer’s Multiple® Large-Cap rankings are largely unchanged in composition, with nine of last week’s ten cheapest companies still in the…",
+      "snippet_ko": "이번 주 ‘Acquirer’s Multiple®’ 대형주 순위는 구성 면에서 큰 변동이 없었으며, 지난주 가장 저평가된 10개 기업 중 9곳이 여전히…",
+      "symbol": "",
+      "sentiment_score": 0.5719,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/12/the-10-cheapest-large-cap-stocks-this-week-3/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T20:32:31.000000Z"
+    },
     {
       "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks",
       "title_ko": "사티아 나델라는 AI 사이버 공격에 대응하는 비용을 절감할 수 있는 방안을 제시했다",
@@ -1189,21 +1201,45 @@
       "url": "https://thefintechtimes.com/why-tokyo-how-japan-rewards-the-fintech-firms-that-commit-to-it/",
       "cross_verified": true,
       "published_at": "2026-12-02T10:03:43.000000Z"
-    },
-    {
-      "title": "Hecla Mining Company (HL) Presents at 28th Annual Scotiabank Mining Conference - Slideshow",
-      "title_ko": "헤클라 마이닝 컴퍼니(HL), 제28회 스코티아뱅크 연례 광업 컨퍼런스에서 발표 - 슬라이드 쇼",
-      "snippet": "2026-12-02. The following slide deck was published by Hecla Mining Company in conjunction with this event.",
-      "snippet_ko": "2026년 12월 2일. 다음 슬라이드 자료는 이번 행사와 관련하여 Hecla Mining Company에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4973903-hecla-mining-company-hl-presents-at-28th-annual-scotiabank-mining-conference-slideshow",
-      "cross_verified": true,
-      "published_at": "2026-12-02T10:03:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "SPHQ: Dinged By Financials Fall Lately, AI Matters",
+      "title_ko": "SPHQ: 최근 금융주 하락의 여파를 입었으나, AI가 핵심",
+      "snippet": "Invesco S&P 500 Quality ETF's issuer-reported P/E exceeds 20x; performance may track the S&P 500, with AI sentiment pivotal.",
+      "snippet_ko": "인베스코 S&P 500 퀄리티 ETF의 발행사가 보고한 주가수익비율(P/E)은 20배를 상회하며, 이 ETF의 성과는 S&P 500 지수를 따를 가능성이 높으나, 인공지능(AI) 심리가 결정적인 요인이 될 전망이다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.891,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979304-sphq-dinged-by-financials-fall-lately-ai-matters",
+      "cross_verified": true,
+      "published_at": "2026-12-20T21:50:23.000000Z"
+    },
+    {
+      "title": "Value and Volatility: The Housing Market Is Flashing Recession Signals We Haven’t Seen Since 2008",
+      "title_ko": "가치와 변동성: 주택 시장이 2008년 이후 처음 보는 경기 침체 신호를 보내고 있다",
+      "snippet": "Watch the episode on YouTube During their recent episode, Tobias Carlisle and Tim Travis discussed: Why the US Consumer Is Under Increasing Pressure When…",
+      "snippet_ko": "YouTube에서 해당 에피소드를 시청하세요. 최근 방송된 에피소드에서 토비아스 칼라일(Tobias Carlisle)과 팀 트래비스(Tim Travis)는 다음과 같은 주제를 다뤘습니다. 왜 미국 소비자들은 … 상황에서 점점 더 큰 압박을 받고 있는가?",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2684,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/12/value-and-volatility-the-housing-market-is-flashing-recession-signals-we-havent-seen-since/",
+      "cross_verified": true,
+      "published_at": "2026-12-20T20:31:59.000000Z"
+    },
+    {
+      "title": "Double Bottom, Death Cross, And A 7,381 Line That Decides Everything",
+      "title_ko": "더블 바텀, 데스 크로스, 그리고 모든 것을 결정짓는 7,381선",
+      "snippet": "...the market correction is pricing a slowdown, not a recession...",
+      "snippet_ko": "...현재 시장의 조정 국면은 경기 침체가 아닌 성장 둔화를 반영하고 있다...",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1063,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/double-bottom-death-cross-and-7381-line-decides-everything",
+      "cross_verified": true,
+      "published_at": "2026-12-20T20:35:00.000000Z"
+    },
     {
       "title": "(GOOGL) Alphabet Pays Only $362M in EU Taxes Outside Ireland",
       "title_ko": "(GOOGL) 알파벳, 아일랜드 이외 지역에서 EU 세금으로 3억 6,200만 달러만 납부",
@@ -2367,42 +2403,6 @@
       "url": "https://financefeeds.com/intel-intc-stock-55-sunday-62-percent-below-52-week-high-bull-60-bear-51/",
       "cross_verified": true,
       "published_at": "2026-12-13T13:15:58.000000Z"
-    },
-    {
-      "title": "Sandisk Stock $85.59: Week Ahead of Micron’s Results",
-      "title_ko": "샌디스크 주가 85.59달러: 마이크론 실적 발표를 일주일 앞둔 시점",
-      "snippet": "Sandisk stock closed at $85.59 after a 16.5% weekly drop. Micron reports Thursday 17 Dec, the next read on flash prices. Bull $102, bear $74.",
-      "snippet_ko": "샌디스크 주가는 주간 16.5% 하락한 후 85.59달러에 장을 마감했다. 마이크론은 12월 17일 목요일에 플래시 메모리 가격에 대한 다음 전망치를 발표할 예정이다. 강세 전망 102달러, 약세 전망 74달러.",
-      "symbol": "AVGO",
-      "sentiment_score": -0.2486,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/sandisk-sndk-stock-86-sunday-week-ahead-of-micron-results-bull-102-bear-74/",
-      "cross_verified": true,
-      "published_at": "2026-12-13T13:15:24.000000Z"
-    },
-    {
-      "title": "Investor Who Passed on Anthropic Before IPO Says He Has No Regrets",
-      "title_ko": "상장 전 앤트로픽 투자를 거절한 투자자, “후회 없다”고 밝혀",
-      "snippet": "Luke Hallard didn't invest in Anthropic before its record-breaking IPO this year. He says he has no regrets.",
-      "snippet_ko": "루크 할라드는 올해 앤트로픽이 사상 최대 규모의 기업공개(IPO)를 하기 전까지 이 회사에 투자하지 않았다. 그는 후회하지 않는다고 말한다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.2732,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/investor-passed-on-anthropic-before-ipo-has-no-regrets-2026-12",
-      "cross_verified": true,
-      "published_at": "2026-12-13T10:31:14.000000Z"
-    },
-    {
-      "title": "U.S. IPOs Hit a Record $230 Billion in 2026. Two Companies Raised 68% of It. The Number of IPOs Is Down 36%.",
-      "title_ko": "2026년 미국 기업공개(IPO) 규모는 사상 최대인 2,300억 달러를 기록했다. 이 중 두 기업이 전체의 68%를 조달했다. 기업공개 건수는 36% 감소했다.",
-      "snippet": "Dan Primack recently posted two numbers that point in opposite directions. Thanks to SpaceX and Anthropic, U.S. IPO proceeds hit an all-time record of $230 billion, up more than 5x from the year be…",
-      "snippet_ko": "댄 프리맥은 최근 서로 상반된 추세를 보여주는 두 가지 수치를 공개했습니다. 스페이스X와 앤트로픽 덕분에 미국의 기업공개(IPO) 조달액은 전년 대비 5배 이상 증가한 2,300억 달러로 사상 최고치를 기록했습니다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.8271,
-      "source": "saastr.com",
-      "url": "https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/",
-      "cross_verified": true,
-      "published_at": "2026-12-13T15:00:15.000000Z"
     }
   ]
 }
