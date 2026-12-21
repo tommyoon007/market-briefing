@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-21T04:57:45.554938+00:00",
+  "updated_at": "2026-12-21T14:46:17.074263+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351",
+      "title_ko": "SPDR S&P 500 ESG ETF, 분기 배당금 0.2351달러를 발표",
+      "snippet": "SPDR S&P 500 ESG ETF (EFIV) sets a $0.2351 dividend; its 1.18% 30-day SEC yield is as of Dec. 17, payable Dec. 23 to Dec.",
+      "snippet_ko": "SPDR S&P 500 ESG ETF(EFIV)는 배당금을 0.2351달러로 확정했으며, 12월 17일 기준 30일 SEC 수익률은 1.18%이며, 배당금은 12월 23일부터 12월",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351",
+      "cross_verified": true,
+      "published_at": "2026-12-21T13:58:27.000000Z"
+    },
+    {
+      "title": "SPDR SSGA US Large Cap Low Volatility Index ETF declares quarterly distribution of $1.1616",
+      "title_ko": "SPDR SSGA 미국 대형주 저변동성 지수 ETF가 분기 배당금으로 1.1616달러를 지급한다고 발표했습니다.",
+      "snippet": "SPDR SSGA US Large Cap Low Volatility Index ETF (LGLV) - $1.1616. 30-Day SEC Yield of 2.13% as of Dec. 17. Payable Dec 23; for shareholders of record Dec 21; ex-div Dec 21.",
+      "snippet_ko": "SPDR SSGA 미국 대형주 저변동성 지수 ETF (LGLV) - 1.1616달러. 12월 17일 기준 30일 SEC 수익률 2.13%. 12월 23일 지급 예정; 12월 21일 기준 주주 대상; 12월 21일 배당락일.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4685093-spdr-ssga-us-large-cap-low-volatility-index-etf-declares-quarterly-distribution-of-11616",
+      "cross_verified": true,
+      "published_at": "2026-12-21T13:57:49.000000Z"
+    },
     {
       "title": "India’s $68-billion M&A boom fuels bright deals outlook for 2027",
       "title_ko": "680억 달러 규모의 인도 M&A 붐이 2027년 거래 전망을 밝게 하고 있다",
@@ -1177,33 +1201,69 @@
       "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/1903525950171358779",
       "cross_verified": true,
       "published_at": "2026-12-04T08:07:39.000000Z"
-    },
-    {
-      "title": "UiPath, Inc. 2027 Q3 - Results - Earnings Call Presentation",
-      "title_ko": "UiPath, Inc. 2027년 3분기 - 실적 - 실적 발표 전화 회의 프레젠테이션",
-      "snippet": "2026-12-04. The following slide deck was published by UiPath, Inc.",
-      "snippet_ko": "2026년 12월 4일. 다음 슬라이드 자료는 UiPath, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974752-uipath-inc-2027-q3-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-04T08:00:49.000000Z"
-    },
-    {
-      "title": "Tech and AI Volatility Steer Markets as Investors Await Economic Data",
-      "title_ko": "투자자들이 경제 지표를 기다리는 가운데, 기술주와 AI 관련 종목의 변동성이 시장을 주도하고 있다",
-      "snippet": "The U.S. stock market is navigating a complex landscape of shifting sentiment this Thursday, December 3rd, 2026. As the trading day unfolds, investors are",
-      "snippet_ko": "2026년 12월 3일 목요일, 미국 주식 시장은 변화무쌍한 투자 심리가 얽힌 복잡한 국면을 헤쳐 나가고 있다. 거래일이 진행됨에 따라 투자자들은",
-      "symbol": "",
-      "sentiment_score": 0.3373,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-volatility-steer-markets-as-investors-await-economic-data/75674/",
-      "cross_verified": true,
-      "published_at": "2026-12-03T14:07:12.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "GOOG Stock $288: Helium Reviews, Then a $396M Army Deal",
+      "title_ko": "GOOG 주가 288달러: 헬륨에 대한 평가, 이어 3억 9,600만 달러 규모의 군수 계약 체결",
+      "snippet": "GOOG trades at $288.50 before the open after good Gemini Helium reviews and a larger US Army cloud contract. What the deal is worth, bull $298, bear $272.",
+      "snippet_ko": "제미니 헬륨에 대한 호평과 미 육군의 대규모 클라우드 계약 소식에 힘입어, GOOG는 장 개시 전 $288.50에 거래되고 있다. 이 계약의 가치는 얼마일까? 강세론자는 $298, 약세론자는 $272를 예상한다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3129,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/alphabet-goog-stock-288-monday-gemini-helium-reviews-army-cloud-contract-bull-298-bear-272/",
+      "cross_verified": true,
+      "published_at": "2026-12-21T13:36:49.000000Z"
+    },
+    {
+      "title": "Dow Jones 49,575: Trump Wants 3-Point Cut, Market Sees Hike",
+      "title_ko": "다우존스 49,575: 트럼프는 3포인트 인하를 원하지만, 시장은 인상을 예상하고 있다",
+      "snippet": "The Dow opens Christmas week from 49,575. Trump wants rates three points lower; markets expect a January hike. PCE is due Wednesday. Bull 50,735, bear 48,974.",
+      "snippet_ko": "다우지수는 크리스마스 주간을 49,575로 개장했다. 트럼프는 금리를 3포인트 더 낮추길 원하지만, 시장은 1월 금리 인상을 예상하고 있다. 수요일에는 PCE 지표가 발표될 예정이다. 강세 전망치 50,735, 약세 전망치 48,974.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.0,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-49575-monday-trump-three-point-rate-cut-before-pce-christmas-week-bull-50735-bear-48974/",
+      "cross_verified": true,
+      "published_at": "2026-12-21T13:36:32.000000Z"
+    },
+    {
+      "title": "Wall Street Breakfast Podcast: Anthropic Joins The Nasdaq 100",
+      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: 앤트로픽, 나스닥 100 지수에 편입",
+      "snippet": "Listen below or on the go on Apple Podcasts and Spotify! Anthropic joins the Nasdaq 100 as hundreds of millions of shares become eligible for sale in January.",
+      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요! 앤트로픽이 나스닥 100 지수에 편입되며, 1월부터 수억 주가 매도 가능하게 됩니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.4261,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979410-wall-street-breakfast-podcast-anthropic-joins-the-nasdaq-100",
+      "cross_verified": true,
+      "published_at": "2026-12-21T13:30:00.000000Z"
+    },
+    {
+      "title": "Anthropic Hits The Big Leagues",
+      "title_ko": "앤트로픽, 메이저 리그에 진출하다",
+      "snippet": "A Seeking Alpha poll asks investors to assess Anthropic's $2 trillion valuation a month after its IPO against growth, fundamentals and lock-up supply.",
+      "snippet_ko": "시킹 알파(Seeking Alpha)가 실시한 설문조사에서는 투자자들에게 앤트로픽(Anthropic)의 기업공개(IPO) 한 달 후 2조 달러에 달하는 기업 가치를 성장성, 펀더멘털, 락업 물량 등을 고려해 평가해 달라고 요청했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.26,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979387-anthropic-hits-the-big-leagues",
+      "cross_verified": true,
+      "published_at": "2026-12-21T12:30:10.000000Z"
+    },
+    {
+      "title": "Tech and AI Momentum Drive Gains as Markets Open Final Full Week of 2026",
+      "title_ko": "2026년 마지막 전체 거래 주간을 맞아 시장이 개장한 가운데, 기술주와 AI 관련 종목의 상승세가 주가 상승을 이끌고 있다",
+      "snippet": "U.S. equity markets began the final full trading week of 2026 with a positive bias on Monday, December 21st, as investors shrugged off year-end seasonal",
+      "snippet_ko": "미국 주식 시장은 12월 21일 월요일, 2026년의 마지막 전체 거래 주간을 긍정적인 분위기 속에서 시작했는데, 이는 투자자들이 연말 계절적 요인을 크게 신경 쓰지 않았기 때문이다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1436,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-momentum-drive-gains-as-markets-open-final-full-week-of-2026/76572/",
+      "cross_verified": true,
+      "published_at": "2026-12-21T11:07:12.000000Z"
+    },
     {
       "title": "21 December 2026 – Thailand Business News",
       "title_ko": "2026년 12월 21일 – 태국 비즈니스 뉴스",
@@ -2343,66 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
       "cross_verified": true,
       "published_at": "2026-12-15T02:15:38.000000Z"
-    },
-    {
-      "title": "VOO vs. SPY vs. IVV: Which S&P 500 ETF Should You Own? – The Singaporean Investor",
-      "title_ko": "VOO vs. SPY vs. IVV: 어떤 S&P 500 ETF를 매수해야 할까? – 싱가포르 투자자",
-      "snippet": "VOO, SPY, and IVV all track the same S&P 500 Index, but how do they differ, and which ETF is more suitable for your investment objectives? In this post, I compare the 3 popular ETFs in terms of their expense ratios, historical investment returns, and trading liquidity, while highlighting important tax considerations that Singaporean investors should be aware of before making an investment decision.",
-      "snippet_ko": "VOO, SPY, IVV는 모두 동일한 S&P 500 지수를 추종하지만, 이들 간에는 어떤 차이가 있으며, 여러분의 투자 목표에 더 적합한 ETF는 무엇일까요? 이 글에서는 이 3가지 인기 ETF를 운용보수, 과거 투자 수익률, 거래 유동성 측면에서 비교하고, 싱가포르 투자자들이 투자 결정을 내리기 전에 알아두어야 할 중요한 세금 관련 사항도 함께 살펴보겠습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.4708,
-      "source": "thesingaporeaninvestor.sg",
-      "url": "https://www.thesingaporeaninvestor.sg/2026/12/15/voo-vs-spy-vs-ivv-which-sp-500-etf-should-you-own/",
-      "cross_verified": true,
-      "published_at": "2026-12-15T00:54:46.000000Z"
-    },
-    {
-      "title": "Microsoft (MSFT) Urges Faster Federal AI Safety Rules to Build Public Trust",
-      "title_ko": "마이크로소프트(MSFT), 대중의 신뢰 구축을 위해 연방 정부의 AI 안전 규정 조속한 제정을 촉구",
-      "snippet": "Microsoft (NASDAQ: MSFT) President and Vice Chair Brad Smith warned that public distrust of artificial intelligence could limit the techno",
-      "snippet_ko": "마이크로소프트(나스닥: MSFT)의 브래드 스미스 사장 겸 부회장은 인공지능에 대한 대중의 불신이 이 기술의 발전을 저해할 수 있다고 경고했다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.4281,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9254279/microsoft-msft-urges-faster-federal-ai-safety-rules-to-build-public-trust",
-      "cross_verified": true,
-      "published_at": "2026-12-14T04:51:26.000000Z"
-    },
-    {
-      "title": "(MSFT) Microsoft Azure Outage Disrupts Storage Services Across Multiple Regions",
-      "title_ko": "(MSFT) 마이크로소프트 애저 서비스 중단으로 여러 지역의 스토리지 서비스에 차질 발생",
-      "snippet": "Microsoft (NASDAQ: MSFT) reported a sudden outage on its Azure cloud platform that disrupted storage infrastructure in several regions and",
-      "snippet_ko": "마이크로소프트(NASDAQ: MSFT)는 자사의 Azure 클라우드 플랫폼에서 갑작스러운 서비스 중단이 발생해 여러 지역의 스토리지 인프라에 차질이 빚어졌다고 밝혔으며,",
-      "symbol": "MSFT",
-      "sentiment_score": 0.3889,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9254276/msft-microsoft-azure-outage-disrupts-storage-services-across-multiple-regions",
-      "cross_verified": true,
-      "published_at": "2026-12-14T03:30:43.000000Z"
-    },
-    {
-      "title": "Asian markets bounce after Wall Street rebound eases AI-led sell-off fears",
-      "title_ko": "월가 반등으로 AI 관련 매도 물결에 대한 우려가 누그러지자 아시아 증시가 반등했다",
-      "snippet": "Yet, tech sentiment is set to be tested by earnings from Oracle and Micron Technology while Nvidia gets another chapter as US Commerce Secretary Howard Lutnick testifies to Congress on Thursday",
-      "snippet_ko": "그러나 오라클과 마이크론 테크놀로지의 실적 발표로 기술주 시장에 대한 투자 심리가 시험대에 오를 전망이며, 목요일 하워드 루트닉 미국 상무장관이 의회에서 증언함에 따라 엔비디아 관련 소식도 새로운 국면을 맞이할 것으로 보인다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0222,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-14T02:38:55.000000Z"
-    },
-    {
-      "title": "From origin to UK atomic: Tracking cyberattacks and outages",
-      "title_ko": "발생지부터 영국 원자력 시설까지: 사이버 공격 및 서비스 중단 사태 추적",
-      "snippet": "Global AI-fueled cyberattacks disrupt energy, finance, and critical services worldwide, highlighting escalating outages, data leaks, and security gaps.",
-      "snippet_ko": "전 세계적으로 AI를 활용한 사이버 공격이 에너지, 금융 및 핵심 서비스를 마비시키고 있으며, 이로 인해 서비스 중단, 데이터 유출 및 보안 취약점이 점점 더 심각해지고 있음을 드러내고 있다.",
-      "symbol": "V",
-      "sentiment_score": -0.1527,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-14T03:59:57.000000Z"
     }
   ]
 }
