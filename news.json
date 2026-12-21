@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-20T23:16:08.776448+00:00",
+  "updated_at": "2026-12-21T04:57:45.554938+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "India’s $68-billion M&A boom fuels bright deals outlook for 2027",
+      "title_ko": "680억 달러 규모의 인도 M&A 붐이 2027년 거래 전망을 밝게 하고 있다",
+      "snippet": "India’s $68B M&A surge signals a strong deals outlook for 2027 across healthcare, tech, infra, and outbound acquisitions.",
+      "snippet_ko": "인도의 680억 달러 규모 M&A 급증은 2027년 의료, 기술, 인프라 분야 및 해외 인수합병 시장에서 거래 전망이 밝음을 시사한다.",
+      "symbol": "",
+      "sentiment_score": 0.61,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/companies/indias-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027/article71840019.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-21T04:01:54.000000Z"
+    },
+    {
+      "title": "TAL Education: Stronger Operations, Less Predictable Earnings",
+      "title_ko": "TAL Education: 운영은 강화되었으나, 실적 전망은 불투명",
+      "snippet": "TAL Education's Q2 operating margin more than doubled to 23.7%, but investment losses and higher taxes drove a net loss.",
+      "snippet_ko": "TAL 에듀케이션의 2분기 영업이익률은 23.7%로 두 배 이상 증가했으나, 투자 손실과 세금 부담 증가로 인해 순손실을 기록했다.",
+      "symbol": "",
+      "sentiment_score": 0.3918,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979327-tal-education-stronger-operations-less-predictable-earnings",
+      "cross_verified": true,
+      "published_at": "2026-12-21T03:45:34.000000Z"
+    },
+    {
+      "title": "Northrop Grumman: The Growth Inflection Is Here",
+      "title_ko": "노스롭 그루먼: 성장의 전환점이 도래했다",
+      "snippet": "Northrop Grumman Corporation remains an attractive buy as growth accelerates while shares trade below their five-year average valuation.",
+      "snippet_ko": "노스롭 그루먼은 성장세가 가속화되고 있는 반면 주가가 5년 평균 평가치보다 낮은 수준에서 거래되고 있어 여전히 매력적인 매수 대상이다.",
+      "symbol": "",
+      "sentiment_score": 0.4111,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979326-northrop-grumman-the-growth-inflection-is-here",
+      "cross_verified": true,
+      "published_at": "2026-12-21T03:42:28.000000Z"
+    },
     {
       "title": "The 10 Cheapest Large-Cap Stocks This Week",
       "title_ko": "이번 주 가장 저렴한 대형주 10종목",
@@ -1165,45 +1201,33 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-volatility-steer-markets-as-investors-await-economic-data/75674/",
       "cross_verified": true,
       "published_at": "2026-12-03T14:07:12.000000Z"
-    },
-    {
-      "title": "Tecsys Inc. 2027 Q2 - Results - Earnings Call Presentation",
-      "title_ko": "Tecsys Inc. 2027년 2분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-12-03. The following slide deck was published by Tecsys Inc.",
-      "snippet_ko": "2026년 12월 3일. 다음 슬라이드 자료는 Tecsys Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974454-tecsys-inc-2027-q2-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-03T14:02:37.000000Z"
-    },
-    {
-      "title": "AITX Terminates Trillium Equity Line Agreement",
-      "title_ko": "AITX, 트릴리움 주식 대출 계약 해지",
-      "snippet": "No Further Share Sales Will Be Made Under the Agreement; Final Share and Proceeds Figures to Be Reported in Next Quarterly ReportDetroit, Michigan...",
-      "snippet_ko": "본 계약에 따라 추가적인 주식 매각은 이루어지지 않을 예정이며, 최종 주식 수 및 매각 대금 규모는 다음 분기 보고서에 공개될 예정입니다. 미시간주 디트로이트...",
-      "symbol": "",
-      "sentiment_score": 0.5682,
-      "source": "markets.businessinsider.com",
-      "url": "https://markets.businessinsider.com/news/stocks/aitx-terminates-trillium-equity-line-agreement-1036820963",
-      "cross_verified": true,
-      "published_at": "2026-12-03T13:40:00.000000Z"
-    },
-    {
-      "title": "Why Tokyo? How Japan rewards the fintech firms that commit to it",
-      "title_ko": "왜 도쿄인가? 일본은 자국에 진출한 핀테크 기업들에게 어떤 혜택을 제공하는가",
-      "snippet": "FINOLAB's Makoto Shibata and Tim Way of Fireblocks on why Japan's clear rules, deep capital and thorough banks reward fintech firms that commit.",
-      "snippet_ko": "FINOLAB의 시바타 마코토와 Fireblocks의 팀 웨이, 일본의 명확한 규정, 풍부한 자본, 철저한 은행 시스템이 헌신하는 핀테크 기업들에게 어떻게 보상을 주는지에 대해 설명한다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "thefintechtimes.com",
-      "url": "https://thefintechtimes.com/why-tokyo-how-japan-rewards-the-fintech-firms-that-commit-to-it/",
-      "cross_verified": true,
-      "published_at": "2026-12-02T10:03:43.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "21 December 2026 – Thailand Business News",
+      "title_ko": "2026년 12월 21일 – 태국 비즈니스 뉴스",
+      "snippet": "SEC Thailand turns to AI screening as analysis of 41,973 filings finds rising disclosure complexity Thailand’s Securities and Exchange Commission is expanding i",
+      "snippet_ko": "태국 증권거래위원회(SEC), 41,973건의 제출 서류 분석 결과 공시 복잡성 증가 확인… AI 선별 시스템 도입 태국 증권거래위원회(SEC)는 i",
+      "symbol": "NVDA",
+      "sentiment_score": 0.172,
+      "source": "thailand-business-news.com",
+      "url": "https://www.thailand-business-news.com/news/346824-thailand-business-news-morning-briefing-21-december-2026",
+      "cross_verified": true,
+      "published_at": "2026-12-21T02:57:39.000000Z"
+    },
+    {
+      "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk",
+      "title_ko": "아시아 증시는 소폭 상승했으나, 인플레이션과 엔비디아에 대한 우려가 여전히 위험 요인으로 남아 있다",
+      "snippet": "Concerns over AI boom are also unlikely to go away as the US House is set to consider new export-control legislation aimed at cracking down on Chinese access to sensitive American technology",
+      "snippet_ko": "미국 하원이 중국의 민감한 미국 기술 접근을 차단하기 위한 새로운 수출 통제 법안을 심의할 예정인 만큼, AI 붐에 대한 우려도 사라지지 않을 것으로 보인다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.301,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-21T02:09:54.000000Z"
+    },
     {
       "title": "SPHQ: Dinged By Financials Fall Lately, AI Matters",
       "title_ko": "SPHQ: 최근 금융주 하락의 여파를 입었으나, AI가 핵심",
@@ -2379,30 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
       "cross_verified": true,
       "published_at": "2026-12-14T03:59:57.000000Z"
-    },
-    {
-      "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
-      "title_ko": "오늘의 글로벌 시장: 아시아 증시 반등, 중앙은행과 엔비디아에 시선 집중",
-      "snippet": "Asian stocks rose Monday after US gains as investors awaited central-bank decisions and technology earnings. Three major central banks were expected to raise rates by 25 basis points this week. Oracle and Micron results, along with congressional testimony on Nvidia, could sway tech sentiment. Oil steadied after last week's decline; Treasury yields held and the dollar remained firm. Japan's manufacturing confidence reached its highest level since 1991.",
-      "snippet_ko": "월요일 아시아 증시는 미국 증시의 상승세를 이어가며 상승세를 보였는데, 이는 투자자들이 중앙은행의 결정과 기술주 실적 발표를 기다리고 있기 때문이다. 주요 3개 중앙은행이 이번 주 금리를 25베이시스포인트 인상할 것으로 예상된다. 오라클과 마이크론의 실적 발표와 엔비디아에 대한 의회 증언이 기술주 투자 심리에 영향을 미칠 수 있다. 지난주 하락세를 보인 원유 가격은 안정세를 보였으며, 국채 수익률은 보합세를 유지했고 달러화는 강세를 이어갔다. 일본의 제조업 신뢰 지수는 1991년 이후 최고치를 기록했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5485,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-14T00:51:09.000000Z"
-    },
-    {
-      "title": "Intel Stock $54.65: 62% Below High Before Micron Week",
-      "title_ko": "인텔 주가 54.65달러: 마이크론 관련 소식이 나오기 전 최고가 대비 62% 하락",
-      "snippet": "Intel stock closed at $54.65, down 6.6% on the week and 62% below its 52-week high. Oracle and Micron set the tone. Bull $60, bear $51.",
-      "snippet_ko": "인텔 주가는 54.65달러로 마감했으며, 이는 전주 대비 6.6% 하락한 수준이자 52주 최고가보다 62% 낮은 가격이다. 오라클과 마이크론이 시장 분위기를 주도했다. 강세 전망가는 60달러, 약세 전망가는 51달러다.",
-      "symbol": "INTC",
-      "sentiment_score": 0.0,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/intel-intc-stock-55-sunday-62-percent-below-52-week-high-bull-60-bear-51/",
-      "cross_verified": true,
-      "published_at": "2026-12-13T13:15:58.000000Z"
     }
   ]
 }
