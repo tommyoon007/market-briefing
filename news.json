@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-21T14:46:17.074263+00:00",
+  "updated_at": "2026-12-21T22:54:12.277331+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy",
+      "title_ko": "마이크론: 투자자들이 잘못된 이유로 매도하고 있어, 오히려 매수 기회가 더욱 확실해졌다",
+      "snippet": "The bull case for Micron Technology, Inc.: Q1 sales rose 17% sequentially to $63.6 billion, with cloud memory and core data center contributing 80% of the increase.",
+      "snippet_ko": "마이크론 테크놀로지(Micron Technology, Inc.)에 대한 낙관적 전망: 1분기 매출은 전분기 대비 17% 증가한 636억 달러를 기록했으며, 이 중 클라우드 메모리와 핵심 데이터 센터 부문이 증가분의 80%를 차지했다.",
+      "symbol": "",
+      "sentiment_score": 0.6597,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979521-micron-investors-are-selling-for-the-wrong-reasons-making-it-an-even-stronger-buy",
+      "cross_verified": true,
+      "published_at": "2026-12-21T22:04:02.000000Z"
+    },
+    {
+      "title": "QQQ Announces $1.1812 Per Share Distribution",
+      "title_ko": "QQQ, 주당 1.1812달러 배당금 지급 발표",
+      "snippet": "Invesco QQQ Trust (QQQ) announced a distribution of $1.1812 per share, with shareholders of record on December 21 set to receive the…",
+      "snippet_ko": "인베스코 QQQ 트러스트(QQQ)는 주당 1.1812달러의 배당금을 지급한다고 발표했으며, 12월 21일 기준 주주들은…",
+      "symbol": "",
+      "sentiment_score": 0.7184,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9266361/qqq-announces-11812-per-share-distribution",
+      "cross_verified": true,
+      "published_at": "2026-12-21T21:55:59.000000Z"
+    },
+    {
+      "title": "SEC Charges Broker/Dealer, RIA in $68M ETF Fraud",
+      "title_ko": "SEC, 6,800만 달러 규모의 ETF 사기 사건과 관련해 증권사 및 등록 투자자문사(RIA)를 기소",
+      "snippet": "The SEC has charged B/D Broad Street with charging inflated and unnecessary costs to ETF investors and then sending kickbacks to conspirator SRN Advisors.",
+      "snippet_ko": "미국 증권거래위원회(SEC)는 증권사 브로드 스트리트(Broad Street)가 ETF 투자자들에게 부풀려진 불필요한 비용을 청구한 뒤, 공모 관계자인 SRN 어드바이저스(SRN Advisors)에 리베이트를 제공한 혐의로 기소했다.",
+      "symbol": "",
+      "sentiment_score": -0.3342,
+      "source": "wealthmanagement.com",
+      "url": "https://www.wealthmanagement.com/regulation-compliance/sec-charges-new-jersey-broker-dealer-including-ceo-and-head-trader-in-68m-etf-fraud-scheme",
+      "cross_verified": true,
+      "published_at": "2026-12-21T21:54:41.000000Z"
+    },
     {
       "title": "SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351",
       "title_ko": "SPDR S&P 500 ESG ETF, 분기 배당금 0.2351달러를 발표",
@@ -1165,45 +1201,81 @@
       "url": "https://seekingalpha.com/article/4974910-invesco-international-value-fund-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-12-04T17:31:00.000000Z"
-    },
-    {
-      "title": "SCHG: Growth Has Never Lagged Dividend Stocks This Much",
-      "title_ko": "SCHG: 성장주가 배당주보다 이토록 뒤처진 적은 없었다",
-      "snippet": "Schwab US Large-Cap Growth ETF's bull case: shares fell 17% in six weeks as SCHD led by 31 points; after weekly RSI closed below 35, shares usually rose.",
-      "snippet_ko": "슈왑 미국 대형주 성장형 ETF의 상승 전망: SCHD가 31포인트 차이로 선두를 달리는 가운데 주가는 6주 만에 17% 하락했으나, 주간 RSI가 35 미만으로 마감된 후에는 대개 주가가 상승했다.",
-      "symbol": "",
-      "sentiment_score": 0.6705,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974908-schg-growth-has-never-lagged-dividend-stocks-this-much",
-      "cross_verified": true,
-      "published_at": "2026-12-04T17:21:38.000000Z"
-    },
-    {
-      "title": "ClearBridge Value Fund Q3 2026 Commentary",
-      "title_ko": "클리어브리지 밸류 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "ClearBridge Value Fund Q3 2026 commentary highlights energy gains and IT headwinds. Read the full portfolio update and performance review.",
-      "snippet_ko": "클리어브리지 밸류 펀드의 2026년 3분기 분석 보고서에서는 에너지 부문의 상승세와 IT 부문의 역풍을 강조하고 있습니다. 전체 포트폴리오 업데이트 및 성과 검토 내용을 확인해 보세요.",
-      "symbol": "",
-      "sentiment_score": 0.8591,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974754-clearbridge-value-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-04T08:10:00.000000Z"
-    },
-    {
-      "title": "Raytheon Technologies Corporation (RTX) Dividend Stock Analysis",
-      "title_ko": "레이시온 테크놀로지스(RTX) 배당주 분석",
-      "snippet": "",
-      "snippet_ko": "",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "dividend-growth-stocks.com",
-      "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/1903525950171358779",
-      "cross_verified": true,
-      "published_at": "2026-12-04T08:07:39.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
+      "title_ko": "글로벌 금융 위기보다는 닷컴 버블에 더 가깝다: 피치와 SIFMA, AI 투자 붐에 경고",
+      "snippet": "Hyperscalers are “the principal loss-absorption layer” for AI debt: Fitch. But how would stockholders feel about that? The warnings about the AI infrastruc...",
+      "snippet_ko": "피치(Fitch)에 따르면, 하이퍼스케일러들은 AI 부채에 대한 “주요 손실 흡수층”이다. 하지만 주주들은 이에 대해 어떻게 생각할까? AI 인프라에 대한 경고는...",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.5719,
+      "source": "wolfstreet.com",
+      "url": "https://wolfstreet.com/2026/12/21/more-like-the-dotcom-bubble-than-the-gfc-fitch-sifma-warn-on-the-ai-investment-boom/",
+      "cross_verified": true,
+      "published_at": "2026-12-21T19:14:52.000000Z"
+    },
+    {
+      "title": "OpenAI Expands in Manhattan With New Downtown Office Lease",
+      "title_ko": "오픈AI, 맨해튼 다운타운에 새 사무실 임대 계약 체결하며 사업 확장",
+      "snippet": "OpenAI is expanding its presence in New York City, taking over several floors of a Tribeca landmark originally known as the AT&T Long Lines Building.",
+      "snippet_ko": "오픈AI는 뉴욕시 내 입지를 확대하며, 원래 ‘AT&T 롱 라인스 빌딩’으로 알려졌던 트라이베카의 랜드마크 건물 여러 층을 인수했다.",
+      "symbol": "META",
+      "sentiment_score": -0.296,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/openai-expands-in-manhattan-with-new-downtown-office-lease-11797880243002.html",
+      "cross_verified": true,
+      "published_at": "2026-12-21T19:10:42.000000Z"
+    },
+    {
+      "title": "Anthropic shares fall over 7% as Nasdaq 100 debut triggers profit booking",
+      "title_ko": "나스닥 100 지수 편입으로 인한 이익 실현 매물이 쏟아지면서 앤트로픽 주가가 7% 이상 하락했다",
+      "snippet": "Anthropic shares fell 7.14% to $144 on Monday as investors booked profits following a 33% rally over six sessions ahead of the company's inclusion in the Nasdaq 100. Growing concerns around AI monetisation, competition and the sustainability of infrastructure spending also weighed on sentiment, despite broadly positive analyst recommendations.",
+      "snippet_ko": "앤트로픽(Anthropic)의 주가는 월요일 7.14% 하락해 144달러를 기록했다. 이는 나스닥 100 지수 편입을 앞두고 지난 6거래일 동안 33% 급등한 후 투자자들이 이익 실현에 나선 데 따른 것이다. 애널리스트들의 평가가 전반적으로 긍정적이었음에도 불구하고, AI 수익화, 경쟁, 인프라 지출의 지속 가능성에 대한 우려가 커지면서 시장 심리에 부정적인 영향을 미쳤다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3139,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-fall-over-7-as-nasdaq-100-debut-triggers-profit-booking/articleshow/136931254.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-21T18:10:11.000000Z"
+    },
+    {
+      "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
+      "title_ko": "NVDU: 엔비디아 주가가 왜 170달러의 ‘젠슨 고점’까지 반등할 수 있는가",
+      "snippet": "The bull case for NVDU: NVIDIA's RSI divergence and dip buying favor a rebound; roughly 9x forward non-GAAP P/E reflects a severe profitability de-rating.",
+      "snippet_ko": "NVDU에 대한 강세 전망: 엔비디아의 RSI 발산 현상과 조정 국면에서의 매수세가 반등을 뒷받침하고 있으며, 약 9배에 달하는 미래 비-GAAP 주가수익비율(P/E)은 수익성 평가가 크게 낮아졌음을 반영하고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3774,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979528-nvdu-why-nvidia-shares-can-rally-back-to-the-jensen-top-at-170",
+      "cross_verified": true,
+      "published_at": "2026-12-21T21:28:12.000000Z"
+    },
+    {
+      "title": "Energy and Communication Sectors Lead as Markets Navigate Mixed Afternoon Trading",
+      "title_ko": "오후 장중 혼조세를 보이는 가운데 에너지 및 통신 부문이 시장을 주도하고 있다",
+      "snippet": "As of Monday afternoon, December 21st, 2026, the U.S. stock market is exhibiting a divergent performance across major indexes. Investors are navigating a",
+      "snippet_ko": "2026년 12월 21일 월요일 오후 현재, 미국 주식 시장은 주요 지수별로 엇갈린 흐름을 보이고 있습니다. 투자자들은",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0809,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/energy-and-communication-sectors-lead-as-markets-navigate-mixed-afternoon-trading/76598/",
+      "cross_verified": true,
+      "published_at": "2026-12-21T19:07:14.000000Z"
+    },
+    {
+      "title": "ANT Shares Slide Over 10% as Anthropic Joins Nasdaq 100",
+      "title_ko": "앤트로픽이 나스닥 100 지수에 편입되면서 ANT 주가 10% 이상 하락",
+      "snippet": "Anthropic (ANT) shares fell more than 10% in intraday trading, putting the stock on track for its steepest single-day decline since its…",
+      "snippet_ko": "앤트로픽(ANT) 주가는 장중 10% 이상 하락하며, 이로 인해 해당 종목은 상장 이후 가장 큰 일일 하락폭을 기록할 전망입니다…",
+      "symbol": "NVDA",
+      "sentiment_score": -0.5719,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9266142/ant-shares-slide-over-10-as-anthropic-joins-nasdaq-100",
+      "cross_verified": true,
+      "published_at": "2026-12-21T17:11:12.000000Z"
+    },
     {
       "title": "GOOG Stock $288: Helium Reviews, Then a $396M Army Deal",
       "title_ko": "GOOG 주가 288달러: 헬륨에 대한 평가, 이어 3억 9,600만 달러 규모의 군수 계약 체결",
@@ -2331,78 +2403,6 @@
       "url": "https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity",
       "cross_verified": true,
       "published_at": "2026-12-15T23:11:31.000000Z"
-    },
-    {
-      "title": "Market Open: ASX to face selling pressure at the opening",
-      "title_ko": "장 개장: ASX, 개장 초반 매도 압력에 직면할 전망",
-      "snippet": "The ASX looks set for another negative open after global markets moved…",
-      "snippet_ko": "세계 증시가 움직인 가운데, ASX는 또다시 하락세로 장을 시작할 것으로 보입니다…",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0548,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-asx-to-face-selling-pressure-at-the-opening-2026-12-16/",
-      "cross_verified": true,
-      "published_at": "2026-12-15T22:11:11.000000Z"
-    },
-    {
-      "title": "G20 leaders warn of AI catastrophe, cybersecurity risks as Trump backs US AI push",
-      "title_ko": "G20 정상들, AI 재앙과 사이버 보안 위험 경고… 트럼프, 미국의 AI 추진 지지",
-      "snippet": "G20 leaders warn of AI catastrophe, cybersecurity threats and risks, calling for safeguards as Trump pushes US dominance in the artificial intelligence race.",
-      "snippet_ko": "G20 정상들은 인공지능(AI) 대재앙과 사이버 보안 위협 및 위험에 대해 경고하며, 트럼프 대통령이 인공지능 경쟁에서 미국의 주도권을 강화하려는 가운데 이에 대한 안전장치를 마련할 것을 촉구했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.0047,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/news/world/g20-leaders-warn-of-ai-catastrophe-as-trump-pushes-us-dominance-in-technology-race/article71816359.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-15T03:18:23.000000Z"
-    },
-    {
-      "title": "Apple delays watch AI listening features indefinitely amid privacy concerns",
-      "title_ko": "애플, 개인정보 보호 우려로 인해 워치 AI 청취 기능을 무기한 연기",
-      "snippet": "Company has postponed public rollout of Siri Recap and Live Rewind, which can record conversations and generate summaries or transcripts, following concerns over privacy and the tech's effectiveness",
-      "snippet_ko": "이 회사는 대화 내용을 녹음하고 요약본이나 대본을 생성할 수 있는 ‘Siri Recap’과 ‘Live Rewind’ 기능의 공개 출시를, 개인정보 보호 문제와 해당 기술의 효과성에 대한 우려가 제기됨에 따라 연기했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2677,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/technology/tech-news/apple-delays-watch-ai-listening-features-indefinitely-amid-privacy-concerns-126121500160_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-15T03:14:44.000000Z"
-    },
-    {
-      "title": "Apple (AAPL) Launches Apple Intelligence in China with Alibaba Qwen Support",
-      "title_ko": "애플(AAPL), 알리바바의 ‘Qwen’을 지원하는 ‘Apple Intelligence’를 중국에서 출시",
-      "snippet": "Apple Inc. (AAPL) officially rolled out Apple Intelligence in China, bringing its first wave of core AI features to iPhone, iPad, and Mac",
-      "snippet_ko": "애플(Apple Inc., AAPL)이 중국에서 ‘애플 인텔리전스(Apple Intelligence)’를 공식 출시하며, 아이폰, 아이패드, 맥에 첫 번째 핵심 AI 기능들을 선보였다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6399,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9256100/apple-aapl-launches-apple-intelligence-in-china-with-alibaba-qwen-support",
-      "cross_verified": true,
-      "published_at": "2026-12-15T03:10:53.000000Z"
-    },
-    {
-      "title": "Asian stocks near 3-week low as Oracle results fail to ease AI concerns",
-      "title_ko": "오라클의 실적 발표에도 AI에 대한 우려가 가라앉지 않으면서 아시아 증시가 3주 만에 최저치에 근접했다",
-      "snippet": "MSCI's Asia-Pacific index fell 1.4% to its lowest since November 25, while South Korea's Kospi dropped 2.4%; Nvidia's 3.1% decline dragged Wall Street lower overnight",
-      "snippet_ko": "MSCI 아시아·태평양 지수는 1.4% 하락하며 11월 25일 이후 최저치를 기록한 반면, 한국의 코스피는 2.4% 하락했다. 엔비디아 주가가 3.1% 하락하면서 지난밤 월가 증시도 하락세를 보였다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0404,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-15T03:23:53.000000Z"
-    },
-    {
-      "title": "Stocks to Watch: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
-      "title_ko": "주목할 종목: L&T, 아폴로 병원, 해피스트 마인즈, 페드뱅크, 울트라테크",
-      "snippet": "Buzzing stocks: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech, Acme Solar, PNC Infratech, Dynacons",
-      "snippet_ko": "주목받는 종목: L&T, 아폴로 병원, 해피스트 마인즈, 페드뱅크, 울트라테크, 아크메 솔라, PNC 인프라테크, 다이나콘스",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4766,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-15T02:15:38.000000Z"
     }
   ]
 }
