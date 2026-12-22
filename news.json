@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-22T06:16:24.247078+00:00",
+  "updated_at": "2026-12-22T15:42:41.135570+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Roblox (RBLX) Sued by FTC, States Over Child Safety",
+      "title_ko": "로블록스(RBLX), 아동 안전 문제로 연방거래위원회(FTC) 및 여러 주 정부로부터 소송 당해",
+      "snippet": "Regulators sued Roblox Corp (RBLX) and CEO David Baszucki, alleging the company misled parents about platform safety. For investors, the…",
+      "snippet_ko": "규제 당국은 로블록스(RBLX)와 데이비드 바즈키 CEO를 상대로, 회사가 플랫폼 안전성에 대해 학부모들을 오도했다고 주장하며 소송을 제기했다. 투자자들에게 있어…",
+      "symbol": "",
+      "sentiment_score": 0.2033,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9267704/roblox-rblx-sued-by-ftc-states-over-child-safety",
+      "cross_verified": true,
+      "published_at": "2026-12-22T14:57:22.000000Z"
+    },
+    {
+      "title": "lululemon's Major Business Changes: Clues From Ralph Lauren",
+      "title_ko": "룰루레몬의 주요 사업 변화: 랄프 로렌에서 얻은 단서",
+      "snippet": "The bear case on Lululemon: lifestyle expansion diluted its edge, share is slipping in its core category, and inventory clearance threatens margins.",
+      "snippet_ko": "룰루레몬에 대한 비관적 전망: 라이프스타일 사업 확장이 경쟁 우위를 약화시켰고, 핵심 카테고리에서 시장 점유율이 하락하고 있으며, 재고 처분이 마진을 위협하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.4804,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979675-lululemons-major-business-changes-clues-from-ralph-lauren",
+      "cross_verified": true,
+      "published_at": "2026-12-22T14:56:46.000000Z"
+    },
+    {
+      "title": "CRZBF: Commerzbank CEO Offers to Quit as UniCredit Pushes",
+      "title_ko": "CRZBF: 유니크레디트의 압박에 코메르츠방크 CEO, 사임 의향 표명",
+      "snippet": "Commerzbank (CRZBF) disclosed that CEO Bettina Orlopp and three other senior executives have offered to leave the bank as UniCredit…",
+      "snippet_ko": "코메르츠방크(CRZBF)는 베티나 오를롭(Bettina Orlopp) 최고경영자(CEO)와 다른 고위 임원 3명이 유니크레딧(UniCredit)이…",
+      "symbol": "",
+      "sentiment_score": 0.4156,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9267698/crzbf-commerzbank-ceo-offers-to-quit-as-unicredit-pushes",
+      "cross_verified": true,
+      "published_at": "2026-12-22T14:55:57.000000Z"
+    },
     {
       "title": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
       "title_ko": "FMC 주가 하락… 연간 약 5,000만 달러 절감 위해 배당금 지급 중단하고 2026 회계연도 자유 현금 흐름 전망치 철회",
@@ -1165,45 +1201,81 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/pakistan-security-forces-neutralize-attackers-in-reko-diq-mine-hostage-rescue/75792/",
       "cross_verified": true,
       "published_at": "2026-12-05T18:08:16.000000Z"
-    },
-    {
-      "title": "Grasberg Mine: Owner, Output, Reserves and Restart Date",
-      "title_ko": "그라스버그 광산: 소유주, 생산량, 매장량 및 재가동일",
-      "snippet": "The Grasberg mine in Papua, from Freeport's filings: who owns it, its copper and gold output, reserves to 2041 and when the restart nears full capacity.",
-      "snippet_ko": "프리포트의 제출 자료를 바탕으로 한 파푸아의 그라스버그 광산: 소유주, 구리 및 금 생산량, 2041년까지의 매장량, 그리고 재가동이 완전 가동 수준에 근접하는 시점.",
-      "symbol": "",
-      "sentiment_score": 0.0139,
-      "source": "equedia.com",
-      "url": "https://equedia.com/grasberg-mine",
-      "cross_verified": true,
-      "published_at": "2026-12-05T17:30:17.000000Z"
-    },
-    {
-      "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs",
-      "title_ko": "SaaStr의 ‘이번 주 AI 앱’: Avature Cortex는 채용 담당자를 관리해 주며, 각 담당자가 실제로 드는 비용을 IT 부서에 보여줍니다.",
-      "snippet": "Most AI App of the Week picks are AI-native startups. This one isn’t. Avature has been around since 2005, and it already holds the workflows and data that agents need to do real work. Writing…",
-      "snippet_ko": "‘이번 주의 AI 앱’으로 선정된 기업 대부분은 AI 전문 스타트업입니다. 하지만 이번 선정 기업은 그렇지 않습니다. Avature는 2005년부터 운영되어 왔으며, 상담원이 실제 업무를 수행하는 데 필요한 워크플로우와 데이터를 이미 보유하고 있습니다. 작성 중…",
-      "symbol": "",
-      "sentiment_score": 0.6808,
-      "source": "saastr.com",
-      "url": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T12:00:28.000000Z"
-    },
-    {
-      "title": "Enovix: A Death Spiral Is Hard To Stop",
-      "title_ko": "에노빅스: 죽음의 소용돌이는 멈추기 어렵다",
-      "snippet": "The bear case on Enovix (ENVX) stock: paused smartphone battery plans leave its $68 million Routejade deal supporting nearly all its businesses.",
-      "snippet_ko": "Enovix(ENVX) 주식에 대한 약세 전망: 스마트폰 배터리 사업 계획이 보류되면서, 회사의 거의 모든 사업을 지탱하고 있는 6,800만 달러 규모의 Routejade 거래가 유일한 버팀목이 되고 있다.",
-      "symbol": "",
-      "sentiment_score": -0.379,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975101-enovix-death-spiral-hard-to-stop",
-      "cross_verified": true,
-      "published_at": "2026-12-05T11:40:17.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Apple Debuts $699 Water-Resistant iPad Mini With OLED Screen",
+      "title_ko": "애플, OLED 디스플레이 탑재한 699달러 방수형 아이패드 미니 출시",
+      "snippet": "The tablet, priced at $699(₹82,990), features an 8.5-inch OLED, or organic light-emitting diode, screen that delivers deeper blacks, brighter whites and improved contrast.",
+      "snippet_ko": "699달러(82,990루피)에 판매되는 이 태블릿은 8.5인치 OLED(유기 발광 다이오드) 화면을 탑재해 더 깊은 블랙, 더 밝은 화이트, 그리고 향상된 명암비를 구현합니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.3558,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/apple-debuts-699-water-resistant-ipad-mini-with-oled-screen/article71628078.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-22T13:56:31.000000Z"
+    },
+    {
+      "title": "Dow Jones 49,800: Futures Hold Up as Chip Bill Hits Nasdaq",
+      "title_ko": "다우존스 49,800: 반도체 법안 소식에 나스닥이 흔들리는 가운데 선물 시장은 견조한 흐름 유지",
+      "snippet": "Dow Jones closed at 49,799.83 on Monday, a fourth straight gain. Futures are up 0.2% as the chip export bill drops Nasdaq futures 1%. Bull 50,735, bear 47,714 before PCE.",
+      "snippet_ko": "다우존스 지수는 월요일 49,799.83으로 마감하며 4일 연속 상승세를 이어갔다. 반도체 수출 관련 법안 소식에 나스닥 선물은 1% 하락한 가운데, 선물 시장은 0.2% 상승했다. PCE 지표 발표를 앞두고 강세론자들은 50,735, 약세론자들은 47,714를 예상하고 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3549,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-49800-tuesday-futures-hold-up-as-chip-bill-hits-nasdaq-before-pce-bull-50735-bear-47714/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T13:46:24.000000Z"
+    },
+    {
+      "title": "Wall Street Breakfast Podcast: Congress Passes Tougher Chip Export Rules",
+      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: 의회, 반도체 수출 규제 강화안 통과",
+      "snippet": "Listen below or on the go on Apple Podcasts and Spotify! Congress passes tougher chip export controls without a single vote in opposition.",
+      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요! 의회가 반대 표 한 표도 없이 더 엄격한 반도체 수출 통제안을 통과시켰습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1615,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979670-wall-street-breakfast-podcast-congress-passes-tougher-chip-export-rules",
+      "cross_verified": true,
+      "published_at": "2026-12-22T13:40:00.000000Z"
+    },
+    {
+      "title": "Nasdaq Futures Tumble as Geopolitical Tensions and Fiscal Concerns Weigh on Global Markets",
+      "title_ko": "지정학적 긴장과 재정적 우려가 세계 시장에 부담을 주면서 나스닥 선물 가격이 급락했다",
+      "snippet": "Nasdaq 100 (NDX) futures extended their morning decline on Tuesday, dropping 1.5% as market participants reacted to a series of negative catalysts. Sentiment",
+      "snippet_ko": "나스닥 100(NDX) 선물은 화요일 오전 하락세를 이어가며, 시장 참여자들이 일련의 부정적 요인에 반응함에 따라 1.5% 하락했다. 시장 심리",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6808,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/nasdaq-futures-tumble-as-geopolitical-tensions-and-fiscal-concerns-weigh-on-global-markets/76640/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T14:08:18.000000Z"
+    },
+    {
+      "title": "Tech Sector Faces Headwinds as Nvidia and Micron Lead Premarket Declines",
+      "title_ko": "엔비디아와 마이크론이 장전 하락세를 주도하며 기술주가 역풍에 직면했다",
+      "snippet": "On Tuesday, December 22nd, 2026, the U.S. stock market is navigating a cautious premarket session as investors weigh significant pullbacks in the",
+      "snippet_ko": "2026년 12월 22일 화요일, 미국 증시는 투자자들이 [ ]의 상당한 하락세를 주시하는 가운데 신중한 분위기 속에서 장전 거래를 이어가고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0713,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-faces-headwinds-as-nvidia-and-micron-lead-premarket-declines/76639/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T14:07:13.000000Z"
+    },
+    {
+      "title": "Anthropic Stock $148.50: Day Two After a 4% Nasdaq-100 Drop",
+      "title_ko": "앤트로픽 주가 148.50달러: 나스닥 100 지수 4% 하락 이후 이틀째",
+      "snippet": "Anthropic stock fell 4.24% to $148.50 on its Nasdaq-100 debut after a $136.66 low, and is lower premarket as the chip bill hits AI stocks. Bull $175, bear $137.",
+      "snippet_ko": "앤트로픽(Anthropic) 주가는 나스닥-100 지수에 편입된 첫 거래일, 장중 최저가인 136.66달러를 기록한 뒤 4.24% 하락한 148.50달러로 마감했으며, 반도체 관련 법안이 AI 관련주들에 타격을 주면서 장전 거래에서도 하락세를 보이고 있다. 강세 전망 175달러, 약세 전망 137달러.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.3965,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/anthropic-ant-stock-148-tuesday-day-two-after-4-percent-nasdaq-100-debut-drop-bull-175-bear-137/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T13:47:09.000000Z"
+    },
     {
       "title": "GOOGL, MSFT: Italy Probes Google, Microsoft Subscriptions",
       "title_ko": "GOOGL, MSFT: 이탈리아, 구글·마이크로소프트 구독 서비스 조사 중",
@@ -2331,78 +2403,6 @@
       "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters/",
       "cross_verified": true,
       "published_at": "2026-12-16T21:49:44.000000Z"
-    },
-    {
-      "title": "Semis Shrug Off a 4.89% 10-Year Yield as QQQ Gains 2%",
-      "title_ko": "QQQ가 2% 상승하는 가운데, 반도체주들은 10년물 국채 수익률 4.89%에도 아랑곳하지 않았다",
-      "snippet": "Wednesday's tape did a fast U-turn. Chips went from the penalty box to the front of the line, and QQQ closed up 1.98% at 638.94. That beat SPY, which finished up 1.10% at 696.15 after trading as high as 698.62. The Russell gained 0.8%, and the Dow lagged with a…",
-      "snippet_ko": "수요일 증시는 급격한 반전을 보였다. 반도체주가 부진한 종목에서 선두 주자로 부상했고, QQQ는 1.98% 상승한 638.94로 장을 마감했다. 이는 SPY를 앞선 성과로, SPY는 장중 최고 698.62까지 올랐다가 1.10% 상승한 696.15로 마감했다. 러셀 지수는 0.8% 상승한 반면, 다우 지수는 뒤처지며…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2832,
-      "source": "upsidetrader.com",
-      "url": "https://www.upsidetrader.com/2026/12/16/semis-shrug-off-a-4-89-10-year-yield-as-qqq-gains-2/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T21:39:51.000000Z"
-    },
-    {
-      "title": "Market Resilience: Tech and Healthcare Lead Gains Amid Federal Reserve Anticipation",
-      "title_ko": "시장 회복력: 연방준비제도(Fed)의 정책 방향에 대한 기대감 속에 기술주와 헬스케어주가 상승을 주도",
-      "snippet": "U.S. equity markets showed modest resilience on Wednesday, December 16, 2026, as investors navigated a landscape of shifting bond yields and corporate",
-      "snippet_ko": "2026년 12월 16일 수요일, 미국 주식 시장은 투자자들이 변동하는 채권 수익률과 기업 실적이라는 환경 속에서 대응해 나가는 가운데 소폭의 회복세를 보였다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2708,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-resilience-tech-and-healthcare-lead-gains-amid-federal-reserve-anticipation/76365/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T21:07:12.000000Z"
-    },
-    {
-      "title": "Nasdaq Composite 23,106: First Death Cross Since April 2025",
-      "title_ko": "나스닥 종합지수 23,106: 2025년 4월 이후 첫 데스 크로스",
-      "snippet": "The Nasdaq Composite closed at 23,106.43, is down for 2026 and has formed a death cross. What followed the last four, plus retail sales. Bull 24,063, bear 22,618.",
-      "snippet_ko": "나스닥 종합지수는 23,106.43으로 장을 마감했으며, 2026년 들어 하락세를 보이고 있고 데스 크로스가 형성되었습니다. 지난 4번의 움직임에 이어 소매 판매 지표가 발표되었습니다. 강세선 24,063, 약세선 22,618.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.0599,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/nasdaq-composite-23106-wednesday-first-death-cross-since-april-2025-bull-24063-bear-22618/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T13:35:25.000000Z"
-    },
-    {
-      "title": "Nuclear Power Plant Cost: Model Price, Bill and Power Price",
-      "title_ko": "원자력 발전소 비용: 모델 가격, 청구액 및 전력 가격",
-      "snippet": "What a nuclear power plant costs: EIA's US$8,255/kW model, Vogtle's estimate above US$30 billion, the SMR budget, and what uranium holders should watch.",
-      "snippet_ko": "원자력 발전소 건설 비용: EIA의 8,255달러/kW 모델, 300억 달러를 상회하는 보글(Vogtle) 발전소 추정 비용, 소형 원자로(SMR) 예산, 그리고 우라늄 보유자들이 주목해야 할 점.",
-      "symbol": "BWXT",
-      "sentiment_score": -0.1541,
-      "source": "equedia.com",
-      "url": "https://equedia.com/nuclear-power-plant-cost",
-      "cross_verified": true,
-      "published_at": "2026-12-16T13:30:17.000000Z"
-    },
-    {
-      "title": "Wall Street Breakfast Podcast: Nvidia Shares Fall 51% From Peak",
-      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: 엔비디아 주가, 최고치 대비 51% 하락",
-      "snippet": "Listen below or on the go on Apple Podcasts and Spotify! Nvidia shares are down 51% from their peak as scrutiny of CEO Jensen Huang deepens.",
-      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요! 젠슨 황 CEO에 대한 비판이 거세지면서 엔비디아 주가는 최고점 대비 51% 하락했습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0742,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978268-wall-street-breakfast-podcast-nvidia-shares-fall-51-percent-from-peak",
-      "cross_verified": true,
-      "published_at": "2026-12-16T13:25:00.000000Z"
-    },
-    {
-      "title": "SpaceX Stock $149: 6 Straight Gains, Flight 16 Licensed",
-      "title_ko": "스페이스X 주가 149달러: 6일 연속 상승, 16차 비행 허가 획득",
-      "snippet": "SPCX closed at $149.25, up 16.4% in six sessions, and the FAA has licensed Starship Flight 16 for Sunday. What it means for holders. Bull $159, bear $139.",
-      "snippet_ko": "SPCX는 149.25달러에 장을 마감하며 6거래일 동안 16.4% 상승했고, 미국 연방항공청(FAA)은 일요일 예정된 스타십 16호 비행에 대한 허가를 승인했습니다. 이는 보유자들에게 어떤 의미일까요? 강세 전망 159달러, 약세 전망 139달러.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4381,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T13:35:17.000000Z"
     }
   ]
 }
