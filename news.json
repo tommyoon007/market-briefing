@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-21T22:54:12.277331+00:00",
+  "updated_at": "2026-12-22T06:16:24.247078+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance",
+      "title_ko": "FMC 주가 하락… 연간 약 5,000만 달러 절감 위해 배당금 지급 중단하고 2026 회계연도 자유 현금 흐름 전망치 철회",
+      "snippet": "FMC suspends its quarterly dividend and pulls 2026 free cash flow guidance; fourth-quarter adjusted EBITDA outlook is $210 million to $230 million.",
+      "snippet_ko": "FMC는 분기 배당금을 중단하고 2026년 자유 현금 흐름 전망치를 철회했으며, 4분기 조정 EBITDA 전망치는 2억 1,000만 달러에서 2억 3,000만 달러로 제시했다.",
+      "symbol": "",
+      "sentiment_score": 0.2656,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance",
+      "cross_verified": true,
+      "published_at": "2026-12-22T05:16:35.000000Z"
+    },
+    {
+      "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
+      "title_ko": "엔비디아 스캔들 여파로 미국 의회, 반도체 수출 규제 강화 법안 통과",
+      "snippet": "The legislation cleared the House Monday by a 331 to 0 vote, a day after winning unanimous Senate approval",
+      "snippet_ko": "이 법안은 상원에서 만장일치로 통과된 지 하루 만인 월요일, 하원에서 331대 0의 표차로 가결되었다.",
+      "symbol": "",
+      "sentiment_score": 0.0439,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-22T04:35:03.000000Z"
+    },
+    {
+      "title": "Columbia Seligman Global Technology Fund Q3 2026 Commentary",
+      "title_ko": "컬럼비아 셀리그먼 글로벌 테크놀로지 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "Columbia Seligman Global Technology Fund returned -0.61% in Q3 2026, trailing its benchmark. Read the full quarterly review and outlook.",
+      "snippet_ko": "컬럼비아 셀리그먼 글로벌 테크놀로지 펀드는 2026년 3분기에 -0.61%의 수익률을 기록하며 벤치마크를 하회했습니다. 분기별 리뷰 및 전망 전문을 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.6222,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979579-columbia-seligman-global-technology-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-22T04:15:00.000000Z"
+    },
     {
       "title": "Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy",
       "title_ko": "마이크론: 투자자들이 잘못된 이유로 매도하고 있어, 오히려 매수 기회가 더욱 확실해졌다",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/article/4975101-enovix-death-spiral-hard-to-stop",
       "cross_verified": true,
       "published_at": "2026-12-05T11:40:17.000000Z"
-    },
-    {
-      "title": "Occidental Petroleum (OXY) Expands Debt Tender Offers to $2 Billion, Amends Bond Covenants",
-      "title_ko": "옥시덴탈 페트롤리엄(OXY), 채권 매입 제안을 20억 달러로 확대하고 채권 약정 조건 수정",
-      "snippet": "Occidental Petroleum Corporation (OXY) announced on December 3, 2026, the early results of its previously announced cash tender offers for outstanding…",
-      "snippet_ko": "옥시덴탈 페트롤리엄 코퍼레이션(OXY)은 2026년 12월 3일, 앞서 발표한 유통 중인 주식에 대한 현금 공개매수 제안의 초기 결과를 발표했습니다…",
-      "symbol": "",
-      "sentiment_score": 0.1484,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241040/occidental-petroleum-oxy-expands-debt-tender-offers-to-2-billion-amends-bond-covenants",
-      "cross_verified": true,
-      "published_at": "2026-12-05T00:30:10.000000Z"
-    },
-    {
-      "title": "Gladstone Commercial: 13% Yield With A Quality Portfolio",
-      "title_ko": "글래드스톤 커머셜: 우수한 포트폴리오로 13% 수익률",
-      "snippet": "The bull case for Gladstone Commercial: its portfolio is 69% industrial, with 8%-10% acquisition yields set against refinancing costs and Austin vacancy.",
-      "snippet_ko": "글래드스톤 커머셜에 대한 긍정적 전망: 포트폴리오의 69%가 산업용 부동산으로 구성되어 있으며, 재융자 비용과 오스틴 지역의 공실률을 고려했을 때 8%~10%의 매입 수익률을 기록하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.5719,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974924-gladstone-commercial-13-percent-yield-with-quality-portfolio",
-      "cross_verified": true,
-      "published_at": "2026-12-04T18:10:54.000000Z"
-    },
-    {
-      "title": "Invesco International Value Fund Q3 2026 Commentary",
-      "title_ko": "인베스코 인터내셔널 밸류 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "Invesco International Value Fund Class A Shares underperformed the MSCI ACWI ex USA Value Index during the third quarter.",
-      "snippet_ko": "인베스코 인터내셔널 밸류 펀드 A 클래스 주식은 3분기 동안 MSCI ACWI(미국 제외) 밸류 지수보다 저조한 성과를 기록했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.2247,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4974910-invesco-international-value-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-04T17:31:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "GOOGL, MSFT: Italy Probes Google, Microsoft Subscriptions",
+      "title_ko": "GOOGL, MSFT: 이탈리아, 구글·마이크로소프트 구독 서비스 조사 중",
+      "snippet": "Italy's competition regulator opened investigations into Alphabet Inc. (GOOGL) and Microsoft (MSFT) over unilateral changes to their…",
+      "snippet_ko": "이탈리아 경쟁 당국은 알파벳(Alphabet Inc., GOOGL)과 마이크로소프트(Microsoft, MSFT)가 자사 서비스에 대해 일방적으로 변경한 사항과 관련해 조사에 착수했다…",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3071,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9266833/googl-msft-italy-probes-google-microsoft-subscriptions",
+      "cross_verified": true,
+      "published_at": "2026-12-22T03:10:59.000000Z"
+    },
+    {
+      "title": "ANT Shares Swing After Nasdaq-100 Inclusion, Close Down 4.2%",
+      "title_ko": "ANT, 나스닥 100 지수 편입 소식에 주가 등락… 4.2% 하락 마감",
+      "snippet": "Anthropic (ANT) joined the Nasdaq-100 Index, a move that requires index-tracking funds such as Invesco QQQ (QQQ) to buy its shares. The…",
+      "snippet_ko": "앤트로픽(ANT)이 나스닥-100 지수에 편입되면서, 인베스코 QQQ(QQQ)와 같은 지수 추종 펀드들은 해당 주식을 매수해야 하는 상황이 되었습니다. 이…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.5423,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9266798/ant-shares-swing-after-nasdaq100-inclusion-close-down-42",
+      "cross_verified": true,
+      "published_at": "2026-12-22T01:00:48.000000Z"
+    },
+    {
+      "title": "Fox (FOXA)'s True Worth: A Complete Analysis of Its Market Value",
+      "title_ko": "폭스(FOXA)의 진정한 가치: 시가총액에 대한 종합 분석",
+      "snippet": "Fox Corp (FOXA) has recently captured the attention of value investors with a notable daily gain of 4.88% and a 3-month gain of 10.62%. With an Earnings…",
+      "snippet_ko": "폭스 코퍼레이션(FOXA)은 최근 일일 상승률 4.88%, 3개월 상승률 10.62%라는 눈에 띄는 성과를 기록하며 가치 투자자들의 관심을 끌고 있습니다. 실적은…",
+      "symbol": "DIS",
+      "sentiment_score": 0.7645,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9266463/fox-foxas-true-worth-a-complete-analysis-of-its-market-value",
+      "cross_verified": true,
+      "published_at": "2026-12-21T22:33:37.000000Z"
+    },
+    {
+      "title": "RBC names next Apac head of global markets",
+      "title_ko": "RBC, 차기 아시아·태평양 지역 글로벌 마켓 총괄 책임자 임명",
+      "snippet": "Long-standing Natixis banker Ashish Jain is replacing RBC's Rod Ireland, who is retiring in March.",
+      "snippet_ko": "나티시스(Natixis)에서 오랫동안 근무해 온 애시시 제인(Ashish Jain)이 오는 3월 은퇴하는 RBC의 로드 아일랜드(Rod Ireland)의 후임으로 부임한다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.1531,
+      "source": "financeasia.com",
+      "url": "https://www.financeasia.com/article/rbc-names-next-apac-head-of-global-markets/508915",
+      "cross_verified": true,
+      "published_at": "2026-12-22T01:44:00.000000Z"
+    },
+    {
+      "title": "Beyond The Perpetuity Trap",
+      "title_ko": "‘영속성의 덫’을 넘어",
+      "snippet": "Why DCF models fail for price targets and how forward earnings multiples offer a better lens. Read the full analysis now.",
+      "snippet_ko": "DCF 모델이 목표 주가 산정에서 왜 실패하는지, 그리고 미래 이익 배수가 더 나은 분석 기준을 제공하는 이유. 지금 전체 분석 내용을 읽어보세요.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4803,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979548-beyond-the-perpetuity-trap",
+      "cross_verified": true,
+      "published_at": "2026-12-22T00:10:00.000000Z"
+    },
     {
       "title": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
       "title_ko": "글로벌 금융 위기보다는 닷컴 버블에 더 가깝다: 피치와 SIFMA, AI 투자 붐에 경고",
@@ -2343,66 +2403,6 @@
       "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/",
       "cross_verified": true,
       "published_at": "2026-12-16T13:35:17.000000Z"
-    },
-    {
-      "title": "MU Stock $779: Chip Rally One Day Before Q1 Results",
-      "title_ko": "MU 주가 779달러: 1분기 실적 발표 하루 전 반도체주 상승세",
-      "snippet": "MU stock is up about 4.8% before the open, one day before Micron's Q1 results. Options estimates, the last eight reactions, bull $806, bear $738.",
-      "snippet_ko": "마이크론(MU) 주가는 1분기 실적 발표를 하루 앞둔 가운데, 장 개시 전 약 4.8% 상승했다. 옵션 시장 예상치는 최근 8차례의 반응 패턴을 바탕으로 강세론자 806달러, 약세론자 738달러로 나타났다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1069,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/micron-mu-stock-779-wednesday-chip-rally-one-day-before-q1-results-bull-806-bear-738/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T13:35:10.000000Z"
-    },
-    {
-      "title": "Mercor Breach Reportedly Hits OpenAI, Google Data; Google Halts Work (GOOG)",
-      "title_ko": "메르코르(Mercor) 해킹 사건, 오픈AI·구글 데이터 유출로 알려짐… 구글, 업무 중단 (GOOG)",
-      "snippet": "Reports citing several people with knowledge of the matter said data labeling startup Mercor had suffered a significant security breach th",
-      "snippet_ko": "이 사안에 정통한 여러 관계자의 말을 인용한 보도에 따르면, 데이터 라벨링 스타트업인 머코르(Mercor)가 심각한 보안 침해 사고를 겪었으며…",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.3088,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9258242/mercor-breach-reportedly-hits-openai-google-data-google-halts-work-goog",
-      "cross_verified": true,
-      "published_at": "2026-12-15T23:50:53.000000Z"
-    },
-    {
-      "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
-      "title_ko": "AI에 대한 우려가 주식 시장을 강타하면서 다우지수가 2026년 들어 하락세로 돌아섰다",
-      "snippet": "The Dow Jones Industrial Average on Tuesday fell into the red for 2026 – down more than 1% so far this year – as AI anxieties continued to hammer the stock market.",
-      "snippet_ko": "화요일 다우존스 산업평균지수는 인공지능(AI)에 대한 우려가 주식 시장을 계속해서 강타하면서 2026년 들어 처음으로 하락세로 돌아섰으며, 올해 들어 현재까지 1% 이상 하락했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.3819,
-      "source": "nypost.com",
-      "url": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/",
-      "cross_verified": true,
-      "published_at": "2026-12-15T22:30:58.000000Z"
-    },
-    {
-      "title": "This Is The Truth About Gold And The US Dollar",
-      "title_ko": "금과 미국 달러에 대한 진실은 바로 이것입니다",
-      "snippet": "This Is The Truth About Gold And The US Dollar This is the truth about gold and the US dollar. Simple Facts, Serious Conviction December 16 (King World News)...",
-      "snippet_ko": "금과 미국 달러에 대한 진실 이것이 바로 금과 미국 달러에 대한 진실입니다. 간단한 사실, 확고한 신념 12월 16일 (킹 월드 뉴스)...",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.6862,
-      "source": "kingworldnews.com",
-      "url": "https://kingworldnews.com/this-is-the-truth-about-gold-and-the-us-dollar/",
-      "cross_verified": true,
-      "published_at": "2026-12-15T19:12:40.000000Z"
-    },
-    {
-      "title": "Nvidia: Once-In-A-Decade Opportunity",
-      "title_ko": "엔비디아: 10년에 한 번 찾아오는 기회",
-      "snippet": "Nvidia is a Strong Buy, as shares trade at 12.5x forward earnings after an almost 50% sell-off, and AWS plans 2 million additional GPUs in 2027–2028.",
-      "snippet_ko": "엔비디아는 주가가 거의 50%나 급락한 후 미래 예상 이익 대비 12.5배 수준에서 거래되고 있으며, AWS가 2027~2028년에 GPU 200만 대를 추가로 도입할 계획인 만큼 ‘강력 매수’ 추천을 받는다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3383,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity",
-      "cross_verified": true,
-      "published_at": "2026-12-15T23:11:31.000000Z"
     }
   ]
 }
