@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-22T15:42:41.135570+00:00",
+  "updated_at": "2026-12-22T21:19:55.985419+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "MHP SE (MHPSY) Q3 2026 Earnings Call Transcript",
+      "title_ko": "MHP SE (MHPSY) 2026년 3분기 실적 발표 전화 회의 기록",
+      "snippet": "MHP SE (MHPSY) Q3 2026 Earnings Call December 22, 2026 8:00 AM ESTCompany ParticipantsAnastasiya Sobotyuk - Director of Investor Relations, International...",
+      "snippet_ko": "MHP SE (MHPSY) 2026년 3분기 실적 발표 컨퍼런스 콜, 2026년 12월 22일 오전 8:00 (미국 동부 표준시) 참가자: 아나스타시야 소보티우크 - 국제 투자자 관계 담당 이사...",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979716-mhp-se-mhpsy-q3-2026-earnings-call-transcript",
+      "cross_verified": true,
+      "published_at": "2026-12-22T20:49:08.000000Z"
+    },
+    {
+      "title": "Who's In And Who's Out In Nasdaq-100 Reconstitution",
+      "title_ko": "나스닥 100 지수 재편에서 편입되는 종목과 제외되는 종목은?",
+      "snippet": "Every December, the Nasdaq-100 Index undergoes its annual reconstitution to ensure that it continues to include the 100 largest non-financial companies listed on the Nasdaq stock market.",
+      "snippet_ko": "매년 12월, 나스닥-100 지수는 나스닥 증시에 상장된 비금융 기업 중 시가총액 상위 100개사가 지속적으로 포함되도록 하기 위해 연례 재편을 실시합니다.",
+      "symbol": "",
+      "sentiment_score": 0.2247,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979789-whos-in-and-whos-out-in-nasdaq-100-reconstitution",
+      "cross_verified": true,
+      "published_at": "2026-12-22T20:30:00.000000Z"
+    },
+    {
+      "title": "NKE: Nike Weighs Ending LeBron James Endorsement Deal",
+      "title_ko": "NKE: 나이키, 르브론 제임스와의 후원 계약 종료 검토 중",
+      "snippet": "Nike Inc. (NKE) was reported to be weighing whether to end its lifetime endorsement arrangement with NBA star LeBron James over his…",
+      "snippet_ko": "나이키(NKE)가 NBA 스타 르브론 제임스의 …과 관련해 그와 맺은 평생 후원 계약을 종료할지 여부를 검토하고 있는 것으로 전해졌다.",
+      "symbol": "",
+      "sentiment_score": 0.1591,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268049/nke-nike-weighs-ending-lebron-james-endorsement-deal",
+      "cross_verified": true,
+      "published_at": "2026-12-22T20:26:16.000000Z"
+    },
     {
       "title": "Roblox (RBLX) Sued by FTC, States Over Child Safety",
       "title_ko": "로블록스(RBLX), 아동 안전 문제로 연방거래위원회(FTC) 및 여러 주 정부로부터 소송 당해",
@@ -1165,45 +1201,81 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/iraq-saudi-diplomacy-and-japans-market-shifts-watami-privatizes-and-gaming-giants-face-gta-vi/75796/",
       "cross_verified": true,
       "published_at": "2026-12-06T01:38:18.000000Z"
-    },
-    {
-      "title": "Xcel’s Earnings Target Points Higher. Can It Outrun Rising Interest Costs?",
-      "title_ko": "엑셀(Xcel)의 실적 목표치가 상향 조정됐다. 상승하는 이자 비용을 상쇄할 수 있을까?",
-      "snippet": "Xcel Energy Inc. (NASDAQ:XEL) is seventh in our 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027.",
-      "snippet_ko": "Xcel Energy Inc. (나스닥: XEL)는 ‘2027년을 앞두고 헤지펀드들이 가장 많이 보유한 유틸리티 주식 10선’에서 7위를 차지했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.6326,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/xcels-earnings-target-points-higher-can-it-outrun-rising-interest-costs-1874734/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T00:47:27.000000Z"
-    },
-    {
-      "title": "AEP Has a $100 Billion Building Plan. When Will New Power Demand Pay Off?",
-      "title_ko": "AEP는 1,000억 달러 규모의 건설 계획을 세웠다. 새로운 전력 수요는 언제 수익을 낼 수 있을까?",
-      "snippet": "In the 10 Most Popular Utility Stocks Among Hedge Funds Heading into 2027, American Electric Power Company, Inc. (NASDAQ:AEP) takes ninth place.",
-      "snippet_ko": "‘2027년을 앞두고 헤지펀드들이 가장 많이 보유한 유틸리티주 10선’에서 아메리칸 일렉트릭 파워 컴퍼니(American Electric Power Company, Inc., 나스닥: AEP)가 9위를 차지했다.",
-      "symbol": "",
-      "sentiment_score": 0.3744,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/aep-has-a-100-billion-building-plan-when-will-new-power-demand-pay-off-1874729/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T00:46:45.000000Z"
-    },
-    {
-      "title": "Pakistan Security Forces Neutralize Attackers in Reko Diq Mine Hostage Rescue",
-      "title_ko": "파키스탄 보안군, 레코 디크 광산 인질 구출 작전에서 공격자들을 제압",
-      "snippet": "Pakistani security forces have successfully concluded a major hostage rescue operation at the Reko Diq mining project in Balochistan, neutralizing all seven",
-      "snippet_ko": "파키스탄 보안군은 발로치스탄의 레코 디크 광산 프로젝트 현장에서 대규모 인질 구출 작전을 성공적으로 마무리하고, 인질 7명 전원을 무력화시켰다.",
-      "symbol": "",
-      "sentiment_score": 0.311,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/pakistan-security-forces-neutralize-attackers-in-reko-diq-mine-hostage-rescue/75792/",
-      "cross_verified": true,
-      "published_at": "2026-12-05T18:08:16.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "RXT Stock Falls 12% as Rackspace Slides with Tech Selloff",
+      "title_ko": "기술주 매도세 속에 랙스페이스 주가 하락에 따라 RXT 주가 12% 급락",
+      "snippet": "Rackspace Technology (RXT) shares dropped 12%, ending a three-day winning streak and changing hands at $1.865, down $0.245 for the…",
+      "snippet_ko": "랙스페이스 테크놀로지(RXT) 주가는 12% 하락하며 3일 연속 상승세를 마감했고, 장중 0.245달러 하락한 1.865달러에 거래되었다…",
+      "symbol": "MSFT",
+      "sentiment_score": 0.1054,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268030/rxt-stock-falls-12-as-rackspace-slides-with-tech-selloff",
+      "cross_verified": true,
+      "published_at": "2026-12-22T19:59:30.000000Z"
+    },
+    {
+      "title": "NYC’s Delivery-Driver Deactivation Law Put on Hold by Judge",
+      "title_ko": "뉴욕시의 배달 기사 계정 정지 법안, 판사에 의해 보류되다",
+      "snippet": "A New York City law that would prevent companies including Uber Technologies Inc., Amazon.com Inc. and Instacart from cutting ties with contract delivery workers without warning was put on hold by a judge while a lawsuit challenging the law proceeds.",
+      "snippet_ko": "우버 테크놀로지스(Uber Technologies Inc.), 아마존닷컴(Amazon.com Inc.), 인스타카트(Instacart) 등 기업들이 사전 통보 없이 계약직 배달 근로자들과의 관계를 단절하는 것을 금지하는 뉴욕시 법안이, 해당 법안에 대한 소송이 진행되는 동안 판사에 의해 잠정 보류되었다.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.0394,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/nycs-delivery-driver-deactivation-law-put-on-hold-by-judge-11797965866854.html",
+      "cross_verified": true,
+      "published_at": "2026-12-22T18:57:46.000000Z"
+    },
+    {
+      "title": "$20 Price; #DeClaude Backlash Grows",
+      "title_ko": "20달러 가격; #DeClaude에 대한 반발 확산",
+      "snippet": "Anthropic's Opus 5.6 scores 73% on Terminal-Bench 4.1 at unchanged $4/$20 API pricing, but new AI research limits spark #DeClaude and weigh on ANT stock.",
+      "snippet_ko": "앤트로픽(Anthropic)의 ‘오푸스(Opus) 5.6’은 API 가격(4달러/20달러)이 변동 없는 상태에서 터미널-벤치(Terminal-Bench) 4.1 테스트에서 73%의 점수를 기록했으나, 새로운 AI 연구 제한 조치로 인해 #DeClaude 해시태그가 확산되며 ANT 주가에 부담을 주고 있다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.1779,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/claude-opus-5-6-and-sonnet-5-6-launch-at-unchanged-prices-as-the-declaude-backlash-builds/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T18:35:12.000000Z"
+    },
+    {
+      "title": "Nvidia: Forget About The P/E",
+      "title_ko": "엔비디아: 주가수익비율(P/E)은 잊어버리세요",
+      "snippet": "The bull case for Nvidia Corporation: AI leadership and switching costs support demand, though 8.5x earnings overstates cheapness, and margins face pressure.",
+      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 낙관적 전망: AI 분야에서의 선도적 입지와 전환 비용으로 인해 수요는 뒷받침되지만, 8.5배에 달하는 주가수익비율(PER)은 주가가 저평가되었다는 점을 과대평가하고 있으며, 마진 압박도 가중되고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0242,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979778-nvidia-forget-about-the-pe",
+      "cross_verified": true,
+      "published_at": "2026-12-22T20:02:19.000000Z"
+    },
+    {
+      "title": "Ambarella (AMBA) Stock Slides 6% in Chip Selloff",
+      "title_ko": "반도체 매도세 속에 앰바렐라(AMBA) 주가 6% 하락",
+      "snippet": "Ambarella (AMBA) shares fell nearly 6% to $32.98, snapping a five-session winning streak as a broad pullback in chip stocks weighed on…",
+      "snippet_ko": "앰바렐라(AMBA) 주가는 6% 가까이 하락해 32.98달러를 기록하며, 반도체주 전반의 조정세가 부담으로 작용하면서 5거래일 연속 상승세를 마감했다…",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1114,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268025/ambarella-amba-stock-slides-6-in-chip-selloff",
+      "cross_verified": true,
+      "published_at": "2026-12-22T19:57:22.000000Z"
+    },
+    {
+      "title": "Tech Sell-Off Drags Nasdaq Lower as Energy Stocks Surge Amid Oil Rally",
+      "title_ko": "유가 급등 속에 에너지주가 급등하면서 기술주 매도세가 나스닥 지수를 끌어내렸다",
+      "snippet": "U.S. equity markets are showing a sharp divergence during Tuesday afternoon trading on December 22, 2026. While the broader market remains relatively stable,",
+      "snippet_ko": "2026년 12월 22일 화요일 오후 거래에서 미국 주식 시장은 큰 차이를 보이고 있습니다. 전반적인 시장은 비교적 안정적인 모습을 유지하고 있는 반면,",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0125,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sell-off-drags-nasdaq-lower-as-energy-stocks-surge-amid-oil-rally/76657/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T19:07:15.000000Z"
+    },
     {
       "title": "Apple Debuts $699 Water-Resistant iPad Mini With OLED Screen",
       "title_ko": "애플, OLED 디스플레이 탑재한 699달러 방수형 아이패드 미니 출시",
@@ -2331,78 +2403,6 @@
       "url": "https://www.business-standard.com/world-news/elon-musk-denies-report-of-spacex-broadcom-ai-chip-development-plans-126121700176_1.html",
       "cross_verified": true,
       "published_at": "2026-12-17T04:02:50.000000Z"
-    },
-    {
-      "title": "Nvidia (NVDA) Shares Rebound as CEO Conduct Probes and Chip Export Concerns Grow",
-      "title_ko": "엔비디아(NVDA) 주가, CEO에 대한 조사 진행 및 반도체 수출 우려 고조 속 반등",
-      "snippet": "NVIDIA Corp (NASDAQ: NVDA) shares rose 3.4% to $123.28, but the chipmaker remains under pressure from a widening set of investigations int",
-      "snippet_ko": "엔비디아(NVIDIA Corp, 나스닥: NVDA) 주가는 3.4% 상승한 123.28달러를 기록했으나, 이 반도체 제조사는 확대되고 있는 일련의 조사로 인해 여전히 압박을 받고 있다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0367,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9260688/nvidia-nvda-shares-rebound-as-ceo-conduct-probes-and-chip-export-concerns-grow",
-      "cross_verified": true,
-      "published_at": "2026-12-17T01:11:35.000000Z"
-    },
-    {
-      "title": "Asia Markets Rise as Australian Unemployment Dips to 4.8%; Luxury Retailers Pivot Amid Chinese Spending Slump",
-      "title_ko": "호주 실업률이 4.8%로 하락하며 아시아 증시 상승… 중국 소비 위축 속 명품 소매업체들 사업 방향 전환",
-      "snippet": "The Australian labor market delivered a complex set of data for November, with the unemployment rate dropping to 4.8%, down from 4.9% in the previous month.",
-      "snippet_ko": "호주 노동시장은 11월 들어 복합적인 지표를 보였으며, 실업률은 전월의 4.9%에서 4.8%로 하락했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.2023,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/asia-markets-rise-as-australian-unemployment-dips-to-4-8-luxury-retailers-pivot-amid-chinese-spending-slump/76376/",
-      "cross_verified": true,
-      "published_at": "2026-12-17T00:38:24.000000Z"
-    },
-    {
-      "title": "Where to invest in 2027? Arun Poddar favours banks, pharma, capital goods and defence - The Economic Times",
-      "title_ko": "2027년에는 어디에 투자해야 할까? 아룬 포다르는 은행, 제약, 자본재, 방위 산업을 선호한다 - 더 이코노믹 타임즈",
-      "snippet": "In this edition of ETMarkets Smart Talk, we speak with Arun Poddar, CEO, Choice International Limited, about his market outlook for 2027, why he favours banking, pharmaceuticals, capital goods and defence, and how investors should approach equities, fixed income and gold in an evolving market environment. We also discuss the biggest investment mistakes of 2026, the outlook for foreign investor flows, and how investors can position their portfolios for the opportunities and risks ahead.",
-      "snippet_ko": "이번 ETMarkets Smart Talk에서는 Choice International Limited의 CEO인 아룬 포다르(Arun Poddar) 씨와 함께 2027년 시장 전망, 그가 은행, 제약, 자본재 및 방위 산업을 선호하는 이유, 그리고 변화하는 시장 환경에서 투자자들이 주식, 채권 및 금에 어떻게 접근해야 하는지에 대해 이야기를 나눕니다. 또한 2026년의 가장 큰 투자 실수, 외국인 투자 자금 유입 전망, 그리고 투자자들이 다가올 기회와 위험에 대비해 포트폴리오를 어떻게 구성해야 하는지에 대해서도 논의합니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2375,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-where-to-invest-in-2027-arun-poddar-favours-banks-pharma-capital-goods-and-defence/articleshow/136795396.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-17T03:30:00.000000Z"
-    },
-    {
-      "title": "AI helped the economy weather 2026. Next year could be different.",
-      "title_ko": "AI 덕분에 경제는 2026년을 무사히 넘길 수 있었다. 내년에는 상황이 달라질 수도 있다.",
-      "snippet": "Artificial intelligence businesses have provided the economy a big economic boost this year. In 2027, can the technology deliver on its promise?",
-      "snippet_ko": "올해 인공지능 관련 기업들은 경제에 큰 활력을 불어넣었습니다. 2027년이 되면 이 기술이 기대에 부응할 수 있을까요?",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1509,
-      "source": "csmonitor.com",
-      "url": "https://www.csmonitor.com/Business/2026/1216/ai-economy-growth-layoffs-2027?icid=rss",
-      "cross_verified": true,
-      "published_at": "2026-12-16T22:12:36.000000Z"
-    },
-    {
-      "title": "Market Open: Cautious opening forecast for ASX after US recovery",
-      "title_ko": "시장 개장: 미국 증시 반등에 힘입어 ASX, 신중한 출발 전망",
-      "snippet": "ASX futures are pointing to a slightly weaker opening at the time…",
-      "snippet_ko": "현재 ASX 선물 지수는 개장 시 소폭 약세를 보일 것으로 예상되고 있습니다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1865,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-cautious-opening-forecast-for-asx-after-us-recovery-2026-12-17/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T22:11:59.000000Z"
-    },
-    {
-      "title": "SpaceX AI Chip With Broadcom Could Cut Nvidia Use: Reuters",
-      "title_ko": "브로드컴과 협력한 스페이스X의 AI 칩, 엔비디아 사용 비중 줄일 수 있어: 로이터",
-      "snippet": "A SpaceX AI chip is in development with Broadcom, Reuters reported, with production as early as mid-2028 after SpaceX leased up to $51.3B of Nvidia GPUs.",
-      "snippet_ko": "로이터 통신에 따르면, 스페이스X가 브로드컴과 함께 AI 칩을 개발 중이며, 스페이스X가 엔비디아 GPU를 최대 513억 달러 규모로 임대한 데 이어 이 칩은 빠르면 2028년 중반부터 양산될 전망이다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1693,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters/",
-      "cross_verified": true,
-      "published_at": "2026-12-16T21:49:44.000000Z"
     }
   ]
 }
