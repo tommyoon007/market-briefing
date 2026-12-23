@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-23T02:02:56.767720+00:00",
+  "updated_at": "2026-12-23T11:18:26.337664+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SCHD: No Longer A Dividend Growth Play",
+      "title_ko": "SCHD: 더 이상 배당 성장주로는 볼 수 없다",
+      "snippet": "SCHD dividend growth slowed to 1% year over year; its tech underweight may cushion AI selloffs but risks underperformance if confidence recovers.",
+      "snippet_ko": "SCHD의 배당 성장률은 전년 동기 대비 1%로 둔화되었으며, 기술주 비중을 낮춘 전략은 AI 관련 매도세를 완화해 줄 수는 있겠지만, 시장 신뢰도가 회복될 경우 성과가 저조해질 위험이 있다.",
+      "symbol": "",
+      "sentiment_score": -0.4215,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979892-schd-no-longer-a-dividend-growth-play",
+      "cross_verified": true,
+      "published_at": "2026-12-23T10:25:04.000000Z"
+    },
+    {
+      "title": "Bank First Corp's Dividend Analysis",
+      "title_ko": "뱅크 퍼스트 코프의 배당 분석",
+      "snippet": "Evaluating the Upcoming Payout, Yield Profile, and Long-Term Sustainability of This Wisconsin Community Bank Bank First Corp (BFC) recently announced a…",
+      "snippet_ko": "위스콘신주 지역 은행인 뱅크 퍼스트 코프(BFC)의 향후 배당금, 수익률 전망 및 장기적 지속 가능성 평가… 뱅크 퍼스트 코프(BFC)는 최근…",
+      "symbol": "",
+      "sentiment_score": 0.4737,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268807/bank-first-corps-dividend-analysis",
+      "cross_verified": true,
+      "published_at": "2026-12-23T10:03:46.000000Z"
+    },
+    {
+      "title": "Harbour Energy (PMOIF) Sells Indonesia Licences for $120M",
+      "title_ko": "하버 에너지(PMOIF), 인도네시아 광업권 1억 2천만 달러에 매각",
+      "snippet": "Harbour Energy PLC (PMOIF) agreed to sell three Andaman Sea licences in Indonesia to South Korea's POSCO INTERNATIONAL for $120 million…",
+      "snippet_ko": "하버 에너지 PLC(PMOIF)는 인도네시아 안다만해에 위치한 3개의 탐사권을 한국의 포스코 인터내셔널에 1억 2천만 달러에 매각하기로 합의했다…",
+      "symbol": "",
+      "sentiment_score": 0.1744,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268796/harbour-energy-pmoif-sells-indonesia-licences-for-120m",
+      "cross_verified": true,
+      "published_at": "2026-12-23T09:55:29.000000Z"
+    },
     {
       "title": "Xenon Pharmaceuticals: Their Epilepsy Candidate Remains On Track",
       "title_ko": "제논 파마슈티컬스: 간질 치료제 후보물질의 개발이 순조롭게 진행 중",
@@ -1165,45 +1201,69 @@
       "url": "https://www.insidermonkey.com/news/vara-boosted-its-emcor-eme-stake-can-data-centers-keep-driving-growth-1874805/",
       "cross_verified": true,
       "published_at": "2026-12-07T01:06:52.000000Z"
-    },
-    {
-      "title": "VALUE: After Hours: Ted Wagenknecht's Top Value Stock Picks",
-      "title_ko": "VALUE: 장 마감 후: 테드 바겐크네히트가 선정한 최고의 가치주",
-      "snippet": "During their recent episode, Taylor, Carlisle, and Ted Wagenknecht discussed: Goldman Sachs AI Index: Where Are the Real AI Investment Opportunities? AI Disruption: Are Traditional Business Models and",
-      "snippet_ko": "최근 방송에서 테일러, 칼라일, 테드 와겐크네흐트는 다음과 같은 주제를 논의했습니다. 골드만삭스 AI 지수: 진정한 AI 투자 기회는 어디에 있는가? AI가 가져오는 혁신: 전통적인 비즈니스 모델과",
-      "symbol": "",
-      "sentiment_score": 0.4876,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/12/align-bright-horizons-and-figs-through-value-investor-ted-wagenknechts-eyes/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T20:52:11.000000Z"
-    },
-    {
-      "title": "Authentic Brands Group Plans 2027 New York IPO at $25-$30B: What It Means for SPY",
-      "title_ko": "오센틱 브랜드 그룹, 2027년 뉴욕 증시 상장 계획…기업가치 250억~300억 달러: SPY에 미치는 영향",
-      "snippet": "Reports surfaced that Authentic Brands Group is preparing a New York listing that could value the brand licensor at $25 billion to $30 bil",
-      "snippet_ko": "오토센틱 브랜즈 그룹(Authentic Brands Group)이 뉴욕 증시 상장을 준비 중이며, 이로 인해 이 브랜드 라이선싱 기업의 기업 가치가 250억~300억 달러에 달할 수 있다는 보도가 나왔다.",
-      "symbol": "",
-      "sentiment_score": 0.6597,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241520/authentic-brands-group-plans-2027-new-york-ipo-at-2530b-what-it-means-for-spy",
-      "cross_verified": true,
-      "published_at": "2026-12-06T19:55:29.000000Z"
-    },
-    {
-      "title": "Wall Street Week Ahead",
-      "title_ko": "월스트리트 주간 전망",
-      "snippet": "Federal Reserve rate decision Wednesday leads the week, with markets expecting another rate increase alongside fresh inflation data and corporate events.",
-      "snippet_ko": "수요일 연방준비제도(Fed)의 금리 결정이 이번 주 시장의 주요 관심사로 떠오를 전망이며, 시장은 새로운 물가 지표와 기업 관련 소식과 함께 추가 금리 인상이 있을 것으로 예상하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.384,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975198-wall-street-week-ahead",
-      "cross_verified": true,
-      "published_at": "2026-12-06T11:42:10.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
+      "title_ko": "알파벳: 주가는 하락했으나 공정가치는 상승함에 따라, 이 전략을 다시 지지한다 (투자의견 상향)",
+      "snippet": "The bull case for Alphabet (GOOGL) stock: Q3 revenue rose 25% and Cloud grew about 100%, while Search deceleration and heavy CapEx obscure its economic moats.",
+      "snippet_ko": "알파벳(GOOGL) 주가에 대한 낙관론: 3분기 매출은 25% 증가했고 클라우드 부문은 약 100% 성장했으나, 검색 부문의 성장세 둔화와 막대한 설비투자(CapEx)로 인해 경제적 해자가 가려지고 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4692,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979879-alphabet-with-stock-down-fair-value-up-im-back-on-board-with-this-strategy-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-23T09:18:12.000000Z"
+    },
+    {
+      "title": "GOOGL's Waymo Faces $2.5M California Fine Over Minors",
+      "title_ko": "구글 산하 웨이모, 미성년자 관련 문제로 캘리포니아주로부터 250만 달러 벌금 부과",
+      "snippet": "California regulators proposed a $2.5 million penalty against Waymo, the robotaxi unit of Alphabet (GOOGL), over allegations that minors…",
+      "snippet_ko": "캘리포니아 규제 당국은 미성년자들이…라는 혐의와 관련해 알파벳(GOOGL)의 로봇택시 사업부인 웨이모에 250만 달러의 과징금을 부과할 것을 제안했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4824,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268756/googls-waymo-faces-25m-california-fine-over-minors",
+      "cross_verified": true,
+      "published_at": "2026-12-23T06:55:32.000000Z"
+    },
+    {
+      "title": "MU Stock $774: Micron Waits on Trump’s Chip Export Call",
+      "title_ko": "MU 주가 774달러: 마이크론, 트럼프의 반도체 수출 관련 발언을 기다리고 있다",
+      "snippet": "Micron closed at $773.92 on Tuesday, down 3.3% with chip stocks, as Trump weighs the AI chip export bill. Levels: $860 bull, $743 bear; analyst targets $361-$3,000.",
+      "snippet_ko": "트럼프 대통령이 AI 칩 수출 법안을 검토하는 가운데, 마이크론은 화요일 반도체주와 함께 3.3% 하락한 773.92달러에 장을 마감했다. 주요 가격대: 860달러(강세), 743달러(약세); 애널리스트 목표가 361~3,000달러.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.1919,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-774-wednesday-trump-weighs-chip-export-bill-bull-860-bear-743/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T06:50:03.000000Z"
+    },
+    {
+      "title": "Trump Warns of Trade War Over Chip Bill; EVA Air Inks $6.7B Boeing Deal",
+      "title_ko": "트럼프, 반도체 법안 둘러싼 무역 전쟁 경고… EVA 항공, 보잉과 67억 달러 규모 계약 체결",
+      "snippet": "President Donald Trump has expressed significant reservations regarding a new bill aimed at tightening exports of advanced artificial intelligence (AI) chips",
+      "snippet_ko": "도널드 트럼프 대통령은 첨단 인공지능(AI) 칩의 수출을 강화하기 위한 새로운 법안에 대해 상당한 우려를 표명했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.657,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-warns-of-trade-war-over-chip-bill-eva-air-inks-6-7b-boeing-deal/76690/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T09:38:15.000000Z"
+    },
+    {
+      "title": "(PONY) Pony.ai Plans Berlin Robotaxi Service With Uber",
+      "title_ko": "(PONY) Pony.ai, 우버와 손잡고 베를린에서 로봇택시 서비스 계획",
+      "snippet": "Autonomous driving company Pony.ai (NASDAQ: PONY) announced a plan with Verne and Uber (UBER) to offer self-driving ride services in…",
+      "snippet_ko": "자율주행 기업 Pony.ai(나스닥: PONY)는 Verne 및 Uber(UBER)와 협력해 …에서 자율주행 차량 서비스를 제공할 계획을 발표했습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.296,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268781/pony-ponyai-plans-berlin-robotaxi-service-with-uber",
+      "cross_verified": true,
+      "published_at": "2026-12-23T08:30:35.000000Z"
+    },
     {
       "title": "AMZN, UBER, CART: Judge Blocks NYC Delivery Driver Rule",
       "title_ko": "AMZN, UBER, CART: 판사, 뉴욕시 배달 기사 규정 시행을 중단시켰다",
@@ -2343,66 +2403,6 @@
       "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
       "cross_verified": true,
       "published_at": "2026-12-17T16:20:35.000000Z"
-    },
-    {
-      "title": "Wells Fargo Lowers INTC Price Target to $50 from $80",
-      "title_ko": "웰스 파고, INTC 목표주가 80달러에서 50달러로 하향 조정",
-      "snippet": "Wells Fargo analyst Joe Quatrochi lowered his price target on Intel Corp. (NASDAQ: INTC) to $50.00 from $80.00, a 37.5% reduction, while m",
-      "snippet_ko": "웰스 파고의 애널리스트 조 콰트로키는 인텔(NASDAQ: INTC)의 목표 주가를 80.00달러에서 50.00달러로 하향 조정했는데, 이는 37.5% 하락한 수치이며, 한편 m",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6306,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262002/wells-fargo-lowers-intc-price-target-to-50-from-80",
-      "cross_verified": true,
-      "published_at": "2026-12-17T16:00:53.000000Z"
-    },
-    {
-      "title": "Tech Sector Surge Propels Markets as Nasdaq Gains Nearly 4% Midday",
-      "title_ko": "기술주 급등에 힘입어 시장 상승세… 나스닥, 정오 기준 4% 가까이 상승",
-      "snippet": "The U.S. stock market is experiencing a powerful rally during midday trading this Thursday, December 17th, 2026. Investor sentiment has shifted into high",
-      "snippet_ko": "2026년 12월 17일 목요일 정오 거래 시간대에 미국 증시는 강력한 반등세를 보이고 있습니다. 투자 심리는 낙관적인 국면으로 전환되었으며",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1502,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-surge-propels-markets-as-nasdaq-gains-nearly-4-midday/76415/",
-      "cross_verified": true,
-      "published_at": "2026-12-17T17:07:12.000000Z"
-    },
-    {
-      "title": "Senseonics (SENS) Stock Jumps 10.2% Today",
-      "title_ko": "센소닉스(SENS) 주가, 오늘 10.2% 급등",
-      "snippet": "Senseonics (SENS) stock is up 10.2% today, as of 12:00 p.m. ET on Thursday, Dec. 17, without company-specific news as the broad market rallied. Shares…",
-      "snippet_ko": "12월 17일 목요일 오후 12시(미국 동부 시간) 현재, 센소닉스(SENS) 주가는 시장 전반의 상승세에 힘입어 회사 관련 별다른 소식 없이 오늘 10.2% 상승했다. 주가는…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0987,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262134/senseonics-sens-stock-jumps-102-today",
-      "cross_verified": true,
-      "published_at": "2026-12-17T17:00:23.000000Z"
-    },
-    {
-      "title": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
-      "title_ko": "나스닥 지수가 3% 상승하는 가운데 엔비디아, AMD, 델이 광범위한 시장 상승세를 주도했다",
-      "snippet": "Technology shares powered a broad advance across U.S. markets on Thursday, putting the Nasdaq ahead of the other major indexes. At 10:00 a.m. ET, the…",
-      "snippet_ko": "목요일 미국 증시에서는 기술주들이 상승세를 주도하며 나스닥 지수가 다른 주요 지수들을 앞질렀다. 동부 표준시 오전 10시 기준, …",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3987,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261818/nvidia-amd-and-dell-lead-broad-market-rally-as-nasdaq-climbs-3",
-      "cross_verified": true,
-      "published_at": "2026-12-17T16:30:58.000000Z"
-    },
-    {
-      "title": "What State Street Tech Select SPDR (XLK) Sold: Apple Leads on Dec. 15",
-      "title_ko": "스테이트 스트리트 테크 셀렉트 SPDR(XLK)이 매도한 종목: 12월 15일, 애플이 선두",
-      "snippet": "State Street Technology Select Sector SPDR ETF (XLK) extended a run of one-sided ETF activity, with no positions increased and all 76 decreased in…",
-      "snippet_ko": "스테이트 스트리트 테크놀로지 셀렉트 섹터 SPDR ETF(XLK)는 포지션을 늘린 종목이 하나도 없고, 76개 종목 전부가 감소하는 등 일방적인 ETF 흐름이 이어졌습니다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.4446,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261308/what-state-street-tech-select-spdr-xlk-sold-apple-leads-on-dec-15",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:05:08.000000Z"
     }
   ]
 }
