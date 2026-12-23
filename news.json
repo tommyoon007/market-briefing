@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-23T11:18:26.337664+00:00",
+  "updated_at": "2026-12-23T18:53:17.754387+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "ProShares Merger ETF declares quarterly distribution of $0.060332",
+      "title_ko": "ProShares Merger ETF, 분기 배당금 0.060332달러를 발표",
+      "snippet": "ProShares Merger ETF (MRGR) sets a $0.060332 distribution, payable Dec 30 to shareholders of record Dec 23; ex-dividend date is Dec 23.",
+      "snippet_ko": "ProShares Merger ETF(MRGR)는 12월 23일 기준 주주들에게 12월 30일에 지급될 0.060332달러의 배당금을 확정했으며, 배당락일은 12월 23일입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4686392-proshares-merger-etf-declares-quarterly-distribution-of-0060332",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:56:38.000000Z"
+    },
+    {
+      "title": "ProShares Large Cap Core Plus declares quarterly distribution of $0.340196",
+      "title_ko": "ProShares Large Cap Core Plus가 분기 배당금으로 0.340196달러를 지급한다고 발표했습니다.",
+      "snippet": "ProShares Large Cap Core Plus (CSM) - $ 0.340196. Dividend Yield of 0.00% as of June 28. Payable Dec 30; for shareholders of record Dec 23; ex-div Dec 23.",
+      "snippet_ko": "ProShares Large Cap Core Plus (CSM) - 0.340196달러. 6월 28일 기준 배당 수익률 0.00%. 배당금 지급일: 12월 30일; 배당 기준일: 12월 23일; 배당락일: 12월 23일.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4686389-proshares-large-cap-core-plus-declares-quarterly-distribution-of-0340196",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:55:39.000000Z"
+    },
+    {
+      "title": "FMC Corporation: The Share Price Is Already Paying For 2028",
+      "title_ko": "FMC 코퍼레이션: 주가가 이미 2028년의 성과를 반영하고 있다",
+      "snippet": "FMC Corporation is rated a Strong Sell, as shares already price in 2028 earnings as generics pressure prices and volumes, prompting two 2026 guidance cuts.",
+      "snippet_ko": "FMC 코퍼레이션은 ‘강력 매도’ 등급을 받았는데, 제네릭 의약품으로 인해 가격과 판매량이 압박을 받으면서 2026년 실적 전망치가 두 차례 하향 조정된 데다, 주가가 이미 2028년 실적을 반영하고 있기 때문이다.",
+      "symbol": "",
+      "sentiment_score": 0.023,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980003-fmc-corporation-share-price-is-already-paying-for-2028",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:53:42.000000Z"
+    },
     {
       "title": "SCHD: No Longer A Dividend Growth Play",
       "title_ko": "SCHD: 더 이상 배당 성장주로는 볼 수 없다",
@@ -1165,45 +1201,69 @@
       "url": "https://seekingalpha.com/news/4679951-privia-health-authorizes-150m-share-repurchase-program",
       "cross_verified": true,
       "published_at": "2026-12-07T13:54:27.000000Z"
-    },
-    {
-      "title": "Uranium Energy: Biggest U.S. Uranium Miner Barely Mines Any Uranium",
-      "title_ko": "우라늄 에너지: 미국 최대 우라늄 채굴업체, 우라늄 채굴량이 거의 전무하다",
-      "snippet": "Uranium Energy remains unhedged and exposed to uranium spot prices, while losses, cash burn, and continued share issuance threaten returns.",
-      "snippet_ko": "우라늄 에너지(Uranium Energy)는 여전히 헤지 조치를 취하지 않은 상태로 우라늄 현물 가격 변동에 노출되어 있으며, 손실, 현금 소모, 지속적인 주식 발행 등이 투자 수익률을 위협하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.3859,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975237-uranium-energy-biggest-us-uranium-miner-barely-mines-any-uranium",
-      "cross_verified": true,
-      "published_at": "2026-12-07T01:38:59.000000Z"
-    },
-    {
-      "title": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion",
-      "title_ko": "대만, TSMC-소니 합작 투자 승인… 퀄컴, 시선 추적 기술 기업을 26억 대만 달러에 인수",
-      "snippet": "Taiwan's Ministry of Economic Affairs (MOEA) has approved nine major investment projects including TSMC and Sony’s joint venture investment in Japan, and Qualcomm’s acquisition of Ganzin in Taiwan.",
-      "snippet_ko": "대만 경제부(MOEA)는 TSMC와 소니의 일본 합작 투자, 퀄컴의 대만 간진(Ganzin) 인수 등을 포함한 9건의 주요 투자 프로젝트를 승인했다.",
-      "symbol": "",
-      "sentiment_score": 0.4019,
-      "source": "digitimes.com",
-      "url": "https://www.digitimes.com/news/a20261206PD200/tsmc-sony-joint-venture-qualcomm-orsted-investment-taiwan.html",
-      "cross_verified": true,
-      "published_at": "2026-12-07T01:36:53.000000Z"
-    },
-    {
-      "title": "VARA Boosted Its EMCOR (EME) Stake. Can Data Centers Keep Driving Growth?",
-      "title_ko": "VARA가 EMCOR(EME) 지분을 늘렸다. 데이터 센터가 계속해서 성장을 견인할 수 있을까?",
-      "snippet": "EMCOR Group, Inc. (NYSE:EME) took the 6th spot on our list of Inside Wall Street’s Fastest-Growing AI Hedge Fund: Value Aligned Research Advisors’ Top 10 Stock Picks.",
-      "snippet_ko": "EMCOR Group, Inc. (NYSE:EME)는 ‘Inside Wall Street’가 선정한 ‘가장 빠르게 성장하는 AI 헤지펀드: Value Aligned Research Advisors의 상위 10대 추천 종목’ 목록에서 6위를 차지했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.6309,
-      "source": "insidermonkey.com",
-      "url": "https://www.insidermonkey.com/news/vara-boosted-its-emcor-eme-stake-can-data-centers-keep-driving-growth-1874805/",
-      "cross_verified": true,
-      "published_at": "2026-12-07T01:06:52.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "META Extends Teen Safety Limits to Instagram, Facebook",
+      "title_ko": "META, 인스타그램과 페이스북으로 청소년 안전 제한 조치 확대",
+      "snippet": "Meta Platforms Inc. (META) announced it is extending its strongest teen safety standard to Instagram and Facebook, adding usage…",
+      "snippet_ko": "메타 플랫폼스(META)는 자사의 가장 엄격한 청소년 안전 기준을 인스타그램과 페이스북으로 확대 적용하고, 이용 관련…",
+      "symbol": "META",
+      "sentiment_score": 0.6908,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9269416/meta-extends-teen-safety-limits-to-instagram-facebook",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:25:56.000000Z"
+    },
+    {
+      "title": "Tech Resilience and Defensive Rotation Define Midday Trading on Wednesday",
+      "title_ko": "수요일 정오 장, 기술주 회복세와 방어적 종목 전환이 주도",
+      "snippet": "U.S. equity markets are showing a bifurcated performance during midday trading on Wednesday, December 23rd, 2026. As investors navigate the final full trading",
+      "snippet_ko": "2026년 12월 23일 수요일 정오 거래에서 미국 주식 시장은 엇갈린 흐름을 보이고 있습니다. 투자자들이 올해 마지막 전체 거래일을 맞이하며",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5485,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-resilience-and-defensive-rotation-define-midday-trading-on-wednesday/76713/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:07:16.000000Z"
+    },
+    {
+      "title": "DIS Maintained by Guggenheim at Buy, PT Raised to $145",
+      "title_ko": "구겐하임, DIS에 대해 ‘매수’ 유지… 목표주가 145달러로 상향 조정",
+      "snippet": "Guggenheim analyst Michael Morris maintained a Buy rating on The Walt Disney Company (DIS) and raised the stock's price target to $145.00…",
+      "snippet_ko": "구겐하임의 애널리스트 마이클 모리스는 월트 디즈니 컴퍼니(DIS)에 대해 ‘매수’ 투자의견을 유지하며 목표 주가를 145.00달러로 상향 조정했다…",
+      "symbol": "DIS",
+      "sentiment_score": 0.3182,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9269399/dis-maintained-by-guggenheim-at-buy-pt-raised-to-145",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:00:54.000000Z"
+    },
+    {
+      "title": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact",
+      "title_ko": "엔비디아: 기업 가치는 폭락했지만, 성장 전망은 여전히 건재하다",
+      "snippet": "The bull case for Nvidia Corporation: management expects approximately 75% FY2028 revenue growth; shares trade at 8.51x FY2028 consensus EPS.",
+      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 낙관적 전망: 경영진은 2028 회계연도 매출이 약 75% 성장할 것으로 예상하고 있으며, 주가는 2028 회계연도 컨센서스 주당순이익(EPS)의 8.51배 수준에서 거래되고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3885,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979988-nvidia-the-valuation-has-collapsed-but-the-growth-story-remains-intact",
+      "cross_verified": true,
+      "published_at": "2026-12-23T17:16:19.000000Z"
+    },
+    {
+      "title": "Starship Flight 16: Both Stages Caught, SpaceX Stock at $150",
+      "title_ko": "스타십 16호 비행: 두 단계 모두 회수 성공, 스페이스X 주가 150달러",
+      "snippet": "SpaceX caught Booster 23 and Ship 43 22.5 hours apart on Flight 16, yet SPCX closed at $150.35, down 0.94%. Musk says both stages will fly again.",
+      "snippet_ko": "스페이스X는 16차 비행에서 23호 부스터와 43호 우주선을 22.5시간 간격으로 회수했으나, 스페이스X 주가는 0.94% 하락한 150.35달러로 장을 마감했다. 머스크는 두 단계 모두 다시 비행할 것이라고 밝혔다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.5513,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/starship-flight-16-both-stages-caught-22-5-hours-apart-as-spacex-stock-hovers-near-150/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T16:30:42.000000Z"
+    },
     {
       "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
       "title_ko": "알파벳: 주가는 하락했으나 공정가치는 상승함에 따라, 이 전략을 다시 지지한다 (투자의견 상향)",
@@ -2343,66 +2403,6 @@
       "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
       "cross_verified": true,
       "published_at": "2026-12-17T22:37:06.000000Z"
-    },
-    {
-      "title": "Dow soars 1,000 points as investors rush back to AI, tech trade following Lutnick’s defense of Jensen Huang",
-      "title_ko": "루트닉이 젠슨 황을 옹호하자 투자자들이 AI 및 기술주 매수로 다시 몰리면서 다우지수가 1,000포인트 급등했다",
-      "snippet": "Stocks soared Thursday as investors rushed back to the tech and AI trade, emboldened by reports of multibillion-dollar AI financing deals and Commerce Secretary Howard Lutnick’s surprising defense of Nvidia CEO Jensen Huang.",
-      "snippet_ko": "목요일, 수십억 달러 규모의 AI 투자 거래 소식과 하워드 루트닉 상무장관이 엔비디아의 젠슨 황 CEO를 뜻밖에도 옹호한 데 힘입어 투자자들이 기술주와 AI 관련 종목으로 다시 몰려들면서 주가가 급등했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1979,
-      "source": "nypost.com",
-      "url": "https://nypost.com/2026/12/17/business/dow-soars-1000-points-as-investors-rush-back-to-ai-tech-trade-following-lutnicks-defense-of-jensen-huang/",
-      "cross_verified": true,
-      "published_at": "2026-12-17T22:36:29.000000Z"
-    },
-    {
-      "title": "Market Open: ASX set to end the week in a positive mood",
-      "title_ko": "시장 개장: ASX, 이번 주를 긍정적인 분위기 속에서 마감할 전망",
-      "snippet": "The ASX is tipped for a firmer start today following Wall Street’s…",
-      "snippet_ko": "월스트리트의 움직임에 힘입어 오늘 ASX는 강세로 출발할 것으로 전망됩니다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.7493,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-asx-set-to-end-the-week-in-a-positive-mood-2026-12-18/",
-      "cross_verified": true,
-      "published_at": "2026-12-17T22:12:27.000000Z"
-    },
-    {
-      "title": "Palantir Technologies (PLTR) Up 6.5% and Still Undervalued",
-      "title_ko": "팔란티어 테크놀로지스(PLTR), 6.5% 상승했으나 여전히 저평가 상태",
-      "snippet": "Palantir Technologies Inc (PLTR) shares rose 6.5% to $194.80, extending a 1-week gain of 7.7% and a 1-month gain of 24.4%. The stock…",
-      "snippet_ko": "팔란티어 테크놀로지스(PLTR)의 주가는 6.5% 상승한 194.80달러를 기록하며, 지난 1주일간 7.7%, 지난 1개월간 24.4%의 상승세를 이어갔다. 이 주식은…",
-      "symbol": "PLTR",
-      "sentiment_score": 0.5004,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262656/palantir-technologies-pltr-up-65-and-still-undervalued",
-      "cross_verified": true,
-      "published_at": "2026-12-17T22:14:20.000000Z"
-    },
-    {
-      "title": "Rumble (RUM) Stock Is Up 11.9% Today: Rides AI Stock Rally",
-      "title_ko": "럼블(RUM) 주가, 오늘 11.9% 상승: AI 관련주 상승세에 편승",
-      "snippet": "Rumble (RUM) stock is up 11.9% today, as of 11:30 a.m. ET on Thursday, Dec. 17, as AI stocks rallied, with no company-specific news. Shares of RUM Group…",
-      "snippet_ko": "12월 17일 목요일 오전 11시 30분(미국 동부 시간) 현재, 럼블(RUM) 주가는 AI 관련주들이 강세를 보이면서 기업별 특정한 소식 없이 오늘 11.9% 상승했습니다. RUM 그룹의 주가는…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.5017,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262071/rumble-rum-stock-is-up-119-today-rides-ai-stock-rally",
-      "cross_verified": true,
-      "published_at": "2026-12-17T16:30:23.000000Z"
-    },
-    {
-      "title": "Alphabet: Negative Free Cash Flow Is A Gift",
-      "title_ko": "알파벳: 마이너스 자유 현금 흐름은 오히려 축복이다",
-      "snippet": "The bull case for Alphabet: $561 billion cloud backlog supports $200 billion in AI CapEx, with over half expected to be recognized within two years.",
-      "snippet_ko": "알파벳에 대한 낙관론: 5,610억 달러 규모의 클라우드 수주 잔고가 2,000억 달러 규모의 AI 자본지출을 뒷받침하며, 이 중 절반 이상이 향후 2년 이내에 매출로 인식될 것으로 예상된다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.493,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift",
-      "cross_verified": true,
-      "published_at": "2026-12-17T16:20:35.000000Z"
     }
   ]
 }
