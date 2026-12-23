@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-22T21:19:55.985419+00:00",
+  "updated_at": "2026-12-23T02:02:56.767720+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Xenon Pharmaceuticals: Their Epilepsy Candidate Remains On Track",
+      "title_ko": "제논 파마슈티컬스: 간질 치료제 후보물질의 개발이 순조롭게 진행 중",
+      "snippet": "The bull case for Xenon Pharmaceuticals: azetukalner is in Phase 3 for focal seizures, and X-FIRST could support earlier use with runway into 2029.",
+      "snippet_ko": "제논 파마슈티컬스(Xenon Pharmaceuticals)에 대한 긍정적 전망: 아제투칼너(azetukalner)는 국소성 발작에 대한 3상 임상시험을 진행 중이며, X-FIRST 연구 결과는 2029년까지의 성장 여력을 바탕으로 이 약물의 조기 사용을 뒷받침할 수 있을 것으로 보인다.",
+      "symbol": "",
+      "sentiment_score": -0.17,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979830-xenon-pharmaceuticals-their-epilepsy-candidate-remains-on-track",
+      "cross_verified": true,
+      "published_at": "2026-12-23T01:50:28.000000Z"
+    },
+    {
+      "title": "Where did ₹1 lakh invested at the start of 2026 stand at 2026-end? A look at equity, gold, silver and fixed deposits",
+      "title_ko": "2026년 초에 투자한 ₹1 lakh는 2026년 말에 어느 정도가 되었을까? 주식, 금, 은, 정기예금을 살펴본다",
+      "snippet": "Where did ₹1 lakh invested in 2026 stand by 23 December? Compare Sensex, 24-carat gold, 999-purity silver and SBI fixed deposit returns to understand which investment performed best and how market-linked assets compared with fixed-income investments.",
+      "snippet_ko": "2026년에 투자한 ₹1 lakh는 12월 23일 기준으로 어느 정도가 되었을까요? 센섹스(Sensex), 24캐럿 금, 순도 999 은, SBI 정기예금의 수익률을 비교해 보며 어떤 투자가 가장 좋은 성과를 냈는지, 그리고 시장 연동 자산이 고정 수익형 투자와 비교해 어떤 성과를 보였는지 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.3592,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/money/personal-finance/where-did-1-lakh-invested-at-the-start-of-2026-stand-at-2026-end-a-look-at-equity-gold-silver-and-fixed-deposits-11797953893399.html",
+      "cross_verified": true,
+      "published_at": "2026-12-23T01:04:32.000000Z"
+    },
+    {
+      "title": "Joby Aviation: Real World Testing Cuts Risk, Unlocks Upside",
+      "title_ko": "조비 에비에이션: 실전 테스트로 위험을 줄이고 성장 잠재력을 열어간다",
+      "snippet": "The bull case for Joby Aviation: real-world tests validate its eVTOL, with 17 aircraft in production and a path to $250+ million in annual revenue.",
+      "snippet_ko": "조비 에비에이션(Joby Aviation)에 대한 긍정적 전망: 실전 테스트를 통해 eVTOL의 성능이 입증되었으며, 현재 17대의 항공기가 생산 중이고 연간 매출 2억 5천만 달러 이상을 달성할 전망입니다.",
+      "symbol": "",
+      "sentiment_score": -0.0042,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4979822-joby-aviation-stock-real-world-testing-cuts-risk-unlocks-upside",
+      "cross_verified": true,
+      "published_at": "2026-12-23T00:52:01.000000Z"
+    },
     {
       "title": "MHP SE (MHPSY) Q3 2026 Earnings Call Transcript",
       "title_ko": "MHP SE (MHPSY) 2026년 3분기 실적 발표 전화 회의 기록",
@@ -1165,45 +1201,81 @@
       "url": "https://seekingalpha.com/article/4975198-wall-street-week-ahead",
       "cross_verified": true,
       "published_at": "2026-12-06T11:42:10.000000Z"
-    },
-    {
-      "title": "GLD vs IAU: Fees, Gold per Share, Custody and Redemption",
-      "title_ko": "GLD 대 IAU: 수수료, 주당 금 보유량, 보관 및 환매",
-      "snippet": "GLD vs IAU from the SEC filings: gold per share, the 0.40% and 0.25% fees in ounces and dollars, the custodians, and the cheaper GLDM and IAUM.",
-      "snippet_ko": "SEC 제출 자료를 바탕으로 한 GLD 대 IAU 비교: 주당 금 보유량, 온스 및 달러 기준 0.40%와 0.25%의 수수료, 수탁사, 그리고 수수료가 더 저렴한 GLDM과 IAUM.",
-      "symbol": "",
-      "sentiment_score": 0.5244,
-      "source": "equedia.com",
-      "url": "https://equedia.com/gld-vs-iau",
-      "cross_verified": true,
-      "published_at": "2026-12-06T11:30:17.000000Z"
-    },
-    {
-      "title": "Verastem (VSTM) Reports 46% Response Rate for KRAS G12D Lung Cancer Drug",
-      "title_ko": "베라스템(VSTM), KRAS G12D 폐암 치료제의 반응률이 46%라고 발표",
-      "snippet": "Verastem Inc (VSTM) presented refreshed Phase 1/2 TARGET-D-101 data for VS-7375, an experimental oral KRAS G12D inhibitor, at the IASLC/AS",
-      "snippet_ko": "Verastem Inc (VSTM)는 IASLC/AS에서 실험용 경구용 KRAS G12D 억제제인 VS-7375에 대한 업데이트된 1/2상 TARGET-D-101 임상 데이터를 발표했습니다.",
-      "symbol": "",
-      "sentiment_score": -0.1822,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9241468/verastem-vstm-reports-46-response-rate-for-kras-g12d-lung-cancer-drug",
-      "cross_verified": true,
-      "published_at": "2026-12-06T11:26:19.000000Z"
-    },
-    {
-      "title": "Iraq-Saudi Diplomacy and Japan’s Market Shifts: Watami Privatizes and Gaming Giants Face GTA VI",
-      "title_ko": "이라크-사우디 외교와 일본의 시장 변화: 와타미의 민영화와 게임 업계 거물들의 ‘GTA VI’ 대응",
-      "snippet": "The Iraqi Foreign Ministry has detailed new efforts to expand state authority following high-level discussions with Saudi Arabian officials. Prime Minister",
-      "snippet_ko": "이라크 외무부는 사우디아라비아 고위 관리들과의 회담을 마친 후, 국가 권위를 확대하기 위한 새로운 조치들을 구체적으로 밝혔다. 총리는",
-      "symbol": "",
-      "sentiment_score": 0.5994,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/iraq-saudi-diplomacy-and-japans-market-shifts-watami-privatizes-and-gaming-giants-face-gta-vi/75796/",
-      "cross_verified": true,
-      "published_at": "2026-12-06T01:38:18.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AMZN, UBER, CART: Judge Blocks NYC Delivery Driver Rule",
+      "title_ko": "AMZN, UBER, CART: 판사, 뉴욕시 배달 기사 규정 시행을 중단시켰다",
+      "snippet": "A federal judge in Manhattan blocked a New York City rule requiring app-based delivery companies to have valid cause before deactivating…",
+      "snippet_ko": "맨해튼의 한 연방 판사는 앱 기반 배달 업체들이 계정을 정지하기 전에 정당한 사유를 제시하도록 요구하는 뉴욕시의 규정을 잠정적으로 중단시켰다…",
+      "symbol": "AMZN",
+      "sentiment_score": -0.128,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268410/amzn-uber-cart-judge-blocks-nyc-delivery-driver-rule",
+      "cross_verified": true,
+      "published_at": "2026-12-22T23:50:57.000000Z"
+    },
+    {
+      "title": "MP Materials (MP) Up 13.9% and Still Undervalued",
+      "title_ko": "MP 머티리얼즈(MP), 13.9% 상승했으나 여전히 저평가 상태",
+      "snippet": "MP Materials Corp (MP) shares rose 13.9% to $40.83, extending a 23.1% gain over the past week and a 20.3% gain over the past month. The…",
+      "snippet_ko": "MP 머티리얼스(MP)의 주가는 13.9% 상승한 40.83달러를 기록하며, 지난주 23.1%, 지난달 20.3%의 상승세를 이어갔다. 이…",
+      "symbol": "MP",
+      "sentiment_score": 0.3934,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268367/mp-materials-mp-up-139-and-still-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-22T23:11:29.000000Z"
+    },
+    {
+      "title": "MP Materials (MP)'s True Worth: A Complete Analysis of Its Market Value",
+      "title_ko": "MP 머티리얼즈(MP)의 진정한 가치: 시가총액에 대한 종합 분석",
+      "snippet": "MP Materials Corp (MP) has captured investor attention with a striking daily gain of 13.95%, yet the stock has declined approximately 20% over the past…",
+      "snippet_ko": "MP 머티리얼스(MP)는 하루 만에 13.95%라는 놀라운 상승률을 기록하며 투자자들의 관심을 끌었으나, 지난… 동안 주가는 약 20% 하락했다.",
+      "symbol": "MP",
+      "sentiment_score": 0.3802,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268241/mp-materials-mps-true-worth-a-complete-analysis-of-its-market-value",
+      "cross_verified": true,
+      "published_at": "2026-12-22T22:39:51.000000Z"
+    },
+    {
+      "title": "Market Open: ASX set for cautious start despite positive futures",
+      "title_ko": "시장 개장: 선물 시장이 호조를 보였음에도 ASX는 신중한 출발을 보일 전망이다",
+      "snippet": "A significant Wall Street reversal, particularly the heavy selling in technology and…",
+      "snippet_ko": "월스트리트에서 나타난 상당한 반전, 특히 기술주 분야의 대규모 매도세와…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0296,
+      "source": "themarketherald.com.au",
+      "url": "https://themarketonline.com.au/market-open-asx-set-for-cautious-start-despite-positive-futures-2026-12-23/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T22:15:34.000000Z"
+    },
+    {
+      "title": "US Stocks Retreat as Chip Export Controls and Nvidia Downgrade Rattle AI Trade",
+      "title_ko": "반도체 수출 규제와 엔비디아 신용등급 하향 조정이 AI 관련주에 타격을 주며 미국 증시 하락",
+      "snippet": "US equity markets closed lower on Tuesday as a combination of regulatory tightening and corporate governance concerns weighed on the technology sector. The",
+      "snippet_ko": "화요일 미국 증시는 규제 강화와 기업 지배구조에 대한 우려가 겹치며 기술주 부문에 부담을 주면서 하락세로 마감했다. 이",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0626,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-stocks-retreat-as-chip-export-controls-and-nvidia-downgrade-rattle-ai-trade/76667/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T22:08:18.000000Z"
+    },
+    {
+      "title": "Crypto and AI Sectors Surge While Semiconductors Face Volatility: Tuesday Market Recap",
+      "title_ko": "암호화폐와 AI 부문은 급등한 반면 반도체 부문은 변동성을 겪었다: 화요일 시장 요약",
+      "snippet": "As the final full trading week of 2026 progresses, the U.S. stock market is exhibiting a bifurcated performance this Tuesday, December 22nd. While the major",
+      "snippet_ko": "2026년의 마지막 전체 거래주가 진행되는 가운데, 12월 22일 화요일 미국 증시는 엇갈린 흐름을 보이고 있습니다. 주요 지수는",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3027,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/crypto-and-ai-sectors-surge-while-semiconductors-face-volatility-tuesday-market-recap/76666/",
+      "cross_verified": true,
+      "published_at": "2026-12-22T22:07:19.000000Z"
+    },
     {
       "title": "RXT Stock Falls 12% as Rackspace Slides with Tech Selloff",
       "title_ko": "기술주 매도세 속에 랙스페이스 주가 하락에 따라 RXT 주가 12% 급락",
@@ -2331,78 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9261308/what-state-street-tech-select-spdr-xlk-sold-apple-leads-on-dec-15",
       "cross_verified": true,
       "published_at": "2026-12-17T11:05:08.000000Z"
-    },
-    {
-      "title": "ProShares UltraPro QQQ (TQQQ) Adds Apple and Microsoft on Dec. 15",
-      "title_ko": "ProShares UltraPro QQQ(TQQQ), 12월 15일 애플과 마이크로소프트 편입",
-      "snippet": "ProShares UltraPro QQQ (TQQQ) was the sole fund in Tuesday's session's ETF activity, buying $202.4 million in stocks and selling nothing. The fund…",
-      "snippet_ko": "ProShares UltraPro QQQ(TQQQ)는 화요일 장중 ETF 거래에서 유일하게 움직임을 보인 펀드로, 2억 240만 달러 상당의 주식을 매수하고 매도는 전혀 하지 않았다. 이 펀드는…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.4097,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261307/proshares-ultrapro-qqq-tqqq-adds-apple-and-microsoft-on-dec-15",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:05:00.000000Z"
-    },
-    {
-      "title": "iShares Russell 1000 Value ETF (IWD) Sells Amazon and Apple on Tuesday",
-      "title_ko": "iShares 러셀 1000 밸류 ETF(IWD), 화요일 아마존과 애플 지분 매각",
-      "snippet": "IShares Russell 1000 Value ETF (IWD) recorded $329.0 million in gross ETF activity in Tuesday's session, with net selling of $314.8 million against $80.21…",
-      "snippet_ko": "iShares 러셀 1000 밸류 ETF(IWD)는 화요일 장에서 총 3억 2,900만 달러의 ETF 거래량을 기록했으며, 8,021달러에 대한 순매도액은 3억 1,480만 달러를 기록했습니다…",
-      "symbol": "AMZN",
-      "sentiment_score": 0.4146,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261299/ishares-russell-1000-value-etf-iwd-sells-amazon-and-apple-on-tuesday",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:04:17.000000Z"
-    },
-    {
-      "title": "Tech Surge and Crypto Rally Propel Markets Higher Amid Semiconductor Strength",
-      "title_ko": "반도체 호조에 힘입어 기술주 급등과 암호화폐 상승세가 시장 상승을 견인하고 있다",
-      "snippet": "The U.S. stock market is showing robust gains this Thursday, December 17th, 2026, as a powerful rally in the technology and semiconductor sectors provides a",
-      "snippet_ko": "2026년 12월 17일 목요일, 미국 증시는 기술주와 반도체 부문의 강력한 반등에 힘입어 견조한 상승세를 보이고 있습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4192,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-surge-and-crypto-rally-propel-markets-higher-amid-semiconductor-strength/76394/",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:07:14.000000Z"
-    },
-    {
-      "title": "State Street Financial Select SPDR (XLF) Buys $25.3 Million More BRK.B on Dec. 15",
-      "title_ko": "스테이트 스트리트 파이낸셜 셀렉트 SPDR(XLF), 12월 15일 BRK.B를 2,530만 달러어치 추가 매수",
-      "snippet": "ETF activity was one-sided on Tuesday: State Street Financial Select Sector SPDR ETF (XLF) was among the funds buying, with 77 positions increased and…",
-      "snippet_ko": "화요일 ETF 거래는 일방적인 양상을 보였습니다. 스테이트 스트리트 파이낸셜 셀렉트 섹터 SPDR ETF(XLF)는 매수세를 보인 펀드 중 하나로, 77건의 포지션이 증가했으며…",
-      "symbol": "V",
-      "sentiment_score": 0.4109,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261309/state-street-financial-select-spdr-xlf-buys-253-million-more-brkb-on-dec-15",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:05:13.000000Z"
-    },
-    {
-      "title": "ETF Activity: IVV Leads With $7.66 Billion Inflow on Dec. 15",
-      "title_ko": "ETF 동향: 12월 15일, IVV가 76억 6천만 달러의 자금 유입으로 선두를 달렸다",
-      "snippet": "ETF activity was positive on Tuesday, with 409 ETFs reporting and a net estimated flow of $12.66 billion. IVV drew the largest estimated inflow at $7.66…",
-      "snippet_ko": "화요일 ETF 시장은 긍정적인 흐름을 보였으며, 409개 ETF가 실적을 보고했고 순유입액은 126억 6천만 달러로 추정되었습니다. IVV는 76억 6천만 달러로 가장 큰 추정 유입액을 기록했습니다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5712,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261248/etf-activity-ivv-leads-with-766-billion-inflow-on-dec-15",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:00:11.000000Z"
-    },
-    {
-      "title": "Elon Musk denies report of SpaceX-Broadcom AI chip development plans",
-      "title_ko": "일론 머스크, 스페이스X와 브로드컴의 AI 칩 개발 계획 보도 부인",
-      "snippet": "Broadcom shares trimmed gains to 0.9% in overnight trading session from about 1.3% before the denial. SpaceX maintained its gain of about 0.7%",
-      "snippet_ko": "브로드컴 주가는 부인 발표 전 약 1.3%였던 상승폭이 야간 거래 세션에서 0.9%로 축소되었다. 스페이스X는 약 0.7%의 상승폭을 유지했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3538,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/world-news/elon-musk-denies-report-of-spacex-broadcom-ai-chip-development-plans-126121700176_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-17T04:02:50.000000Z"
     }
   ]
 }
