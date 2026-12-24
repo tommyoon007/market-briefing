@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-23T18:53:17.754387+00:00",
+  "updated_at": "2026-12-24T00:05:50.068436+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Bridgeline Digital, Inc. (BLIN) Q4 2026 Earnings Call Prepared Remarks Transcript",
+      "title_ko": "Bridgeline Digital, Inc. (BLIN) 2026년 4분기 실적 발표 전화회의 사전 준비 발언 전문",
+      "snippet": "Bridgeline Digital, Inc. (BLIN) Q4 2026 Earnings Call December 23, 2026 4:30 PM ESTCompany ParticipantsThomas Windhausen - CFO, Treasurer &...",
+      "snippet_ko": "Bridgeline Digital, Inc. (BLIN) 2026년 4분기 실적 발표 전화회의 2026년 12월 23일 오후 4시 30분(미국 동부 표준시) 회사 참석자: 토마스 윈드하우젠 - 최고재무책임자(CFO), 재무담당 임원 및...",
+      "symbol": "",
+      "sentiment_score": 0.6308,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980054-bridgeline-digital-inc-blin-q4-2026-earnings-call-prepared-remarks-transcript",
+      "cross_verified": true,
+      "published_at": "2026-12-23T23:29:17.000000Z"
+    },
+    {
+      "title": "ARKK: Will Continue To Underperform In 2027 (Rating Upgrade)",
+      "title_ko": "ARKK: 2027년에도 시장 평균보다 저조한 성과를 보일 전망 (투자의견 상향)",
+      "snippet": "ARK Innovation ETF moves to Hold from Sell, as positive 2027 returns look plausible, but underperformance versus GRNY and VOO is expected.",
+      "snippet_ko": "ARK Innovation ETF는 2027년 긍정적인 수익률 달성 가능성이 높아짐에 따라 ‘매도’에서 ‘보유’로 투자 등급이 상향 조정되었으나, GRNY 및 VOO에 비해 저조한 성과를 보일 것으로 예상된다.",
+      "symbol": "",
+      "sentiment_score": 0.3612,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980051-arkk-will-continue-to-underperform-in-2027-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-23T23:10:47.000000Z"
+    },
+    {
+      "title": "Morguard, Morguard North American Residential REIT close $1.1B acquisition of interests in TD Asset Management Residential Portfolio",
+      "title_ko": "모가드(Morguard)와 모가드 북미 주거용 리츠(Morguard North American Residential REIT), TD 자산운용의 주거용 포트폴리오 지분 11억 달러 규모 인수 완료",
+      "snippet": "Morguard and Morguard Residential REIT close an approximately $1.1B TDAM acquisition for an approximately 26% interest in 91 properties and 12,302 suites.",
+      "snippet_ko": "모가드(Morguard)와 모가드 레지덴셜 REIT(Morguard Residential REIT)는 91개 부동산과 12,302개 세대에 대한 지분 약 26%를 확보하기 위해 TDAM을 약 11억 달러에 인수하는 거래를 완료했다.",
+      "symbol": "",
+      "sentiment_score": 0.5423,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4686510-morguard-morguard-north-american-residential-reit-close-11b-acquisition-of-interests-in-td-asset-management-residential-portfolio",
+      "cross_verified": true,
+      "published_at": "2026-12-23T23:02:53.000000Z"
+    },
     {
       "title": "ProShares Merger ETF declares quarterly distribution of $0.060332",
       "title_ko": "ProShares Merger ETF, 분기 배당금 0.060332달러를 발표",
@@ -1165,45 +1201,69 @@
       "url": "https://www.gurufocus.com/news/9243561/citigroup-c-promotes-five-asia-wealth-management-leaders-to-managing-director",
       "cross_verified": true,
       "published_at": "2026-12-08T03:10:32.000000Z"
-    },
-    {
-      "title": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
-      "title_ko": "인도 중앙은행(RBI)의 레포 금리 인상 이후 주택담보대출 금리가 상승: 어느 은행이 가장 낮은 금리를 제공할까?",
-      "snippet": "Following the RBI's 50-basis-point repo rate hike to 6%, several banks have raised lending benchmarks, potentially increasing home loan EMIs or repayment tenures. Bank of Baroda, PNB and SBI continue to advertise starting rates of 7.40%, 7.45% and 7.50%, respectively.",
-      "snippet_ko": "인도중앙은행(RBI)이 레포 금리를 50베이시스포인트 인상해 6%로 조정한 데 이어, 여러 은행이 대출 기준 금리를 인상함에 따라 주택담보대출의 월 상환액(EMI)이나 상환 기간이 늘어날 가능성이 있습니다. 바로다 은행(Bank of Baroda), PNB, SBI는 각각 7.40%, 7.45%, 7.50%의 시작 금리를 계속 광고하고 있습니다.",
-      "symbol": "",
-      "sentiment_score": 0.3453,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/money/home-loans-get-costlier-after-rbi-repo-rate-hike-which-banks-offer-the-lowest-interest-rates-11796649127576.html",
-      "cross_verified": true,
-      "published_at": "2026-12-07T14:00:01.000000Z"
-    },
-    {
-      "title": "Caldwell Partners International CFO steps down; names interim chief",
-      "title_ko": "콜드웰 파트너스 인터내셔널 CFO 사임…임시 최고경영자 선임",
-      "snippet": "Caldwell Partners International says CFO Shreya Lathia will leave for an outside role; Michael Falagario becomes interim CFO on December 11, 2026.",
-      "snippet_ko": "콜드웰 파트너스 인터내셔널은 최고재무책임자(CFO) 슈레야 라티아가 외부로 자리를 옮기게 될 것이라고 밝혔으며, 마이클 팔라가리오가 2026년 12월 11일부터 임시 CFO를 맡게 된다.",
-      "symbol": "",
-      "sentiment_score": 0.6908,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4679954-caldwell-partners-international-cfo-steps-down-names-interim-chief",
-      "cross_verified": true,
-      "published_at": "2026-12-07T13:57:04.000000Z"
-    },
-    {
-      "title": "Privia Health authorizes $150M share repurchase program",
-      "title_ko": "프리비아 헬스, 1억 5천만 달러 규모의 자사주 매입 프로그램 승인",
-      "snippet": "Privia Health authorizes a $150M share repurchase program and expects to close 2026 with over $550M in cash, no debt and access to $250M in undrawn credit.",
-      "snippet_ko": "프리비아 헬스(Privia Health)는 1억 5천만 달러 규모의 자사주 매입 프로그램을 승인했으며, 2026년 말 기준 5억 5천만 달러 이상의 현금을 보유하고, 부채는 없으며, 2억 5천만 달러의 미사용 신용 한도를 확보할 것으로 전망하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.527,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4679951-privia-health-authorizes-150m-share-repurchase-program",
-      "cross_verified": true,
-      "published_at": "2026-12-07T13:54:27.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Tech and Uranium Lead Modest Gains as Markets Eye Year-End Economic Data",
+      "title_ko": "시장이 연말 경제 지표를 주시하는 가운데, 기술주와 우라늄주가 소폭 상승세를 이끌었다",
+      "snippet": "The U.S. stock market showed resilience on Wednesday, December 23rd, 2026, as major indexes trended slightly higher in a session characterized by steady",
+      "snippet_ko": "2026년 12월 23일 수요일, 미국 증시는 안정적인 흐름이 이어진 가운데 주요 지수들이 소폭 상승세를 보이며 탄력적인 모습을 보였다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.1078,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-uranium-lead-modest-gains-as-markets-eye-year-end-economic-data/76728/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T22:07:16.000000Z"
+    },
+    {
+      "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
+      "title_ko": "알파벳 산하 웨이모, 캘리포니아주로부터 250만 달러 벌금 부과",
+      "snippet": "Alphabet (GOOGL, Financials) could face a $2.5 million penalty in California over rides involving underage passengers on its Waymo robotaxi service. It is…",
+      "snippet_ko": "알파벳(GOOGL, 금융)은 자사의 웨이모(Waymo) 로봇택시 서비스에서 미성년 승객을 태운 운행과 관련해 캘리포니아주로부터 250만 달러의 과징금을 부과받을 수 있다. 이는…",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.765,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9268946/alphabets-waymo-faces-25-million-california-penalty",
+      "cross_verified": true,
+      "published_at": "2026-12-23T21:14:22.000000Z"
+    },
+    {
+      "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+      "title_ko": "엔비디아 호조에 힘입어 미국 증시는 상승 마감했으나, 인플레이션 지표로 인해 투자 심리가 위축되며 등락이 심한 장세를 보였다",
+      "snippet": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
+      "snippet_ko": "수요일 월스트리트의 주요 지수들은 엔비디아와 반도체 업체들의 선전 속에 기술주들이 전날의 매도세에서 반등하면서 상승 마감했다. 그러나 지속되는 기저 인플레이션과 탄탄한 경제 성장세로 인해 2027년 연방준비제도(Fed)의 추가 금리 인상 전망이 강화되었다. 의료, 산업, 은행주 역시 전반적인 시장 상승을 뒷받침했다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.1435,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-23T21:06:28.000000Z"
+    },
+    {
+      "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
+      "title_ko": "다우존스 선물: 중국과의 무역 휴전 소식에 주가 반등… 앤트로픽, 스페이스X, 엔비디아가 주도",
+      "snippet": "Dow Jones futures: The stock market rebounded, buoyed by a U.S.-China trade truce extension. Anthropic, SpaceX and Nvidia led.",
+      "snippet_ko": "다우존스 선물: 미·중 무역 휴전 기간 연장에 힘입어 주식 시장이 반등했다. 앤트로픽, 스페이스X, 엔비디아가 상승을 주도했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3548,
+      "source": "investors.com",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T21:47:46.000000Z"
+    },
+    {
+      "title": "Markets Rally as Holiday Truce Begins; Altman Proposes Federal AI Oversight",
+      "title_ko": "연휴 휴전기 시작에 따라 시장 반등… 알트먼, 연방 차원의 AI 감독 방안 제안",
+      "snippet": "U.S. equity markets finished Wednesday in positive territory, rebounding from a \"chip-led\" debacle earlier in the week. The Nasdaq Composite (NDAQ)",
+      "snippet_ko": "미국 주식 시장은 수요일 상승세로 마감하며, 주 초반 ‘반도체주 주도’의 급락세에서 반등했다. 나스닥 종합지수(NDAQ)는",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3206,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-as-holiday-truce-begins-altman-proposes-federal-ai-oversight/76727/",
+      "cross_verified": true,
+      "published_at": "2026-12-23T21:38:12.000000Z"
+    },
     {
       "title": "META Extends Teen Safety Limits to Instagram, Facebook",
       "title_ko": "META, 인스타그램과 페이스북으로 청소년 안전 제한 조치 확대",
@@ -2343,66 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9262965/too-late-to-buy-draftkings-dkng-after-82-rally",
       "cross_verified": true,
       "published_at": "2026-12-18T01:17:32.000000Z"
-    },
-    {
-      "title": "BWX Technologies (BWXT) Jumps 3.5%, GF Score 92/100",
-      "title_ko": "BWX 테크놀로지스(BWXT) 주가 3.5% 급등, GF 점수 92/100",
-      "snippet": "BWX Technologies Inc (BWXT) shares rose 3.5% to close at $133.09, extending a 1-week gain of 5.4% and a 1-month gain of 12.3%. The stock…",
-      "snippet_ko": "BWX 테크놀로지스(BWXT) 주가는 3.5% 상승해 133.09달러에 장을 마감하며, 지난 1주일간 5.4%, 지난 1개월간 12.3%의 상승세를 이어갔다. 이 종목은…",
-      "symbol": "BWXT",
-      "sentiment_score": 0.5727,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262928/bwx-technologies-bwxt-jumps-35-gf-score-92100",
-      "cross_verified": true,
-      "published_at": "2026-12-18T00:45:37.000000Z"
-    },
-    {
-      "title": "Sensex, Nifty slip after higher open; IndiGo falls 3.26%",
-      "title_ko": "센섹스·니프티, 상승 출발 후 하락… 인디고 3.26% 하락",
-      "snippet": "IndiGo tumbles as Sensex, Nifty slip after higher open; mixed global cues, rising crude, and rate-watch eyes on RBI, ITs, and financials.",
-      "snippet_ko": "인디고 주가가 급락한 가운데, 센섹스와 니프티 지수는 상승 출발 후 하락세를 보였다. 글로벌 시장의 혼조세, 원유 가격 상승, 그리고 인도 중앙은행(RBI)과 IT·금융주에 대한 금리 동향에 대한 관심이 쏠리고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4824,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-after-higher-open-indigo-falls-326/article71829770.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-18T04:13:17.000000Z"
-    },
-    {
-      "title": "Stock Market Today Live Updates: Markets turn red in early trade, Sensex down 282 points, Nifty below 25,600",
-      "title_ko": "오늘 주식시장 실시간 속보: 장 초반 시장 하락세, 센섹스 지수 282포인트 하락, 니프티 지수 25,600선 아래로",
-      "snippet": "Indian markets are set for a positive opening on Friday after recent consolidation, although rising crude prices remain a concern. Foreign and domest",
-      "snippet_ko": "최근 횡보세를 보인 후, 금요일 인도 증시는 상승세로 출발할 전망이지만, 원유 가격 상승은 여전히 우려 요인으로 남아 있다. 외국인 및 국내",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6124,
-      "source": "timesofindia.indiatimes.com",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-18-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136838494.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-18T03:21:07.000000Z"
-    },
-    {
-      "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
-      "title_ko": "주목할 종목: OYO, 타타 모터스 PV, IT 부문, BSE 및 아다니 엔터프라이즈",
-      "snippet": "Stocks to watch today: BSE announced upward revisions to transaction charges on its Sensex and Bankex options contracts, bringing them in line with the charges by the National Stock Exchange (NSE).",
-      "snippet_ko": "오늘 주목할 종목: BSE는 Sensex 및 Bankex 옵션 계약에 대한 거래 수수료를 상향 조정한다고 발표했으며, 이를 통해 수수료를 국립증권거래소(NSE)의 수수료 수준과 동일하게 맞췄다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3459,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-18T02:28:16.000000Z"
-    },
-    {
-      "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
-      "title_ko": "아마존을 겨냥한 뉴욕시의 배달 규제 법안이 어떻게 전국적인 모델이 될 수 있을지",
-      "snippet": "New York City's Delivery Protection Act would regulate Amazon package deliveries and curb subcontracted drivers. Amazon says compliance could raise consumer costs.",
-      "snippet_ko": "뉴욕시의 ‘배송 보호법’은 아마존 택배 배송을 규제하고 하청 운전기사 활용을 제한할 전망이다. 아마존 측은 이 법을 준수할 경우 소비자 비용이 증가할 수 있다고 밝혔다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.7925,
-      "source": "foxbusiness.com",
-      "url": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
-      "cross_verified": true,
-      "published_at": "2026-12-17T22:37:06.000000Z"
     }
   ]
 }
