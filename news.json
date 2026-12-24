@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-24T00:05:50.068436+00:00",
+  "updated_at": "2026-12-24T08:34:38.815874+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Harbor Ares Systematic High Yield ETF Q3 2026 Commentary",
+      "title_ko": "하버 아레스 체계적 고수익 ETF 2026년 3분기 분석 보고서",
+      "snippet": "Harbor Ares Systematic High Yield ETF (SIHY) returned -1.49% in Q3 2026, beating its benchmark. Read the full quarterly commentary and attribution.",
+      "snippet_ko": "하버 아레스 체계적 고수익 ETF(SIHY)는 2026년 3분기에 -1.49%의 수익률을 기록하며 벤치마크를 상회했습니다. 분기별 분석 보고서 및 성과 요인 분석을 전체 내용으로 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980120-harbor-ares-systematic-high-yield-etf-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-24T07:40:00.000000Z"
+    },
+    {
+      "title": "Sensex slumps over 600 points as IT, FMCG stocks drag; Nifty near 25,300",
+      "title_ko": "IT·FMCG 종목의 부진으로 센섹스 지수가 600포인트 이상 급락… 니프티 지수는 25,300선 근처",
+      "snippet": "Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.",
+      "snippet_ko": "목요일 오후, 정보기술(IT) 및 소비재(FMCG) 주식을 중심으로 주요 지수들이 하락세를 이어갔다.",
+      "symbol": "",
+      "sentiment_score": 0.4628,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-slumps-over-600-points-as-it-fmcg-stocks-drag-nifty-near-25300/article71851997.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-24T07:26:50.000000Z"
+    },
     {
       "title": "Bridgeline Digital, Inc. (BLIN) Q4 2026 Earnings Call Prepared Remarks Transcript",
       "title_ko": "Bridgeline Digital, Inc. (BLIN) 2026년 4분기 실적 발표 전화회의 사전 준비 발언 전문",
@@ -1177,33 +1201,69 @@
       "url": "https://seekingalpha.com/article/4975638-caterpillar-stock-healthy-backlog-strong-earnings-growth-and-compelling-valuation",
       "cross_verified": true,
       "published_at": "2026-12-08T04:12:35.000000Z"
-    },
-    {
-      "title": "India’s blue-chip comeback may gather pace after RBI rate hike",
-      "title_ko": "인도 중앙은행(RBI)의 금리 인상 이후 인도 우량주들의 반등세가 가속화될 전망이다",
-      "snippet": "Indian large-caps rally as RBI hike boosts banks, with Nifty 50 leading gains and foreign buying signaling a potential further uptrend.",
-      "snippet_ko": "인도 대형주들이 인도중앙은행(RBI)의 금리 인상으로 은행주가 상승세를 보이면서 반등했으며, 니프티 50 지수가 상승을 주도하고 외국인 매수세가 향후 추가 상승 가능성을 시사하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.6808,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike/article71789884.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-08T03:52:35.000000Z"
-    },
-    {
-      "title": "Citigroup (C) Promotes Five Asia Wealth Management Leaders to Managing Director",
-      "title_ko": "씨티그룹(C), 아시아 자산운용 부문 리더 5명을 상무로 승진시켰다",
-      "snippet": "Citigroup (NYSE: C) announced that it has promoted five senior executives in its Asia wealth management division to managing director. For",
-      "snippet_ko": "씨티그룹(NYSE: C)은 아시아 자산운용 부문의 고위 임원 5명을 상무로 승진시켰다고 발표했다. 이에 따라",
-      "symbol": "",
-      "sentiment_score": 0.5016,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9243561/citigroup-c-promotes-five-asia-wealth-management-leaders-to-managing-director",
-      "cross_verified": true,
-      "published_at": "2026-12-08T03:10:32.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Asian shares rise on US-China trade truce extension, rally by US stocks",
+      "title_ko": "미중 무역 휴전 기간 연장과 미국 증시의 강세에 힘입어 아시아 증시가 상승했다",
+      "snippet": "Technology stocks lead gains in Japan, South Korea and Taiwan, while US stock futures advance after Beijing confirms the extension of the trade agreement until July 10",
+      "snippet_ko": "일본, 한국, 대만에서는 기술주들이 상승세를 주도한 반면, 중국 정부가 무역 협정 기한을 7월 10일까지 연장한다고 확인함에 따라 미국 주식 선물도 상승세를 보였다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6236,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-us-china-trade-truce-extension-rally-by-us-stocks-126122400314_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-24T07:13:22.000000Z"
+    },
+    {
+      "title": "Rare-Earth stocks retreat after US-China trade truce extension",
+      "title_ko": "미·중 무역 휴전 기간 연장 소식에 희토류 관련주가 하락세를 보였다",
+      "snippet": "Under the terms, USA will maintain a freeze on high tariffs and China will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products",
+      "snippet_ko": "이 합의에 따라 미국은 높은 관세 동결을 유지하고, 중국은 희토류 광물에 대한 수출 통제를 유보하는 한편 미국 농산물 구매를 확대할 방침이다.",
+      "symbol": "MP",
+      "sentiment_score": -0.1266,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-24T03:35:47.000000Z"
+    },
+    {
+      "title": "Broadcom (AVGO) EVP Mark Brazeal Sells 12,657 Shares",
+      "title_ko": "브로드컴(AVGO)의 마크 브레이젤(Mark Brazeal) 수석 부사장, 주식 12,657주 매도",
+      "snippet": "Mark Brazeal, Chief Legal & Corp Affairs Officer of Broadcom Inc (AVGO), sold 12,657 shares of the company on 2026-12-23, according to a SEC Filing…",
+      "snippet_ko": "SEC 제출 서류에 따르면, 브로드컴(Broadcom Inc, AVGO)의 최고 법무·기업총무책임자(CLCO)인 마크 브레이젤(Mark Brazeal)은 2026년 12월 23일 자사 주식 12,657주를 매도했다…",
+      "symbol": "AVGO",
+      "sentiment_score": 0.3303,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9269937/broadcom-avgo-evp-mark-brazeal-sells-12657-shares",
+      "cross_verified": true,
+      "published_at": "2026-12-24T02:00:45.000000Z"
+    },
+    {
+      "title": "Stocks up on Christmas Eve on US-China trade deal",
+      "title_ko": "미·중 무역 합의 소식에 크리스마스 이브 주식 시장 상승",
+      "snippet": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
+      "snippet_ko": "크리스마스 이브에 주가는 미·중 무역 휴전 기간 연장에 힘입어 급등한 반면, 미국 인플레이션이 고착화되고 금리 인상 전망이 제기되면서 달러는 4년 만에 가장 큰 연간 상승폭을 기록할 기세를 이어갔다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.802,
+      "source": "rte.ie",
+      "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T07:17:01.000000Z"
+    },
+    {
+      "title": "Micron (MU) Stock $771: Missed Wednesday’s Tech Rebound",
+      "title_ko": "마이크론(MU) 주가 771달러: 수요일 기술주 반등 흐름에 동참하지 못해",
+      "snippet": "Micron closed at $771.03, down 0.37% as the Nasdaq rose 1.1%, with the chip export bill still unsigned. Bull $860, bear $743, and what the half-day session holds.",
+      "snippet_ko": "나스닥 지수가 1.1% 상승한 가운데, 마이크론은 0.37% 하락한 771.03달러에 장을 마감했다. 반도체 수출 법안은 여전히 서명되지 않은 상태다. 강세 전망 860달러, 약세 전망 743달러, 그리고 반일 거래에서 어떤 움직임이 펼쳐질지 주목된다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2409,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-771-thursday-missed-tech-rebound-bull-860-bear-743/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T06:50:20.000000Z"
+    },
     {
       "title": "Tech and Uranium Lead Modest Gains as Markets Eye Year-End Economic Data",
       "title_ko": "시장이 연말 경제 지표를 주시하는 가운데, 기술주와 우라늄주가 소폭 상승세를 이끌었다",
@@ -2343,66 +2403,6 @@
       "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
       "cross_verified": true,
       "published_at": "2026-12-18T11:07:22.000000Z"
-    },
-    {
-      "title": "SPYV Sells $18.6M of Apple (AAPL) on Wednesday",
-      "title_ko": "SPYV, 수요일 애플(AAPL) 주식 1,860만 달러어치 매도",
-      "snippet": "State Street SPDR Portfolio S&P 500 Value ETF (SPYV) was the sole fund in this ETF activity, with $223.7 million in gross trades on Wednesday, Dec. 16…",
-      "snippet_ko": "스테이트 스트리트 SPDR 포트폴리오 S&P 500 밸류 ETF(SPYV)는 12월 16일 수요일 총 거래액 2억 2,370만 달러를 기록하며, 이날 ETF 거래에서 유일하게 거래된 펀드였습니다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.321,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9263876/spyv-sells-186m-of-apple-aapl-on-wednesday",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:03:45.000000Z"
-    },
-    {
-      "title": "Why Nvidia's biggest bear is betting its stock will bounce back",
-      "title_ko": "엔비디아의 최대 비관론자가 왜 주가가 반등할 것이라고 내다보는가",
-      "snippet": "Michael Burry from \"The Big Short\" was loudly skeptical of Nvidia, but now he says it could be a \"contrarian value play.\"",
-      "snippet_ko": "영화 ‘더 빅 쇼트’에 등장한 마이클 버리는 엔비디아에 대해 공개적으로 회의적인 입장을 보였으나, 이제는 이 회사가 “역발상 가치 투자 대상”이 될 수 있다고 말하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0766,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/michael-burry-nvidia-stock-big-short-ai-jensen-huang-substack-2026-12",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:26:22.000000Z"
-    },
-    {
-      "title": "QQQM Buys $352.5M of Honeywell (HON) on Dec. 16",
-      "title_ko": "QQQM, 12월 16일 허니웰(HON) 주식 3억 5,250만 달러어치 매수",
-      "snippet": "Invesco NASDAQ 100 ETF (QQQM) recorded a net $326.3 million bought on Wednesday, with $378.7 million in gross ETF activity across 101 positions. The fund…",
-      "snippet_ko": "인베스코 나스닥 100 ETF(QQQM)는 수요일 3억 2,630만 달러의 순매수 기록을 보였으며, 101개 종목에 걸친 ETF 총 거래액은 3억 7,870만 달러를 기록했습니다. 이 펀드는…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5468,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9263872/qqqm-buys-3525m-of-honeywell-hon-on-dec-16",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:03:32.000000Z"
-    },
-    {
-      "title": "Tata, Reliance, Adani and Birla: The big corporate battles shaping 2027",
-      "title_ko": "타타, 릴라이언스, 아다니, 비를라: 2027년을 좌우할 대기업 간 경쟁",
-      "snippet": "A defining 2026 for India's giants—Tata governance battles, Ambani's IPO surge, Adani's rebound, and Birla's expansion set to shape policy and growth.",
-      "snippet_ko": "인도 대기업들에게 결정적인 해가 될 2026년—타타 그룹의 경영권 분쟁, 암바니 그룹의 IPO 급등, 아다니 그룹의 반등, 그리고 비를라 그룹의 확장세가 정책과 성장의 향방을 좌우할 전망이다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.4588,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/economy/tatas-year-to-forget-ambani-and-adani-emerge-stronger/article71829713.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-18T04:23:18.000000Z"
-    },
-    {
-      "title": "Too Late to Buy DraftKings (DKNG) After 8.2% Rally?",
-      "title_ko": "8.2% 급등한 지금, 드래프트킹스(DKNG) 매수는 이미 늦은 걸까?",
-      "snippet": "DraftKings Inc (DKNG) shares rose 8.2% to $16.98, extending a 1-week gain of 2.7%. The stock still sits near the bottom of its 52-week…",
-      "snippet_ko": "드래프트킹스(DraftKings Inc, DKNG) 주가는 8.2% 상승한 16.98달러를 기록하며, 지난 1주일간 2.7%의 상승세를 이어갔다. 이 주가는 여전히 52주 최저치 근처에 머물러 있다…",
-      "symbol": "DKNG",
-      "sentiment_score": 0.2991,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9262965/too-late-to-buy-draftkings-dkng-after-82-rally",
-      "cross_verified": true,
-      "published_at": "2026-12-18T01:17:32.000000Z"
     }
   ]
 }
