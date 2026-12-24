@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-24T08:34:38.815874+00:00",
+  "updated_at": "2026-12-24T17:07:54.443308+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "West Pharma: A Strong Recovery, With Little Room For Disappointment",
+      "title_ko": "웨스트 파마: 탄탄한 회복세, 실망할 여지가 거의 없음",
+      "snippet": "The bull case for West Pharmaceutical Services, Inc.: Q3 organic growth reached 11.9%, and adjusted operating margin rose to 25.3%; revenue guidance rose.",
+      "snippet_ko": "웨스트 파마슈티컬 서비스(West Pharmaceutical Services, Inc.)에 대한 긍정적 전망: 3분기 내재적 성장률이 11.9%를 기록했고, 조정 영업이익률은 25.3%로 상승했으며, 매출 전망치도 상향 조정되었다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980221-west-pharma-a-strong-recovery-with-little-room-for-disappointment",
+      "cross_verified": true,
+      "published_at": "2026-12-24T16:29:12.000000Z"
+    },
+    {
+      "title": "Why Is SanDisk Stock Up Today? A Rebound Without News",
+      "title_ko": "오늘 샌디스크 주가가 왜 올랐을까? 별다른 소식 없이 반등",
+      "snippet": "SanDisk rose 2.7% to $89.69 with no company news. How much of Tuesday's fall is back, and why the chip export bill could hurt its Chinese rival YMTC.",
+      "snippet_ko": "샌디스크는 별다른 기업 소식 없이 2.7% 상승한 89.69달러를 기록했다. 화요일의 하락폭 중 얼마나 회복되었는지, 그리고 반도체 수출 법안이 중국 경쟁사인 YMTC에 어떤 타격을 줄 수 있는지 살펴본다.",
+      "symbol": "",
+      "sentiment_score": -0.1322,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/why-sandisk-stock-rose-chip-bill-rival/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T16:17:58.000000Z"
+    },
+    {
+      "title": "[DowJonesToday]Dow Jones Surges Past 50,000 Milestone on Trade Truce Extension",
+      "title_ko": "[DowJonesToday] 무역 휴전 연장 소식에 다우존스 지수, 5만 포인트 고지를 돌파",
+      "snippet": "The Dow Jones Industrial Average (^DJI) was up 369.75 (0.7379%) points today, reaching a historic level of 50,476.21. This bullish momentum was mirrored in",
+      "snippet_ko": "다우존스 산업평균지수(^DJI)는 오늘 369.75포인트(0.7379%) 상승하며 50,476.21이라는 사상 최고치를 기록했습니다. 이러한 강세 기조는",
+      "symbol": "",
+      "sentiment_score": 0.7783,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-surges-past-50000-milestone-on-trade-truce-extension/76771/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T16:09:32.000000Z"
+    },
     {
       "title": "Harbor Ares Systematic High Yield ETF Q3 2026 Commentary",
       "title_ko": "하버 아레스 체계적 고수익 ETF 2026년 3분기 분석 보고서",
@@ -1165,45 +1201,57 @@
       "url": "https://seekingalpha.com/article/4975893-john-wiley-and-sons-higher-debt-hasnt-spoiled-the-bargain",
       "cross_verified": true,
       "published_at": "2026-12-08T17:12:04.000000Z"
-    },
-    {
-      "title": "Korn Ferry: Stable Results As AMS Begins Contributing",
-      "title_ko": "콘 페리: AMS의 실적 기여가 시작되면서 안정적인 실적 기록",
-      "snippet": "Korn Ferry stock remains a \"Buy\": Its executive search franchise provides stability, while a $3.3 billion backlog supports revenue visibility.",
-      "snippet_ko": "코른 페리(Korn Ferry) 주식은 여전히 ‘매수’ 등급을 유지하고 있다. 이 회사의 임원 채용 사업이 안정성을 제공하며, 33억 달러 규모의 미수주 물량이 매출 전망의 가시성을 뒷받침하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.5798,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975892-korn-ferry-stable-results-as-ams-begins-contributing",
-      "cross_verified": true,
-      "published_at": "2026-12-08T17:09:29.000000Z"
-    },
-    {
-      "title": "THOR Industries Q1 Review: Further Pain Ahead: No Rush To Buy",
-      "title_ko": "토르 인더스트리스 1분기 실적 분석: 앞으로 더 힘든 시기가 예상됨: 서둘러 매수할 필요 없음",
-      "snippet": "THOR Industries remains unattractive right now due to weakening earnings power, and further estimate cuts could drive new lows before a recovery emerges.",
-      "snippet_ko": "THOR Industries는 현재 수익 창출 능력이 약화되면서 여전히 투자 매력이 떨어지는 상황이며, 실적 전망치가 추가로 하향 조정될 경우 회복세가 나타나기 전에 주가가 사상 최저치를 기록할 수도 있다.",
-      "symbol": "",
-      "sentiment_score": -0.1547,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975886-thor-industries-q1-review-further-pain-ahead-no-rush-to-buy",
-      "cross_verified": true,
-      "published_at": "2026-12-08T17:03:34.000000Z"
-    },
-    {
-      "title": "Caterpillar: Healthy Backlog, Strong Earnings Growth And A Compelling Valuation",
-      "title_ko": "캐터필러: 건실한 수주 잔고, 견실한 실적 성장, 그리고 매력적인 기업 가치",
-      "snippet": "The bull case for Caterpillar: its $78.1 billion backlog and power-generation expansion support earnings growth at a discount to historical valuation.",
-      "snippet_ko": "캐터필러에 대한 강세 전망: 781억 달러 규모의 수주 잔고와 발전 사업 확장이 역사적 평가 대비 할인된 수준에서 수익 성장을 뒷받침하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.8738,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975638-caterpillar-stock-healthy-backlog-strong-earnings-growth-and-compelling-valuation",
-      "cross_verified": true,
-      "published_at": "2026-12-08T04:12:35.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Alphabet: Heads I Win, Tails I Win",
+      "title_ko": "알파벳: 앞면이 나오든 뒷면이 나오든 내가 이긴다",
+      "snippet": "The bull case for Alphabet Inc.: Google Cloud could overtake Search in revenue by 2028 and account for nearly 78% of Alphabet's operating income growth.",
+      "snippet_ko": "알파벳(Alphabet Inc.)에 대한 낙관론: 구글 클라우드(Google Cloud)가 2028년까지 검색(Search) 부문을 매출 규모에서 추월할 수 있으며, 알파벳의 영업이익 증가분의 약 78%를 차지할 것으로 전망된다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6461,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980210-alphabet-heads-i-win-tails-i-win",
+      "cross_verified": true,
+      "published_at": "2026-12-24T15:33:05.000000Z"
+    },
+    {
+      "title": "AAPL Retakes Top Market Cap as Investors Favor Stability",
+      "title_ko": "투자자들이 안정성을 선호함에 따라 AAPL이 시가총액 1위 자리를 되찾았다",
+      "snippet": "Apple (NASDAQ: AAPL) reclaimed the title of the world's most valuable company, according to Wolf Financial data cited in a recent report…",
+      "snippet_ko": "최근 보고서에 인용된 울프 파이낸셜(Wolf Financial)의 자료에 따르면, 애플(나스닥: AAPL)이 세계에서 가장 가치 있는 기업이라는 타이틀을 되찾았다…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6923,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9270692/aapl-retakes-top-market-cap-as-investors-favor-stability",
+      "cross_verified": true,
+      "published_at": "2026-12-24T15:30:34.000000Z"
+    },
+    {
+      "title": "INTC: Intel CEO Lip-Bu Tan Launches Salience Capital Fund",
+      "title_ko": "INTC: 인텔 CEO 립부 탄, 살리언스 캐피털 펀드 출범",
+      "snippet": "Intel (NASDAQ: INTC) CEO Lip-Bu Tan drew attention for launching a new venture capital firm, Salience Capital, alongside his son Andrew…",
+      "snippet_ko": "인텔(나스닥: INTC)의 립부 탄(Lip-Bu Tan) 최고경영자(CEO)가 아들 앤드류와 함께 새로운 벤처 캐피털 회사인 ‘살리언스 캐피털(Salience Capital)’을 설립해 주목을 받았다…",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2288,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9270689/intc-intel-ceo-lipbu-tan-launches-salience-capital-fund",
+      "cross_verified": true,
+      "published_at": "2026-12-24T15:11:47.000000Z"
+    },
+    {
+      "title": "Santa Claus Rally Ignites: Markets Climb on Christmas Eve Amid Crypto Surge",
+      "title_ko": "‘산타 랠리’ 본격화: 암호화폐 급등 속에 크리스마스 이브 증시 상승",
+      "snippet": "U.S. equity markets opened with a festive spirit this Thursday, December 24th, 2024, as investors embraced a traditional \"Santa Claus Rally\" during",
+      "snippet_ko": "2024년 12월 24일 목요일, 미국 주식 시장은 투자자들이 전통적인 ‘산타클로스 랠리’에 힘입어 축제 분위기 속에서 개장했으며,",
+      "symbol": "AAPL",
+      "sentiment_score": 0.598,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/santa-claus-rally-ignites-markets-climb-on-christmas-eve-amid-crypto-surge/76767/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T15:07:16.000000Z"
+    },
     {
       "title": "Asian shares rise on US-China trade truce extension, rally by US stocks",
       "title_ko": "미중 무역 휴전 기간 연장과 미국 증시의 강세에 힘입어 아시아 증시가 상승했다",
@@ -2355,54 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
       "cross_verified": true,
       "published_at": "2026-12-18T16:08:15.000000Z"
-    },
-    {
-      "title": "Asian shares rise as Nvidia fuels gains in US technology stocks – Thailand Business News",
-      "title_ko": "엔비디아가 미국 기술주 상승을 이끈 가운데 아시아 증시 상승 – 태국 비즈니스 뉴스",
-      "snippet": "Asian tech rally lifts Nikkei as BOJ rate rise weighs on yen Asian shares extended the U.S. technology rally on Friday, with Japan’s Nikkei climbing as much as",
-      "snippet_ko": "일본은행의 금리 인상이 엔화 약세를 부추기면서 아시아 기술주 강세가 닛케이 지수를 끌어올렸다. 금요일 아시아 증시는 미국 기술주 강세를 이어갔으며, 일본 닛케이 지수는 한때",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2128,
-      "source": "thailand-business-news.com",
-      "url": "https://www.thailand-business-news.com/news/346578-asian-shares-rise-as-nvidia-fuels-gains-in-us-technology-stocks",
-      "cross_verified": true,
-      "published_at": "2026-12-18T15:55:42.000000Z"
-    },
-    {
-      "title": "Same Shock, Different Conclusions",
-      "title_ko": "같은 충격, 다른 결론",
-      "snippet": "Our baseline therefore remains that yesterday's hike was the last of this cycle, although the probability of another increase in March has risen, as our ECB watcher Bas van Geffen notes in his post-me",
-      "snippet_ko": "따라서 우리의 기본 전망은 어제의 금리 인상이 이번 사이클의 마지막이었다는 점이지만, ECB 전문가인 바스 반 게펜(Bas van Geffen)이 회의 후 게시한 글에서 언급했듯이 3월에 추가 인상이 있을 가능성은 높아졌다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.128,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
-      "cross_verified": true,
-      "published_at": "2026-12-18T15:55:00.000000Z"
-    },
-    {
-      "title": "SK Hynix Stock After Micron's $63.6B Quarter",
-      "title_ko": "마이크론의 636억 달러 분기 실적 발표 이후 SK하이닉스 주가",
-      "snippet": "SK Hynix stock swung between a 3.5% gain and a 2.5% loss in Seoul after Micron's $63.6 billion quarter, then closed flat at 1,225,000 won.",
-      "snippet_ko": "마이크론이 636억 달러의 분기 실적을 발표한 후, 서울 증시에서 SK하이닉스 주가는 3.5% 상승과 2.5% 하락 사이를 오가다 1,225,000원에 보합으로 마감했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2689,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/sk-hynix-stock-micron-record-quarter/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:29:57.000000Z"
-    },
-    {
-      "title": "Indian crypto exchanges remain positive even as Bitcoin falls 50% this year",
-      "title_ko": "올해 비트코인 가격이 50% 하락했음에도 불구하고 인도 암호화폐 거래소들은 여전히 긍정적인 전망을 보이고 있다",
-      "snippet": "Bitcoin fell nearly 14 per cent on December 3, touching about $50,800, and slid to about $40,900 on December 5, its lowest since January 2024",
-      "snippet_ko": "비트코인은 12월 3일 14% 가까이 하락해 약 50,800달러를 기록했으며, 12월 5일에는 약 40,900달러까지 떨어지며 2024년 1월 이후 최저치를 기록했다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.6808,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/cryptocurrency/indian-crypto-exchanges-remain-positive-even-as-bitcoin-falls-50-this-year-126121800670_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:07:22.000000Z"
     }
   ]
 }
