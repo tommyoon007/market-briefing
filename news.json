@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-24T17:07:54.443308+00:00",
+  "updated_at": "2026-12-24T22:39:13.156572+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "[DowJonesToday]Dow Jones Surges to Record Highs in Christmas Eve Santa Claus Rally",
+      "title_ko": "[DowJonesToday] 크리스마스 이브 ‘산타클로스 랠리’ 속 다우존스 지수 사상 최고치 경신",
+      "snippet": "The Dow Jones Industrial Average (^DJI) was up 432.69 (0.86%) points today, closing at a record-breaking 50,539.15. In a shortened Christmas Eve session, the",
+      "snippet_ko": "다우존스 산업평균지수(^DJI)는 오늘 432.69포인트(0.86%) 상승해 사상 최고치인 50,539.15로 장을 마감했다. 크리스마스 이브로 인해 거래 시간이 단축된 이날,",
+      "symbol": "",
+      "sentiment_score": 0.2985,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-surges-to-record-highs-in-christmas-eve-santa-claus-rally/76786/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T21:09:20.000000Z"
+    },
+    {
+      "title": "Markets Drift Lower in Shortened Holiday Session; AI and Energy Sectors Show Resilience",
+      "title_ko": "휴일 영향으로 거래 시간이 단축된 가운데 증시 하락세… AI 및 에너지 부문은 탄탄한 모습 보여",
+      "snippet": "U.S. equity markets exhibited a quiet, downward drift during this shortened Christmas Eve trading session on Thursday, December 24th, 2026. Investors appeared",
+      "snippet_ko": "2026년 12월 24일 목요일, 크리스마스 이브를 맞아 거래 시간이 단축된 이날 미국 주식 시장은 조용한 분위기 속에서 소폭 하락세를 보였다. 투자자들은",
+      "symbol": "",
+      "sentiment_score": 0.2998,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-drift-lower-in-shortened-holiday-session-ai-and-energy-sectors-show-resilience/76784/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T21:07:15.000000Z"
+    },
+    {
+      "title": "Why investors are suddenly obsessed with 2 century-old analog brands",
+      "title_ko": "투자자들이 왜 갑자기 200년 역사의 아날로그 브랜드들에 열광하고 있는가",
+      "snippet": "Retail investors are piling into Xerox and Eastman Kodak Company on bets that cyberattacks will push businesses back toward paper records and microfilm.",
+      "snippet_ko": "개인 투자자들은 사이버 공격으로 인해 기업들이 다시 종이 기록과 마이크로필름으로 돌아갈 것이라는 전망에 힘입어 제록스와 이스트만 코닥 주식에 몰리고 있다.",
+      "symbol": "",
+      "sentiment_score": -0.1366,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+      "cross_verified": true,
+      "published_at": "2026-12-24T20:31:47.000000Z"
+    },
     {
       "title": "West Pharma: A Strong Recovery, With Little Room For Disappointment",
       "title_ko": "웨스트 파마: 탄탄한 회복세, 실망할 여지가 거의 없음",
@@ -1165,45 +1201,57 @@
       "url": "https://economictimes.indiatimes.com/markets/commodities/news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
       "cross_verified": true,
       "published_at": "2026-12-09T02:05:08.000000Z"
-    },
-    {
-      "title": "BXMT: Is The Bottom In? Only When A Recession Hits",
-      "title_ko": "BXMT: 바닥을 쳤을까? 경기 침체가 닥쳐야만 알 수 있다",
-      "snippet": "The bear case on Blackstone Mortgage Trust: Q3 loss was $1.95 per share, and 3.9x leverage leaves its CRE loan book exposed to further losses.",
-      "snippet_ko": "블랙스톤 모기지 트러스트에 대한 비관적 전망: 3분기 주당 손실은 1.95달러였으며, 3.9배에 달하는 레버리지로 인해 상업용 부동산(CRE) 대출 포트폴리오가 추가 손실 위험에 노출되어 있다.",
-      "symbol": "",
-      "sentiment_score": -0.7506,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976066-bxmt-is-the-bottom-in-only-when-a-recession-hits",
-      "cross_verified": true,
-      "published_at": "2026-12-09T01:52:27.000000Z"
-    },
-    {
-      "title": "Bank holiday today, 9 December Wed: SBI, HDFC, ICICI Bank branches closed in this state – Know why and when they reopen",
-      "title_ko": "오늘 12월 9일 수요일은 공휴일입니다: 이 주 내 SBI, HDFC, ICICI 은행 지점 휴무 – 휴무 사유와 영업 재개 시기를 확인하세요",
-      "snippet": "Bank holiday today: Public and private sector bank branches, including SBI, HDFC, ICICI, Axis Bank, and PNB, are closed in Gangtok, Sikkim, on 9 December for a regional festival. Find out why banks are closed and when branch services will resume.",
-      "snippet_ko": "오늘은 공휴일입니다: 12월 9일, 시킴 주 강토크에서는 지역 축제 개최로 인해 SBI, HDFC, ICICI, Axis Bank, PNB를 포함한 공공 및 민간 은행 지점이 휴무입니다. 은행이 휴무인 이유와 지점 서비스가 언제 재개되는지 확인해 보세요.",
-      "symbol": "",
-      "sentiment_score": 0.4019,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/money/personal-finance/bank-holiday-today-9-december-wed-sbi-hdfc-icici-bank-branches-closed-in-this-state-know-why-and-when-they-reopen-11796776980920.html",
-      "cross_verified": true,
-      "published_at": "2026-12-09T01:42:38.000000Z"
-    },
-    {
-      "title": "John Wiley & Sons: Higher Debt Hasn't Spoiled The Bargain",
-      "title_ko": "존 와일리 앤 선즈: 부채 증가에도 여전히 매력적인 투자 기회",
-      "snippet": "John Wiley & Sons remains a buy, as research growth and attractive valuation outweigh learning weakness, though the higher debt load warrants scrutiny.",
-      "snippet_ko": "존 와일리 앤 선즈(John Wiley & Sons)는 학습 부문의 부진을 상쇄할 만큼 연구 부문의 성장세와 매력적인 기업 가치가 두드러지므로 여전히 매수 추천을 유지하지만, 높은 부채 부담은 주의 깊게 살펴볼 필요가 있다.",
-      "symbol": "",
-      "sentiment_score": 0.2686,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4975893-john-wiley-and-sons-higher-debt-hasnt-spoiled-the-bargain",
-      "cross_verified": true,
-      "published_at": "2026-12-08T17:12:04.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Markets Rally in Holiday-Shortened Session as Crypto and Communication Sectors Lead",
+      "title_ko": "휴일로 인해 거래 시간이 단축된 이날, 암호화폐 및 통신 부문이 주도하며 시장이 반등했다",
+      "snippet": "As the U.S. stock market heads into the final hours of a holiday-shortened session this Thursday, December 24th, 2026, major indexes are showing resilient",
+      "snippet_ko": "2026년 12월 24일 목요일, 휴일로 인해 거래 시간이 단축된 이날 미국 주식시장이 장 마감 직전으로 접어들면서 주요 지수들은 탄탄한 모습을 보이고 있다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.6016,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-in-holiday-shortened-session-as-crypto-and-communication-sectors-lead/76779/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T19:07:16.000000Z"
+    },
+    {
+      "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
+      "title_ko": "Technology@2026: AI의 획기적인 발전, 휴머노이드 로봇, 우주 탐사의 이정표",
+      "snippet": "From AI controversies and humanoid robots to gaming milestones, tech disruptions and landmark space missions, 2026 brought major technological leaps and fresh challenges.",
+      "snippet_ko": "AI 논란과 휴머노이드 로봇부터 게임계의 이정표, 기술 혁신, 그리고 역사적인 우주 탐사 임무에 이르기까지, 2026년은 중대한 기술적 도약과 새로운 도전들을 안겨주었습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.1873,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-24T18:49:38.000000Z"
+    },
+    {
+      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+      "title_ko": "크리스마스 이브, 무역 협상 낙관론과 초대형주 상승에 힘입어 미국 증시 상승 마감",
+      "snippet": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors also monitored AI chip volatility and inflation concerns.",
+      "snippet_ko": "크리스마스 이브에 미국 증시는 상승 마감했으며, 단축된 거래 시간 동안 다우존스, S&P 500, 나스닥 지수가 모두 상승세를 기록했다. 미중 무역 휴전 기간 연장이 투자 심리를 개선시킨 가운데, 초대형주들의 상승세가 월가 증시를 뒷받침했다. 투자자들은 또한 AI 칩 시장의 변동성과 인플레이션 우려를 주시했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.212,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-24T18:10:53.000000Z"
+    },
+    {
+      "title": "Markets Rally on US-China Trade Truce as Trump Signals Action on Cuba and Tech Exports",
+      "title_ko": "트럼프 대통령이 쿠바 및 기술 수출에 대한 조치를 시사함에 따라 미·중 무역 휴전 소식에 증시 반등",
+      "snippet": "Global markets reacted positively on Thursday to the announcement that the United States and China have agreed to extend their trade truce for another six",
+      "snippet_ko": "목요일, 미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했다는 발표에 세계 시장이 긍정적으로 반응했다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6022,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-on-us-china-trade-truce-as-trump-signals-action-on-cuba-and-tech-exports/76780/",
+      "cross_verified": true,
+      "published_at": "2026-12-24T19:08:17.000000Z"
+    },
     {
       "title": "Alphabet: Heads I Win, Tails I Win",
       "title_ko": "알파벳: 앞면이 나오든 뒷면이 나오든 내가 이긴다",
@@ -2355,54 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/market-holds-steady-amid-triple-witching-volatility-and-corporate-earnings-shifts/76487/",
       "cross_verified": true,
       "published_at": "2026-12-18T21:07:16.000000Z"
-    },
-    {
-      "title": "(GOOGL) Google Unveils Helium Model to Cut Coding Costs",
-      "title_ko": "(GOOGL) 구글, 코딩 비용 절감을 위한 ‘헬륨’ 모델 공개",
-      "snippet": "Alphabet Inc. (GOOGL) launched Gemini Helium, an AI model that the company says cuts costs by 20% to 30% on certain coding tasks as it…",
-      "snippet_ko": "알파벳(Alphabet Inc., GOOGL)은 특정 코딩 작업에서 비용을 20%에서 30%까지 절감해 준다고 밝힌 AI 모델 ‘제미니 헬륨(Gemini Helium)’을 출시했으며…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1439,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9264465/googl-google-unveils-helium-model-to-cut-coding-costs",
-      "cross_verified": true,
-      "published_at": "2026-12-18T16:52:06.000000Z"
-    },
-    {
-      "title": "AMZN Plans 007 First Light Sequel with IO Interactive",
-      "title_ko": "AMZN, IO 인터랙티브와 함께 ‘007 퍼스트 라이트’ 속편 제작 계획",
-      "snippet": "IO Interactive and Amazon MGM Studios confirmed a follow-up to the action-adventure title 007 First Light, a development that matters for…",
-      "snippet_ko": "IO Interactive와 Amazon MGM Studios는 액션 어드벤처 게임 ‘007 First Light’의 후속작 출시를 공식 발표했으며, 이는…에 있어 중요한 소식입니다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.2787,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9264462/amzn-plans-007-first-light-sequel-with-io-interactive",
-      "cross_verified": true,
-      "published_at": "2026-12-18T16:51:16.000000Z"
-    },
-    {
-      "title": "Global Trade and Tech Shifts: Canada Expands Russia Sanctions While GM Pivots on China",
-      "title_ko": "세계 무역 및 기술 변화: 캐나다는 러시아 제재를 확대하는 한편, GM은 중국 전략을 재조정하고 있다",
-      "snippet": "Canada has moved to further isolate the Russian economy by expanding tariffs on specific steel and aluminum imports. This escalation aligns with broader G7",
-      "snippet_ko": "캐나다는 특정 철강 및 알루미늄 수입품에 대한 관세를 확대함으로써 러시아 경제를 더욱 고립시키려는 조치를 취했다. 이러한 조치는 G7의 광범위한 조치와 일치한다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1752,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-trade-and-tech-shifts-canada-expands-russia-sanctions-while-gm-pivots-on-china/76475/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T16:38:25.000000Z"
-    },
-    {
-      "title": "US Markets Rally as Senate Passes Landmark 2026 Farm Bill",
-      "title_ko": "상원이 획기적인 2026년 농업법을 통과시키자 미국 증시가 급등했다",
-      "snippet": "US stocks continued their upward trajectory on Friday, December 18, 2026, as the S&P 500 (SPY) and Nasdaq 100 (QQQ) built on momentum from the best",
-      "snippet_ko": "2026년 12월 18일 금요일, S&P 500(SPY)과 나스닥 100(QQQ)이 사상 최고치를 기록한 데 따른 상승세를 이어가며 미국 증시는 상승세를 지속했다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.16,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T16:08:15.000000Z"
     }
   ]
 }
