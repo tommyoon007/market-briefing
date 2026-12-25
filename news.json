@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-25T19:40:17.551811+00:00",
+  "updated_at": "2026-12-25T23:49:18.090808+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Ford sued over Bronco Sport carbon monoxide deaths after 704K recall",
+      "title_ko": "포드, 70만 4천 대 리콜 이후 브롱코 스포츠 일산화탄소 중독 사망 사고로 소송 당해",
+      "snippet": "Families of two Ohio college students filed federal wrongful-death suits against Ford after a 2021 Bronco Sport recall tied to 704,152 SUVs and a 2027 fix timeline.",
+      "snippet_ko": "2021년 704,152대의 SUV를 대상으로 한 브롱코 스포츠 리콜 조치와 2027년으로 예정된 결함 시정 일정이 발표된 후, 오하이오주 대학생 2명의 유가족이 포드를 상대로 연방 과실치사 소송을 제기했다.",
+      "symbol": "",
+      "sentiment_score": -0.2281,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
+      "cross_verified": true,
+      "published_at": "2026-12-25T20:44:35.000000Z"
+    },
+    {
+      "title": "(COIN) Coinbase Loses $86M in Deposit Flaw Exploit",
+      "title_ko": "(COIN) 코인베이스, 예금 시스템 결함 악용으로 8,600만 달러 손실",
+      "snippet": "Coinbase Global Inc. (NASDAQ: COIN) disclosed that a vulnerability in its deposit processing system was exploited, resulting in the theft…",
+      "snippet_ko": "코인베이스 글로벌(Coinbase Global Inc., 나스닥: COIN)은 자사의 입금 처리 시스템에 존재하던 취약점이 악용되어 자금이 도난당했다고 밝혔습니다…",
+      "symbol": "",
+      "sentiment_score": -0.2567,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271282/coin-coinbase-loses-86m-in-deposit-flaw-exploit",
+      "cross_verified": true,
+      "published_at": "2026-12-25T20:10:33.000000Z"
+    },
+    {
+      "title": "Harry Potter HBO Series Cost: Inside the $2 Billion Bet",
+      "title_ko": "해리 포터 HBO 시리즈 제작비: 20억 달러 규모의 도박 속으로",
+      "snippet": "HBO's Harry Potter series costs about $25 million an episode and nearly $2 billion in all. What J.K. Rowling gets, and how many subscribers it needs.",
+      "snippet_ko": "HBO의 ‘해리 포터’ 시리즈는 1회당 약 2,500만 달러, 총 제작비는 20억 달러에 달한다. J.K. 롤링이 받는 수익과 필요한 구독자 수는 얼마일까.",
+      "symbol": "",
+      "sentiment_score": 0.4169,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/harry-potter-hbo-series-cost-jk-rowling-pay-skydance-stock/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T19:22:51.000000Z"
+    },
     {
       "title": "Lenders look to boost cyber cover amid rising attacks; premiums stay soft",
       "title_ko": "사이버 공격이 증가함에 따라 보험사들은 사이버 보험 보장 범위를 확대하려 하고 있으나, 보험료는 여전히 낮은 수준을 유지하고 있다",
@@ -1165,42 +1201,6 @@
       "url": "https://seekingalpha.com/article/4977321-franklin-rising-dividends-sma-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-12-12T06:50:00.000000Z"
-    },
-    {
-      "title": "The Gabelli Global Financial Services Fund Q3 2026 Commentary",
-      "title_ko": "가벨리 글로벌 금융 서비스 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "The Gabelli Global Financial Services Fund gained 3.1% in Q3 2026, beating its benchmark. Read the full portfolio review and top holdings.",
-      "snippet_ko": "가벨리 글로벌 금융 서비스 펀드는 2026년 3분기에 3.1%의 수익률을 기록하며 벤치마크를 상회했습니다. 전체 포트폴리오 분석 및 주요 보유 종목을 확인해 보세요.",
-      "symbol": "",
-      "sentiment_score": 0.3397,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977318-the-gabelli-global-financial-services-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-12T06:45:00.000000Z"
-    },
-    {
-      "title": "Lululemon (LULU) Stock Is Up 6.9% Today Without Company News",
-      "title_ko": "룰루레몬(LULU) 주가가 회사 관련 소식 없이 오늘 6.9% 상승했다",
-      "snippet": "Lululemon (LULU) stock is up 6.9% today, as of 12:00 p.m. ET on Friday, Dec. 11, without company-specific news, as retail stocks and the broader market…",
-      "snippet_ko": "룰루레몬(LULU) 주가는 12월 11일 금요일 오후 12시(미국 동부 시간) 기준, 회사 관련 특별한 소식 없이도 6.9% 상승했으며, 소매주와 전반적인 시장이…",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9252914/lululemon-lulu-stock-is-up-69-today-without-company-news",
-      "cross_verified": true,
-      "published_at": "2026-12-11T17:00:32.000000Z"
-    },
-    {
-      "title": "Steel Dynamics Inc (STLD) Stock Down 5.4% but Still Overvalued -- GF Score: 92/100",
-      "title_ko": "스틸 다이내믹스(STLD) 주가 5.4% 하락했으나 여전히 고평가 상태 -- GF 점수: 92/100",
-      "snippet": "Steel Dynamics Inc (STLD) shares fell 5.4% to $212.94, a decline that matched the stock's one-week move and deepened its one-month drop of",
-      "snippet_ko": "스틸 다이내믹스(Steel Dynamics Inc, STLD) 주가는 5.4% 하락한 212.94달러를 기록했는데, 이는 지난 1주일간 주가 변동폭과 일치하는 수준이며, 지난 1개월간의 하락폭을 더욱 확대시킨 것이다.",
-      "symbol": "",
-      "sentiment_score": 0.1887,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251574/steel-dynamics-inc-stld-stock-down-54-but-still-overvalued-gf-score-92100",
-      "cross_verified": true,
-      "published_at": "2026-12-11T00:29:11.000000Z"
     }
   ],
   "portfolio_news": [
