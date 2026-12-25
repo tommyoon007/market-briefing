@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-24T22:39:13.156572+00:00",
+  "updated_at": "2026-12-25T05:29:34.912431+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "UTG: AI Needs Electricity",
+      "title_ko": "UTG: AI에는 전기가 필요하다",
+      "snippet": "The bull case for Reaves Utility Income Fund: over 20% independent power producer exposure targets AI demand, with approximately 20% EPS growth.",
+      "snippet_ko": "리브스 유틸리티 인컴 펀드의 강세 전망: 독립 전력 생산업체(IPP)에 20% 이상을 투자해 AI 수요를 공략하며, 주당순이익(EPS) 성장률은 약 20%를 목표로 한다.",
+      "symbol": "",
+      "sentiment_score": 0.1779,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980273-utg-ai-needs-electricity",
+      "cross_verified": true,
+      "published_at": "2026-12-25T04:37:40.000000Z"
+    },
+    {
+      "title": "Columbia Short Term Bond Fund Q3 2026 Commentary",
+      "title_ko": "컬럼비아 단기 채권 펀드 2026년 3분기 운용 보고",
+      "snippet": "Columbia Short Term Bond Fund returned -0.17% in Q3 2026, slightly outperforming its benchmark. Read the full quarterly portfolio update and outlook.",
+      "snippet_ko": "컬럼비아 단기 채권 펀드는 2026년 3분기에 -0.17%의 수익률을 기록하며 벤치마크를 소폭 상회했습니다. 분기별 포트폴리오 업데이트 및 전망에 대한 전체 내용을 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.6222,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980278-columbia-short-term-bond-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-25T04:15:00.000000Z"
+    },
+    {
+      "title": "Gamco Natural Resources, Gold & Income Trust Q3 2026 Commentary",
+      "title_ko": "Gamco 천연자원·금·소득 트러스트 2026년 3분기 분석 보고서",
+      "snippet": "GAMCO Natural Resources, Gold & Income Trust (GNT) reports Q3 2026 NAV total return of 10.91% amid gold and energy rallies. Read the full portfolio update now.",
+      "snippet_ko": "GAMCO 천연자원·금·소득 트러스트(GNT)는 금과 에너지 가격의 상승세 속에 2026년 3분기 순자산가치(NAV) 총수익률이 10.91%를 기록했다고 발표했습니다. 지금 바로 전체 포트폴리오 업데이트 내용을 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.2834,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980275-gamco-natural-resources-gold-and-income-trust-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-25T04:00:00.000000Z"
+    },
     {
       "title": "[DowJonesToday]Dow Jones Surges to Record Highs in Christmas Eve Santa Claus Rally",
       "title_ko": "[DowJonesToday] 크리스마스 이브 ‘산타클로스 랠리’ 속 다우존스 지수 사상 최고치 경신",
@@ -1165,45 +1201,45 @@
       "url": "https://seekingalpha.com/article/4976576-trex-bio-stock-nektar-paying-to-validate-category-trex-wants-to-win",
       "cross_verified": true,
       "published_at": "2026-12-10T06:00:36.000000Z"
-    },
-    {
-      "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
-      "title_ko": "게임스톱, 비트코인 포트폴리오에서 한 발 물러서… 비디오 게임 매출 감소",
-      "snippet": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
-      "snippet_ko": "이 소매업체의 3분기 수집품 매출은 전년 대비 47% 증가했으나, 비디오 게임 부문 매출은 42% 감소했다.",
-      "symbol": "",
-      "sentiment_score": 0.128,
-      "source": "retaildive.com",
-      "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
-      "cross_verified": true,
-      "published_at": "2026-12-09T17:15:00.000000Z"
-    },
-    {
-      "title": "UiPath: The Buying Opportunity I Have Been Waiting For, Booming Profits Ahead (Upgrade)",
-      "title_ko": "UiPath: 제가 기다려온 매수 기회, 앞으로 폭발적인 수익 전망 (업그레이드)",
-      "snippet": "UiPath stock is upgraded to a \"Buy\": The valuation discounts growth uncertainty, while profitability and a strong balance sheet support upside.",
-      "snippet_ko": "UiPath 주식이 ‘매수’로 상향 조정되었습니다: 현재 주가는 성장에 대한 불확실성을 반영하고 있으나, 수익성과 견실한 재무 구조가 주가 상승 여력을 뒷받침하고 있습니다.",
-      "symbol": "",
-      "sentiment_score": 0.6912,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976324-uipath-the-buying-opportunity-i-have-been-waiting-for-booming-profits-ahead-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-12-09T16:33:50.000000Z"
-    },
-    {
-      "title": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
-      "title_ko": "연준 결정 앞두고 달러, 21개월 만에 최고치 근접…뉴질랜드 중앙은행 금리 인상 후 키위화 급등",
-      "snippet": "The dollar continues to trade near a 21-month high ahead of the Federal Reserve's interest rate decision. Analysts expect a small rate hike, but the projections could influence currency movements significantly. The Japanese yen has slightly weakened against the dollar, while the euro remains stable. Additionally, the Reserve Bank of New Zealand has raised its cash rate, signaling potential future increases.",
-      "snippet_ko": "연방준비제도(Fed)의 금리 결정이 임박한 가운데, 달러는 21개월 만에 최고치 근처에서 거래를 이어가고 있다. 분석가들은 소폭의 금리 인상을 예상하고 있지만, 이러한 전망은 환율 변동에 상당한 영향을 미칠 수 있다. 일본 엔화는 달러 대비 소폭 약세를 보인 반면, 유로화는 안정적인 흐름을 유지하고 있다. 또한, 뉴질랜드 중앙은행은 기준금리를 인상하며 향후 추가 인상 가능성을 시사했다.",
-      "symbol": "",
-      "sentiment_score": -0.7322,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/dollar-near-21-month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike/articleshow/136577556.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-09T02:05:08.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "MP Materials (MP) Up 3.7% and Still Undervalued",
+      "title_ko": "MP 머티리얼스(MP), 3.7% 상승했으나 여전히 저평가 상태",
+      "snippet": "MP Materials Corp (MP) shares rose 3.7% to $41.56, extending a 1-week gain of 25.2% and a 1-month gain of 15.7%. The stock remains down…",
+      "snippet_ko": "MP 머티리얼스(MP)의 주가는 3.7% 상승한 41.56달러를 기록하며, 지난 1주일간 25.2%, 지난 1개월간 15.7%의 상승세를 이어갔다. 이 종목은 여전히 하락세를 보이고 있다…",
+      "symbol": "MP",
+      "sentiment_score": 0.3934,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9270903/mp-materials-mp-up-37-and-still-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-24T22:14:35.000000Z"
+    },
+    {
+      "title": "Charter Sues LA Lakers to Get Out of Local TV Broadcast Deal",
+      "title_ko": "차터, 지역 TV 중계 계약 해지를 위해 LA 레이커스를 상대로 소송 제기",
+      "snippet": "Charter Communications Inc. sued the Los Angeles Lakers seeking a court order that it isn’t required to broadcast the team’s games, marking the latest salvo in the dispute between the NBA franchise and the cable company.",
+      "snippet_ko": "차터 커뮤니케이션스(Charter Communications Inc.)는 로스앤젤레스 레이커스를 상대로 해당 팀의 경기를 중계할 의무가 없다는 법원 명령을 구하는 소송을 제기했으며, 이는 NBA 구단과 이 케이블 방송사 간의 분쟁에서 최근 벌어진 새로운 공방이다.",
+      "symbol": "NFLX",
+      "sentiment_score": 0.2138,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/charter-sues-la-lakers-to-get-out-of-local-tv-broadcast-deal-11798156051623.html",
+      "cross_verified": true,
+      "published_at": "2026-12-24T23:47:31.000000Z"
+    },
+    {
+      "title": "Netflix (NFLX) Up 1.3% and Still Undervalued",
+      "title_ko": "넷플릭스(NFLX), 1.3% 상승했으나 여전히 저평가 상태",
+      "snippet": "Netflix Inc (NFLX) shares rose 1.3% to $65.59, extending a 1-week gain of 8.4% and a 1-month gain of 11.4%. The stock remains down 30.0%…",
+      "snippet_ko": "넷플릭스(NFLX) 주가는 1.3% 상승한 65.59달러를 기록하며, 지난 1주일간 8.4%, 지난 1개월간 11.4%의 상승세를 이어갔다. 이 종목은 여전히 30.0% 하락한 상태다…",
+      "symbol": "NFLX",
+      "sentiment_score": 0.3934,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271013/netflix-nflx-up-13-and-still-undervalued",
+      "cross_verified": true,
+      "published_at": "2026-12-24T23:13:16.000000Z"
+    },
     {
       "title": "Markets Rally in Holiday-Shortened Session as Crypto and Communication Sectors Lead",
       "title_ko": "휴일로 인해 거래 시간이 단축된 이날, 암호화폐 및 통신 부문이 주도하며 시장이 반등했다",
@@ -2367,42 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-drifts-lower-as-markets-digest-earnings-and-treasury-yield-stability/76491/",
       "cross_verified": true,
       "published_at": "2026-12-18T22:07:17.000000Z"
-    },
-    {
-      "title": "GOOGL Hits 52-Week Low as Analysts Debate Alphabet Entry",
-      "title_ko": "애널리스트들 사이에서 알파벳 편입 여부를 두고 논쟁이 벌어지는 가운데 GOOGL 주가가 52주 최저치를 기록",
-      "snippet": "Alphabet (GOOGL) fell to a 52-week low, prompting analysts to weigh whether the selloff creates an attractive entry point. Here is what…",
-      "snippet_ko": "알파벳(GOOGL) 주가가 52주 최저치로 떨어지자, 애널리스트들은 이번 매도세가 매력적인 매수 기회를 제공할지 여부를 검토하고 있다. 자세한 내용은 다음과 같다…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.5093,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9264757/googl-hits-52week-low-as-analysts-debate-alphabet-entry",
-      "cross_verified": true,
-      "published_at": "2026-12-18T21:55:28.000000Z"
-    },
-    {
-      "title": "US stocks rise for third day but Micron stalls chip rally",
-      "title_ko": "미국 증시 3일 연속 상승했으나 마이크론이 반도체 주가 상승세를 주춤하게 했다",
-      "snippet": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns dragged semiconductor shares lower. Nike also declined after missing revenue estimates and reporting a steep fall in China sales.",
-      "snippet_ko": "금요일 미국 증시는 3거래일 연속 상승 마감했으며, 다우존스 지수, S&P 500 지수, 나스닥 지수가 상승세를 이어갔다. 비필수 소비재 종목의 상승세가 월가 증시를 끌어올린 반면, 마이크론의 수요 부진에 대한 우려로 반도체 주가는 하락했다. 또한 나이키는 매출 전망치를 하회하고 중국 내 매출이 급감했다고 발표하면서 주가가 하락했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3266,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-18T21:17:41.000000Z"
-    },
-    {
-      "title": "Market Holds Steady Amid Triple Witching Volatility and Corporate Earnings Shifts",
-      "title_ko": "‘트리플 위칭’으로 인한 변동성과 기업 실적 변화 속에서도 시장은 안정세를 유지하고 있다",
-      "snippet": "The U.S. stock market displayed a resilient, albeit cautious, performance on Friday, December 18th, 2026. Trading was characterized by the \"triple",
-      "snippet_ko": "2026년 12월 18일 금요일, 미국 증시는 신중한 분위기 속에서도 탄탄한 모습을 보였다. 이날 장세는 “트리플",
-      "symbol": "AAPL",
-      "sentiment_score": 0.4285,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-holds-steady-amid-triple-witching-volatility-and-corporate-earnings-shifts/76487/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T21:07:16.000000Z"
     }
   ]
 }
