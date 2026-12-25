@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25T05:29:34.912431+00:00",
+  "updated_at": "2026-12-25T13:27:06.053628+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Ford CEO Jim Farley visits a Detroit homeless center at Christmas in memory of Chris Farley",
+      "title_ko": "포드 CEO 짐 파를리는 크리스 파를리를 기리기 위해 크리스마스에 디트로이트의 한 노숙자 쉼터를 방문했다",
+      "snippet": "Jim Farley visits Detroit’s Pope Francis Center at Christmastime. A recovery classroom there carries his cousin’s name.",
+      "snippet_ko": "짐 파를리는 크리스마스 무렵 디트로이트의 ‘교황 프란치스코 센터’를 방문했다. 그곳의 재활 교실 중 하나에는 그의 사촌의 이름이 붙어 있다.",
+      "symbol": "",
+      "sentiment_score": -0.0772,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/25/ford-ceo-jim-farley-chris-farley-snl-christmas-homeless-center-detroit/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T12:00:00.000000Z"
+    },
+    {
+      "title": "China's Bitcoin Mining Ban Could Reach Machine Makers",
+      "title_ko": "중국의 비트코인 채굴 금지 조치가 채굴기 제조사들까지 영향을 미칠 수 있다",
+      "snippet": "Bitcoin mining in China would include making, selling, storing and repairing rigs under an NDRC draft open for comment until January 21, 2027.",
+      "snippet_ko": "2027년 1월 21일까지 의견 수렴이 진행 중인 국가발전개혁위원회(NDRC)의 초안에 따르면, 중국 내 비트코인 채굴 활동에는 채굴 장비의 제조, 판매, 보관 및 수리가 포함될 예정이다.",
+      "symbol": "",
+      "sentiment_score": 0.1185,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/china-bitcoin-mining-ban-mining-machines/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:52:32.000000Z"
+    },
     {
       "title": "UTG: AI Needs Electricity",
       "title_ko": "UTG: AI에는 전기가 필요하다",
@@ -1177,33 +1201,81 @@
       "url": "https://themarketonline.com.au/market-close-asx-edges-higher-as-materials-and-technology-lead-the-way-2026-12-10/",
       "cross_verified": true,
       "published_at": "2026-12-10T06:33:00.000000Z"
-    },
-    {
-      "title": "BOJ Signals Multi-Year Tightening as TSMC Sales Surge 63%",
-      "title_ko": "TSMC 매출 63% 급증 속 일본은행, 향후 수년간 긴축 기조 시사",
-      "snippet": "The Bank of Japan is set to raise its benchmark interest rate to 1.5% at its December 17-18 meeting, marking a significant acceleration in its policy",
-      "snippet_ko": "일본은행은 12월 17일부터 18일까지 열리는 회의에서 기준금리를 1.5%로 인상할 예정이며, 이는 통화정책의 속도가 크게 빨라진 것을 의미한다.",
-      "symbol": "",
-      "sentiment_score": 0.087,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/boj-signals-multi-year-tightening-as-tsmc-sales-surge-63/76024/",
-      "cross_verified": true,
-      "published_at": "2026-12-10T06:08:14.000000Z"
-    },
-    {
-      "title": "TRex Bio: Nektar Is Paying To Validate The Category TRex Wants To Win",
-      "title_ko": "TRex Bio: Nektar는 TRex가 주도권을 잡고자 하는 시장 부문의 타당성을 입증하기 위해 비용을 지출하고 있다",
-      "snippet": "The bull case for TRex Bio: Nektar could validate Treg augmentation, while $197 million in pro forma cash funds operations into H2 2029.",
-      "snippet_ko": "TRex Bio에 대한 낙관적 전망: Nektar가 Treg 증강 효과를 입증할 가능성이 있으며, 1억 9,700만 달러 규모의 프로포마 현금 잔고로 2029년 하반기까지 운영 자금을 충당할 수 있을 전망이다.",
-      "symbol": "",
-      "sentiment_score": 0.0516,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4976576-trex-bio-stock-nektar-paying-to-validate-category-trex-wants-to-win",
-      "cross_verified": true,
-      "published_at": "2026-12-10T06:00:36.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AMZN Opens Platform to AI Shopping Agents in Policy Shift",
+      "title_ko": "AMZN, 정책 전환을 통해 AI 쇼핑 에이전트에 플랫폼 개방",
+      "snippet": "Amazon.com Inc. (AMZN) began allowing autonomous third-party shopping bots onto its platform for the first time, ending a more than…",
+      "snippet_ko": "아마존닷컴(Amazon.com Inc., AMZN)은 자사 플랫폼에 제3자 자율 쇼핑 봇의 진입을 처음으로 허용하기 시작했으며, 이로써 ……가 넘는 기간 동안 이어져 온…",
+      "symbol": "AMZN",
+      "sentiment_score": -0.4927,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271241/amzn-opens-platform-to-ai-shopping-agents-in-policy-shift",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:30:34.000000Z"
+    },
+    {
+      "title": "XLY Buys $29.8M More Amazon (AMZN) on Dec. 23",
+      "title_ko": "XLY, 12월 23일 아마존(AMZN) 주식 2,980만 달러어치 추가 매수",
+      "snippet": "One ETF was buying and none were selling in Wednesday's session, as the State Street Consumer Discretionary Select Sector SPDR ETF (XLY) recorded $124.4…",
+      "snippet_ko": "수요일 장에서는 스테이트 스트리트 소비재 선택 섹터 SPDR ETF(XLY)가 124.4달러를 기록하는 등, 매수하는 ETF는 1개였으나 매도하는 ETF는 없었습니다…",
+      "symbol": "AMZN",
+      "sentiment_score": 0.4085,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271240/xly-buys-298m-more-amazon-amzn-on-dec-23",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:04:39.000000Z"
+    },
+    {
+      "title": "IWB Buys $10.1M More Apple (AAPL) on Dec. 23",
+      "title_ko": "IWB, 12월 23일 애플(AAPL) 주식 1,010만 달러어치 추가 매입",
+      "snippet": "The iShares Russell 1000 ETF (IWB) recorded a net $140.1 million in ETF activity in Wednesday's session, with $147.1 million gross traded against $49.75…",
+      "snippet_ko": "iShares 러셀 1000 ETF(IWB)는 수요일 장에서 1억 4,010만 달러의 순유입을 기록했으며, 총 거래액은 1억 4,710만 달러, 순유입액은 4,975만 달러…",
+      "symbol": "AMZN",
+      "sentiment_score": 0.3826,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271238/iwb-buys-101m-more-apple-aapl-on-dec-23",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:04:32.000000Z"
+    },
+    {
+      "title": "QQQM Adds $11.6M of Apple (AAPL) and Microsoft on Dec. 23",
+      "title_ko": "QQQM, 12월 23일 애플(AAPL)과 마이크로소프트 주식 1,160만 달러어치 추가 매입",
+      "snippet": "Invesco NASDAQ 100 ETF (QQQM) was the single fund that moved the most in Wednesday's session, with $149.8 million in gross ETF activity and $149.8 million…",
+      "snippet_ko": "인베스코 나스닥 100 ETF(QQQM)는 수요일 장에서 가장 큰 변동을 보인 개별 펀드로, ETF 총 거래액은 1억 4,980만 달러, 순유입액은 1억 4,980만 달러를 기록했으며…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.3935,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271237/qqqm-adds-116m-of-apple-aapl-and-microsoft-on-dec-23",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:04:29.000000Z"
+    },
+    {
+      "title": "DIA Sells $14.5M of Goldman Sachs (GS) on Dec. 23",
+      "title_ko": "DIA, 12월 23일 골드만삭스(GS) 주식 1,450만 달러어치 매도",
+      "snippet": "State Street SPDR Dow Jones Industrial Average ETF Trust (DIA) was the sole fund in Wednesday's session's ETF activity, with $150.1 million in gross…",
+      "snippet_ko": "스테이트 스트리트 SPDR 다우존스 산업평균 지수 ETF 트러스트(DIA)는 수요일 장중 ETF 거래에서 유일하게 거래된 펀드로, 총 1억 5,010만 달러의…",
+      "symbol": "V",
+      "sentiment_score": 0.4362,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271236/dia-sells-145m-of-goldman-sachs-gs-on-dec-23",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:04:25.000000Z"
+    },
+    {
+      "title": "JGRO Sells $26.0M of Rhythm Pharma (RYTM) on Wednesday",
+      "title_ko": "JGRO, 수요일 리듬 파마(RYTM) 주식 2,600만 달러어치 매도",
+      "snippet": "JPMorgan Active Growth ETF (JGRO) leaned toward selling in its latest reported ETF activity on Wednesday, with $200.0 million in gross trades and a net…",
+      "snippet_ko": "JPMorgan Active Growth ETF(JGRO)는 수요일 발표된 최신 ETF 거래 동향에서 매도 우위를 보였으며, 총 거래액은 2억 달러, 순거래액은…",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4765,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271233/jgro-sells-260m-of-rhythm-pharma-rytm-on-wednesday",
+      "cross_verified": true,
+      "published_at": "2026-12-25T11:04:17.000000Z"
+    },
     {
       "title": "MP Materials (MP) Up 3.7% and Still Undervalued",
       "title_ko": "MP 머티리얼스(MP), 3.7% 상승했으나 여전히 저평가 상태",
@@ -2331,78 +2403,6 @@
       "url": "https://financefeeds.com/nasdaq-100-27827-saturday-week-ahead-annual-reconstitution-monday-bull-28600-bear-27406/",
       "cross_verified": true,
       "published_at": "2026-12-19T08:01:27.000000Z"
-    },
-    {
-      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-      "title_ko": "일본은행의 금리 인상 이후 주가가 1% 이상 급등했고, 엔화 가치는 일시적으로 강세를 보였다",
-      "snippet": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export controls, weakness in China and tighter data-centre regulations. Japan’s rate hike strengthened the yen; the dollar advanced against currencies. Treasury yields edged higher, oil prices diverged and gold declined amid policy and economic uncertainty.",
-      "snippet_ko": "금요일 미국 증시는 기술주 반등에 힘입어 상승세를 이어가며 주간 상승폭을 확대했다. 나스닥 지수는 3거래일 동안 7.7% 상승했으며, 반도체주는 매수세가 다시 살아나면서 15% 이상 급등했다. 마이크론은 실적이 예상치를 상회했음에도 불구하고 수출 규제, 중국 시장의 부진, 데이터센터 규제 강화 등을 이유로 주가가 하락했다. 일본의 금리 인상으로 엔화 가치가 강세를 보였고, 달러는 다른 통화에 대해 상승세를 기록했다. 정책 및 경제 불확실성 속에서 국채 수익률은 소폭 상승했고, 유가는 엇갈린 흐름을 보였으며 금값은 하락했다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2808,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-19T04:13:14.000000Z"
-    },
-    {
-      "title": "Amazon plans to back nuclear project at Vistra's Pennsylvania plant",
-      "title_ko": "아마존, 비스트라(Vistra)의 펜실베이니아 발전소 원자력 프로젝트 지원 계획",
-      "snippet": "The proposed reactors at Vistra's Pennsylvania plant will have a combined capacity of up to 960 MW and use X-Energy's next-gen technology, as tech giants seek reliable electricity for data centres",
-      "snippet_ko": "기술 대기업들이 데이터 센터에 공급할 안정적인 전력을 확보하기 위해 나서는 가운데, 비스트라(Vistra)의 펜실베이니아 발전소에 건설될 예정인 원자로들은 총 용량이 최대 960MW에 달하며 X-Energy의 차세대 기술을 적용할 예정이다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.2809,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-19T03:07:12.000000Z"
-    },
-    {
-      "title": "Berkshire Hathaway Adds Delta Air Lines (DAL) Stake",
-      "title_ko": "버크셔 해서웨이, 델타항공(DAL) 지분 추가 확보",
-      "snippet": "Berkshire Hathaway Inc (Trades, Portfolio) continued to build its position in Delta Air Lines Inc (DAL) on Dec. 18, 2026, purchasing an additional…",
-      "snippet_ko": "버크셔 해서웨이(Berkshire Hathaway Inc, 거래 내역, 포트폴리오)는 2026년 12월 18일 델타 항공(Delta Air Lines Inc, DAL)에 대한 지분을 계속 확대하며, 추가로…를 매입했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5313,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9265140/berkshire-hathaway-adds-delta-air-lines-dal-stake",
-      "cross_verified": true,
-      "published_at": "2026-12-19T02:31:44.000000Z"
-    },
-    {
-      "title": "Teacher Retirement System OF Texas Trims Pershing Square (PSUS)",
-      "title_ko": "텍사스 교사 퇴직 연금 제도, 퍼싱 스퀘어(PSUS) 지분 축소",
-      "snippet": "In a modest portfolio adjustment, the TEACHER RETIREMENT SYSTEM OF TEXAS (Trades, Portfolio) reduced its position in Pershing Square USA Ltd (PSUS) on…",
-      "snippet_ko": "소폭의 포트폴리오 조정 과정에서, 텍사스 교사 퇴직 연금 제도(Trades, Portfolio)는 …에 퍼싱 스퀘어 USA Ltd(PSUS)에 대한 보유 지분을 줄였습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6808,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9265064/teacher-retirement-system-of-texas-trims-pershing-square-psus",
-      "cross_verified": true,
-      "published_at": "2026-12-19T00:31:23.000000Z"
-    },
-    {
-      "title": "AI Optimism Fuels Wall Street Rally as Consumer Sentiment Hits 10-Month High",
-      "title_ko": "소비자 심리가 10개월 만에 최고치를 기록하면서 AI에 대한 낙관론이 월가 상승세를 이끌고 있다",
-      "snippet": "Wall Street extended its powerful rebound on Friday, driven by renewed AI optimism and strong corporate developments. The S&P 500 (SPY) rose 1.5% during",
-      "snippet_ko": "금요일 월스트리트는 인공지능(AI)에 대한 낙관론이 다시 고조되고 기업 실적 호조에 힘입어 강력한 반등세를 이어갔다. S&P 500 지수(SPY)는 이날 1.5% 상승하며",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1977,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-optimism-fuels-wall-street-rally-as-consumer-sentiment-hits-10-month-high/76494/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T22:38:12.000000Z"
-    },
-    {
-      "title": "Tech Sector Drifts Lower as Markets Digest Earnings and Treasury Yield Stability",
-      "title_ko": "시장 참가자들이 기업 실적과 국채 수익률 안정세를 소화하는 가운데 기술주 부문이 소폭 하락세를 보였다",
-      "snippet": "U.S. equity markets exhibited a cautious tone on Friday, December 18th, 2026, as investors balanced a fresh batch of corporate earnings against a backdrop of",
-      "snippet_ko": "2026년 12월 18일 금요일, 미국 주식 시장은 투자자들이 다음과 같은 상황 속에서 새로 발표된 기업 실적들을 종합적으로 평가함에 따라 신중한 분위기를 보였습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6032,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-drifts-lower-as-markets-digest-earnings-and-treasury-yield-stability/76491/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T22:07:17.000000Z"
     }
   ]
 }
