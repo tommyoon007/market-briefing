@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-25T13:27:06.053628+00:00",
+  "updated_at": "2026-12-25T19:40:17.551811+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Lenders look to boost cyber cover amid rising attacks; premiums stay soft",
+      "title_ko": "사이버 공격이 증가함에 따라 보험사들은 사이버 보험 보장 범위를 확대하려 하고 있으나, 보험료는 여전히 낮은 수준을 유지하고 있다",
+      "snippet": "India's financial sector has reported a sharp increase in cyber incidents in recent weeks, with lenders disclosing suspected breaches and attempted attacks in quick succession",
+      "snippet_ko": "최근 몇 주 동안 인도의 금융권에서 사이버 사고가 급증한 것으로 나타났으며, 금융 기관들이 잇달아 보안 침해 의심 사례와 공격 시도를 공개하고 있다.",
+      "symbol": "",
+      "sentiment_score": -0.4776,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/finance/news/lenders-look-to-boost-cyber-cover-amid-rising-attacks-premiums-stay-soft-126122500784_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-25T18:45:11.000000Z"
+    },
+    {
+      "title": "SFTBY Pauses SB Energy Listing Amid $500B Ohio AI Build",
+      "title_ko": "SFTBY, 오하이오주 5,000억 달러 규모 AI 인프라 구축 계획에 따라 SB Energy 상장 일시 중단",
+      "snippet": "SoftBank Group (SFTBY) reportedly put plans to list its data center arm, SB Energy, on hold, a move that could complicate financing for…",
+      "snippet_ko": "보도에 따르면 소프트뱅크 그룹(SFTBY)이 자사의 데이터센터 사업 부문인 SB 에너지의 상장 계획을 보류한 것으로 알려졌으며, 이로 인해 …의 자금 조달이 어려워질 수 있다.",
+      "symbol": "",
+      "sentiment_score": 0.4731,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271275/sftby-pauses-sb-energy-listing-amid-500b-ohio-ai-build",
+      "cross_verified": true,
+      "published_at": "2026-12-25T17:55:28.000000Z"
+    },
+    {
+      "title": "Texas Pacific Land (TPL) Director Gen. Donald G. Cook Passes Away",
+      "title_ko": "텍사스 퍼시픽 랜드(TPL) 이사 도널드 G. 쿡 장군 별세",
+      "snippet": "Texas Pacific Land Corporation (TPL) disclosed in a Form 8-K filing with the U.S. Securities and Exchange Commission that General Donald G. Cook, a member…",
+      "snippet_ko": "텍사스 퍼시픽 랜드 코퍼레이션(TPL)은 미국 증권거래위원회(SEC)에 제출한 8-K 양식에서, 이사회 구성원인 도널드 G. 쿡 장군이…",
+      "symbol": "",
+      "sentiment_score": 0.0997,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9271274/texas-pacific-land-tpl-director-gen-donald-g-cook-passes-away",
+      "cross_verified": true,
+      "published_at": "2026-12-25T17:30:07.000000Z"
+    },
     {
       "title": "Ford CEO Jim Farley visits a Detroit homeless center at Christmas in memory of Chris Farley",
       "title_ko": "포드 CEO 짐 파를리는 크리스 파를리를 기리기 위해 크리스마스에 디트로이트의 한 노숙자 쉼터를 방문했다",
@@ -1165,45 +1201,69 @@
       "url": "https://www.gurufocus.com/news/9251574/steel-dynamics-inc-stld-stock-down-54-but-still-overvalued-gf-score-92100",
       "cross_verified": true,
       "published_at": "2026-12-11T00:29:11.000000Z"
-    },
-    {
-      "title": "Shinhan Financial Group Co Ltd (SHG) Stock Down 4.2% but Still Overvalued -- GF Score: 65/100",
-      "title_ko": "신한금융그룹(SHG) 주가 4.2% 하락했으나 여전히 고평가 -- GF 점수: 65/100",
-      "snippet": "Shinhan Financial Group Co Ltd (SHG) shares fell 4.2% to $66.30, though the stock remains up 0.3% over one week, 3.7% over one month, and",
-      "snippet_ko": "신한금융그룹(SHG)의 주가는 4.2% 하락한 66.30달러를 기록했으나, 주간 기준으로는 0.3%, 월간 기준으로는 3.7% 상승한 상태이며,",
-      "symbol": "",
-      "sentiment_score": 0.2194,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251571/shinhan-financial-group-co-ltd-shg-stock-down-42-but-still-overvalued-gf-score-65100",
-      "cross_verified": true,
-      "published_at": "2026-12-11T00:26:05.000000Z"
-    },
-    {
-      "title": "Ingersoll Rand Inc (IR) Shares Fall 5.7% -- What GF Score of 90 Tells Investors",
-      "title_ko": "잉거솔 랜드(IR) 주가 5.7% 하락… ‘GF 점수 90’이 투자자들에게 시사하는 바는?",
-      "snippet": "Ingersoll Rand Inc (IR) shares fell 5.7% to $83.11, extending a 6.1% decline over the past week and a 3.2% slide over the past month. The",
-      "snippet_ko": "잉거솔 랜드(IR)의 주가는 5.7% 하락한 83.11달러를 기록하며, 지난주 6.1% 하락과 지난달 3.2% 하락세를 이어갔다. 이",
-      "symbol": "",
-      "sentiment_score": 0.3576,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9251568/ingersoll-rand-inc-ir-shares-fall-57-what-gf-score-of-90-tells-investors",
-      "cross_verified": true,
-      "published_at": "2026-12-11T00:23:58.000000Z"
-    },
-    {
-      "title": "Market Close: ASX edges higher as materials and technology lead the way",
-      "title_ko": "장 마감: 원자재·기술주 상승에 힘입어 ASX 소폭 상승",
-      "snippet": "The Australian sharemarket recovered some ground today, with the ASX 200 edging…",
-      "snippet_ko": "오늘 호주 증시는 다소 반등세를 보였으며, ASX 200 지수는 소폭 상승하며…",
-      "symbol": "",
-      "sentiment_score": 0.4402,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-close-asx-edges-higher-as-materials-and-technology-lead-the-way-2026-12-10/",
-      "cross_verified": true,
-      "published_at": "2026-12-10T06:33:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Nuclear Power Plants in Texas: Who Owns Them, What's Next",
+      "title_ko": "텍사스의 원자력 발전소: 소유주는 누구이며, 향후 전망은?",
+      "snippet": "Nuclear power plants in Texas: two plants, four reactors, who owns them, what the Amazon order at Comanche Peak allows and which projects are still paper.",
+      "snippet_ko": "텍사스의 원자력 발전소: 2개 발전소, 4기의 원자로, 소유주는 누구인지, 코만치 피크(Comanche Peak)에 대한 아마존의 명령이 무엇을 허용하는지, 그리고 어떤 프로젝트가 아직 계획 단계에 머물러 있는지.",
+      "symbol": "AMZN",
+      "sentiment_score": 0.233,
+      "source": "equedia.com",
+      "url": "https://equedia.com/nuclear-power-plants-in-texas",
+      "cross_verified": true,
+      "published_at": "2026-12-25T14:00:17.000000Z"
+    },
+    {
+      "title": "Why Is Meta Stock Up? 12% in Seven Sessions Into Christmas",
+      "title_ko": "메타 주가가 왜 오르고 있을까? 크리스마스까지 남은 7거래일 동안 12% 상승",
+      "snippet": "Meta rose 0.9 percent to $736.89 on Christmas Eve with the megacaps, extending a 12 percent seven-session run. The Dutch glasses ban, volume and what KeyBanc expects.",
+      "snippet_ko": "크리스마스 이브에 메타 주가는 대형주들과 함께 0.9% 상승한 736.89달러를 기록하며, 7거래일 연속 12% 상승세를 이어갔다. 네덜란드의 안경 착용 금지 조치, 거래량, 그리고 키뱅크의 전망.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.296,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T13:17:28.000000Z"
+    },
+    {
+      "title": "Visa: Holiday Cheer With A Side Of Sticker Shock",
+      "title_ko": "비자: 명절의 즐거움과 함께 찾아온 가격 충격",
+      "snippet": "Visa Inc.'s holiday spending supports near-term earnings, but shares trade at 29.75x expected fiscal 2027 earnings as incentives rise.",
+      "snippet_ko": "비자(Visa Inc.)의 연말 소비 호조가 단기 실적을 뒷받침하고 있지만, 인센티브가 증가함에 따라 주가는 2027 회계연도 예상 순이익의 29.75배 수준에서 거래되고 있다.",
+      "symbol": "V",
+      "sentiment_score": 0.4577,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980310-visa-holiday-cheer-with-a-side-of-sticker-shock",
+      "cross_verified": true,
+      "published_at": "2026-12-25T15:36:32.000000Z"
+    },
+    {
+      "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally",
+      "title_ko": "AMD 주가 481달러: ‘칩 법안 주간’으로 상승분의 3분의 1이 사라졌다",
+      "snippet": "AMD closed Christmas Eve at $481.10, down 6.2 percent on the week after the China chip bill passed. Trump says he will sign. Bull $620, bear $463, analyst targets.",
+      "snippet_ko": "AMD는 중국 반도체 법안이 통과된 후 주간 기준 6.2% 하락한 481.10달러로 크리스마스 이브 장을 마감했다. 트럼프 대통령은 서명하겠다고 밝혔다. 강세론자 목표가 620달러, 약세론자 목표가 463달러.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0964,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-481-friday-chip-bill-week-erases-third-of-rally-bull-620-bear-463/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T13:23:09.000000Z"
+    },
+    {
+      "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas",
+      "title_ko": "스페이스X 주가 155달러: 엔비디아 관련 보도에 따른 상승세, 크리스마스까지 이어져",
+      "snippet": "SpaceX closed Christmas Eve at $155.15, keeping its 3 percent Nvidia-report jump on thin volume. Bull $250, bear $147, what analysts did, and the chip bill.",
+      "snippet_ko": "스페이스X는 크리스마스 이브 장을 155.15달러에 마감하며, 거래량이 적은 가운데 엔비디아 실적 발표에 따른 3% 상승세를 유지했다. 강세론자 250달러, 약세론자 147달러, 애널리스트들의 전망, 그리고 반도체 관련 법안.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0013,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147/",
+      "cross_verified": true,
+      "published_at": "2026-12-25T13:20:45.000000Z"
+    },
     {
       "title": "AMZN Opens Platform to AI Shopping Agents in Policy Shift",
       "title_ko": "AMZN, 정책 전환을 통해 AI 쇼핑 에이전트에 플랫폼 개방",
@@ -2343,66 +2403,6 @@
       "url": "https://financefeeds.com/dow-jones-49575-saturday-week-ahead-after-1860-point-rebound-bull-50700-bear-48600/",
       "cross_verified": true,
       "published_at": "2026-12-19T13:19:51.000000Z"
-    },
-    {
-      "title": "AMD Stock $513: Week Ahead After a 23% Three-Day Rally",
-      "title_ko": "AMD 주가 513달러: 3일간 23% 급등 이후의 이번 주 전망",
-      "snippet": "AMD closed at $512.84, up 23.3% in three sessions on China chip hopes US officials have not confirmed. Week ahead and levels: bull $650, bear $454.",
-      "snippet_ko": "AMD는 중국 반도체 관련 기대감에 힘입어 3거래일 동안 23.3% 상승한 512.84달러에 장을 마감했다. 다만 미국 당국은 이러한 기대감을 확인하지 않았다. 향후 일주일 전망 및 주요 가격대: 강세권 650달러, 약세권 454달러.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3095,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/amd-stock-513-saturday-week-ahead-after-23-percent-three-day-rally-bull-650-bear-454/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T13:20:52.000000Z"
-    },
-    {
-      "title": "Anthropic Tops $2 Trillion as Shares Hit Record High",
-      "title_ko": "앤트로픽, 주가 사상 최고치 기록하며 시가총액 2조 달러 돌파",
-      "snippet": "Anthropic shares closed at a record, lifting its value above $2 trillion. Its Nasdaq-100 entry will add exposure for funds tracking the index.",
-      "snippet_ko": "앤트로픽의 주가는 사상 최고치를 기록하며 시가총액이 2조 달러를 넘어섰다. 이 회사가 나스닥-100 지수에 편입됨에 따라 해당 지수를 추종하는 펀드들의 투자 비중이 확대될 전망이다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.5574,
-      "source": "investitin.com",
-      "url": "https://investitin.com/anthropic-tops-2-trillion-as-shares-hit-record-high/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T09:05:13.000000Z"
-    },
-    {
-      "title": "Wall Street’s value trade faces shakeup in best year since 2000",
-      "title_ko": "2000년 이후 최고의 한 해를 보내고 있는 월스트리트의 가치주 투자에 큰 변화가 예상된다",
-      "snippet": "Value investing is witnessing its strongest year since 2000, prompting S&P Dow Jones Indices and FTSE Russell to reassess stock classification methods. Proposed changes could reshape technology exposure, index composition and investment strategies amid the artificial intelligence boom and evolving corporate valuations.",
-      "snippet_ko": "가치 투자가 2000년 이후 가장 호조를 보이고 있는 가운데, S&P 다우존스 지수와 FTSE 러셀은 주식 분류 방식을 재검토하고 있다. 제안된 변경 사항은 인공지능 붐과 기업 가치 평가 방식의 변화 속에서 기술주 비중, 지수 구성 및 투자 전략을 재편할 수 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.5841,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-19T09:00:05.000000Z"
-    },
-    {
-      "title": "GOOG Stock $278.61: 9% Off Its Low Into Christmas Week",
-      "title_ko": "GOOG 주가 278.61달러: 크리스마스 주간을 앞두고 저점 대비 9% 하락",
-      "snippet": "GOOG closed at $278.61, 8.9% above its 52-week low, after a 5% weekly gain. Christmas week: Nasdaq-100 changes Monday, PCE Wednesday. Bull $300, bear $262.",
-      "snippet_ko": "GOOG는 주간 5% 상승세를 기록한 후 278.61달러에 장을 마감했으며, 이는 52주 최저가보다 8.9% 높은 수준이다. 크리스마스 주간: 월요일 나스닥-100 지수 변동, 수요일 PCE 지표 발표. 강세 전망 300달러, 약세 전망 262달러.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3245,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/alphabet-goog-stock-278-saturday-week-ahead-after-rebound-from-52-week-low-bull-300-bear-262/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T08:01:08.000000Z"
-    },
-    {
-      "title": "Nasdaq 100 at 27,827: Annual Reshuffle Takes Effect Monday",
-      "title_ko": "나스닥 100 지수 27,827: 연례 구성 재편, 월요일부터 적용",
-      "snippet": "The Nasdaq 100 closed at 27,826.76, up 7.1% from its post-Fed low. Anthropic, GM, Hilton, Kimberly-Clark and Medline join Monday. Bull 28,600, bear 27,406.",
-      "snippet_ko": "나스닥 100 지수는 연방준비제도(Fed) 회의 직후 기록한 저점 대비 7.1% 상승한 27,826.76으로 장을 마감했다. 앤트로픽, GM, 힐튼, 킴벌리-클라크, 메드라인이 월요일에 편입된다. 강세 목표치는 28,600, 약세 목표치는 27,406이다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0129,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/nasdaq-100-27827-saturday-week-ahead-annual-reconstitution-monday-bull-28600-bear-27406/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T08:01:27.000000Z"
     }
   ]
 }
