@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-26T18:42:58.856044+00:00",
+  "updated_at": "2026-12-26T23:29:12.163295+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
+      "title_ko": "포드: 실적 정체 속 비용 절감에 나서다",
+      "snippet": "Ford Motor Company's cost savings must lift earnings and cash flow; Model e losses persist, and Cologne production closure could require up to $1.6 billion in cash.",
+      "snippet_ko": "포드 자동차의 비용 절감 조치가 수익과 현금 흐름을 개선해야 할 것으로 보인다. ‘모델 e’의 적자는 계속되고 있으며, 쾰른 공장 가동 중단으로 인해 최대 16억 달러의 현금이 필요할 수 있다.",
+      "symbol": "",
+      "sentiment_score": 0.6249,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral",
+      "cross_verified": true,
+      "published_at": "2026-12-26T21:16:15.000000Z"
+    },
+    {
+      "title": "RNSDF Recalls 2,200 Alpine A390 EVs Over Engine Fire Risk",
+      "title_ko": "RNSDF, 엔진 화재 위험으로 알파인 A390 전기차 2,200대 리콜",
+      "snippet": "Renault (RNSDF) told owners of about 2,200 Alpine A390 electric vehicles to stop driving them because of a risk of engine fire. For…",
+      "snippet_ko": "르노(RNSDF)는 엔진 화재 위험이 있다며 약 2,200대의 알파인 A390 전기차 소유주들에게 차량 운행을 중단할 것을 요청했다. 이는…",
+      "symbol": "",
+      "sentiment_score": 0.1004,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9272765/rnsdf-recalls-2200-alpine-a390-evs-over-engine-fire-risk",
+      "cross_verified": true,
+      "published_at": "2026-12-26T18:55:35.000000Z"
+    },
     {
       "title": "Franklin High Income Fund Q3 2026 Commentary",
       "title_ko": "프랭클린 고수익 펀드 2026년 3분기 분석 보고서",
@@ -1177,33 +1201,21 @@
       "url": "https://seekingalpha.com/news/4681967-transalta-corporation-53-cum-pfd-g-declares-cad-04233-dividend",
       "cross_verified": true,
       "published_at": "2026-12-14T05:02:08.000000Z"
-    },
-    {
-      "title": "TransAlta Corporation CUM RED PFD D declares CAD 0.355 dividend",
-      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation)의 CUM RED PFD D가 0.355 캐나다 달러의 배당금을 선언했습니다.",
-      "snippet": "TransAlta Corporation CUM RED PFD D declares a CAD 0.355/share quarterly dividend, payable March 31; record and ex-dividend dates are March 1.",
-      "snippet_ko": "TransAlta Corporation의 CUM RED PFD D는 주당 0.355 캐나다 달러의 분기 배당금을 선언했으며, 지급일은 3월 31일입니다. 배당 기준일 및 배당락일은 3월 1일입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4681965-transalta-corporation-cum-red-pfd-d-declares-cad-0355-dividend",
-      "cross_verified": true,
-      "published_at": "2026-12-14T05:00:50.000000Z"
-    },
-    {
-      "title": "TransAlta Corporation PFD-C declares CAD 0.3659 dividend",
-      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation)의 PFD-C가 0.3659 캐나다 달러의 배당금을 선언했습니다.",
-      "snippet": "TransAlta Corporation PFD-C declares a CAD 0.3659 quarterly dividend per share, payable March 31; March 1 is the record and ex-dividend date.",
-      "snippet_ko": "TransAlta Corporation PFD-C는 주당 0.3659 캐나다 달러의 분기 배당금을 선언했으며, 지급일은 3월 31일입니다. 배당 기준일 및 배당락일은 3월 1일입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4681964-transalta-corporation-pfd-c-declares-cad-03659-dividend",
-      "cross_verified": true,
-      "published_at": "2026-12-14T05:00:06.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
+      "title_ko": "AI 업계의 변동성: 엔비디아와 알파벳, 규제 장벽과 전략적 전환을 헤쳐 나가다",
+      "snippet": "Nvidia (NVDA) continues to serve as the market's primary AI bellwether, but recent months have introduced unprecedented uncertainty. The stock has faced",
+      "snippet_ko": "엔비디아(NVDA)는 여전히 시장의 주요 AI 선행 지표 역할을 하고 있지만, 최근 몇 달간 전례 없는 불확실성이 대두되고 있다. 이 주식은",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.2927,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-sector-volatility-nvidia-and-alphabet-navigate-regulatory-hurdles-and-strategic-shifts/76839/",
+      "cross_verified": true,
+      "published_at": "2026-12-26T22:08:18.000000Z"
+    },
     {
       "title": "RK, his Nvidia shares and the tax bill he nearly missed",
       "title_ko": "RK, 그가 보유한 엔비디아 주식, 그리고 간신히 납부 기한을 맞춘 세금 고지서",
@@ -2391,18 +2403,6 @@
       "url": "https://financefeeds.com/alphabet-goog-stock-278-sunday-gemini-helium-undercuts-rivals-christmas-week-bull-290-bear-259/",
       "cross_verified": true,
       "published_at": "2026-12-20T06:53:46.000000Z"
-    },
-    {
-      "title": "US stocks close higher for third day but Micron weighs on chip rally",
-      "title_ko": "미국 증시는 3일 연속 상승 마감했으나, 마이크론의 부진이 반도체주 상승세를 저해했다",
-      "snippet": "US stocks ended higher for a third straight session, with all 11 S&P 500 sectors advancing",
-      "snippet_ko": "미국 증시는 3거래일 연속 상승 마감했으며, S&P 500 지수를 구성하는 11개 부문 모두가 상승세를 보였다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2066,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-20T03:58:13.000000Z"
     }
   ]
 }
