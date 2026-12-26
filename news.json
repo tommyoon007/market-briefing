@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-26T05:26:14.050938+00:00",
+  "updated_at": "2026-12-26T12:45:13.567675+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Accenture Q1 results point to steady demand and gradual recovery for Indian IT",
+      "title_ko": "액센츄어의 1분기 실적은 인도 IT 업계의 꾸준한 수요와 점진적인 회복을 시사한다",
+      "snippet": "Accenture's Q1 FY27 performance and steady revenue growth guidance indicate a stable demand environment with cautious discretionary spending, pointing towards a gradual and back-ended recovery for the Indian IT services sector.",
+      "snippet_ko": "액센츄어의 27 회계연도 1분기 실적과 꾸준한 매출 성장 전망은 선택적 소비가 신중한 가운데 수요 환경이 안정적임을 시사하며, 이는 인도 IT 서비스 부문이 후반부에 걸쳐 점진적인 회복세를 보일 것임을 시사한다.",
+      "symbol": "",
+      "sentiment_score": 0.2016,
+      "source": "rediff.com",
+      "url": "https://www.rediff.com/business/report/tech-accenture-q1-fy27-results-gradual-recovery-and-steady-demand-for-indian-it/20261226.htm",
+      "cross_verified": true,
+      "published_at": "2026-12-26T10:59:41.000000Z"
+    },
+    {
+      "title": "AZZ: My View Of Whether The Good Times Last",
+      "title_ko": "AZZ: 좋은 시절이 계속될지에 대한 나의 견해",
+      "snippet": "AZZ is rated a Hold, as it benefits from secular tailwinds in grid modernization, electrification, and infrastructure investment.",
+      "snippet_ko": "AZZ는 전력망 현대화, 전기화, 인프라 투자 등 장기적인 호재의 수혜를 입고 있어 ‘보유(Hold)’ 등급을 받았습니다.",
+      "symbol": "",
+      "sentiment_score": 0.359,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980369-azz-my-view-of-whether-good-times-last",
+      "cross_verified": true,
+      "published_at": "2026-12-26T08:56:53.000000Z"
+    },
     {
       "title": "ClearBridge Large Cap Value Fund Q3 2026 Commentary",
       "title_ko": "클리어브리지 대형주 가치형 펀드 2026년 3분기 투자 동향 보고서",
@@ -1177,33 +1201,45 @@
       "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation",
       "cross_verified": true,
       "published_at": "2026-12-12T23:08:49.000000Z"
-    },
-    {
-      "title": "Sekisui House, Ltd. 2027 Q3 - Results - Earnings Call Presentation",
-      "title_ko": "세키스이 하우스 주식회사 2027년 3분기 - 실적 - 실적 설명회 발표 자료",
-      "snippet": "2026-12-12. The following slide deck was published by Sekisui House, Ltd.",
-      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 세키스이 하우스 주식회사에서 발간한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977404-sekisui-house-ltd-2027-q3-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-12T23:08:39.000000Z"
-    },
-    {
-      "title": "Salary and DA Arrears Relief Calculator Tax Year 2026-27: Section 157 (Old 89(1)) and Form 39 (Old 10E) Explained",
-      "title_ko": "2026-27 과세연도 급여 및 DA 체불금 감면 계산기: 제157조(구 제89조(1)) 및 양식 39(구 10E) 설명",
-      "snippet": "Section 157 (old 89(1)) relief on salary, DA and pension arrears for tax year 2026-27: Form 39 (old 10E), worked example and free online calculator.",
-      "snippet_ko": "2026-27 과세연도 급여, 물가보조정(DA) 및 연금 체납액에 대한 제157조(구 제89조(1)) 감면: 양식 39(구 10E), 예시 및 무료 온라인 계산기.",
-      "symbol": "",
-      "sentiment_score": -0.064,
-      "source": "simpletaxindia.net",
-      "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
-      "cross_verified": true,
-      "published_at": "2026-12-12T07:30:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "What Moved Markets This Week",
+      "title_ko": "이번 주 시장을 움직인 요인",
+      "snippet": "U.S. stocks gain this week, with the Dow above 50,000 and core PCE meeting forecasts at 0.2% monthly, 3.4% yearly; trade truce extends six months.",
+      "snippet_ko": "이번 주 미국 증시는 상승세를 보였으며, 다우지수는 5만 포인트를 넘어섰고, 핵심 개인소비지출(PCE) 물가 상승률은 월간 0.2%, 연간 3.4%로 시장 예상을 충족했다. 또한 무역 휴전 기간이 6개월 연장되었다.",
+      "symbol": "DKNG",
+      "sentiment_score": -0.0091,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+      "cross_verified": true,
+      "published_at": "2026-12-26T11:44:10.000000Z"
+    },
+    {
+      "title": "Nvidia Stock $141.83: Chip Bill Deadline Falls on 1 January",
+      "title_ko": "엔비디아 주가 141.83달러: ‘칩 법안’ 마감일이 1월 1일로 다가옴",
+      "snippet": "Nvidia closed at $141.83 on Christmas Eve, flat on the week after an S&P rating cut and the SpaceX report. Bull $145.93, bear $133.61; Trump must act on the chip bill by 1 Jan.",
+      "snippet_ko": "엔비디아 주가는 크리스마스 이브에 141.83달러로 마감했으며, S&P의 신용등급 하향 조정과 스페이스X 관련 보도 이후 주간 기준 보합세를 보였다. 강세 목표가 145.93달러, 약세 목표가 133.61달러; 트럼프 대통령은 1월 1일까지 반도체 법안에 대해 조치를 취해야 한다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.187,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
+      "cross_verified": true,
+      "published_at": "2026-12-26T06:58:03.000000Z"
+    },
+    {
+      "title": "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday",
+      "title_ko": "다우존스 50,539: 거래일 4회 남아, 수요일 연준 회의록 발표",
+      "snippet": "The Dow closed at 50,539.15 on Christmas Eve, up 5.15% in 2026 and 7% below its August record. Bull 51,257, bear 49,575; Fed minutes 30 Dec, chip bill deadline 1 Jan.",
+      "snippet_ko": "다우 지수는 크리스마스 이브에 50,539.15로 마감했으며, 2026년 한 해 동안 5.15% 상승했으나 8월 기록한 사상 최고치보다는 7% 낮은 수준이다. 강세 전망 51,257, 약세 전망 49,575; 12월 30일 연준 회의록, 1월 1일 반도체 법안 마감일.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0258,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-50539-saturday-week-ahead-four-sessions-left-fed-minutes-wednesday-bull-51257-bear-49575/",
+      "cross_verified": true,
+      "published_at": "2026-12-26T06:57:53.000000Z"
+    },
     {
       "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
       "title_ko": "손 마사요시의 5,000억 달러 규모 데이터센터 투자, 자회사 기업공개(IPO) 중단으로 시험대에 올라",
@@ -2367,42 +2403,6 @@
       "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
       "cross_verified": true,
       "published_at": "2026-12-19T21:35:30.000000Z"
-    },
-    {
-      "title": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume",
-      "title_ko": "애플 주가, 평소 거래량의 3.4배에 달하는 거래량 속에서 2.75% 상승한 337.76달러 기록",
-      "snippet": "AAPL closed at $337.76 on Dec 18 as 146M shares traded, recovering 41% of its six-day loss amid quadruple witching and the Nasdaq-100 rebalance.",
-      "snippet_ko": "AAPL은 12월 18일 1억 4,600만 주가 거래된 가운데 337.76달러에 장을 마감했으며, ‘쿼드러플 위칭’과 나스닥 100 지수 재조정 속에서 지난 6일간 기록한 손실의 41%를 만회했다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.0787,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/apple-stock-up-2-75-to-337-76-on-146-million-shares-two-days-after-a-sixth-straight-loss/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T19:02:40.000000Z"
-    },
-    {
-      "title": "What Moved Markets This Week",
-      "title_ko": "이번 주 시장을 움직인 요인",
-      "snippet": "Wall Street's main averages recovered from a weak start and advanced by week's end, while the technology sector reversed losses to post a 6% gain.",
-      "snippet_ko": "월스트리트의 주요 지수들은 약세로 출발했으나 주 후반에 반등해 상승 마감한 반면, 기술주 부문은 하락세를 만회하며 6% 상승을 기록했다.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.102,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979213-what-moved-markets-this-week",
-      "cross_verified": true,
-      "published_at": "2026-12-19T19:00:28.000000Z"
-    },
-    {
-      "title": "Global Tensions and Tech Disruptions: US Defense Bill Stalls Amid Iran Conflict",
-      "title_ko": "세계적 긴장과 기술 분야의 혼란: 이란 갈등 속 미국 국방 예산안 표류",
-      "snippet": "The $1.15 trillion National Defense Authorization Act (NDAA) is on the verge of failing for the first time in 65 years. The legislative impasse stems from a",
-      "snippet_ko": "1조 1,500억 달러 규모의 ‘국방수권법(NDAA)’이 65년 만에 처음으로 부결될 위기에 처해 있다. 이러한 입법 교착 상태는",
-      "symbol": "AAPL",
-      "sentiment_score": -0.3938,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-tensions-and-tech-disruptions-us-defense-bill-stalls-amid-iran-conflict/76516/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T18:38:12.000000Z"
     }
   ]
 }
