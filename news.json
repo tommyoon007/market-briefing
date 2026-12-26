@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-26T12:45:13.567675+00:00",
+  "updated_at": "2026-12-26T18:42:58.856044+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Franklin High Income Fund Q3 2026 Commentary",
+      "title_ko": "프랭클린 고수익 펀드 2026년 3분기 분석 보고서",
+      "snippet": "Franklin High Income Fund's Q3 2026 commentary covers HY market performance, Fed rate hikes, and outlook. Read the full portfolio review.",
+      "snippet_ko": "프랭클린 하이 인컴 펀드의 2026년 3분기 시장 분석 보고서에는 고수익 채권(HY) 시장의 실적, 연준의 금리 인상, 그리고 향후 전망이 담겨 있습니다. 전체 포트폴리오 분석 보고서를 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980403-franklin-high-income-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-26T17:15:00.000000Z"
+    },
+    {
+      "title": "AST SpaceMobile (ASTS) -- Crossroads Capital Q3 2026",
+      "title_ko": "AST SpaceMobile (ASTS) -- 크로스로드 캐피털 2026년 3분기",
+      "snippet": "Crossroads argues that SpaceX's push into wireless carriage makes AST SpaceMobile the natural orbital partner for incumbent operators in North America…",
+      "snippet_ko": "크로스로드(Crossroads)는 스페이스X가 무선 통신 사업에 진출함에 따라 AST 스페이스모바일이 북미 지역 기존 통신 사업자들에게 있어 당연한 궤도 파트너가 될 것이라고 주장한다…",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9272764/ast-spacemobile-asts-crossroads-capital-q3-2026",
+      "cross_verified": true,
+      "published_at": "2026-12-26T17:00:23.000000Z"
+    },
+    {
+      "title": "Columbia Small Cap Growth Fund Q3 2026 Commentary",
+      "title_ko": "컬럼비아 스몰캡 성장 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "Columbia Small Cap Growth Fund returned -12.74% in Q3 2026, trailing the Russell 2000 Growth Index. Read the full Q3 commentary and outlook.",
+      "snippet_ko": "컬럼비아 스몰캡 성장 펀드는 2026년 3분기 -12.74%의 수익률을 기록하며 러셀 2000 성장 지수를 하회했습니다. 3분기 전체 분석 및 전망을 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.6222,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980401-columbia-small-cap-growth-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-26T17:00:00.000000Z"
+    },
     {
       "title": "Accenture Q1 results point to steady demand and gradual recovery for Indian IT",
       "title_ko": "액센츄어의 1분기 실적은 인도 IT 업계의 꾸준한 수요와 점진적인 회복을 시사한다",
@@ -1165,45 +1201,45 @@
       "url": "https://seekingalpha.com/news/4681964-transalta-corporation-pfd-c-declares-cad-03659-dividend",
       "cross_verified": true,
       "published_at": "2026-12-14T05:00:06.000000Z"
-    },
-    {
-      "title": "Abercrombie is bringing back a brand it shut down 17 years ago, and shoppers could pay up to $550",
-      "title_ko": "애버크롬비는 17년 전 문을 닫았던 브랜드를 다시 부활시키며, 소비자들은 최대 550달러를 지불해야 할 수도 있다",
-      "snippet": "Abercrombie took nearly $130 million in charges to close Ruehl's 29 stores. The revival is an online womenswear line priced from $120 to $550.",
-      "snippet_ko": "애버크롬비는 루엘(Ruehl)의 29개 매장을 폐쇄하는 과정에서 약 1억 3천만 달러의 비용을 계상했다. ‘리바이벌(Revival)’은 120달러에서 550달러 사이의 가격대로 구성된 온라인 여성복 라인이다.",
-      "symbol": "",
-      "sentiment_score": 0.4065,
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/12/13/abercrombie-ruehl-brand-revival-premium-womenswear/",
-      "cross_verified": true,
-      "published_at": "2026-12-13T14:18:00.000000Z"
-    },
-    {
-      "title": "RTL Group S.A. (RGLXY) TF1 SA, Métropole Télévision S.A., - M&A Call - Slideshow",
-      "title_ko": "RTL Group S.A. (RGLXY), TF1 SA, Métropole Télévision S.A. - M&A 콜 - 슬라이드쇼",
-      "snippet": "2026-12-12. The following slide deck was published by RTL Group S.A.",
-      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 RTL Group S.A.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977406-rtl-group-s-a-rglxy-tf1-sa-metropole-television-s-a-m-and-a-call-slideshow",
-      "cross_verified": true,
-      "published_at": "2026-12-12T23:13:49.000000Z"
-    },
-    {
-      "title": "DLH Holdings Corp. 2026 Q4 - Results - Earnings Call Presentation",
-      "title_ko": "DLH 홀딩스(주) 2026년 4분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-12-12. The following slide deck was published by DLH Holdings Corp.",
-      "snippet_ko": "2026년 12월 12일. 다음 슬라이드 자료는 DLH 홀딩스(주)에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977405-dlh-holdings-corp-2026-q4-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-12T23:08:49.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "RK, his Nvidia shares and the tax bill he nearly missed",
+      "title_ko": "RK, 그가 보유한 엔비디아 주식, 그리고 간신히 납부 기한을 맞춘 세금 고지서",
+      "snippet": "A tax-savvy Indian investor navigates complex US-India rules on Nvidia gains, foreign asset disclosures, and relief options before selling.",
+      "snippet_ko": "세금에 정통한 한 인도 투자자는 매도 전에 엔비디아 투자 수익, 해외 자산 신고, 세금 감면 방안 등에 관한 복잡한 미국-인도 규정을 꼼꼼히 검토합니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2938,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-26T16:32:25.000000Z"
+    },
+    {
+      "title": "Micron (MU) Stock $760: Four-Day Slide Before Ex-Dividend",
+      "title_ko": "마이크론(MU) 주가 760달러: 배당락일 전 4일 연속 하락",
+      "snippet": "Micron stock fell four days in a row to $760.19, down 5.73% in a week dominated by the chip export bill. Ex-dividend Monday; bull $806.37, bear $747.85.",
+      "snippet_ko": "마이크론 주가는 반도체 수출 법안이 주요 이슈로 부각된 한 주 동안 4일 연속 하락하며 760.19달러를 기록, 전주 대비 5.73% 하락했다. 월요일은 배당락일이며, 강세 목표가는 806.37달러, 약세 목표가는 747.85달러다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0394,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-760-saturday-week-ahead-four-day-slide-before-ex-dividend-bull-806-bear-748/",
+      "cross_verified": true,
+      "published_at": "2026-12-26T13:21:14.000000Z"
+    },
+    {
+      "title": "SpaceX Stock $155: Week Ahead After Starship Double Catch",
+      "title_ko": "스페이스X 주가 155달러: 스타십의 두 차례 성공 착륙 이후의 한 주 전망",
+      "snippet": "SpaceX stock closed at $155.15 on Christmas Eve, up 0.75% in the week of the first Starship double catch. Bull $159.90, bear $146.95; chip bill and Fed minutes ahead.",
+      "snippet_ko": "스페이스X 주가는 크리스마스 이브에 155.15달러로 장을 마감했으며, 스타십의 첫 번째 이중 회수 성공이 있었던 주간 동안 0.75% 상승했다. 강세 목표가 159.90달러, 약세 목표가 146.95달러; 칩 관련 법안과 연준 회의록 발표가 예정되어 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0915,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-spcx-stock-155-saturday-week-ahead-after-starship-double-catch-bull-160-bear-147/",
+      "cross_verified": true,
+      "published_at": "2026-12-26T13:20:07.000000Z"
+    },
     {
       "title": "What Moved Markets This Week",
       "title_ko": "이번 주 시장을 움직인 요인",
@@ -2367,42 +2403,6 @@
       "url": "https://www.business-standard.com/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
       "cross_verified": true,
       "published_at": "2026-12-20T03:58:13.000000Z"
-    },
-    {
-      "title": "With AI, I See A Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
-      "title_ko": "“AI를 통해 인도의 창업 황금기를 전망한다”: 칸왈 레키",
-      "snippet": "Kanwal Rekhi sees AI ushering in a golden age of Indian entrepreneurship, with opportunities in enterprise AI and local solutions",
-      "snippet_ko": "칸왈 레키는 AI가 인도 기업가 정신의 황금기를 열 것으로 전망하며, 기업용 AI와 현지 맞춤형 솔루션 분야에서 기회가 있을 것으로 보고 있다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.5209,
-      "source": "inc42.com",
-      "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T03:30:22.000000Z"
-    },
-    {
-      "title": "Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One",
-      "title_ko": "앤트로픽 주가 155달러: 나스닥 100 지수 신규 편입 종목 35개 중 12개, 상장 첫날 상승",
-      "snippet": "Anthropic joins the Nasdaq-100 on Monday from a record $155.07. Only 12 of 35 recent additions rose on day one. Bull $170, bear $144.",
-      "snippet_ko": "앤트로픽은 월요일 사상 최고가인 155.07달러를 기록한 가운데 나스닥 100 지수에 편입된다. 최근 편입된 35개 종목 중 첫날 상승한 종목은 12개에 불과했다. 강세 전망 170달러, 약세 전망 144달러.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2263,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/anthropic-ant-stock-155-sunday-12-of-35-nasdaq-100-additions-rose-day-one-bull-170-bear-144/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T06:53:12.000000Z"
-    },
-    {
-      "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
-      "title_ko": "이번 주 주요 소식: 루트닉 증언, 뉴욕시의 아마존 대응, 최신 경제 지표",
-      "snippet": "Oracle and Micron reported quarterly results, Howard Lutnick testified on the Hill and new economic data showed a mixed picture as the year drew to a close.",
-      "snippet_ko": "연말이 다가오면서 오라클과 마이크론이 분기 실적을 발표했고, 하워드 루트닉이 의회에서 증언했으며, 새로운 경제 지표들은 엇갈린 양상을 보였다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.2023,
-      "source": "foxbusiness.com",
-      "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
-      "cross_verified": true,
-      "published_at": "2026-12-19T21:35:30.000000Z"
     }
   ]
 }
