@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-25T23:49:18.090808+00:00",
+  "updated_at": "2026-12-26T05:26:14.050938+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "ClearBridge Large Cap Value Fund Q3 2026 Commentary",
+      "title_ko": "클리어브리지 대형주 가치형 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "ClearBridge Large Cap Value Fund's Q3 2026 commentary highlights top contributors, detractors, and quality focus. Read the full analysis.",
+      "snippet_ko": "클리어브리지 대형주 가치형 펀드의 2026년 3분기 투자 보고서는 성과에 가장 크게 기여한 종목과 부진을 초래한 종목, 그리고 품질에 대한 중점을 조명합니다. 전체 분석을 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980343-clearbridge-large-cap-value-fund-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-26T02:50:00.000000Z"
+    },
     {
       "title": "Ford sued over Bronco Sport carbon monoxide deaths after 704K recall",
       "title_ko": "포드, 70만 4천 대 리콜 이후 브롱코 스포츠 일산화탄소 중독 사망 사고로 소송 당해",
@@ -1189,21 +1201,45 @@
       "url": "https://www.simpletaxindia.net/2026/12/salary-and-da-arrears-relief-calculator.html",
       "cross_verified": true,
       "published_at": "2026-12-12T07:30:00.000000Z"
-    },
-    {
-      "title": "Franklin Rising Dividends SMA Q3 2026 Commentary",
-      "title_ko": "프랭클린 라이징 배당금 SMA 2026년 3분기 분석 보고서",
-      "snippet": "Franklin Rising Dividends SMA outperformed its benchmark in Q3 2026, led by Microsoft and tech selection. Read the full Q3 2026 commentary and outlook.",
-      "snippet_ko": "프랭클린 라이징 배당금 SMA는 마이크로소프트와 엄선된 기술주들의 선전 덕분에 2026년 3분기 벤치마크를 상회하는 성과를 거두었습니다. 2026년 3분기 전체 분석 및 전망을 확인해 보세요.",
-      "symbol": "",
-      "sentiment_score": 0.8591,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977321-franklin-rising-dividends-sma-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-12T06:50:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+      "title_ko": "손 마사요시의 5,000억 달러 규모 데이터센터 투자, 자회사 기업공개(IPO) 중단으로 시험대에 올라",
+      "snippet": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from Nvidia Corp. hinges on SB Energy’s ability to finance and complete the underlying infrastructure, while SoftBank itself is grappling with rising borrowing costs.",
+      "snippet_ko": "이 사안에 정통한 소식통에 따르면, 소프트뱅크는 이 개발을 주도하고 있는 자회사 SB 에너지(SB Energy Inc.)의 상장 계획을 보류하고 있다. 이는 도널드 트럼프 대통령의 AI 인프라 정책의 핵심인 이 프로젝트에 자금을 조달하려는 노력을 복잡하게 만들 수 있다. 엔비디아(Nvidia Corp.)가 제공할 최대 1,050억 달러 규모의 핵심 신용 보증은 SB 에너지가 관련 인프라에 자금을 조달하고 완공할 수 있는 능력에 달려 있는 반면, 소프트뱅크 자체는 상승하는 차입 비용 문제로 고심하고 있다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2783,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-26T03:36:37.000000Z"
+    },
+    {
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "title_ko": "1년 동안 이어진 시장 충격으로 월가에서는 2027년 거래 전망에 대해 의견이 엇갈리고 있다",
+      "snippet": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across bonds, health care and natural gas.",
+      "snippet_ko": "투자자들이 인플레이션, 금리, 인공지능(AI) 투자 등을 종합적으로 고려함에 따라 월스트리트의 2027년 전망은 엇갈리고 있다. 경제학자들은 연방준비제도(Fed)가 금리를 인상할지 인하할지에 대해 의견이 엇갈리는 반면, 전략가들은 실적, 기업 가치 평가, AI 수익률과 연계된 S&P 500 지수 목표치에 대해 논쟁을 벌이고 있다. 소비가 지속된다면 성장을 뒷받침하고 인플레이션을 부추길 수 있는 반면, 소비가 위축될 경우 경제 활동이 약화되고 금리 인하로 이어지며 채권, 헬스케어, 천연가스 등 다양한 자산군에 걸친 포트폴리오 재편을 촉발할 수 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.743,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-26T02:59:32.000000Z"
+    },
+    {
+      "title": "Visa exec sues hotel over losing $100K in jewellery during Fifa World Cup",
+      "title_ko": "비자 임원, FIFA 월드컵 기간 중 10만 달러 상당의 보석류를 분실한 호텔을 상대로 소송 제기",
+      "snippet": "Visa executive Emily McCall alleged that Manhattan's JW Marriott Essex House failed to return heirlooms she left in a room safe during a work assignment linked to the 2026 World Cup final",
+      "snippet_ko": "비자(Visa)의 임원인 에밀리 맥콜은 2026년 월드컵 결승전과 관련된 업무 출장 중 객실 금고에 맡겨둔 가보들을 맨해튼의 JW 메리어트 에섹스 하스가 돌려주지 않았다고 주장했다.",
+      "symbol": "V",
+      "sentiment_score": 0.1938,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/visa-exec-sues-hotel-over-losing-100k-in-jewellery-during-fifa-world-cup-126122600026_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-26T02:19:29.000000Z"
+    },
     {
       "title": "Nuclear Power Plants in Texas: Who Owns Them, What's Next",
       "title_ko": "텍사스의 원자력 발전소: 소유주는 누구이며, 향후 전망은?",
@@ -2367,42 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/global-tensions-and-tech-disruptions-us-defense-bill-stalls-amid-iran-conflict/76516/",
       "cross_verified": true,
       "published_at": "2026-12-19T18:38:12.000000Z"
-    },
-    {
-      "title": "Broadcom Stock Ex-Dividend Dec 21: $0.72 Payout at $391",
-      "title_ko": "브로드컴 주식, 12월 21일 배당락일: 주가 391달러 기준 0.72달러 배당",
-      "snippet": "AVGO closed at $391.05 before Monday's ex-dividend date. The raised $0.72 dividend yields 0.74% as Musk denies a reported SpaceX AI chip deal.",
-      "snippet_ko": "AVGO는 월요일 배당락일 전 $391.05에 장을 마감했다. 배당금이 $0.72로 인상되면서 배당수익률은 0.74%를 기록했으며, 머스크는 보도된 스페이스X의 AI 칩 계약설을 부인했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.115,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/broadcom-stock-at-391-goes-ex-dividend-monday-the-0-72-payout-after-musks-spacex-chip-denial/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T18:05:44.000000Z"
-    },
-    {
-      "title": "Amazon Stock and Nvidia’s 364-Day Payment Terms: What the FT Report Says About AI Chip Buying",
-      "title_ko": "아마존 주식과 엔비디아의 364일 결제 조건: FT 보도가 AI 칩 구매에 대해 시사하는 점",
-      "snippet": "Amazon stock (NASDAQ: AMZN) closed at $264.38 on Friday, December 18, gaining 1.91% and extending its weekly advance to 4.75%, as investors continued to",
-      "snippet_ko": "아마존 주가(나스닥: AMZN)는 12월 18일 금요일 264.38달러로 장을 마감하며 1.91% 상승했고, 주간 상승폭은 4.75%로 확대되었는데, 이는 투자자들이 계속해서",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4909,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/amazon-stock-and-nvidias-364-day-payment-terms-what-the-ft-report-says-about-ai-chip-buying/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T17:08:42.000000Z"
-    },
-    {
-      "title": "Dow Jones 49,575: Week Ahead After a 1,860-Point Rebound",
-      "title_ko": "다우존스 49,575: 1,860포인트 반등 이후의 이번 주 전망",
-      "snippet": "The Dow closed at 49,574.63 on Friday, about 1,860 points above Tuesday's close. Christmas week: PCE Wednesday, early close Thursday. Bull 50,700, bear 48,600.",
-      "snippet_ko": "다우 지수는 금요일 49,574.63으로 마감했으며, 이는 화요일 종가보다 약 1,860포인트 높은 수준이다. 크리스마스 주간: 수요일 PCE 지표 발표, 목요일 조기 장 마감. 강세권 50,700, 약세권 48,600.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2384,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-49575-saturday-week-ahead-after-1860-point-rebound-bull-50700-bear-48600/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T13:19:51.000000Z"
     }
   ]
 }
