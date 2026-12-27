@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-26T23:29:12.163295+00:00",
+  "updated_at": "2026-12-27T05:13:13.752119+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "EUSA: Broadening Beyond Mega Cap Tech Likely To Continue In 2027",
+      "title_ko": "EUSA: 2027년에도 대형 기술주를 넘어선 투자 확대 추세 지속될 전망",
+      "snippet": "The bull case for EUSA: it offers broad sector exposure and gained about 9% over the past year; the Roundhill Magnificent Seven ETF was slightly down.",
+      "snippet_ko": "EUSA에 대한 강세 전망: 이 ETF는 광범위한 섹터에 대한 투자 기회를 제공하며 지난 1년간 약 9% 상승한 반면, Roundhill Magnificent Seven ETF는 소폭 하락했다.",
+      "symbol": "",
+      "sentiment_score": 0.2023,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980427-eusa-broadening-beyond-mega-cap-tech-likely-to-continue-in-2027",
+      "cross_verified": true,
+      "published_at": "2026-12-27T04:08:32.000000Z"
+    },
+    {
+      "title": "Putnam U.S. Large Cap Value Equity Concentrated SMA Q3 2026 Commentary",
+      "title_ko": "Putnam 미국 대형주 가치주 집중형 SMA 2026년 3분기 투자 동향 보고서",
+      "snippet": "Putnam U.S. Large Cap Value Equity Concentrated SMA outperformed the Russell 1000 Value Index in Q3 2026. Read the full quarterly commentary and outlook.",
+      "snippet_ko": "Putnam 미국 대형주 가치주 집중형 SMA는 2026년 3분기 러셀 1000 가치주 지수를 상회하는 성과를 기록했습니다. 분기별 분석 및 전망 전문을 확인해 보세요.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980434-putnam-us-large-cap-value-equity-concentrated-sma-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-27T03:40:00.000000Z"
+    },
+    {
+      "title": "Invesco Income Allocation Fund Q3 2026 Commentary",
+      "title_ko": "인베스코 소득 배분 펀드 2026년 3분기 투자 동향 보고서",
+      "snippet": "Invesco Income Allocation Fund fell in Q3 2026 but beat its benchmark as equities outperformed bonds. Read the full quarterly commentary.",
+      "snippet_ko": "인베스코 소득 배분 펀드는 2026년 3분기에 하락했으나, 주식이 채권보다 우수한 성과를 거두면서 벤치마크를 상회했습니다. 분기별 분석 보고서 전문을 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.2247,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980432-invesco-income-allocation-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-27T03:35:00.000000Z"
+    },
     {
       "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
       "title_ko": "포드: 실적 정체 속 비용 절감에 나서다",
@@ -1165,45 +1201,21 @@
       "url": "https://www.gurufocus.com/news/9258401/is-thor-industries-inc-tho-a-bargain-after-39-drop-gf-value-says-undervalued",
       "cross_verified": true,
       "published_at": "2026-12-16T01:20:15.000000Z"
-    },
-    {
-      "title": "Is Hayward Holdings Inc (HAYW) a Bargain After 3.7% Drop? GF Value Says Undervalued",
-      "title_ko": "3.7% 하락한 헤이워드 홀딩스(HAYW)는 매수 기회일까? GF 밸류, “저평가됐다”고 분석",
-      "snippet": "Hayward Holdings Inc (HAYW) shares fell 3.7% to $15.23, extending a 1-week decline of 7.9% and a 1-month slide of 7.4%. The stock sits in",
-      "snippet_ko": "헤이워드 홀딩스(HAYW) 주가는 3.7% 하락한 15.23달러를 기록하며, 지난 1주일간 7.9%, 지난 1개월간 7.4%의 하락세를 이어갔다. 이 주식은 현재",
-      "symbol": "",
-      "sentiment_score": 0.4619,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9258400/is-hayward-holdings-inc-hayw-a-bargain-after-37-drop-gf-value-says-undervalued",
-      "cross_verified": true,
-      "published_at": "2026-12-16T01:19:14.000000Z"
-    },
-    {
-      "title": "NextEra Energy: The Stock Sold Off With The Neoclouds, But The Earnings Are Already Signed",
-      "title_ko": "넥스트에라 에너지: 주가는 네오클라우드의 영향으로 급락했으나, 실적은 이미 확정된 상태다",
-      "snippet": "The bull case for NextEra Energy: 21.6 GW is signed or operating, representing 91.9% of expected FY26-FY27 renewables capacity.",
-      "snippet_ko": "넥스트에라 에너지(NextEra Energy)에 대한 낙관적 전망: 21.6 GW 규모의 프로젝트가 계약 체결되었거나 가동 중이며, 이는 2026~2027 회계연도 예상 재생에너지 설비 용량의 91.9%를 차지한다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977826-nextera-energy-stock-sold-off-with-neoclouds-earnings-already-signed",
-      "cross_verified": true,
-      "published_at": "2026-12-15T03:18:02.000000Z"
-    },
-    {
-      "title": "TransAlta Corporation 5.3% CUM PFD G declares CAD 0.4233 dividend",
-      "title_ko": "트랜스알타 코퍼레이션(TransAlta Corporation) 5.3% CUM PFD G, 0.4233 캐나다 달러 배당금 선언",
-      "snippet": "TransAlta Corporation 5.3% CUM PFD G declares a CAD 0.4233 quarterly dividend, payable March 31; March 1 is the record and ex-dividend date.",
-      "snippet_ko": "TransAlta Corporation 5.3% CUM PFD G는 3월 31일에 지급될 분기 배당금으로 0.4233 캐나다 달러를 선언했으며, 3월 1일이 배당 기준일 및 배당락일입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4681967-transalta-corporation-53-cum-pfd-g-declares-cad-04233-dividend",
-      "cross_verified": true,
-      "published_at": "2026-12-14T05:02:08.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
+      "title_ko": "반도체주 부진 속 AAPL, BRK.B 상승",
+      "snippet": "A GuruFocus review of market data showed that Apple Inc. (AAPL) and Berkshire Hathaway (BRK.B) have held up better than the broader chip…",
+      "snippet_ko": "GuruFocus의 시장 데이터 분석에 따르면, 애플(AAPL)과 버크셔 해서웨이(BRK.B)는 전반적인 반도체 시장보다 더 견조한 모습을 보였으며…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.5152,
+      "source": "gurufocus.com",
+      "url": "https://www.gurufocus.com/news/9272772/aapl-brkb-rise-as-chip-stocks-slump",
+      "cross_verified": true,
+      "published_at": "2026-12-26T23:50:33.000000Z"
+    },
     {
       "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
       "title_ko": "AI 업계의 변동성: 엔비디아와 알파벳, 규제 장벽과 전략적 전환을 헤쳐 나가다",
@@ -2391,18 +2403,6 @@
       "url": "https://seekingalpha.com/article/4979274-wall-street-week-ahead",
       "cross_verified": true,
       "published_at": "2026-12-20T11:32:20.000000Z"
-    },
-    {
-      "title": "GOOG Stock $278.61: Helium AI Undercuts Rivals by 25%",
-      "title_ko": "GOOG 주가 278.61달러: 헬륨 AI, 경쟁사보다 25% 저렴한 가격 제시",
-      "snippet": "GOOG closed at $278.61 as Google launched Gemini Helium, priced 25% below rival AI models. Cash flow is the worry. Bull $290, bear $259.",
-      "snippet_ko": "구글이 경쟁사 AI 모델보다 25% 저렴한 가격으로 ‘제미니 헬륨’을 출시한 가운데, GOOG 주가는 278.61달러에 장을 마감했다. 현금 흐름이 우려된다. 강세 전망 290달러, 약세 전망 259달러.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.0738,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/alphabet-goog-stock-278-sunday-gemini-helium-undercuts-rivals-christmas-week-bull-290-bear-259/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T06:53:46.000000Z"
     }
   ]
 }
