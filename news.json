@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-27T05:13:13.752119+00:00",
+  "updated_at": "2026-12-27T12:56:18.597855+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary",
+      "title_ko": "가벨리 ‘우리의 지구와 인류를 사랑합니다’ ETF 2026년 3분기 분석 보고서",
+      "snippet": "Gabelli Love Our Planet & People ETF (LOPP) reviews Q3 2026 performance, top holdings, and sustainability themes. Read the full quarterly update.",
+      "snippet_ko": "가벨리 러브 아워 플래닛 & 피플 ETF(LOPP)의 2026년 3분기 실적, 주요 보유 종목 및 지속가능성 테마를 살펴봅니다. 분기별 업데이트 전문을 읽어보세요.",
+      "symbol": "",
+      "sentiment_score": 0.3397,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980463-gabelli-love-our-planet-and-people-etf-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-27T12:05:00.000000Z"
+    },
+    {
+      "title": "US midterm results trigger gun-buying spree? Why Americans are stocking up on firearms & ammunition as sales jump 29%",
+      "title_ko": "미국 중간선거 결과가 총기 구매 열풍을 촉발했나? 판매량이 29% 급증하는 가운데 미국인들이 총기와 탄약을 사재기하는 이유",
+      "snippet": "Firearm and ammunition demand rose sharply after the 2026 midterm elections, as concerns about possible gun-control measures and technology outages prompted consumers to prepare. Adjusted background checks increased 29% year over year in November.",
+      "snippet_ko": "2026년 중간선거 이후, 총기 규제 조치와 기술 장애 가능성에 대한 우려로 소비자들이 대비에 나서면서 총기와 탄약 수요가 급증했다. 11월 기준, 조정된 신원 조회 건수는 전년 동기 대비 29% 증가했다.",
+      "symbol": "",
+      "sentiment_score": 0.4588,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/news/us-news/us-midterm-results-trigger-gun-buying-spree-why-americans-are-stocking-up-on-firearms-ammunition-as-sales-jump-29-11798366362231.html",
+      "cross_verified": true,
+      "published_at": "2026-12-27T10:54:02.000000Z"
+    },
+    {
+      "title": "ClearBridge Mid Cap Growth Portfolios Q3 2026 Commentary",
+      "title_ko": "클리어브리지 중형주 성장형 포트폴리오 2026년 3분기 분석 보고서",
+      "snippet": "ClearBridge Mid Cap Growth Portfolios fell in Q3 2026 as energy and consumer headwinds offset IT gains. Read the full commentary for portfolio insights.",
+      "snippet_ko": "2026년 3분기, 에너지 및 소비재 부문의 부진이 IT 부문의 상승세를 상쇄하면서 클리어브리지 중형주 성장형 포트폴리오의 수익률이 하락했습니다. 포트폴리오에 대한 자세한 분석은 전체 해설문을 참조하십시오.",
+      "symbol": "",
+      "sentiment_score": 0.8591,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980456-clearbridge-mid-cap-growth-portfolios-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-27T10:45:00.000000Z"
+    },
     {
       "title": "EUSA: Broadening Beyond Mega Cap Tech Likely To Continue In 2027",
       "title_ko": "EUSA: 2027년에도 대형 기술주를 넘어선 투자 확대 추세 지속될 전망",
@@ -1165,45 +1201,33 @@
       "url": "https://seekingalpha.com/news/4683328-these-10-materials-stocks-are-the-sectors-best-performers-heading-into-year-end",
       "cross_verified": true,
       "published_at": "2026-12-16T14:11:12.000000Z"
-    },
-    {
-      "title": "Jabil Inc. 2027 Q1 - Results - Earnings Call Presentation",
-      "title_ko": "Jabil Inc. 2027년 1분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-12-16. The following slide deck was published by Jabil Inc.",
-      "snippet_ko": "2026년 12월 16일. 다음 슬라이드 자료는 Jabil Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978289-jabil-inc-2027-q1-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-16T14:01:42.000000Z"
-    },
-    {
-      "title": "American Eagle Outfitters Inc (AEO) Shares Fall 3.7% -- What GF Score of 82 Tells Investors",
-      "title_ko": "아메리칸 이글 아웃피터스(AEO) 주가 3.7% 하락… GF 점수 82점이 투자자들에게 시사하는 바는?",
-      "snippet": "American Eagle Outfitters Inc (AEO) shares fell 3.7% to $18.72, extending a weak stretch that has pushed the stock down 6.5% over one week",
-      "snippet_ko": "아메리칸 이글 아웃피터스(AEO)의 주가는 3.7% 하락한 18.72달러를 기록하며, 지난 일주일 동안 주가가 6.5% 하락한 약세 흐름을 이어갔다.",
-      "symbol": "",
-      "sentiment_score": 0.3181,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9258402/american-eagle-outfitters-inc-aeo-shares-fall-37-what-gf-score-of-82-tells-investors",
-      "cross_verified": true,
-      "published_at": "2026-12-16T01:21:17.000000Z"
-    },
-    {
-      "title": "Is Thor Industries Inc (THO) a Bargain After 3.9% Drop? GF Value Says Undervalued",
-      "title_ko": "3.9% 하락한 토르 인더스트리즈(THO)는 매수 기회일까? GF 밸류, “저평가됐다”고 분석",
-      "snippet": "Thor Industries Inc (THO) shares fell 3.9% to $60.97, extending a sharp decline that has pushed the stock down 10.4% over the past week an",
-      "snippet_ko": "토르 인더스트리즈(THO) 주가는 3.9% 하락한 60.97달러를 기록하며, 지난 일주일 동안 주가를 10.4%나 떨어뜨린 급락세를 이어갔고",
-      "symbol": "",
-      "sentiment_score": 0.3031,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9258401/is-thor-industries-inc-tho-a-bargain-after-39-drop-gf-value-says-undervalued",
-      "cross_verified": true,
-      "published_at": "2026-12-16T01:20:15.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
+      "title_ko": "앤트로픽 주가 157달러: 매출의 15%만으로 메타보다 더 높은 가치를 지님",
+      "snippet": "Anthropic closed at a record $157.05, worth more than Meta on 15% of its sales. Up 47.5% in December; bull $165, bear $137.85; unlock on 5 January.",
+      "snippet_ko": "앤트로픽(Anthropic)은 사상 최고가인 157.05달러에 장을 마감했으며, 매출의 15%만으로도 메타(Meta)보다 더 높은 가치를 기록했다. 12월 한 달 동안 47.5% 상승했으며, 강세 목표가는 165달러, 약세 목표가는 137.85달러이며, 1월 5일에 락업이 해제된다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.6769,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/",
+      "cross_verified": true,
+      "published_at": "2026-12-27T06:58:25.000000Z"
+    },
+    {
+      "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
+      "title_ko": "스페이스X 주가 155달러: 12월 들어 12% 상승, 거래일 4일 남아",
+      "snippet": "SpaceX stock closed at $155.15, up 12.5% in December and 14.9% above its $135 IPO price. Bull $159.90, bear $146.95 for the last four sessions.",
+      "snippet_ko": "스페이스X 주가는 155.15달러로 장을 마감했으며, 12월 한 달 동안 12.5% 상승했고, 기업공개(IPO) 가격인 135달러보다 14.9% 높은 수준을 기록했다. 최근 4거래일 동안의 강세 목표가는 159.90달러, 약세 목표가는 146.95달러였다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2206,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
+      "cross_verified": true,
+      "published_at": "2026-12-27T06:57:46.000000Z"
+    },
     {
       "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
       "title_ko": "반도체주 부진 속 AAPL, BRK.B 상승",
@@ -2379,30 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/openai-faces-harsher-lending-demands-as-solvency-concerns-mount/76535/",
       "cross_verified": true,
       "published_at": "2026-12-20T11:38:10.000000Z"
-    },
-    {
-      "title": "Global Experts Urge Governments to “Game-Plan” for AI-Driven Tax Revenue Collapse",
-      "title_ko": "전 세계 전문가들, 정부에 AI로 인한 세수 급감에 대비한 ‘대비책’ 마련 촉구",
-      "snippet": "Global experts and economists are sounding the alarm on a potential \"fiscal cliff\" as the AI revolution threatens to permanently displace human",
-      "snippet_ko": "AI 혁명으로 인해 인간이 영구적으로 대체될 위기에 처함에 따라, 전 세계 전문가들과 경제학자들은 잠재적인 ‘재정 절벽’에 대해 경종을 울리고 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.6597,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-experts-urge-governments-to-game-plan-for-ai-driven-tax-revenue-collapse/76531/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T08:38:11.000000Z"
-    },
-    {
-      "title": "Wall Street Week Ahead",
-      "title_ko": "월스트리트 주간 전망",
-      "snippet": "Investors face a holiday-shortened week with November core PCE data due Wednesday, a potentially historic SpaceX launch and Nasdaq 100 changes.",
-      "snippet_ko": "투자자들은 휴일로 인해 거래일이 줄어든 이번 주를 맞이하게 되며, 수요일에는 11월 핵심 PCE 지표 발표, 역사적인 기록이 될 수도 있는 스페이스X의 발사, 그리고 나스닥 100 지수 구성 종목 변경 등이 예정되어 있습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.06,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979274-wall-street-week-ahead",
-      "cross_verified": true,
-      "published_at": "2026-12-20T11:32:20.000000Z"
     }
   ]
 }
