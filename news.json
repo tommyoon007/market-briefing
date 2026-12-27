@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-27T18:46:00.706289+00:00",
+  "updated_at": "2026-12-27T23:37:22.705666+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "IVW: A Buy As Valuation Improves And AI Leadership Evolves",
+      "title_ko": "IVW: 기업 가치 평가가 개선되고 AI 분야 리더십이 발전함에 따라 매수 추천",
+      "snippet": "The bull case for IVW, the S&P 500 Growth ETF: it trades at 18.3x estimated 2027 earnings versus SPY's 18.6x, with 22.6% expected growth.",
+      "snippet_ko": "S&P 500 성장형 ETF인 IVW의 강세 전망: 이 ETF는 2027년 예상 이익 대비 18.3배의 주가수익비율(PER)을 기록하고 있으며, 이는 SPY의 18.6배보다 낮은 수준이고, 예상 성장률은 22.6%입니다.",
+      "symbol": "",
+      "sentiment_score": 0.5574,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980485-ivw-a-buy-as-valuation-improves-and-ai-leadership-evolves",
+      "cross_verified": true,
+      "published_at": "2026-12-27T20:16:20.000000Z"
+    },
     {
       "title": "How RBI's regulations and policies reshaped the banking landscape in 2026",
       "title_ko": "2026년, 인도 중앙은행(RBI)의 규제와 정책이 은행업의 지형을 어떻게 재편했는가",
@@ -1189,21 +1201,45 @@
       "url": "https://www.thehindubusinessline.com/markets/stock-markets/indian-it-stocks-set-for-biggest-quarterly-outperformance-since-2000-will-accenture-results-sustain-rally/article71825509.ece",
       "cross_verified": true,
       "published_at": "2026-12-17T04:20:07.000000Z"
-    },
-    {
-      "title": "Share Buybacks Continue To Support The Bull Case For Farmers & Merchants Bancorp",
-      "title_ko": "자사주 매입이 파머스 앤 머천츠 뱅코프에 대한 강세 전망을 계속해서 뒷받침하고 있다",
-      "snippet": "The bull case for Farmers & Merchants Bancorp: Q3 EPS rose 8.3%, with a 1.20% deposit cost supporting a 4.24% net interest margin.",
-      "snippet_ko": "파머스 앤 머천츠 뱅코프(Farmers & Merchants Bancorp)에 대한 긍정적 전망: 3분기 주당순이익(EPS)이 8.3% 증가했으며, 1.20%의 예금 비용이 4.24%의 순이자마진을 뒷받침했다.",
-      "symbol": "",
-      "sentiment_score": 0.4159,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978485-share-buybacks-continue-to-support-bull-case-for-farmers-and-merchants-bancorp",
-      "cross_verified": true,
-      "published_at": "2026-12-17T04:16:59.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "VALUE: After Hours: Who Will Replace Warren Buffett? | The Value After Hours Christmas Special",
+      "title_ko": "VALUE: 애프터 아워스: 워런 버핏의 뒤를 이을 사람은 누구일까? | ‘더 밸류 애프터 아워스’ 크리스마스 특집",
+      "snippet": "Watch the episode on YouTube During their recent episode of VALUE: After Hours, Tobias Carlisle, Jake Taylor and Bill Brewster discussed: Why Overnight…",
+      "snippet_ko": "YouTube에서 해당 에피소드를 시청하세요. 최근 방송된 ‘VALUE: After Hours’ 에피소드에서 토비아스 칼라일, 제이크 테일러, 빌 브루스터는 다음과 같은 주제를 다뤘습니다. 왜 하룻밤 사이에…",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1349,
+      "source": "acquirersmultiple.com",
+      "url": "https://acquirersmultiple.com/2026/12/value-after-hours-who-will-replace-warren-buffett-the-value-after-hours-christmas-special/",
+      "cross_verified": true,
+      "published_at": "2026-12-27T20:02:05.000000Z"
+    },
+    {
+      "title": "This Death-Cross Setup Has Only Happened 4 Times Since 1950, Last In 1999; Here's The Levels To Watch On Monday",
+      "title_ko": "이 ‘데스 크로스’ 양상은 1950년 이후 단 4번만 발생했으며, 가장 최근에는 1999년에 나타났습니다. 월요일에 주목해야 할 가격대는 다음과 같습니다.",
+      "snippet": "The Santa Claus Rally put the S&P 500 back above its 200-day average. The week ahead decides whether it sticks. 2028 earnings decide what it's worth...",
+      "snippet_ko": "‘산타 클로스 랠리’ 덕분에 S&P 500 지수가 다시 200일 이동평균선을 상회했습니다. 이번 주에 이 추세가 지속될지 여부가 결정될 것입니다. 2028년 실적에 따라 주가가 얼마만큼의 가치를 지닐지가 결정될 것입니다...",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2771,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/death-cross-setup-has-only-happened-4-times-1950-last-1999-heres-levels-watch-monday",
+      "cross_verified": true,
+      "published_at": "2026-12-27T20:25:00.000000Z"
+    },
+    {
+      "title": "Netflix’s NFL Christmas Is Over. The Week 18 Finale Is Next, and the Deal Now Runs to 2029-30",
+      "title_ko": "넷플릭스의 NFL 크리스마스 특집이 끝났다. 이제 18주 차 최종전이 남아 있으며, 계약 기간은 2029-30 시즌까지 연장되었다.",
+      "snippet": "As explained in FinanceFeeds' Christmas Day analysis of Netflix's NFL broadcasting deal, The Wall Street Journal reported in 2024 that Netflix would pay",
+      "snippet_ko": "FinanceFeeds가 크리스마스에 발표한 넷플릭스의 NFL 중계권 계약 관련 분석에서 설명한 바와 같이, 《월스트리트저널》은 2024년 넷플릭스가",
+      "symbol": "NFLX",
+      "sentiment_score": 0.1439,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/netflixs-nfl-christmas-is-over-the-week-18-finale-is-next-and-the-deal-now-runs-to-2029-30/",
+      "cross_verified": true,
+      "published_at": "2026-12-27T20:24:59.000000Z"
+    },
     {
       "title": "AMD Stock $481: Even the Lowest Analyst Target Is Higher",
       "title_ko": "AMD 주가 481달러: 애널리스트들의 목표주가 중 가장 낮은 수치조차 이보다 높다",
@@ -2367,42 +2403,6 @@
       "url": "https://financefeeds.com/trump-accounts-claim-1000-free-spacex-shares-tuesday/",
       "cross_verified": true,
       "published_at": "2026-12-20T14:01:53.000000Z"
-    },
-    {
-      "title": "Tech Stocks Lead Weekend Rebound as Nvidia Regulatory Fears Ease",
-      "title_ko": "엔비디아에 대한 규제 우려가 완화되면서 기술주들이 주말 반등을 주도했다",
-      "snippet": "The financial markets are entering a short Christmas week with a focus on recovery after a volatile November. Nvidia (NVDA) remains the primary driver of",
-      "snippet_ko": "금융 시장은 변동성이 컸던 11월을 뒤로하고 회복세에 주목하는 가운데, 짧은 크리스마스 주간을 맞이하고 있다. 엔비디아(NVDA)는 여전히 주요 성장 동력으로 남아 있으며",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2817,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-stocks-lead-weekend-rebound-as-nvidia-regulatory-fears-ease/76543/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T16:38:21.000000Z"
-    },
-    {
-      "title": "Jensen Huang Net Worth Back at $123.5B as Nvidia Rebounds",
-      "title_ko": "엔비디아 주가 반등에 힘입어 젠슨 황의 순자산이 1,235억 달러로 회복",
-      "snippet": "Jensen Huang's net worth is back at $123.5 billion, up $15.3 billion since December 17, as Nvidia's board tells Congress why it reinstated him as CEO.",
-      "snippet_ko": "엔비디아 이사회가 의회에 젠슨 황을 CEO로 복임시킨 이유를 설명하는 가운데, 그의 순자산은 12월 17일 이후 153억 달러 증가해 다시 1,235억 달러를 기록했습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3426,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/jensen-huang-is-worth-123-5-billion-again-as-nvidias-board-explains-why-it-took-him-back/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T16:15:45.000000Z"
-    },
-    {
-      "title": "PORTFOLIO UPDATE: +319%",
-      "title_ko": "포트폴리오 업데이트: +319%",
-      "snippet": "Weekly portfolio review, last week’s five buys, watchlist updates.",
-      "snippet_ko": "주간 포트폴리오 검토, 지난주 매수한 5종목, 관심 종목 목록 업데이트.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.112,
-      "source": "austin.substack.com",
-      "url": "https://austin.substack.com/p/portfolio-update-319",
-      "cross_verified": true,
-      "published_at": "2026-12-20T13:21:06.000000Z"
     }
   ]
 }
