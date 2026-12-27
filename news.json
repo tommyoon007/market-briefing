@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-27T12:56:18.597855+00:00",
+  "updated_at": "2026-12-27T18:46:00.706289+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "How RBI's regulations and policies reshaped the banking landscape in 2026",
+      "title_ko": "2026년, 인도 중앙은행(RBI)의 규제와 정책이 은행업의 지형을 어떻게 재편했는가",
+      "snippet": "The RBI widened the scope of the Business Correspondent Banking and Transaction framework, which will help people at the bottom of the pyramid access a wider range of banking services",
+      "snippet_ko": "인도 중앙은행(RBI)은 ‘비즈니스 코레스폰던트 뱅킹 및 거래’ 체제의 적용 범위를 확대했으며, 이를 통해 피라미드 최하층에 속한 사람들이 더 다양한 은행 서비스를 이용할 수 있게 될 것입니다.",
+      "symbol": "",
+      "sentiment_score": -0.1985,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/finance/news/how-rbi-s-regulations-and-policies-reshaped-the-banking-landscape-in-2026-126122700752_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-27T17:02:07.000000Z"
+    },
+    {
+      "title": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+      "title_ko": "‘AI의 대부’는 이 업계가 2027년에 ‘체르노빌 사태’와 같은 위기를 맞을 수 있다고 말했다",
+      "snippet": "Geoffrey Hinton says humanity could soon face a large-scale crisis as AI models become smarter and more efficient.",
+      "snippet_ko": "제프리 힌턴은 AI 모델이 점점 더 똑똑해지고 효율적이 됨에 따라 인류가 조만간 대규모 위기에 직면할 수 있다고 말합니다.",
+      "symbol": "",
+      "sentiment_score": 0.6124,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-27T16:59:53.000000Z"
+    },
+    {
+      "title": "AST SpaceMobile: This Is Not A Golden Buying Opportunity",
+      "title_ko": "AST SpaceMobile: 지금은 황금 같은 매수 기회가 아닙니다",
+      "snippet": "The bear case on AST SpaceMobile: its 26x forward EV-to-revenue valuation sits alongside free cash flow expected to stay negative through 2030.",
+      "snippet_ko": "AST SpaceMobile에 대한 약세 전망: 이 회사의 미래 기업가치 대비 매출 비율(EV/매출)이 26배에 달하는 반면, 2030년까지 자유현금흐름이 마이너스 상태를 유지할 것으로 예상된다.",
+      "symbol": "",
+      "sentiment_score": 0.304,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980455-ast-spacemobile-this-is-not-a-golden-buying-opportunity",
+      "cross_verified": true,
+      "published_at": "2026-12-27T16:30:00.000000Z"
+    },
     {
       "title": "Gabelli Love Our Planet & People ETF Q3 2026 Commentary",
       "title_ko": "가벨리 ‘우리의 지구와 인류를 사랑합니다’ ETF 2026년 3분기 분석 보고서",
@@ -1165,45 +1201,21 @@
       "url": "https://seekingalpha.com/article/4978485-share-buybacks-continue-to-support-bull-case-for-farmers-and-merchants-bancorp",
       "cross_verified": true,
       "published_at": "2026-12-17T04:16:59.000000Z"
-    },
-    {
-      "title": "HEICO Corporation (HEI) Q4 2026 Earnings Call Transcript",
-      "title_ko": "HEICO Corporation (HEI) 2026년 4분기 실적 발표 전화 회의 기록",
-      "snippet": "HEICO Corporation (HEI) Q4 2026 Earnings Call December 16, 2026 9:00 AM ESTCompany ParticipantsVictor Mendelson - Co-CEO, Co-President & Co-ChairmanEric...",
-      "snippet_ko": "HEICO Corporation (HEI) 2026년 4분기 실적 발표 전화회의 2026년 12월 16일 오전 9:00 (미국 동부 표준시) 회사 참석자 빅터 멘델슨 - 공동 CEO, 공동 사장 및 공동 회장 에릭...",
-      "symbol": "",
-      "sentiment_score": 0.0766,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978357-heico-corporation-hei-q4-2026-earnings-call-transcript",
-      "cross_verified": true,
-      "published_at": "2026-12-16T21:49:55.000000Z"
-    },
-    {
-      "title": "Even After Restructuring, PBT Land and Minerals Is Still Not A Buy",
-      "title_ko": "구조조정 이후에도 PBT Land and Minerals는 여전히 매수할 만한 종목이 아니다",
-      "snippet": "PBT Land and Minerals' restructuring adds a cost-free 15% Waddell NRI, less favorable than the former 75% NPI at high oil prices.",
-      "snippet_ko": "PBT Land and Minerals의 구조조정을 통해 비용 부담 없이 Waddell의 순수익(NRI) 15%를 추가로 확보하게 되었으나, 이는 유가가 높았을 때의 기존 순이익(NPI) 75%에 비해 덜 유리한 조건이다.",
-      "symbol": "",
-      "sentiment_score": 0.2732,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4977684-even-after-restructuring-pbt-land-and-minerals-still-not-a-buy",
-      "cross_verified": true,
-      "published_at": "2026-12-16T14:15:00.000000Z"
-    },
-    {
-      "title": "These 10 materials stocks are the sector's best performers heading into year-end",
-      "title_ko": "연말을 앞두고 이 10개 소재주들이 해당 업종에서 가장 뛰어난 성과를 보이고 있다",
-      "snippet": "Materion leads 2026 materials stocks with a 59.33% year-to-date gain; Nucor follows at 47.69%, and Nucor and Reliance have Strong Buy Quant ratings.",
-      "snippet_ko": "마테리온(Materion)은 연초 대비 59.33%의 상승률을 기록하며 2026년 소재주 중 선두를 달리고 있으며, 누코어(Nucor)가 47.69%로 그 뒤를 잇고 있습니다. 또한 누코어와 릴라이언스(Reliance)는 퀀트 평가에서 ‘강력 매수(Strong Buy)’ 등급을 받았습니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4683328-these-10-materials-stocks-are-the-sectors-best-performers-heading-into-year-end",
-      "cross_verified": true,
-      "published_at": "2026-12-16T14:11:12.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "AMD Stock $481: Even the Lowest Analyst Target Is Higher",
+      "title_ko": "AMD 주가 481달러: 애널리스트들의 목표주가 중 가장 낮은 수치조차 이보다 높다",
+      "snippet": "AMD stock closed at $481.10, below the lowest of 54 analyst targets ($500) after the chip bill erased a third of its December rally. Week levels: bull $512.84, bear $463.",
+      "snippet_ko": "AMD 주가는 반도체 관련 법안으로 인해 12월 상승분의 3분의 1이 사라진 후, 481.10달러로 마감하며 54명의 애널리스트가 제시한 목표가 중 최저치(500달러)를 밑돌았다. 주간 목표가: 강세 512.84달러, 약세 463달러.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.022,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-481-sunday-lowest-analyst-target-above-price-bull-513-bear-463/",
+      "cross_verified": true,
+      "published_at": "2026-12-27T13:28:05.000000Z"
+    },
     {
       "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
       "title_ko": "앤트로픽 주가 157달러: 매출의 15%만으로 메타보다 더 높은 가치를 지님",
@@ -2391,18 +2403,6 @@
       "url": "https://austin.substack.com/p/portfolio-update-319",
       "cross_verified": true,
       "published_at": "2026-12-20T13:21:06.000000Z"
-    },
-    {
-      "title": "OpenAI Faces Harsher Lending Demands as Solvency Concerns Mount",
-      "title_ko": "지급 능력에 대한 우려가 커지면서 OpenAI, 더 엄격한 대출 조건에 직면",
-      "snippet": "Lenders are tightening the screws on OpenAI as the company faces a deepening financial squeeze and growing skepticism regarding its path to profitability.",
-      "snippet_ko": "오픈AI가 재정적 압박이 심화되고 수익성 달성 경로에 대한 회의론이 커지는 가운데, 대출 기관들이 오픈AI에 대한 압박을 강화하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4851,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/openai-faces-harsher-lending-demands-as-solvency-concerns-mount/76535/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T11:38:10.000000Z"
     }
   ]
 }
