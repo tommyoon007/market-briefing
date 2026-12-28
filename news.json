@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-27T23:37:22.705666+00:00",
+  "updated_at": "2026-12-28T05:44:16.412700+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "2026 Oil Markets: From Expectation To Intractable Conflict",
+      "title_ko": "2026년 석유 시장: 기대에서 해결하기 어려운 갈등으로",
+      "snippet": "When 2026 began, I expected subdued WTI oil prices in the high $50s to the mid-$60s until summer, followed by gradual strengthening. The war began in late Feb, and chaos has since prevailed.",
+      "snippet_ko": "2026년이 시작되었을 때, 저는 여름까지 WTI 유가가 50달러대 후반에서 60달러대 중반의 낮은 수준을 유지하다가 그 이후 점차 상승세를 보일 것으로 예상했습니다. 2월 말에 전쟁이 발발한 이후로는 혼란이 계속되고 있습니다.",
+      "symbol": "",
+      "sentiment_score": 0.4616,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980508-2026-oil-markets-from-expectation-to-intractable-conflict",
+      "cross_verified": true,
+      "published_at": "2026-12-28T04:30:00.000000Z"
+    },
+    {
+      "title": "TFS Financial: The Dividend Is Better Covered Than The Selloff Implies",
+      "title_ko": "TFS Financial: 배당금 지급 여력은 시장 매도세가 시사하는 것보다 더 탄탄하다",
+      "snippet": "TFS Financial pays its $1.27 annual dividend on only 53.3 million of 280.4 million shares, which costs about 67% of fiscal 2026 net income at the new rate.",
+      "snippet_ko": "TFS Financial은 2억 8,040만 주 중 5,330만 주에 대해서만 연간 1.27달러의 배당금을 지급하며, 새로운 배당률 기준으로 이는 2026 회계연도 순이익의 약 67%에 해당하는 금액이다.",
+      "symbol": "",
+      "sentiment_score": 0.2202,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980500-tfs-financial-the-dividend-is-better-covered-than-the-selloff-implies",
+      "cross_verified": true,
+      "published_at": "2026-12-28T04:29:15.000000Z"
+    },
+    {
+      "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected",
+      "title_ko": "액시스 은행, 사이버 보안 사고를 감지했으나 은행 서비스에는 차질이 없다고 밝혔다",
+      "snippet": "Axis Bank detects cyber incident; assures no impact on operations as India’s banks face rising cybersecurity threats to digital services.",
+      "snippet_ko": "인도의 은행들이 디지털 서비스에 대한 사이버 보안 위협이 증가하는 가운데, 액시스 은행이 사이버 사고를 탐지했으나 운영에는 아무런 영향이 없다고 밝혔다.",
+      "symbol": "",
+      "sentiment_score": -0.1779,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffected/article71863876.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-28T04:15:56.000000Z"
+    },
     {
       "title": "IVW: A Buy As Valuation Improves And AI Leadership Evolves",
       "title_ko": "IVW: 기업 가치 평가가 개선되고 AI 분야 리더십이 발전함에 따라 매수 추천",
@@ -1165,45 +1201,45 @@
       "url": "https://www.gurufocus.com/news/9262255/compass-pathways-cmps-jumps-14-on-plan-to-donate-comp360-to-va",
       "cross_verified": true,
       "published_at": "2026-12-17T17:56:59.000000Z"
-    },
-    {
-      "title": "Toro Issues First Fiscal 2027 Adjusted EPS Guidance on Wednesday",
-      "title_ko": "토로, 수요일 2027 회계연도 첫 조정 주당순이익(EPS) 전망치 발표",
-      "snippet": "The Toro Co (TTC) on Wednesday guided fiscal 2027 adjusted EPS to $4.90 to $5.20, the first guidance for that period. The company did not provide a prior…",
-      "snippet_ko": "토로(TTC)는 수요일 2027 회계연도 조정 주당순이익(EPS) 전망치를 4.90달러에서 5.20달러로 제시했으며, 이는 해당 기간에 대한 첫 번째 전망치다. 회사는 이전에…",
-      "symbol": "",
-      "sentiment_score": 0.3125,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261323/toro-issues-first-fiscal-2027-adjusted-eps-guidance-on-wednesday",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:30:12.000000Z"
-    },
-    {
-      "title": "Array Digital (AD) Holder Urges Strategic Review After $1.5B Verizon Spectrum Sale",
-      "title_ko": "Array Digital(AD) 지분 보유사, 버라이즌에 15억 달러 규모 주파수 매각 후 전략적 재검토 촉구",
-      "snippet": "A major shareholder of Array Digital Infrastructure Inc. (AD) pressed the board to pursue a long-term strategy for public shareholders aft",
-      "snippet_ko": "Array Digital Infrastructure Inc. (AD)의 한 대주주는 이사회에 일반 주주들을 위한 장기 전략을 추진할 것을 촉구했다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9261318/array-digital-ad-holder-urges-strategic-review-after-15b-verizon-spectrum-sale",
-      "cross_verified": true,
-      "published_at": "2026-12-17T11:25:28.000000Z"
-    },
-    {
-      "title": "Indian IT stocks outperform Asian peers by widest margin since 2000; Accenture results in focus",
-      "title_ko": "인도 IT주, 2000년 이후 가장 큰 격차로 아시아 동종 업종주보다 우수한 실적 기록…액센츄어 실적에 이목 집중",
-      "snippet": "Indian IT stocks surge for biggest quarterly outperformance since 2000; Accenture results could signpost demand and rally sustainability.",
-      "snippet_ko": "인도 IT주, 2000년 이후 최대 분기별 초과수익률 기록하며 급등… 액센츄어의 실적은 수요 동향과 상승세의 지속 가능성을 가늠해 줄 수 있다.",
-      "symbol": "",
-      "sentiment_score": 0.1981,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/indian-it-stocks-set-for-biggest-quarterly-outperformance-since-2000-will-accenture-results-sustain-rally/article71825509.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-17T04:20:07.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "France's Mistral AI says it was hit by 'security incident' in November",
+      "title_ko": "프랑스의 미스트랄 AI는 지난 11월 ‘보안 사고’를 겪었다고 밝혔다",
+      "snippet": "France is seeking to bolster its capacity to defend against digital intrusion at a time of heightened geopolitical risk and as AI raises the number of cyber threats",
+      "snippet_ko": "지정학적 위험이 고조되고 인공지능(AI)으로 인해 사이버 위협이 증가하는 가운데, 프랑스는 디지털 침입에 대비한 방어 역량을 강화하고자 하고 있다.",
+      "symbol": "META",
+      "sentiment_score": 0.148,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-28T03:10:31.000000Z"
+    },
+    {
+      "title": "SA Asks: What's the best-positioned AI developer stock right now?",
+      "title_ko": "SA가 묻습니다: 현재 가장 유망한 AI 개발사 주식은 무엇일까요?",
+      "snippet": "What's the best-positioned AI developer stock right now for investors? Seeking Alpha investors offer their picks. Read more here.",
+      "snippet_ko": "현재 투자자들에게 가장 유망한 AI 개발사 주식은 무엇일까요? Seeking Alpha의 투자자들이 추천하는 종목을 소개합니다. 자세한 내용은 여기에서 확인하세요.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.6369,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now",
+      "cross_verified": true,
+      "published_at": "2026-12-27T22:42:31.000000Z"
+    },
+    {
+      "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
+      "title_ko": "인도은행에서 NHG 헬스까지: 최근 발생한 사이버 공격 및 서비스 중단 사태 추적",
+      "snippet": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
+      "snippet_ko": "일부 경우, 기업들은 무료로 이용할 수 있는 강력한 AI 도구를 무기로 삼은 해커들의 새로운 유형의 공격을 막아내야 했다.",
+      "symbol": "V",
+      "sentiment_score": -0.2204,
+      "source": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+      "cross_verified": true,
+      "published_at": "2026-12-28T03:06:35.000000Z"
+    },
     {
       "title": "VALUE: After Hours: Who Will Replace Warren Buffett? | The Value After Hours Christmas Special",
       "title_ko": "VALUE: 애프터 아워스: 워런 버핏의 뒤를 이을 사람은 누구일까? | ‘더 밸류 애프터 아워스’ 크리스마스 특집",
@@ -2367,42 +2403,6 @@
       "url": "https://acquirersmultiple.com/2026/12/value-and-volatility-the-housing-market-is-flashing-recession-signals-we-havent-seen-since/",
       "cross_verified": true,
       "published_at": "2026-12-20T20:31:59.000000Z"
-    },
-    {
-      "title": "Double Bottom, Death Cross, And A 7,381 Line That Decides Everything",
-      "title_ko": "더블 바텀, 데스 크로스, 그리고 모든 것을 결정짓는 7,381선",
-      "snippet": "...the market correction is pricing a slowdown, not a recession...",
-      "snippet_ko": "...현재 시장의 조정 국면은 경기 침체가 아닌 성장 둔화를 반영하고 있다...",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1063,
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/markets/double-bottom-death-cross-and-7381-line-decides-everything",
-      "cross_verified": true,
-      "published_at": "2026-12-20T20:35:00.000000Z"
-    },
-    {
-      "title": "(GOOGL) Alphabet Pays Only $362M in EU Taxes Outside Ireland",
-      "title_ko": "(GOOGL) 알파벳, 아일랜드 이외 지역에서 EU 세금으로 3억 6,200만 달러만 납부",
-      "snippet": "Reporting showed that Alphabet Inc. (GOOGL) paid just $362 million in income taxes across the European Union outside Ireland in 2025…",
-      "snippet_ko": "보도에 따르면, 알파벳(Alphabet Inc., GOOGL)은 2025년 아일랜드를 제외한 유럽연합 전역에서 단 3억 6,200만 달러의 소득세를 납부한 것으로 나타났다…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.1313,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9265347/googl-alphabet-pays-only-362m-in-eu-taxes-outside-ireland",
-      "cross_verified": true,
-      "published_at": "2026-12-20T15:10:40.000000Z"
-    },
-    {
-      "title": "Trump Accounts: How to Claim $1,000 + Free SpaceX Shares",
-      "title_ko": "트럼프 계정: 1,000달러와 무료 스페이스X 주식을 받는 방법",
-      "snippet": "Most Trump Accounts are still unclaimed. How to claim your child's $1,000, the SpaceX shares Musk says go out Tuesday, and what $1,000 became in 18 years.",
-      "snippet_ko": "대부분의 트럼프 계정은 아직 수령되지 않은 상태입니다. 자녀의 1,000달러를 수령하는 방법, 머스크가 화요일에 지급될 것이라고 밝힌 스페이스X 주식, 그리고 1,000달러가 18년 만에 얼마나 불어났는지 알아보세요.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6249,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/trump-accounts-claim-1000-free-spacex-shares-tuesday/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T14:01:53.000000Z"
     }
   ]
 }
