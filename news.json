@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-29T17:49:23.249101+00:00",
+  "updated_at": "2026-12-29T23:19:50.559656+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Illinois Tool Works Inc. (ITW) Dividend Stock Analysis",
+      "title_ko": "일리노이 툴 웍스(ITW) 배당주 분석",
+      "snippet": "",
+      "snippet_ko": "",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "dividend-growth-stocks.com",
+      "url": "http://www.blogger.com/feeds/7224408473039318372/posts/default/583250863768935103",
+      "cross_verified": true,
+      "published_at": "2026-12-29T21:45:29.000000Z"
+    },
+    {
+      "title": "[DowJonesToday]Dow Jones Slips Slightly Amid Year-End Rebalancing and Housing Data",
+      "title_ko": "[DowJonesToday] 연말 포트폴리오 재조정과 주택 관련 지표 발표 속에 다우존스 지수 소폭 하락",
+      "snippet": "The Dow Jones Industrial Average (^DJI) was down 25.98 (-0.0515%) points today, closing at 50,455.94. Market activity on this Tuesday, December 29th, 2026,",
+      "snippet_ko": "다우존스 산업평균지수(^DJI)는 오늘 25.98포인트(-0.0515%) 하락하여 50,455.94로 장을 마감했습니다. 2026년 12월 29일 화요일의 시장 동향은,",
+      "symbol": "",
+      "sentiment_score": 0.6111,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-slips-slightly-amid-year-end-rebalancing-and-housing-data/76961/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T21:09:11.000000Z"
+    },
     {
       "title": "Johnson & Johnson says it is moving forward with $5.5B talc settlement",
       "title_ko": "존슨앤드존슨은 55억 달러 규모의 활석 관련 합의안을 추진 중이라고 밝혔다",
@@ -1177,33 +1201,57 @@
       "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/",
       "cross_verified": true,
       "published_at": "2026-12-18T22:32:45.000000Z"
-    },
-    {
-      "title": "Oshkosh: 'Buy' This Bargain Before The Earnings Recovery",
-      "title_ko": "오시코시: 실적 회복 전에 이 ‘저가 매물’을 매수하라",
-      "snippet": "Oshkosh stock is a \"Buy\" for patient investors: Manufacturing constraints, not weakening demand, are depressing near-term earnings.",
-      "snippet_ko": "오슈코시 주식은 인내심 있는 투자자들에게 ‘매수’ 추천입니다. 단기 실적 부진은 수요 약세가 아닌 생산 제약 때문인 것으로 보입니다.",
-      "symbol": "",
-      "sentiment_score": 0.3272,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979019-oshkosh-buy-this-bargain-before-the-earnings-recovery",
-      "cross_verified": true,
-      "published_at": "2026-12-18T17:30:00.000000Z"
-    },
-    {
-      "title": "Mission Produce: Q4 Beat Cannot Hide Weak Cash Flow And 2027 Headwinds (Downgrade)",
-      "title_ko": "미션 프로듀스: 4분기 실적 호조도 취약한 현금 흐름과 2027년의 역풍을 가릴 수 없다 (등급 하향)",
-      "snippet": "The bear case on Mission Produce, Inc.: $16.5 million in full-year free cash flow and 2027 farm, harvest and cost headwinds threaten its valuation.",
-      "snippet_ko": "미션 프로듀스(Mission Produce, Inc.)에 대한 약세 전망: 연간 자유 현금 흐름이 1,650만 달러에 그칠 전망이며, 2027년 농장 운영, 수확 및 비용 측면에서 예상되는 역풍이 기업 가치 평가를 위협하고 있다.",
-      "symbol": "",
-      "sentiment_score": -0.0735,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979039-mission-produce-q4-beat-cannot-hide-weak-cash-flow-and-2027-headwinds-downgrade",
-      "cross_verified": true,
-      "published_at": "2026-12-18T17:22:40.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Google AI Breach and Trade Tensions Weigh on Global Markets",
+      "title_ko": "구글 AI 보안 침해 사건과 무역 긴장이 세계 시장에 부담으로 작용하고 있다",
+      "snippet": "Alphabet (GOOGL) confirmed on Tuesday that a hacker breached its Cloud-testing environment on December 24 and 25, exfiltrating proprietary source code for its",
+      "snippet_ko": "알파벳(GOOGL)은 화요일, 해커가 지난 12월 24일과 25일 자사의 클라우드 테스트 환경을 침입해 자사의 독점 소스 코드를 유출했다고 확인했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.0671,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/google-ai-breach-and-trade-tensions-weigh-on-global-markets/76956/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T19:08:13.000000Z"
+    },
+    {
+      "title": "Tech and Growth Stocks Retreat as Energy Gains in Tuesday Afternoon Trading",
+      "title_ko": "화요일 오후 거래에서 에너지주가 상승세를 보인 가운데, 기술주와 성장주가 하락세를 보였다",
+      "snippet": "U.S. equity markets are experiencing a broad-based retreat during Tuesday afternoon trading as investors recalibrate their portfolios heading into the final",
+      "snippet_ko": "화요일 오후 거래에서 미국 주식 시장은 투자자들이 연말을 앞두고 포트폴리오를 재조정함에 따라 전반적으로 하락세를 보이고 있다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.2979,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-growth-stocks-retreat-as-energy-gains-in-tuesday-afternoon-trading/76955/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T19:07:15.000000Z"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "title_ko": "구글은 해커가 데이터 유출 사고를 통해 제미니 AI 모델 두 가지의 소스 코드를 훔쳐갔다고 밝혔다",
+      "snippet": "ALPHABET-GEMINI-AI:Google says hacker stole code of two Gemini AI models in data breach",
+      "snippet_ko": "ALPHABET-GEMINI-AI: 구글, 해커가 데이터 유출 사고로 제미니 AI 모델 2개의 코드를 훔쳐갔다고 밝혀",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.358,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+      "cross_verified": true,
+      "published_at": "2026-12-29T18:54:05.000000Z"
+    },
+    {
+      "title": "Markets Steady as 2026 Winds Down: Dow Edges Higher While Tech Takes a Breather",
+      "title_ko": "2026년이 막바지에 접어들며 시장 안정세: 다우 지수는 소폭 상승한 반면, 기술주 시장은 잠시 숨 고르기",
+      "snippet": "U.S. equity markets remained largely stable on Tuesday, December 29th, 2026, as investors navigated the final trading days of the year. In a session",
+      "snippet_ko": "2026년 12월 29일 화요일, 투자자들이 올해 마지막 거래일을 보내는 가운데 미국 주식 시장은 대체로 안정세를 유지했다. 이날 장중",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4942,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-steady-as-2026-winds-down-dow-edges-higher-while-tech-takes-a-breather/76960/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T21:07:17.000000Z"
+    },
     {
       "title": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential",
       "title_ko": "크리스마스 기간 중 구글 해킹 사건: 공격자가 직원의 인증 정보를 이용해 ‘제미니 4’ 소스 코드를 탈취해 달아났다",
@@ -2355,54 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/info-tech/apple-debuts-699-water-resistant-ipad-mini-with-oled-screen/article71628078.ece",
       "cross_verified": true,
       "published_at": "2026-12-22T13:56:31.000000Z"
-    },
-    {
-      "title": "Dow Jones 49,800: Futures Hold Up as Chip Bill Hits Nasdaq",
-      "title_ko": "다우존스 49,800: 반도체 법안 소식에 나스닥이 흔들리는 가운데 선물 시장은 견조한 흐름 유지",
-      "snippet": "Dow Jones closed at 49,799.83 on Monday, a fourth straight gain. Futures are up 0.2% as the chip export bill drops Nasdaq futures 1%. Bull 50,735, bear 47,714 before PCE.",
-      "snippet_ko": "다우존스 지수는 월요일 49,799.83으로 마감하며 4일 연속 상승세를 이어갔다. 반도체 수출 관련 법안 소식에 나스닥 선물은 1% 하락한 가운데, 선물 시장은 0.2% 상승했다. PCE 지표 발표를 앞두고 강세론자들은 50,735, 약세론자들은 47,714를 예상하고 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3549,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/dow-jones-49800-tuesday-futures-hold-up-as-chip-bill-hits-nasdaq-before-pce-bull-50735-bear-47714/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T13:46:24.000000Z"
-    },
-    {
-      "title": "Wall Street Breakfast Podcast: Congress Passes Tougher Chip Export Rules",
-      "title_ko": "월스트리트 브렉퍼스트 팟캐스트: 의회, 반도체 수출 규제 강화안 통과",
-      "snippet": "Listen below or on the go on Apple Podcasts and Spotify! Congress passes tougher chip export controls without a single vote in opposition.",
-      "snippet_ko": "아래에서 듣거나, 이동 중에는 Apple Podcasts와 Spotify에서 들어보세요! 의회가 반대 표 한 표도 없이 더 엄격한 반도체 수출 통제안을 통과시켰습니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.1615,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979670-wall-street-breakfast-podcast-congress-passes-tougher-chip-export-rules",
-      "cross_verified": true,
-      "published_at": "2026-12-22T13:40:00.000000Z"
-    },
-    {
-      "title": "Nasdaq Futures Tumble as Geopolitical Tensions and Fiscal Concerns Weigh on Global Markets",
-      "title_ko": "지정학적 긴장과 재정적 우려가 세계 시장에 부담을 주면서 나스닥 선물 가격이 급락했다",
-      "snippet": "Nasdaq 100 (NDX) futures extended their morning decline on Tuesday, dropping 1.5% as market participants reacted to a series of negative catalysts. Sentiment",
-      "snippet_ko": "나스닥 100(NDX) 선물은 화요일 오전 하락세를 이어가며, 시장 참여자들이 일련의 부정적 요인에 반응함에 따라 1.5% 하락했다. 시장 심리",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6808,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/nasdaq-futures-tumble-as-geopolitical-tensions-and-fiscal-concerns-weigh-on-global-markets/76640/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T14:08:18.000000Z"
-    },
-    {
-      "title": "Tech Sector Faces Headwinds as Nvidia and Micron Lead Premarket Declines",
-      "title_ko": "엔비디아와 마이크론이 장전 하락세를 주도하며 기술주가 역풍에 직면했다",
-      "snippet": "On Tuesday, December 22nd, 2026, the U.S. stock market is navigating a cautious premarket session as investors weigh significant pullbacks in the",
-      "snippet_ko": "2026년 12월 22일 화요일, 미국 증시는 투자자들이 [ ]의 상당한 하락세를 주시하는 가운데 신중한 분위기 속에서 장전 거래를 이어가고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0713,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-faces-headwinds-as-nvidia-and-micron-lead-premarket-declines/76639/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T14:07:13.000000Z"
     }
   ]
 }
