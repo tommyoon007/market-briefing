@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-29T09:19:35.038766+00:00",
+  "updated_at": "2026-12-29T17:49:23.249101+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Johnson & Johnson says it is moving forward with $5.5B talc settlement",
+      "title_ko": "존슨앤드존슨은 55억 달러 규모의 활석 관련 합의안을 추진 중이라고 밝혔다",
+      "snippet": "Johnson & Johnson says nearly all plaintiffs have agreed to its $5.5B talc settlement, with the first $3B payment set for Q1 2027.",
+      "snippet_ko": "존슨앤드존슨은 거의 모든 원고들이 55억 달러 규모의 활석 관련 합의안에 동의했으며, 첫 번째 지급액인 30억 달러는 2027년 1분기에 지급될 예정이라고 밝혔다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4687288-johnson-johnson-says-moving-forward-with-55b-talc-settlement",
+      "cross_verified": true,
+      "published_at": "2026-12-29T16:51:44.000000Z"
+    },
+    {
+      "title": "AMD: A Broader AI Opportunity Makes The Pullback Attractive",
+      "title_ko": "AMD: 확대되는 AI 시장 기회로 인해 주가 조정 국면이 매수 기회로 부상",
+      "snippet": "The bull case for AMD: Q3 revenue rose 44.7% with 97% data center growth, and Helios deployments and EPYC adoption could support momentum through FY27.",
+      "snippet_ko": "AMD에 대한 낙관적 전망: 3분기 매출이 44.7% 증가했으며, 데이터 센터 부문은 97% 성장세를 기록했고, 헬리오스(Helios) 도입과 EPYC 채택이 2027 회계연도까지 이러한 성장세를 뒷받침할 것으로 보인다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980889-amd-a-broader-ai-opportunity-makes-the-pullback-attractive",
+      "cross_verified": true,
+      "published_at": "2026-12-29T16:35:16.000000Z"
+    },
     {
       "title": "JFR: Balanced Risks Heading Into A Murky 2027",
       "title_ko": "JFR: 불확실한 2027년을 앞두고 균형 잡힌 위험 관리",
@@ -1177,33 +1201,81 @@
       "url": "https://seekingalpha.com/article/4979039-mission-produce-q4-beat-cannot-hide-weak-cash-flow-and-2027-headwinds-downgrade",
       "cross_verified": true,
       "published_at": "2026-12-18T17:22:40.000000Z"
-    },
-    {
-      "title": "[DowJonesToday]Dow Jones Surges Toward 50,000 Milestone Following Cooling Inflation Data",
-      "title_ko": "[DowJonesToday] 인플레이션 지표가 완화되자 다우존스 지수가 5만 포인트라는 이정표를 향해 급등",
-      "snippet": "The Dow Jones Industrial Average (^DJI) was up 821.33 (1.68%) points today, surging toward the historic 50,000 milestone as investor optimism reached a fever",
-      "snippet_ko": "다우존스 산업평균지수(^DJI)는 오늘 821.33포인트(1.68%) 상승하며, 투자자들의 낙관론이 최고조에 달함에 따라 역사적인 5만 포인트라는 이정표를 향해 급등했다.",
-      "symbol": "",
-      "sentiment_score": 0.6748,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/dowjonestodaydow-jones-surges-toward-50000-milestone-following-cooling-inflation-data/76478/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T17:09:25.000000Z"
-    },
-    {
-      "title": "SCCO Upgraded to Neutral by JPMorgan; Target $151",
-      "title_ko": "JPMorgan, SCCO의 투자 등급을 ‘중립’으로 상향 조정… 목표주가 151달러",
-      "snippet": "JPMorgan raised its rating on Southern Copper (NYSE: SCCO) to Neutral from Underweight and trimmed its price target to $151 from $154.…",
-      "snippet_ko": "JPMorgan은 Southern Copper(NYSE: SCCO)에 대한 투자의견을 ‘Underweight’에서 ‘Neutral’로 상향 조정하고, 목표 주가를 154달러에서 151달러로 하향 조정했다.…",
-      "symbol": "",
-      "sentiment_score": 0.1317,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9263890/scco-upgraded-to-neutral-by-jpmorgan-target-151",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:27:34.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Google Hacked Over Christmas: Attacker Walks Off With Gemini 4 Code Using An Employee Credential",
+      "title_ko": "크리스마스 기간 중 구글 해킹 사건: 공격자가 직원의 인증 정보를 이용해 ‘제미니 4’ 소스 코드를 탈취해 달아났다",
+      "snippet": "By Google's own scores, its Gemini 4 Carbon beat every rival at finding security holes. Over Christmas, someone found a hole at Google and left with Carbon's code.",
+      "snippet_ko": "구글 자체 평가에 따르면, 자사의 ‘제미니 4 카본(Gemini 4 Carbon)’은 보안 취약점 발견 능력에서 모든 경쟁사를 제쳤다. 크리스마스 기간 동안 누군가가 구글의 보안 취약점을 발견하고 카본의 소스 코드를 훔쳐 달아났다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3863,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/technology/google-hacked-over-christmas-attacker-walks-gemini-4-code-using-employee-credential",
+      "cross_verified": true,
+      "published_at": "2026-12-29T15:10:07.000000Z"
+    },
+    {
+      "title": "Nasdaq Today: Flat as Chip Stocks Slip 0.9% Again",
+      "title_ko": "오늘 나스닥: 반도체주 0.9% 추가 하락 속 보합세",
+      "snippet": "The Nasdaq was flat at 25,072 at 10 a.m. ET on Tuesday as chip stocks fell 0.9% again ahead of the 1 January export law, while software stocks rose.",
+      "snippet_ko": "화요일 오전 10시(미국 동부 시간) 현재 나스닥 지수는 25,072를 기록하며 보합세를 보였는데, 1월 1일 발효 예정인 수출법 시행을 앞두고 반도체주가 다시 0.9% 하락한 반면, 소프트웨어주는 상승세를 보였다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.1356,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-today-chip-stocks-slip-again/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T15:02:12.000000Z"
+    },
+    {
+      "title": "Trump Announces New Year’s Ceasefire; Google Discloses Gemini Code Theft",
+      "title_ko": "트럼프, 새해 휴전 선언… 구글, ‘제미니’ 코드 도용 사실 공개",
+      "snippet": "President Donald Trump announced on Tuesday that Russia and Ukraine have agreed to a New Year’s ceasefire scheduled to begin at 12:01 a.m. Moscow time on",
+      "snippet_ko": "도널드 트럼프 대통령은 화요일, 러시아와 우크라이나가 모스크바 시간으로 [날짜] 오전 12시 1분에 시작될 예정인 새해 휴전에 합의했다고 발표했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.3841,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-announces-new-years-ceasefire-google-discloses-gemini-code-theft/76943/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T14:38:18.000000Z"
+    },
+    {
+      "title": "Energy Stocks Surge as Broader Markets Retreat Amid Tech Weakness",
+      "title_ko": "기술주 부진 속에 전반적인 시장이 주춤하는 가운데 에너지주 급등",
+      "snippet": "Midday trading on Tuesday, December 29th, 2026, reveals a cautious atmosphere on Wall Street as major indexes struggle to maintain upward momentum. Investors",
+      "snippet_ko": "2026년 12월 29일 화요일 정오 장에서는 주요 지수들이 상승세를 유지하는 데 어려움을 겪으면서 월가에는 신중한 분위기가 감돌고 있다. 투자자들은",
+      "symbol": "NVDA",
+      "sentiment_score": 0.3019,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/energy-stocks-surge-as-broader-markets-retreat-amid-tech-weakness/76950/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T17:07:16.000000Z"
+    },
+    {
+      "title": "Nvidia: 4 Big Risks Looming Over 2027 (Rating Upgrade)",
+      "title_ko": "엔비디아: 2027년을 둘러싼 4가지 주요 위험 요인 (투자의견 상향)",
+      "snippet": "The bear case on Nvidia Corporation: AI spending reversal could hit earnings; its $118 billion maximum gross guarantee exposure adds counterparty risk.",
+      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 비관적 전망: AI 관련 지출 감소가 실적에 타격을 줄 수 있으며, 최대 1180억 달러에 달하는 총 보증 노출액은 거래 상대방 리스크를 가중시킨다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.1861,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980878-nvidia-4-big-risks-looming-over-2027-rating-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-29T16:07:00.000000Z"
+    },
+    {
+      "title": "Bybit's Han Tan: Fed, Congress and AI Risks for Early 2027",
+      "title_ko": "바이빗의 한 탄: 2027년 초 연준, 의회 및 AI 관련 리스크",
+      "snippet": "Bybit Chief Market Analyst Han Tan says more Fed rate hikes and tighter AI rules may dampen risk-taking in early 2027, and recaps 2026's five biggest events.",
+      "snippet_ko": "바이빗(Bybit)의 수석 시장 분석가 한 탄(Han Tan)은 연방준비제도(Fed)의 추가 금리 인상과 AI 규제 강화가 2027년 초 투자자들의 위험 감수 성향을 위축시킬 수 있다고 말하며, 2026년의 5대 주요 사건을 되짚어 보았다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.323,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/bybit-han-tan-2027-market-risks-fed-congress-ai/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T15:14:40.000000Z"
+    },
     {
       "title": "Apple Is Winning The Smartphone War, But At What Price?",
       "title_ko": "애플은 스마트폰 전쟁에서 승리하고 있지만, 그 대가는 무엇일까?",
@@ -2331,78 +2403,6 @@
       "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-faces-headwinds-as-nvidia-and-micron-lead-premarket-declines/76639/",
       "cross_verified": true,
       "published_at": "2026-12-22T14:07:13.000000Z"
-    },
-    {
-      "title": "Anthropic Stock $148.50: Day Two After a 4% Nasdaq-100 Drop",
-      "title_ko": "앤트로픽 주가 148.50달러: 나스닥 100 지수 4% 하락 이후 이틀째",
-      "snippet": "Anthropic stock fell 4.24% to $148.50 on its Nasdaq-100 debut after a $136.66 low, and is lower premarket as the chip bill hits AI stocks. Bull $175, bear $137.",
-      "snippet_ko": "앤트로픽(Anthropic) 주가는 나스닥-100 지수에 편입된 첫 거래일, 장중 최저가인 136.66달러를 기록한 뒤 4.24% 하락한 148.50달러로 마감했으며, 반도체 관련 법안이 AI 관련주들에 타격을 주면서 장전 거래에서도 하락세를 보이고 있다. 강세 전망 175달러, 약세 전망 137달러.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.3965,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/anthropic-ant-stock-148-tuesday-day-two-after-4-percent-nasdaq-100-debut-drop-bull-175-bear-137/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T13:47:09.000000Z"
-    },
-    {
-      "title": "GOOGL, MSFT: Italy Probes Google, Microsoft Subscriptions",
-      "title_ko": "GOOGL, MSFT: 이탈리아, 구글·마이크로소프트 구독 서비스 조사 중",
-      "snippet": "Italy's competition regulator opened investigations into Alphabet Inc. (GOOGL) and Microsoft (MSFT) over unilateral changes to their…",
-      "snippet_ko": "이탈리아 경쟁 당국은 알파벳(Alphabet Inc., GOOGL)과 마이크로소프트(Microsoft, MSFT)가 자사 서비스에 대해 일방적으로 변경한 사항과 관련해 조사에 착수했다…",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3071,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9266833/googl-msft-italy-probes-google-microsoft-subscriptions",
-      "cross_verified": true,
-      "published_at": "2026-12-22T03:10:59.000000Z"
-    },
-    {
-      "title": "ANT Shares Swing After Nasdaq-100 Inclusion, Close Down 4.2%",
-      "title_ko": "ANT, 나스닥 100 지수 편입 소식에 주가 등락… 4.2% 하락 마감",
-      "snippet": "Anthropic (ANT) joined the Nasdaq-100 Index, a move that requires index-tracking funds such as Invesco QQQ (QQQ) to buy its shares. The…",
-      "snippet_ko": "앤트로픽(ANT)이 나스닥-100 지수에 편입되면서, 인베스코 QQQ(QQQ)와 같은 지수 추종 펀드들은 해당 주식을 매수해야 하는 상황이 되었습니다. 이…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5423,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9266798/ant-shares-swing-after-nasdaq100-inclusion-close-down-42",
-      "cross_verified": true,
-      "published_at": "2026-12-22T01:00:48.000000Z"
-    },
-    {
-      "title": "Fox (FOXA)'s True Worth: A Complete Analysis of Its Market Value",
-      "title_ko": "폭스(FOXA)의 진정한 가치: 시가총액에 대한 종합 분석",
-      "snippet": "Fox Corp (FOXA) has recently captured the attention of value investors with a notable daily gain of 4.88% and a 3-month gain of 10.62%. With an Earnings…",
-      "snippet_ko": "폭스 코퍼레이션(FOXA)은 최근 일일 상승률 4.88%, 3개월 상승률 10.62%라는 눈에 띄는 성과를 기록하며 가치 투자자들의 관심을 끌고 있습니다. 실적은…",
-      "symbol": "DIS",
-      "sentiment_score": 0.7645,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9266463/fox-foxas-true-worth-a-complete-analysis-of-its-market-value",
-      "cross_verified": true,
-      "published_at": "2026-12-21T22:33:37.000000Z"
-    },
-    {
-      "title": "RBC names next Apac head of global markets",
-      "title_ko": "RBC, 차기 아시아·태평양 지역 글로벌 마켓 총괄 책임자 임명",
-      "snippet": "Long-standing Natixis banker Ashish Jain is replacing RBC's Rod Ireland, who is retiring in March.",
-      "snippet_ko": "나티시스(Natixis)에서 오랫동안 근무해 온 애시시 제인(Ashish Jain)이 오는 3월 은퇴하는 RBC의 로드 아일랜드(Rod Ireland)의 후임으로 부임한다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.1531,
-      "source": "financeasia.com",
-      "url": "https://www.financeasia.com/article/rbc-names-next-apac-head-of-global-markets/508915",
-      "cross_verified": true,
-      "published_at": "2026-12-22T01:44:00.000000Z"
-    },
-    {
-      "title": "Beyond The Perpetuity Trap",
-      "title_ko": "‘영속성의 덫’을 넘어",
-      "snippet": "Why DCF models fail for price targets and how forward earnings multiples offer a better lens. Read the full analysis now.",
-      "snippet_ko": "DCF 모델이 목표 주가 산정에서 왜 실패하는지, 그리고 미래 이익 배수가 더 나은 분석 기준을 제공하는 이유. 지금 전체 분석 내용을 읽어보세요.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.4803,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979548-beyond-the-perpetuity-trap",
-      "cross_verified": true,
-      "published_at": "2026-12-22T00:10:00.000000Z"
     }
   ]
 }
