@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-29T01:40:08.541819+00:00",
+  "updated_at": "2026-12-29T09:19:35.038766+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "JFR: Balanced Risks Heading Into A Murky 2027",
+      "title_ko": "JFR: 불확실한 2027년을 앞두고 균형 잡힌 위험 관리",
+      "snippet": "JFR's roughly 12% NAV discount offsets a murky 2027 credit outlook; only about 10% of its 13% distribution is cash-flow supported.",
+      "snippet_ko": "JFR의 순자산가치(NAV) 대비 약 12% 할인된 가격은 불투명한 2027년 신용 전망을 상쇄해 주지만, 13%에 달하는 배당금 중 현금 흐름으로 뒷받침되는 비중은 약 10%에 불과하다.",
+      "symbol": "",
+      "sentiment_score": 0.5574,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980753-jfr-balanced-risks-heading-into-a-murky-2027",
+      "cross_verified": true,
+      "published_at": "2026-12-29T08:27:25.000000Z"
+    },
+    {
+      "title": "VanEck Vectors Preferred Securities Ex Financials ETF declares monthly distribution of $0.0837",
+      "title_ko": "VanEck Vectors Preferred Securities Ex Financials ETF가 월 0.0837달러의 배당금을 지급한다고 발표했습니다.",
+      "snippet": "PFXF declares a $0.0837 distribution payable Dec. 31; its 30-day SEC yield is 6.42% as of Dec.",
+      "snippet_ko": "PFXF는 12월 31일에 지급될 0.0837달러의 배당금을 공시했으며, 12월 기준 30일 SEC 수익률은 6.42%입니다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4687099-vaneck-vectors-preferred-securities-ex-financials-etf-declares-monthly-distribution-of-00837",
+      "cross_verified": true,
+      "published_at": "2026-12-29T08:17:42.000000Z"
+    },
     {
       "title": "Prezzo oro sotto 3600 dollari dopo strike USA su Cuba",
       "title_ko": "미국의 쿠바 공습 이후 금값, 3600달러 아래로 하락",
@@ -1177,33 +1201,57 @@
       "url": "https://www.gurufocus.com/news/9263890/scco-upgraded-to-neutral-by-jpmorgan-target-151",
       "cross_verified": true,
       "published_at": "2026-12-18T11:27:34.000000Z"
-    },
-    {
-      "title": "ENSG Declares 6.75-Cent Quarterly Dividend",
-      "title_ko": "ENSG, 분기 배당금 6.75센트 발표",
-      "snippet": "The Ensign Group Inc (ENSG) approved a quarterly cash dividend of 6.75 cents per common share. At a price of $194.11, GuruFocus data…",
-      "snippet_ko": "엔사인 그룹(ENSG)은 보통주 1주당 6.75센트의 분기 현금 배당금을 승인했습니다. 주가 194.11달러를 기준으로, GuruFocus 데이터에 따르면…",
-      "symbol": "",
-      "sentiment_score": 0.8555,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9263889/ensg-declares-675cent-quarterly-dividend",
-      "cross_verified": true,
-      "published_at": "2026-12-18T11:27:10.000000Z"
-    },
-    {
-      "title": "SCHG: Irrational AI Sell-Off Creates Unique Opportunity",
-      "title_ko": "SCHG: 비이성적인 AI 매도 물결이 독특한 투자 기회를 창출하다",
-      "snippet": "Schwab U.S. Large-Cap Growth ETF is an accumulation opportunity after falling 15% from its latest one-year high.",
-      "snippet_ko": "슈왑 미국 대형주 성장형 ETF는 최근 1년 최고가 대비 15% 하락한 만큼 매수 기회가 되고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.6877,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4978856-schg-irrational-ai-sell-off-creates-unique-opportunity",
-      "cross_verified": true,
-      "published_at": "2026-12-18T03:56:49.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Apple Is Winning The Smartphone War, But At What Price?",
+      "title_ko": "애플은 스마트폰 전쟁에서 승리하고 있지만, 그 대가는 무엇일까?",
+      "snippet": "The bear case on Apple: rising memory costs compress margins, while FY2028 Products gross margin is forecast at 38%, versus 36.5% in FY2027.",
+      "snippet_ko": "애플에 대한 비관적 전망: 메모리 비용 상승으로 마진이 압박받고 있는 가운데, 2028 회계연도 제품 부문의 매출총이익률은 38%로 전망되며, 이는 2027 회계연도의 36.5%에 비해 소폭 상승한 수치다.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.064,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980743-apple-is-winning-the-smartphone-war-but-at-what-price",
+      "cross_verified": true,
+      "published_at": "2026-12-29T08:04:03.000000Z"
+    },
+    {
+      "title": "FarEye Technologies IPO: Company files draft papers with SEBI for offer for sale",
+      "title_ko": "FarEye Technologies 기업공개(IPO): 회사 측, 주식 매각을 위한 공모 설명서 초안을 SEBI에 제출",
+      "snippet": "FarEye files for an OFS IPO with SEBI, backed by Microsoft, Elevation, and DHL, as its cloud-based delivery platform scales globally.",
+      "snippet_ko": "FarEye가 마이크로소프트, 엘리베이션, DHL의 지원을 받아 클라우드 기반 배송 플랫폼을 전 세계로 확장함에 따라 SEBI에 OFS 기업공개(IPO)를 신청했다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.0129,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/fareye-ipo-microsoft-backed-delivery-software-firm-files-draft-papers-with-sebi/article71867788.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-29T07:00:00.000000Z"
+    },
+    {
+      "title": "AMD Stock $484: Late Chip Rally Erased a 3% Drop",
+      "title_ko": "AMD 주가 484달러: 막판 반도체 주가 반등으로 3% 하락폭 만회",
+      "snippet": "AMD closed Monday at $484.13, up 0.63% after a 3.4% premarket drop, as chip stocks rallied late. Bull $513, bear $463; the lowest analyst target is $500.",
+      "snippet_ko": "AMD는 월요일 장 마감 시 484.13달러를 기록하며, 장전 거래에서 3.4% 하락했으나 장 후반 반도체주들이 반등함에 따라 0.63% 상승했다. 강세 전망가는 513달러, 약세 전망가는 463달러이며, 애널리스트들의 목표가 중 가장 낮은 수치는 500달러다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.0962,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-484-tuesday-late-chip-rally-erased-drop-bull-513-bear-463/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T06:53:05.000000Z"
+    },
+    {
+      "title": "Dow Jones Today: Futures Flat, Asia Up After Cuba Strike",
+      "title_ko": "오늘의 다우존스: 쿠바 파업 이후 선물 시장은 보합세, 아시아 증시는 상승",
+      "snippet": "Dow futures were flat early Tuesday as Asian stocks rose after the US strike on Cuba, led by chipmakers. Monday's close, the Santa rally math and the Fed minutes.",
+      "snippet_ko": "화요일 초반 다우 선물은 보합세를 보였는데, 이는 미국이 쿠바를 공습한 이후 반도체 업체들을 중심으로 아시아 증시가 상승했기 때문이다. 월요일 종가, ‘산타 랠리’ 전망, 그리고 연준 회의록.",
+      "symbol": "AAPL",
+      "sentiment_score": -0.0541,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/dow-jones-today-asia-rallies-after-cuba-strike/",
+      "cross_verified": true,
+      "published_at": "2026-12-29T06:52:59.000000Z"
+    },
     {
       "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
       "title_ko": "중국 관련 법안 우려와 쿠바 파업 소식에 미국 증시 하락…반도체주 약세",
@@ -2355,54 +2403,6 @@
       "url": "https://seekingalpha.com/article/4979548-beyond-the-perpetuity-trap",
       "cross_verified": true,
       "published_at": "2026-12-22T00:10:00.000000Z"
-    },
-    {
-      "title": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
-      "title_ko": "글로벌 금융 위기보다는 닷컴 버블에 더 가깝다: 피치와 SIFMA, AI 투자 붐에 경고",
-      "snippet": "Hyperscalers are “the principal loss-absorption layer” for AI debt: Fitch. But how would stockholders feel about that? The warnings about the AI infrastruc...",
-      "snippet_ko": "피치(Fitch)에 따르면, 하이퍼스케일러들은 AI 부채에 대한 “주요 손실 흡수층”이다. 하지만 주주들은 이에 대해 어떻게 생각할까? AI 인프라에 대한 경고는...",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.5719,
-      "source": "wolfstreet.com",
-      "url": "https://wolfstreet.com/2026/12/21/more-like-the-dotcom-bubble-than-the-gfc-fitch-sifma-warn-on-the-ai-investment-boom/",
-      "cross_verified": true,
-      "published_at": "2026-12-21T19:14:52.000000Z"
-    },
-    {
-      "title": "OpenAI Expands in Manhattan With New Downtown Office Lease",
-      "title_ko": "오픈AI, 맨해튼 다운타운에 새 사무실 임대 계약 체결하며 사업 확장",
-      "snippet": "OpenAI is expanding its presence in New York City, taking over several floors of a Tribeca landmark originally known as the AT&T Long Lines Building.",
-      "snippet_ko": "오픈AI는 뉴욕시 내 입지를 확대하며, 원래 ‘AT&T 롱 라인스 빌딩’으로 알려졌던 트라이베카의 랜드마크 건물 여러 층을 인수했다.",
-      "symbol": "META",
-      "sentiment_score": -0.296,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/openai-expands-in-manhattan-with-new-downtown-office-lease-11797880243002.html",
-      "cross_verified": true,
-      "published_at": "2026-12-21T19:10:42.000000Z"
-    },
-    {
-      "title": "Anthropic shares fall over 7% as Nasdaq 100 debut triggers profit booking",
-      "title_ko": "나스닥 100 지수 편입으로 인한 이익 실현 매물이 쏟아지면서 앤트로픽 주가가 7% 이상 하락했다",
-      "snippet": "Anthropic shares fell 7.14% to $144 on Monday as investors booked profits following a 33% rally over six sessions ahead of the company's inclusion in the Nasdaq 100. Growing concerns around AI monetisation, competition and the sustainability of infrastructure spending also weighed on sentiment, despite broadly positive analyst recommendations.",
-      "snippet_ko": "앤트로픽(Anthropic)의 주가는 월요일 7.14% 하락해 144달러를 기록했다. 이는 나스닥 100 지수 편입을 앞두고 지난 6거래일 동안 33% 급등한 후 투자자들이 이익 실현에 나선 데 따른 것이다. 애널리스트들의 평가가 전반적으로 긍정적이었음에도 불구하고, AI 수익화, 경쟁, 인프라 지출의 지속 가능성에 대한 우려가 커지면서 시장 심리에 부정적인 영향을 미쳤다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.3139,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-fall-over-7-as-nasdaq-100-debut-triggers-profit-booking/articleshow/136931254.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-21T18:10:11.000000Z"
-    },
-    {
-      "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
-      "title_ko": "NVDU: 엔비디아 주가가 왜 170달러의 ‘젠슨 고점’까지 반등할 수 있는가",
-      "snippet": "The bull case for NVDU: NVIDIA's RSI divergence and dip buying favor a rebound; roughly 9x forward non-GAAP P/E reflects a severe profitability de-rating.",
-      "snippet_ko": "NVDU에 대한 강세 전망: 엔비디아의 RSI 발산 현상과 조정 국면에서의 매수세가 반등을 뒷받침하고 있으며, 약 9배에 달하는 미래 비-GAAP 주가수익비율(P/E)은 수익성 평가가 크게 낮아졌음을 반영하고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3774,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979528-nvdu-why-nvidia-shares-can-rally-back-to-the-jensen-top-at-170",
-      "cross_verified": true,
-      "published_at": "2026-12-21T21:28:12.000000Z"
     }
   ]
 }
