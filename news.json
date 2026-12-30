@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-29T23:19:50.559656+00:00",
+  "updated_at": "2026-12-30T05:48:17.027301+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "BOI Approves 13.6 Billion Baht Delta Electronics Expansion for AI Server and Data Centre Equipment – Thailand Business News",
+      "title_ko": "BOI, 델타 일렉트로닉스의 AI 서버 및 데이터 센터 장비 생산 확장에 136억 바트 투자 승인 – 태국 비즈니스 뉴스",
+      "snippet": "Thailand’s Board of Investment has approved investment promotion for a 13.6 billion baht (approximately $400 million) expansion by Delta Electronics (Thailand)",
+      "snippet_ko": "태국 투자위원회는 델타 일렉트로닉스(태국)의 136억 바트(약 4억 달러) 규모 확장 사업에 대한 투자 유치를 승인했다.",
+      "symbol": "",
+      "sentiment_score": 0.2745,
+      "source": "thailand-business-news.com",
+      "url": "https://www.thailand-business-news.com/news/348165-boi-approves-13-6-billion-baht-delta-electronics-expansion-for-ai-server-and-data-centre-equipment",
+      "cross_verified": true,
+      "published_at": "2026-12-30T03:48:00.000000Z"
+    },
+    {
+      "title": "Thailand Caps Cross-Border E-Commerce Duties at 30% as Platform Rules Advance – Thailand Business News",
+      "title_ko": "태국, 플랫폼 규제 강화에 따라 국경 간 전자상거래 관세 상한선을 30%로 설정 – 태국 비즈니스 뉴스",
+      "snippet": "Thailand is raising import tariffs on cross-border e-commerce parcels to as much as 30% and advancing a statutory platform law to narrow the price gap facing do",
+      "snippet_ko": "태국은 국경 간 전자상거래 소포에 대한 수입 관세를 최대 30%까지 인상하고, 국내 기업들이 직면한 가격 격차를 줄이기 위한 플랫폼 관련 법안을 추진하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.128,
+      "source": "thailand-business-news.com",
+      "url": "https://www.thailand-business-news.com/tech/ecommerce/348355-thailand-caps-cross-border-e-commerce-duties-at-30-as-platform-rules-advance",
+      "cross_verified": true,
+      "published_at": "2026-12-30T03:43:44.000000Z"
+    },
+    {
+      "title": "RBI allows state-run oil refiners to source most dollars from open market",
+      "title_ko": "인도 중앙은행(RBI), 국영 정유사들의 달러 조달 대부분을 공개 시장에서 허용",
+      "snippet": "Eases dedicated facility as rupee stabilises; refiners now meet about 70% of needs in market after earlier full central bank support",
+      "snippet_ko": "루피화 환율이 안정되면서 전용 시설 운영 부담이 완화되었으며, 정유사들은 이전까지 중앙은행의 전폭적인 지원을 받았던 것과 달리 현재 시장 수요의 약 70%를 자체적으로 충당하고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.5267,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rbi-allows-state-run-oil-refiners-to-source-most-dollars-from-open-market/article71871201.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-30T03:24:41.000000Z"
+    },
     {
       "title": "Illinois Tool Works Inc. (ITW) Dividend Stock Analysis",
       "title_ko": "일리노이 툴 웍스(ITW) 배당주 분석",
@@ -1165,45 +1201,57 @@
       "url": "https://seekingalpha.com/article/4979132-franklin-international-growth-equity-adr-sma-composite-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-12-19T03:25:00.000000Z"
-    },
-    {
-      "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
-      "title_ko": "한 애널리스트는 이 TSX 상장주가 최근 주가가 요동쳤음에도 불구하고 75%의 상승 여력이 있을 수 있다고 밝혔다",
-      "snippet": "The Week in Stocks: What's in store for AI stocks and gold in 2027, which companies could be Bill C-39 winners and more. Read on.",
-      "snippet_ko": "이번 주 주식 시장: 2027년 AI 관련주와 금의 전망, ‘C-39 법안’의 수혜 기업이 될 만한 기업 등 다양한 소식을 전해드립니다. 계속 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "financialpost.com",
-      "url": "https://financialpost.com/investing/tsx-stock-75-upside-despite-rocky-run/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T22:37:06.000000Z"
-    },
-    {
-      "title": "Searching for hidden assets in Ukraine",
-      "title_ko": "우크라이나 내 숨겨진 자산 찾기",
-      "snippet": "Ukraine is one of the larger economies in its region, yet remarkably difficult for investors to access. Could that be precisely where the opportunity lies?",
-      "snippet_ko": "우크라이나는 해당 지역에서 비교적 규모가 큰 경제 대국 중 하나이지만, 투자자들이 진출하기는 놀라울 정도로 어렵습니다. 어쩌면 바로 그 점이 기회일지도 모릅니다.",
-      "symbol": "",
-      "sentiment_score": 0.0616,
-      "source": "undervalued-shares.com",
-      "url": "https://www.undervalued-shares.com/weekly-dispatches/searching-for-hidden-assets-in-ukraine/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T22:32:49.000000Z"
-    },
-    {
-      "title": "Stablecoin Expansion Creates New Business for Crime Specialists",
-      "title_ko": "스테이블코인의 확산이 범죄 전문가들에게 새로운 사업 기회를 창출하고 있다",
-      "snippet": "Payment stablecoin proposals are raising questions about the division of regulatory responsibilities among issuers, banks and tech suppliers.",
-      "snippet_ko": "결제용 스테이블코인 관련 제안들이 발행사, 은행, 기술 공급업체 간의 규제 책임 분담에 대한 의문을 제기하고 있다.",
-      "symbol": "",
-      "sentiment_score": 0.2732,
-      "source": "pymnts.com",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-expansion-creates-new-business-financial-crime-specialists/",
-      "cross_verified": true,
-      "published_at": "2026-12-18T22:32:45.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Google Gemini AI code stolen in cyberattack; experts warn of security risks",
+      "title_ko": "사이버 공격으로 구글 제미니 AI 코드 유출… 전문가들, 보안 위험 경고",
+      "snippet": "Cybersecurity warns stolen Google Gemini code/weights could unleash unconstrained AI, enabling vast criminal exploitation and wider system attacks.",
+      "snippet_ko": "사이버보안 전문가들은 도난당한 구글 제미니(Gemini) 코드 및 가중치가 통제되지 않는 AI를 유발해, 대규모 범죄 악용과 광범위한 시스템 공격을 초래할 수 있다고 경고한다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.2023,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/google-gemini-ai-code-stolen-in-cyberattack-raising-fears-of-more-sophisticated-hacks/article71871195.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-30T03:21:06.000000Z"
+    },
+    {
+      "title": "FBI to investigate as Google says hacker stole software code from recently released AI models",
+      "title_ko": "구글이 최근 출시된 AI 모델의 소프트웨어 소스 코드가 해커에게 도난당했다고 밝히자, FBI가 수사에 나설 예정이다",
+      "snippet": "A hacker stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon models after breaching a cloud testing environment, raising fresh concerns about espionage targeting AI companies and the security of their technology.",
+      "snippet_ko": "한 해커가 클라우드 테스트 환경을 침입해 구글의 ‘제미니 4 하이드로젠’과 ‘제미니 4 카본’ 모델의 코드를 훔쳐가면서, AI 기업을 겨냥한 스파이 활동과 해당 기술의 보안에 대한 우려가 다시 제기되고 있다.",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.3196,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+      "cross_verified": true,
+      "published_at": "2026-12-30T02:44:45.000000Z"
+    },
+    {
+      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+      "title_ko": "메타 AI 책임자, 유출된 음성 녹음 파일이 공개된 후 ‘어리석고 부적절한’ 발언에 대해 사과",
+      "snippet": "Meta chief AI officer Alexandr Wang apologized for \"totally dumb and wrong\" language after leaked audio revealed derogatory remarks about humans compared with advancing AI.",
+      "snippet_ko": "메타의 최고 AI 책임자 알렉산드르 왕은 유출된 음성 녹음에서 발전하는 AI와 비교해 인간을 비하하는 발언이 드러나자, “완전히 어리석고 잘못된” 발언에 대해 사과했다.",
+      "symbol": "META",
+      "sentiment_score": 0.6872,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+      "cross_verified": true,
+      "published_at": "2026-12-30T01:57:25.000000Z"
+    },
+    {
+      "title": "Nvidia: A 51% Drop Is Not A Buy Signal",
+      "title_ko": "엔비디아: 51% 하락은 매수 신호가 아니다",
+      "snippet": "Nvidia stock faces risks from the Export Controls Modernization Act, while GPU leasing raises concerns about capital intensity.",
+      "snippet_ko": "엔비디아 주가는 ‘수출 통제 현대화법’으로 인한 위험에 직면해 있는 한편, GPU 임대 사업은 자본 집약도에 대한 우려를 불러일으키고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.0644,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal",
+      "cross_verified": true,
+      "published_at": "2026-12-30T03:23:26.000000Z"
+    },
     {
       "title": "Google AI Breach and Trade Tensions Weigh on Global Markets",
       "title_ko": "구글 AI 보안 침해 사건과 무역 긴장이 세계 시장에 부담으로 작용하고 있다",
@@ -2355,54 +2403,6 @@
       "url": "https://financefeeds.com/claude-opus-5-6-and-sonnet-5-6-launch-at-unchanged-prices-as-the-declaude-backlash-builds/",
       "cross_verified": true,
       "published_at": "2026-12-22T18:35:12.000000Z"
-    },
-    {
-      "title": "Nvidia: Forget About The P/E",
-      "title_ko": "엔비디아: 주가수익비율(P/E)은 잊어버리세요",
-      "snippet": "The bull case for Nvidia Corporation: AI leadership and switching costs support demand, though 8.5x earnings overstates cheapness, and margins face pressure.",
-      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 낙관적 전망: AI 분야에서의 선도적 입지와 전환 비용으로 인해 수요는 뒷받침되지만, 8.5배에 달하는 주가수익비율(PER)은 주가가 저평가되었다는 점을 과대평가하고 있으며, 마진 압박도 가중되고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0242,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979778-nvidia-forget-about-the-pe",
-      "cross_verified": true,
-      "published_at": "2026-12-22T20:02:19.000000Z"
-    },
-    {
-      "title": "Ambarella (AMBA) Stock Slides 6% in Chip Selloff",
-      "title_ko": "반도체 매도세 속에 앰바렐라(AMBA) 주가 6% 하락",
-      "snippet": "Ambarella (AMBA) shares fell nearly 6% to $32.98, snapping a five-session winning streak as a broad pullback in chip stocks weighed on…",
-      "snippet_ko": "앰바렐라(AMBA) 주가는 6% 가까이 하락해 32.98달러를 기록하며, 반도체주 전반의 조정세가 부담으로 작용하면서 5거래일 연속 상승세를 마감했다…",
-      "symbol": "NVDA",
-      "sentiment_score": -0.1114,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268025/ambarella-amba-stock-slides-6-in-chip-selloff",
-      "cross_verified": true,
-      "published_at": "2026-12-22T19:57:22.000000Z"
-    },
-    {
-      "title": "Tech Sell-Off Drags Nasdaq Lower as Energy Stocks Surge Amid Oil Rally",
-      "title_ko": "유가 급등 속에 에너지주가 급등하면서 기술주 매도세가 나스닥 지수를 끌어내렸다",
-      "snippet": "U.S. equity markets are showing a sharp divergence during Tuesday afternoon trading on December 22, 2026. While the broader market remains relatively stable,",
-      "snippet_ko": "2026년 12월 22일 화요일 오후 거래에서 미국 주식 시장은 큰 차이를 보이고 있습니다. 전반적인 시장은 비교적 안정적인 모습을 유지하고 있는 반면,",
-      "symbol": "NVDA",
-      "sentiment_score": -0.0125,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sell-off-drags-nasdaq-lower-as-energy-stocks-surge-amid-oil-rally/76657/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T19:07:15.000000Z"
-    },
-    {
-      "title": "Apple Debuts $699 Water-Resistant iPad Mini With OLED Screen",
-      "title_ko": "애플, OLED 디스플레이 탑재한 699달러 방수형 아이패드 미니 출시",
-      "snippet": "The tablet, priced at $699(₹82,990), features an 8.5-inch OLED, or organic light-emitting diode, screen that delivers deeper blacks, brighter whites and improved contrast.",
-      "snippet_ko": "699달러(82,990루피)에 판매되는 이 태블릿은 8.5인치 OLED(유기 발광 다이오드) 화면을 탑재해 더 깊은 블랙, 더 밝은 화이트, 그리고 향상된 명암비를 구현합니다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.3558,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/info-tech/apple-debuts-699-water-resistant-ipad-mini-with-oled-screen/article71628078.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-22T13:56:31.000000Z"
     }
   ]
 }
