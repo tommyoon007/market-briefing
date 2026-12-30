@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-30T05:48:17.027301+00:00",
+  "updated_at": "2026-12-30T13:56:59.234420+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "4 key bets creator economy investors piled $7 billion into",
+      "title_ko": "창작자 경제 투자자들이 70억 달러를 쏟아부은 4가지 주요 투자 분야",
+      "snippet": "Investors added over $7 billion in creator economy funding in 2026, investing in about half as many companies as a year ago but spending 37% more.",
+      "snippet_ko": "2026년 투자자들은 크리에이터 경제 분야에 70억 달러 이상을 투자했는데, 투자 대상 기업 수는 1년 전의 절반 수준이었으나 투자 금액은 37% 증가했다.",
+      "symbol": "",
+      "sentiment_score": 0.0,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-30T13:33:51.000000Z"
+    },
+    {
+      "title": "AST SpaceMobile: Abandon Ship",
+      "title_ko": "AST SpaceMobile: 탈출",
+      "snippet": "The bear case on AST SpaceMobile: it pushed its 45-satellite target to mid-2027, and long-term debt now exceeds $4 billion.",
+      "snippet_ko": "AST SpaceMobile에 대한 비관적 전망: 이 회사는 45기 위성 배치 목표를 2027년 중반으로 연기했으며, 현재 장기 부채가 40억 달러를 넘어섰다.",
+      "symbol": "",
+      "sentiment_score": 0.191,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980960-ast-spacemobile-stock-abandon-ship",
+      "cross_verified": true,
+      "published_at": "2026-12-30T13:30:00.000000Z"
+    },
+    {
+      "title": "Gabelli High Income ETF Q3 2026 Commentary",
+      "title_ko": "가벨리 고수익 ETF 2026년 3분기 분석 보고서",
+      "snippet": "For the quarter ended September 30, 2026, the Gabelli High Income ETF decreased (2.3)%.",
+      "snippet_ko": "2026년 9월 30일로 종료된 분기 동안, 가벨리 고수익 ETF는 (2.3)% 하락했습니다.",
+      "symbol": "",
+      "sentiment_score": 0.3397,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981070-gabelli-high-income-etf-q3-2026-commentary",
+      "cross_verified": true,
+      "published_at": "2026-12-30T12:50:00.000000Z"
+    },
     {
       "title": "BOI Approves 13.6 Billion Baht Delta Electronics Expansion for AI Server and Data Centre Equipment – Thailand Business News",
       "title_ko": "BOI, 델타 일렉트로닉스의 AI 서버 및 데이터 센터 장비 생산 확장에 136억 바트 투자 승인 – 태국 비즈니스 뉴스",
@@ -1165,45 +1201,81 @@
       "url": "https://retailtimes.co.uk/brewdog-owner-tilray-brands-to-acquire-carlsbergs-canadian-business/",
       "cross_verified": true,
       "published_at": "2026-12-19T10:18:01.000000Z"
-    },
-    {
-      "title": "QQQM: Innovation For The Long Term",
-      "title_ko": "QQQM: 장기적인 관점에서의 혁신",
-      "snippet": "The Invesco NASDAQ 100 ETF provides exposure to the innovative companies of the Nasdaq-100 Index.",
-      "snippet_ko": "인베스코 나스닥 100 ETF는 나스닥 100 지수에 편입된 혁신적인 기업들에 대한 투자 기회를 제공합니다.",
-      "symbol": "",
-      "sentiment_score": 0.2247,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979166-qqqm-innovation-for-long-term",
-      "cross_verified": true,
-      "published_at": "2026-12-19T09:25:00.000000Z"
-    },
-    {
-      "title": "Nomura Natural Resources Fund Q3 2026 Commentary",
-      "title_ko": "노무라 천연자원 펀드 2026년 3분기 분석 보고서",
-      "snippet": "Nomura Natural Resources Fund 3Q26 commentary covers energy disruptions, Fed rate hikes, and commodity trends. Read the full quarterly review.",
-      "snippet_ko": "노무라 천연자원 펀드의 2026년 3분기 분석 보고서에서는 에너지 공급 차질, 연준의 금리 인상, 원자재 동향 등을 다루고 있습니다. 분기별 리뷰 전문을 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.6809,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979134-nomura-natural-resources-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-19T03:35:00.000000Z"
-    },
-    {
-      "title": "Franklin International Growth Equity ADR SMA Composite Q3 2026 Commentary",
-      "title_ko": "프랭클린 인터내셔널 성장주 주식 ADR SMA 종합 지수 2026년 3분기 분석 보고서",
-      "snippet": "Franklin International Growth Equity ADR SMA Q3 2026 commentary highlights market divergence and AI-driven outlook. Read the full performance review.",
-      "snippet_ko": "프랭클린 인터내셔널 그로스 에쿼티 ADR SMA 2026년 3분기 분석 보고서에서는 시장의 양극화와 AI 주도 전망을 강조하고 있습니다. 전체 성과 리뷰를 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.8591,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979132-franklin-international-growth-equity-adr-sma-composite-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-19T03:25:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Nasdaq Futures Rise Amid Geopolitical Tensions and Regulatory Shifts",
+      "title_ko": "지정학적 긴장과 규제 변화 속에 나스닥 선물 상승",
+      "snippet": "Nasdaq 100 futures (NQ) gained 0.5% on Wednesday, Dec. 30, recovering from a two-day slump. The tech-heavy index saw support from semiconductor gains, with",
+      "snippet_ko": "나스닥 100 선물(NQ)은 12월 30일 수요일 0.5% 상승하며 이틀간의 하락세를 만회했다. 기술주 비중이 높은 이 지수는 반도체주 상승에 힘입어 지지세를 보였으며,",
+      "symbol": "AVGO",
+      "sentiment_score": 0.407,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/nasdaq-futures-rise-amid-geopolitical-tensions-and-regulatory-shifts/76989/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T12:38:12.000000Z"
+    },
+    {
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
+      "title_ko": "구글, 해커가 제미니 AI 소스 코드를 훔쳤다고 밝혀 보안 전문가들 우려",
+      "snippet": "A cyberattack that allowed a hacker to steal the code behind some of Google's most advanced AI models is alarming the security world, with some industry",
+      "snippet_ko": "해커가 구글의 최첨단 AI 모델 중 일부의 소스 코드를 탈취할 수 있게 한 사이버 공격이 보안 업계에 경종을 울리고 있으며, 일부 업계 관계자들은",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.2023,
+      "source": "insurancejournal.com",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/30/897497.htm",
+      "cross_verified": true,
+      "published_at": "2026-12-30T12:35:52.000000Z"
+    },
+    {
+      "title": "A Look At Who Owns IPO-Bound FarEye And Who Sits On Its Board",
+      "title_ko": "IPO를 앞둔 FarEye의 대주주와 이사회 구성원을 살펴본다",
+      "snippet": "Logistics SaaS platform FarEye joined the fray of new-age tech companies making a beeline to the bourses earlier this week…",
+      "snippet_ko": "물류 SaaS 플랫폼인 FarEye가 이번 주 초, 증시 상장을 향해 앞다퉈 나서는 신세대 기술 기업들의 대열에 합류했다…",
+      "symbol": "MSFT",
+      "sentiment_score": 0.6754,
+      "source": "inc42.com",
+      "url": "https://inc42.com/buzz/a-look-at-who-owns-ipo-bound-fareye-and-who-sits-on-its-board/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T11:08:52.000000Z"
+    },
+    {
+      "title": "TSMC: Beware The Cracks In Taiwan's Silicon Shield",
+      "title_ko": "TSMC: 대만의 ‘실리콘 방패’에 생긴 균열을 경계하라",
+      "snippet": "The bear case on TSMC: a weakening Silicon Shield and blockade risk contrast with its 74% foundry share and sub-17x forward P/E.",
+      "snippet_ko": "TSMC에 대한 비관론: 약화되는 ‘실리콘 쉴드’와 봉쇄 위험은, 74%에 달하는 파운드리 시장 점유율 및 17배 미만의 예상 주가수익비율(P/E)과 대조를 이룬다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.7096,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981055-tsmc-beware-the-cracks-in-taiwans-silicon-shield",
+      "cross_verified": true,
+      "published_at": "2026-12-30T12:17:43.000000Z"
+    },
+    {
+      "title": "Tech and Crypto Lead Gains as Markets Navigate Year-End Trading",
+      "title_ko": "시장이 연말 거래 국면을 헤쳐 나가는 가운데, 기술주와 암호화폐가 상승세를 주도하고 있다",
+      "snippet": "U.S. stock markets entered Wednesday, December 30th, 2026, with a mixed but generally optimistic tone as investors look to close out the final trading days of",
+      "snippet_ko": "2026년 12월 30일 수요일, 미국 증시는 투자자들이 올해 마지막 거래일을 마무리하려는 가운데 혼조세를 보였으나 전반적으로는 낙관적인 분위기 속에서 장을 열었습니다.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4923,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-crypto-lead-gains-as-markets-navigate-year-end-trading/76984/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T11:07:18.000000Z"
+    },
+    {
+      "title": "AMD Stock $477: Up 123% in 2026 With Two Sessions Left",
+      "title_ko": "AMD 주가 477달러: 2026년 남은 두 번의 거래 기간 동안 123% 상승 전망",
+      "snippet": "AMD closed at $476.95, down 1.48% as chip stocks fell and yields rose. Reference levels $454 and $513; analyst targets run from $500 to $1,250, median $650.",
+      "snippet_ko": "반도체주가 하락하고 금리가 상승함에 따라 AMD 주가는 1.48% 하락한 476.95달러에 장을 마감했다. 기준가는 454달러와 513달러이며, 애널리스트들의 목표 주가는 500달러에서 1,250달러 사이로, 중앙값은 650달러다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.2692,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-477-up-123-percent-two-sessions-left/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T06:54:16.000000Z"
+    },
     {
       "title": "Google Gemini AI code stolen in cyberattack; experts warn of security risks",
       "title_ko": "사이버 공격으로 구글 제미니 AI 코드 유출… 전문가들, 보안 위험 경고",
@@ -2331,78 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9268241/mp-materials-mps-true-worth-a-complete-analysis-of-its-market-value",
       "cross_verified": true,
       "published_at": "2026-12-22T22:39:51.000000Z"
-    },
-    {
-      "title": "Market Open: ASX set for cautious start despite positive futures",
-      "title_ko": "시장 개장: 선물 시장이 호조를 보였음에도 ASX는 신중한 출발을 보일 전망이다",
-      "snippet": "A significant Wall Street reversal, particularly the heavy selling in technology and…",
-      "snippet_ko": "월스트리트에서 나타난 상당한 반전, 특히 기술주 분야의 대규모 매도세와…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0296,
-      "source": "themarketherald.com.au",
-      "url": "https://themarketonline.com.au/market-open-asx-set-for-cautious-start-despite-positive-futures-2026-12-23/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T22:15:34.000000Z"
-    },
-    {
-      "title": "US Stocks Retreat as Chip Export Controls and Nvidia Downgrade Rattle AI Trade",
-      "title_ko": "반도체 수출 규제와 엔비디아 신용등급 하향 조정이 AI 관련주에 타격을 주며 미국 증시 하락",
-      "snippet": "US equity markets closed lower on Tuesday as a combination of regulatory tightening and corporate governance concerns weighed on the technology sector. The",
-      "snippet_ko": "화요일 미국 증시는 규제 강화와 기업 지배구조에 대한 우려가 겹치며 기술주 부문에 부담을 주면서 하락세로 마감했다. 이",
-      "symbol": "NVDA",
-      "sentiment_score": 0.0626,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-stocks-retreat-as-chip-export-controls-and-nvidia-downgrade-rattle-ai-trade/76667/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T22:08:18.000000Z"
-    },
-    {
-      "title": "Crypto and AI Sectors Surge While Semiconductors Face Volatility: Tuesday Market Recap",
-      "title_ko": "암호화폐와 AI 부문은 급등한 반면 반도체 부문은 변동성을 겪었다: 화요일 시장 요약",
-      "snippet": "As the final full trading week of 2026 progresses, the U.S. stock market is exhibiting a bifurcated performance this Tuesday, December 22nd. While the major",
-      "snippet_ko": "2026년의 마지막 전체 거래주가 진행되는 가운데, 12월 22일 화요일 미국 증시는 엇갈린 흐름을 보이고 있습니다. 주요 지수는",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3027,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/crypto-and-ai-sectors-surge-while-semiconductors-face-volatility-tuesday-market-recap/76666/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T22:07:19.000000Z"
-    },
-    {
-      "title": "RXT Stock Falls 12% as Rackspace Slides with Tech Selloff",
-      "title_ko": "기술주 매도세 속에 랙스페이스 주가 하락에 따라 RXT 주가 12% 급락",
-      "snippet": "Rackspace Technology (RXT) shares dropped 12%, ending a three-day winning streak and changing hands at $1.865, down $0.245 for the…",
-      "snippet_ko": "랙스페이스 테크놀로지(RXT) 주가는 12% 하락하며 3일 연속 상승세를 마감했고, 장중 0.245달러 하락한 1.865달러에 거래되었다…",
-      "symbol": "MSFT",
-      "sentiment_score": 0.1054,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268030/rxt-stock-falls-12-as-rackspace-slides-with-tech-selloff",
-      "cross_verified": true,
-      "published_at": "2026-12-22T19:59:30.000000Z"
-    },
-    {
-      "title": "NYC’s Delivery-Driver Deactivation Law Put on Hold by Judge",
-      "title_ko": "뉴욕시의 배달 기사 계정 정지 법안, 판사에 의해 보류되다",
-      "snippet": "A New York City law that would prevent companies including Uber Technologies Inc., Amazon.com Inc. and Instacart from cutting ties with contract delivery workers without warning was put on hold by a judge while a lawsuit challenging the law proceeds.",
-      "snippet_ko": "우버 테크놀로지스(Uber Technologies Inc.), 아마존닷컴(Amazon.com Inc.), 인스타카트(Instacart) 등 기업들이 사전 통보 없이 계약직 배달 근로자들과의 관계를 단절하는 것을 금지하는 뉴욕시 법안이, 해당 법안에 대한 소송이 진행되는 동안 판사에 의해 잠정 보류되었다.",
-      "symbol": "AMZN",
-      "sentiment_score": 0.0394,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/companies/nycs-delivery-driver-deactivation-law-put-on-hold-by-judge-11797965866854.html",
-      "cross_verified": true,
-      "published_at": "2026-12-22T18:57:46.000000Z"
-    },
-    {
-      "title": "$20 Price; #DeClaude Backlash Grows",
-      "title_ko": "20달러 가격; #DeClaude에 대한 반발 확산",
-      "snippet": "Anthropic's Opus 5.6 scores 73% on Terminal-Bench 4.1 at unchanged $4/$20 API pricing, but new AI research limits spark #DeClaude and weigh on ANT stock.",
-      "snippet_ko": "앤트로픽(Anthropic)의 ‘오푸스(Opus) 5.6’은 API 가격(4달러/20달러)이 변동 없는 상태에서 터미널-벤치(Terminal-Bench) 4.1 테스트에서 73%의 점수를 기록했으나, 새로운 AI 연구 제한 조치로 인해 #DeClaude 해시태그가 확산되며 ANT 주가에 부담을 주고 있다.",
-      "symbol": "MSFT",
-      "sentiment_score": 0.1779,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/claude-opus-5-6-and-sonnet-5-6-launch-at-unchanged-prices-as-the-declaude-backlash-builds/",
-      "cross_verified": true,
-      "published_at": "2026-12-22T18:35:12.000000Z"
     }
   ]
 }
