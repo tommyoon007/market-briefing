@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-30T13:56:59.234420+00:00",
+  "updated_at": "2026-12-30T20:39:14.610182+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Market Retrenchment: Major Indexes Slump as Energy and Tech Lead Afternoon Decline",
+      "title_ko": "시장 조정: 에너지·기술주 주도 속에 주요 지수 오후 장 하락세",
+      "snippet": "U.S. equity markets faced significant downward pressure during Wednesday’s afternoon session, December 30th, 2026. Investors appeared to be locking in profits",
+      "snippet_ko": "2026년 12월 30일 수요일 오후 장에서 미국 주식 시장은 상당한 하락 압력을 받았습니다. 투자자들은 이익을 실현하는 듯 보였습니다.",
+      "symbol": "",
+      "sentiment_score": 0.1971,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-retrenchment-major-indexes-slump-as-energy-and-tech-lead-afternoon-decline/77010/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T19:07:15.000000Z"
+    },
+    {
+      "title": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
+      "title_ko": "스냅챗 모기업, 여러 주와의 합의에 따라 최대 5억 달러를 지급하고 청소년 안전 관리 기능을 추가하기로 합의",
+      "snippet": "Snap Inc. agreed to pay up to $500 million over eight years and add new teen safety and parental controls to settle multistate addiction allegations.",
+      "snippet_ko": "스냅(Snap Inc.)은 여러 주에서 제기된 중독 관련 혐의를 해결하기 위해 8년에 걸쳐 최대 5억 달러를 지급하고, 청소년 안전 및 자녀 보호 기능을 새롭게 도입하기로 합의했다.",
+      "symbol": "",
+      "sentiment_score": 0.3431,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
+      "cross_verified": true,
+      "published_at": "2026-12-30T18:55:30.000000Z"
+    },
     {
       "title": "4 key bets creator economy investors piled $7 billion into",
       "title_ko": "창작자 경제 투자자들이 70억 달러를 쏟아부은 4가지 주요 투자 분야",
@@ -1177,33 +1201,69 @@
       "url": "https://www.livemint.com/money/personal-finance/top-5-flexi-cap-mutual-funds-reshuffle-portfolios-in-november-2026-what-they-bought-and-sold-11797690870694.html",
       "cross_verified": true,
       "published_at": "2026-12-19T14:54:45.000000Z"
-    },
-    {
-      "title": "Clear Secure: Strong Member Growth And Enterprise Wins",
-      "title_ko": "Clear Secure: 회원 수 급증 및 기업 고객 확보",
-      "snippet": "The bull case for Clear Secure (YOU): Q3 revenue grew 28%, and CLEAR1, a CMS contract and healthcare cross-selling support grew at 15.6x FY26 FCF.",
-      "snippet_ko": "Clear Secure(YOU)에 대한 긍정적 전망: 3분기 매출이 28% 증가했으며, CMS 계약 및 의료 분야 교차 판매 지원 서비스인 CLEAR1은 2026 회계연도 자유현금흐름(FCF) 대비 15.6배의 성장률을 기록했다.",
-      "symbol": "",
-      "sentiment_score": 0.7437,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979193-clear-secure-strong-member-growth-and-enterprise-wins",
-      "cross_verified": true,
-      "published_at": "2026-12-19T14:40:09.000000Z"
-    },
-    {
-      "title": "BrewDog owner Tilray Brands to acquire Carlsberg’s Canadian business",
-      "title_ko": "브루독(BrewDog)의 모회사인 틸레이 브랜즈(Tilray Brands), 칼스버그(Carlsberg)의 캐나다 사업부 인수",
-      "snippet": "The approximately 174,408-square-foot Ontario facility has annual brewing capacity of 680,128 hectolitres and annual packaging capacity of approximately 1.27",
-      "snippet_ko": "약 174,408제곱피트 규모의 온타리오 시설은 연간 양조 생산 능력이 680,128헥토리터이며, 연간 포장 생산 능력은 약 1.27",
-      "symbol": "",
-      "sentiment_score": 0.3748,
-      "source": "retailtimes.co.uk",
-      "url": "https://retailtimes.co.uk/brewdog-owner-tilray-brands-to-acquire-carlsbergs-canadian-business/",
-      "cross_verified": true,
-      "published_at": "2026-12-19T10:18:01.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Fed Minutes Reveal Hawkish Turn as Inflation Stalls; AI Sector Faces Cybersecurity Breach",
+      "title_ko": "인플레이션 정체 속 연준 회의록에서 매파적 기조 드러나… AI 업계, 사이버 보안 침해 사태 직면",
+      "snippet": "Minutes from the Federal Open Market Committee (FOMC) meeting held on December 8–9, 2026, reveal a central bank growing increasingly concerned that the battle",
+      "snippet_ko": "2026년 12월 8일부터 9일까지 열린 연방공개시장위원회(FOMC) 회의록에 따르면, 중앙은행은 이 싸움에 대해 점점 더 우려를 표하고 있는 것으로 드러났다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.701,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/fed-minutes-reveal-hawkish-turn-as-inflation-stalls-ai-sector-faces-cybersecurity-breach/77011/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T19:08:12.000000Z"
+    },
+    {
+      "title": "US Markets Retreat Amid Geopolitical Tensions and Economic Softness",
+      "title_ko": "지정학적 긴장과 경기 둔화 속에 미국 증시 하락",
+      "snippet": "U.S. equity benchmarks faced sustained selling pressure on Wednesday, with the S&P 500 (SPY) and Nasdaq 100 (QQQ) both retreating by 0.9%. Market",
+      "snippet_ko": "수요일 미국 주요 주가지수는 지속적인 매도 압력을 받았으며, S&P 500(SPY)과 나스닥 100(QQQ)은 모두 0.9% 하락했다. 시장",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4166,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-retreat-amid-geopolitical-tensions-and-economic-softness/77008/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T18:08:17.000000Z"
+    },
+    {
+      "title": "Nasdaq Today: Early Gain Gone Before the Fed Minutes",
+      "title_ko": "오늘의 나스닥: 연준 회의록 발표 전, 장 초반 상승세 사라져",
+      "snippet": "The Nasdaq lost 156 points in 20 minutes on Wednesday morning as SpaceX, Nvidia and Apple fell. What the clock says about the cause, and what comes at 2 p.m. ET.",
+      "snippet_ko": "수요일 오전, 스페이스X, 엔비디아, 애플의 주가가 하락하면서 나스닥 지수는 20분 만에 156포인트 하락했습니다. 이 원인을 시간대별로 살펴보면 어떤지, 그리고 동부 표준시 기준 오후 2시에는 어떤 일이 벌어질지 살펴보겠습니다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2324,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-today-early-gain-gone-fed-minutes/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T16:22:28.000000Z"
+    },
+    {
+      "title": "Market Sentiment Cools as Year-End Volatility Hits Small Caps and Energy",
+      "title_ko": "연말 변동성이 소형주와 에너지주에 타격을 주면서 시장 심리가 위축되고 있다",
+      "snippet": "Midday trading on Wednesday, December 30th, 2026, reveals a cautious atmosphere on Wall Street as investors navigate the final sessions of the calendar year.",
+      "snippet_ko": "2026년 12월 30일 수요일 정오 장에서는 투자자들이 올해 마지막 거래일을 맞이하며 월가에서 신중한 분위기가 감돌고 있다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0346,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-sentiment-cools-as-year-end-volatility-hits-small-caps-and-energy/77004/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T17:07:17.000000Z"
+    },
+    {
+      "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+      "title_ko": "연준 회의록 발표를 앞두고 선물 시장은 보합세를 보였으며, 구글 해킹 소식에 사이버 관련주가 상승한 반면 유가는 하락했다",
+      "snippet": "The Fed minutes “will likely underscore the committee’s high tolerance for an equity-market correction,” said Andrew Sacher of Bloomberg Economics.",
+      "snippet_ko": "블룸버그 이코노믹스의 앤드류 사처는 “연준 회의록은 위원회가 주식 시장의 조정 국면에 대해 높은 관용도를 보이고 있음을 강조할 것으로 보인다”고 말했다.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.1688,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
+      "cross_verified": true,
+      "published_at": "2026-12-30T13:28:38.000000Z"
+    },
     {
       "title": "Nasdaq Futures Rise Amid Geopolitical Tensions and Regulatory Shifts",
       "title_ko": "지정학적 긴장과 규제 변화 속에 나스닥 선물 상승",
@@ -2343,66 +2403,6 @@
       "url": "https://financefeeds.com/micron-mu-stock-774-wednesday-trump-weighs-chip-export-bill-bull-860-bear-743/",
       "cross_verified": true,
       "published_at": "2026-12-23T06:50:03.000000Z"
-    },
-    {
-      "title": "Trump Warns of Trade War Over Chip Bill; EVA Air Inks $6.7B Boeing Deal",
-      "title_ko": "트럼프, 반도체 법안 둘러싼 무역 전쟁 경고… EVA 항공, 보잉과 67억 달러 규모 계약 체결",
-      "snippet": "President Donald Trump has expressed significant reservations regarding a new bill aimed at tightening exports of advanced artificial intelligence (AI) chips",
-      "snippet_ko": "도널드 트럼프 대통령은 첨단 인공지능(AI) 칩의 수출을 강화하기 위한 새로운 법안에 대해 상당한 우려를 표명했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.657,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-warns-of-trade-war-over-chip-bill-eva-air-inks-6-7b-boeing-deal/76690/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T09:38:15.000000Z"
-    },
-    {
-      "title": "(PONY) Pony.ai Plans Berlin Robotaxi Service With Uber",
-      "title_ko": "(PONY) Pony.ai, 우버와 손잡고 베를린에서 로봇택시 서비스 계획",
-      "snippet": "Autonomous driving company Pony.ai (NASDAQ: PONY) announced a plan with Verne and Uber (UBER) to offer self-driving ride services in…",
-      "snippet_ko": "자율주행 기업 Pony.ai(나스닥: PONY)는 Verne 및 Uber(UBER)와 협력해 …에서 자율주행 차량 서비스를 제공할 계획을 발표했습니다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.296,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268781/pony-ponyai-plans-berlin-robotaxi-service-with-uber",
-      "cross_verified": true,
-      "published_at": "2026-12-23T08:30:35.000000Z"
-    },
-    {
-      "title": "AMZN, UBER, CART: Judge Blocks NYC Delivery Driver Rule",
-      "title_ko": "AMZN, UBER, CART: 판사, 뉴욕시 배달 기사 규정 시행을 중단시켰다",
-      "snippet": "A federal judge in Manhattan blocked a New York City rule requiring app-based delivery companies to have valid cause before deactivating…",
-      "snippet_ko": "맨해튼의 한 연방 판사는 앱 기반 배달 업체들이 계정을 정지하기 전에 정당한 사유를 제시하도록 요구하는 뉴욕시의 규정을 잠정적으로 중단시켰다…",
-      "symbol": "AMZN",
-      "sentiment_score": -0.128,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268410/amzn-uber-cart-judge-blocks-nyc-delivery-driver-rule",
-      "cross_verified": true,
-      "published_at": "2026-12-22T23:50:57.000000Z"
-    },
-    {
-      "title": "MP Materials (MP) Up 13.9% and Still Undervalued",
-      "title_ko": "MP 머티리얼즈(MP), 13.9% 상승했으나 여전히 저평가 상태",
-      "snippet": "MP Materials Corp (MP) shares rose 13.9% to $40.83, extending a 23.1% gain over the past week and a 20.3% gain over the past month. The…",
-      "snippet_ko": "MP 머티리얼스(MP)의 주가는 13.9% 상승한 40.83달러를 기록하며, 지난주 23.1%, 지난달 20.3%의 상승세를 이어갔다. 이…",
-      "symbol": "MP",
-      "sentiment_score": 0.3934,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268367/mp-materials-mp-up-139-and-still-undervalued",
-      "cross_verified": true,
-      "published_at": "2026-12-22T23:11:29.000000Z"
-    },
-    {
-      "title": "MP Materials (MP)'s True Worth: A Complete Analysis of Its Market Value",
-      "title_ko": "MP 머티리얼즈(MP)의 진정한 가치: 시가총액에 대한 종합 분석",
-      "snippet": "MP Materials Corp (MP) has captured investor attention with a striking daily gain of 13.95%, yet the stock has declined approximately 20% over the past…",
-      "snippet_ko": "MP 머티리얼스(MP)는 하루 만에 13.95%라는 놀라운 상승률을 기록하며 투자자들의 관심을 끌었으나, 지난… 동안 주가는 약 20% 하락했다.",
-      "symbol": "MP",
-      "sentiment_score": 0.3802,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268241/mp-materials-mps-true-worth-a-complete-analysis-of-its-market-value",
-      "cross_verified": true,
-      "published_at": "2026-12-22T22:39:51.000000Z"
     }
   ]
 }
