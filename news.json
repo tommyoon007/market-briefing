@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-31T02:21:29.643675+00:00",
+  "updated_at": "2026-12-31T12:03:00.826023+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Gen Z Is Doing Research As a Hobby to Reject AI Brainrot",
+      "title_ko": "Z세대는 AI로 인한 지적 퇴화를 거부하기 위해 취미로 연구를 하고 있다",
+      "snippet": "Researchmaxxing, or research as a hobby, is the latest trend among Gen Z and millennials looking to reject AI brainrot and sharpen critical thinking.",
+      "snippet_ko": "‘리서치맥싱(Researchmaxxing)’이라 불리는, 취미로서의 연구 활동은 AI로 인한 지적 퇴화를 거부하고 비판적 사고력을 키우고자 하는 Z세대와 밀레니얼 세대 사이에서 떠오르는 최신 트렌드입니다.",
+      "symbol": "",
+      "sentiment_score": 0.296,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/research-hobby-researchmaxxing-ai-brainrot-2026-12",
+      "cross_verified": true,
+      "published_at": "2026-12-31T10:12:13.000000Z"
+    },
+    {
+      "title": "Dover's Data Center Boom Has A Refrigerator Problem",
+      "title_ko": "도버의 데이터 센터 붐, 냉장고 문제가 대두되고 있다",
+      "snippet": "Dover's data-center cooling opportunity is set against 18% Climate organic sales growth and an adjusted EBITDA margin that fell to 18%.",
+      "snippet_ko": "도버의 데이터센터 냉각 사업 기회는 기후 부문의 18% 유기적 매출 성장과 18%로 하락한 조정 EBITDA 마진이라는 배경 속에서 전개되고 있다.",
+      "symbol": "",
+      "sentiment_score": 0.936,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981263-dovers-stock-data-center-boom-has-refrigerator-problem",
+      "cross_verified": true,
+      "published_at": "2026-12-31T10:11:48.000000Z"
+    },
+    {
+      "title": "AI cyberattacks hit Asia’s banks, hospitals, and airports in Christmas wave",
+      "title_ko": "크리스마스 연휴 기간 동안 아시아의 은행, 병원, 공항을 겨냥한 AI 사이버 공격이 잇따랐다",
+      "snippet": "From a $647M hit at Woolworths to 17 attacks a second in Hong Kong, cyberattacks are overwhelming regional defenses.",
+      "snippet_ko": "울워스에서 발생한 6억 4,700만 달러 규모의 피해부터 홍콩에서 초당 17건에 달하는 공격에 이르기까지, 사이버 공격은 각 지역의 방어 체계를 압도하고 있다.",
+      "symbol": "",
+      "sentiment_score": -0.0187,
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T09:57:38.000000Z"
+    },
     {
       "title": "SMBC acquisition of Yes Bank: Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
       "title_ko": "SMBC의 예스뱅크 인수: 일본 SMBC, 53,180 크로르 루피를 투자해 예스뱅크 지분 62%를 인수하며 외국인 직접투자(FDI) 신기록을 세웠다",
@@ -1165,45 +1201,33 @@
       "url": "https://www.rte.ie/news/business/2026/1220/1603459-recall-fault-consumer/",
       "cross_verified": true,
       "published_at": "2026-12-20T07:00:00.000000Z"
-    },
-    {
-      "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
-      "title_ko": "크리스탈 바이오테크(Krystal Biotech, Inc., KRYS), 헤일리-헤일리병 치료제 KB111의 HALITE-1 임상시험 결과 및 향후 계획 논의 - 슬라이드쇼",
-      "snippet": "2026-12-19. The following slide deck was published by Krystal Biotech, Inc.",
-      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Krystal Biotech, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey",
-      "cross_verified": true,
-      "published_at": "2026-12-19T23:15:58.000000Z"
-    },
-    {
-      "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
-      "title_ko": "메트로 AG 2026년 4분기 - 실적 - 실적 발표회 프레젠테이션",
-      "snippet": "2026-12-19. The following slide deck was published by Metro AG in conjunction with their 2026 Q4 earnings call.",
-      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Metro AG가 2026년 4분기 실적 발표와 함께 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation",
-      "cross_verified": true,
-      "published_at": "2026-12-19T23:13:31.000000Z"
-    },
-    {
-      "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
-      "title_ko": "Arrowhead Pharmaceuticals, Inc. (ARWR)의 ARO-ALK7 병용 연구 데이터 및 ARO-INHBE 비만 임상시험 설계 - 슬라이드쇼",
-      "snippet": "2026-12-19. The following slide deck was published by Arrowhead Pharmaceuticals, Inc.",
-      "snippet_ko": "2026년 12월 19일. 다음 슬라이드 자료는 Arrowhead Pharmaceuticals, Inc.에서 공개한 것입니다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity",
-      "cross_verified": true,
-      "published_at": "2026-12-19T23:10:35.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Musk says SpaceX’s Anthropic access restored after dispute",
+      "title_ko": "머스크, 분쟁 끝에 스페이스X의 앤트로픽 접속 권한이 복구되었다고 밝혀",
+      "snippet": "Musk says SpaceX/Anthropic access dispute resolved; confirms restored access and a new long-term Tesla-Anthropic deal amid AI competition.",
+      "snippet_ko": "머스크, 스페이스X와 앤트로픽 간의 접근 권한 분쟁이 해결되었다고 밝히며, AI 경쟁 속에서 접근 권한이 복구되었음을 확인하고 테슬라와 앤트로픽 간의 새로운 장기 계약 체결을 확인했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.0343,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/musk-says-spacexs-anthropic-access-restored-after-dispute/article71875074.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-31T01:34:52.000000Z"
+    },
+    {
+      "title": "From Google to Samsung: Tracking cyberattacks, web outages",
+      "title_ko": "구글에서 삼성까지: 사이버 공격 및 웹 서비스 중단 현황 추적",
+      "snippet": "Tracking global cyberattacks, outages, and breaches across industries, plus AI-powered threats and high-profile data incidents.",
+      "snippet_ko": "전 세계 각 산업 분야의 사이버 공격, 서비스 중단, 보안 침해 사례는 물론, AI 기반 위협 및 주목받는 데이터 사고를 추적합니다.",
+      "symbol": "V",
+      "sentiment_score": -0.1527,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/info-tech/from-google-to-samsung-tracking-cyberattacks-web-outages/article71875091.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-31T03:42:18.000000Z"
+    },
     {
       "title": "How major US stock indexes fared Wednesday 12/30/2026",
       "title_ko": "2026년 12월 30일 수요일, 미국 주요 주가지수의 등락 상황",
@@ -2379,30 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9269399/dis-maintained-by-guggenheim-at-buy-pt-raised-to-145",
       "cross_verified": true,
       "published_at": "2026-12-23T17:00:54.000000Z"
-    },
-    {
-      "title": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact",
-      "title_ko": "엔비디아: 기업 가치는 폭락했지만, 성장 전망은 여전히 건재하다",
-      "snippet": "The bull case for Nvidia Corporation: management expects approximately 75% FY2028 revenue growth; shares trade at 8.51x FY2028 consensus EPS.",
-      "snippet_ko": "엔비디아(Nvidia Corporation)에 대한 낙관적 전망: 경영진은 2028 회계연도 매출이 약 75% 성장할 것으로 예상하고 있으며, 주가는 2028 회계연도 컨센서스 주당순이익(EPS)의 8.51배 수준에서 거래되고 있다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3885,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979988-nvidia-the-valuation-has-collapsed-but-the-growth-story-remains-intact",
-      "cross_verified": true,
-      "published_at": "2026-12-23T17:16:19.000000Z"
-    },
-    {
-      "title": "Starship Flight 16: Both Stages Caught, SpaceX Stock at $150",
-      "title_ko": "스타십 16호 비행: 두 단계 모두 회수 성공, 스페이스X 주가 150달러",
-      "snippet": "SpaceX caught Booster 23 and Ship 43 22.5 hours apart on Flight 16, yet SPCX closed at $150.35, down 0.94%. Musk says both stages will fly again.",
-      "snippet_ko": "스페이스X는 16차 비행에서 23호 부스터와 43호 우주선을 22.5시간 간격으로 회수했으나, 스페이스X 주가는 0.94% 하락한 150.35달러로 장을 마감했다. 머스크는 두 단계 모두 다시 비행할 것이라고 밝혔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.5513,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/starship-flight-16-both-stages-caught-22-5-hours-apart-as-spacex-stock-hovers-near-150/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T16:30:42.000000Z"
     }
   ]
 }
