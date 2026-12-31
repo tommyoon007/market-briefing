@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-30T20:39:14.610182+00:00",
+  "updated_at": "2026-12-31T02:21:29.643675+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "SMBC acquisition of Yes Bank: Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
+      "title_ko": "SMBC의 예스뱅크 인수: 일본 SMBC, 53,180 크로르 루피를 투자해 예스뱅크 지분 62%를 인수하며 외국인 직접투자(FDI) 신기록을 세웠다",
+      "snippet": "SMBC’s proposed investment marks a major shift for Yes Bank: the ₹53,180-crore transaction would take its holding to 62%. The plan also includes an open offer for shareholders and the merger of four SMBC branches in India. Regulatory and shareholder clearances remain necessary, with all elements expected to finish together. Yes Bank’s net worth may reach ₹1.2 lakh crore; its ₹22.10 offer price came as shares rose 3.8% Wednesday.",
+      "snippet_ko": "SMBC의 투자 제안은 예스뱅크에 있어 중대한 전환점이 될 전망이다. 5,318억 루피 규모의 이번 거래를 통해 SMBC의 지분율은 62%로 높아질 것이다. 이 계획에는 주주 대상 공개 매수 제안과 인도 내 SMBC 지점 4곳의 합병도 포함되어 있다. 규제 당국과 주주들의 승인이 여전히 필요하며, 모든 절차는 동시에 마무리될 것으로 예상된다. 예스뱅크의 순자산은 ₹1.2 lakh crore에 달할 전망이며, 수요일 주가가 3.8% 상승함에 따라 주당 ₹22.10의 공개매수 가격이 제시되었다.",
+      "symbol": "",
+      "sentiment_score": 0.8647,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+      "cross_verified": true,
+      "published_at": "2026-12-31T00:00:00.000000Z"
+    },
+    {
+      "title": "Gucci parent Kering slides as CEO apologizes for ‘cows’ remark: report",
+      "title_ko": "구찌의 모회사 케링, CEO가 ‘소’ 발언에 사과하며 주가 하락…보도",
+      "snippet": "Kering shares fell 3% in early Paris trading after leaked video showed CEO Luca de Meo apologizing for saying Gucci milks big spenders ‘like cows.’",
+      "snippet_ko": "루카 데 메오 CEO가 구찌가 고액 소비자들을 ‘소처럼 착취한다’고 말한 것에 대해 사과하는 모습이 담긴 영상이 유출된 후, 파리 증시 장 초반 케링 주가가 3% 하락했다.",
+      "symbol": "",
+      "sentiment_score": -0.0245,
+      "source": "foxbusiness.com",
+      "url": "https://www.foxbusiness.com/retail/gucci-parent-kering-slides-ceo-apologizes-cows-remark",
+      "cross_verified": true,
+      "published_at": "2026-12-30T22:56:46.000000Z"
+    },
     {
       "title": "Market Retrenchment: Major Indexes Slump as Energy and Tech Lead Afternoon Decline",
       "title_ko": "시장 조정: 에너지·기술주 주도 속에 주요 지수 오후 장 하락세",
@@ -1177,33 +1201,45 @@
       "url": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity",
       "cross_verified": true,
       "published_at": "2026-12-19T23:10:35.000000Z"
-    },
-    {
-      "title": "Franklin Equity Income Fund Q3 2026 Commentary",
-      "title_ko": "프랭클린 에쿼티 인컴 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "Franklin Equity Income Fund rose 1.2% in Q3 2026, trailing the Russell 1000 Value Index. Read the full commentary for top contributors and outlook.",
-      "snippet_ko": "프랭클린 에쿼티 인컴 펀드는 2026년 3분기에 1.2% 상승했으나, 러셀 1000 밸류 지수에는 미치지 못했습니다. 주요 성과 요인과 전망에 대한 자세한 내용은 전체 해설을 참조하십시오.",
-      "symbol": "",
-      "sentiment_score": 0.8591,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979206-franklin-equity-income-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-19T15:45:00.000000Z"
-    },
-    {
-      "title": "Top 5 flexi-cap mutual funds reshuffle portfolios in November 2026: What they bought and sold",
-      "title_ko": "2026년 11월, 상위 5개 플렉시캡 뮤추얼 펀드의 포트폴리오 재편: 매수 및 매도 내역",
-      "snippet": "Performance data also highlights differences among the five schemes. HDFC Flexi Cap Fund delivered the highest five-year return of 18.36%, followed by ICICI Prudential Flexi Cap Fund at 15.49%",
-      "snippet_ko": "성과 데이터는 또한 5개 펀드 간의 차이점을 잘 보여줍니다. HDFC 플렉시 캡 펀드가 18.36%로 5년 수익률 1위를 기록했으며, ICICI 프루덴셜 플렉시 캡 펀드가 15.49%로 그 뒤를 이었습니다.",
-      "symbol": "",
-      "sentiment_score": 0.2904,
-      "source": "livemint.com",
-      "url": "https://www.livemint.com/money/personal-finance/top-5-flexi-cap-mutual-funds-reshuffle-portfolios-in-november-2026-what-they-bought-and-sold-11797690870694.html",
-      "cross_verified": true,
-      "published_at": "2026-12-19T14:54:45.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "How major US stock indexes fared Wednesday 12/30/2026",
+      "title_ko": "2026년 12월 30일 수요일, 미국 주요 주가지수의 등락 상황",
+      "snippet": "U.S. stocks fell for the third day in a row, deepening Wall Street’s losses in the final stretch of 2026",
+      "snippet_ko": "미국 증시는 3일 연속 하락세를 보이며, 2026년 막바지에 월가의 손실 폭이 더욱 커졌다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.4588,
+      "source": "abcnews.go.com",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+      "cross_verified": true,
+      "published_at": "2026-12-30T23:24:45.000000Z"
+    },
+    {
+      "title": "Market Steady as 2026 Winds Down: Crypto and AI Sectors Lead Gains",
+      "title_ko": "2026년이 저물어가는 가운데 시장 안정세: 암호화폐 및 AI 부문이 상승 주도",
+      "snippet": "As the final trading days of 2026 approach, the U.S. stock market exhibited a measured performance on Wednesday, December 30th. Investors appear to be",
+      "snippet_ko": "2026년의 마지막 거래일이 다가오면서, 12월 30일 수요일 미국 증시는 소폭의 등락을 보였다. 투자자들은",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4286,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-steady-as-2026-winds-down-crypto-and-ai-sectors-lead-gains/77019/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T22:07:14.000000Z"
+    },
+    {
+      "title": "Tech Gains and Quantum Leap: Market Navigates Late-December Lull",
+      "title_ko": "기술주 상승세와 비약적 성장: 시장, 12월 말의 침체기 헤쳐 나가다",
+      "snippet": "The U.S. stock market exhibited a mixed but largely resilient performance on Wednesday, December 30th, 2026. As investors navigate the penultimate trading day",
+      "snippet_ko": "2026년 12월 30일 수요일, 미국 증시는 혼조세를 보였으나 전반적으로 탄탄한 모습을 나타냈다. 투자자들이 올해 마지막에서 두 번째 거래일을 맞이하면서",
+      "symbol": "AVGO",
+      "sentiment_score": 0.4587,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-gains-and-quantum-leap-market-navigates-late-december-lull/77015/",
+      "cross_verified": true,
+      "published_at": "2026-12-30T21:07:15.000000Z"
+    },
     {
       "title": "Fed Minutes Reveal Hawkish Turn as Inflation Stalls; AI Sector Faces Cybersecurity Breach",
       "title_ko": "인플레이션 정체 속 연준 회의록에서 매파적 기조 드러나… AI 업계, 사이버 보안 침해 사태 직면",
@@ -2367,42 +2403,6 @@
       "url": "https://financefeeds.com/starship-flight-16-both-stages-caught-22-5-hours-apart-as-spacex-stock-hovers-near-150/",
       "cross_verified": true,
       "published_at": "2026-12-23T16:30:42.000000Z"
-    },
-    {
-      "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
-      "title_ko": "알파벳: 주가는 하락했으나 공정가치는 상승함에 따라, 이 전략을 다시 지지한다 (투자의견 상향)",
-      "snippet": "The bull case for Alphabet (GOOGL) stock: Q3 revenue rose 25% and Cloud grew about 100%, while Search deceleration and heavy CapEx obscure its economic moats.",
-      "snippet_ko": "알파벳(GOOGL) 주가에 대한 낙관론: 3분기 매출은 25% 증가했고 클라우드 부문은 약 100% 성장했으나, 검색 부문의 성장세 둔화와 막대한 설비투자(CapEx)로 인해 경제적 해자가 가려지고 있다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.4692,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979879-alphabet-with-stock-down-fair-value-up-im-back-on-board-with-this-strategy-upgrade",
-      "cross_verified": true,
-      "published_at": "2026-12-23T09:18:12.000000Z"
-    },
-    {
-      "title": "GOOGL's Waymo Faces $2.5M California Fine Over Minors",
-      "title_ko": "구글 산하 웨이모, 미성년자 관련 문제로 캘리포니아주로부터 250만 달러 벌금 부과",
-      "snippet": "California regulators proposed a $2.5 million penalty against Waymo, the robotaxi unit of Alphabet (GOOGL), over allegations that minors…",
-      "snippet_ko": "캘리포니아 규제 당국은 미성년자들이…라는 혐의와 관련해 알파벳(GOOGL)의 로봇택시 사업부인 웨이모에 250만 달러의 과징금을 부과할 것을 제안했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.4824,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268756/googls-waymo-faces-25m-california-fine-over-minors",
-      "cross_verified": true,
-      "published_at": "2026-12-23T06:55:32.000000Z"
-    },
-    {
-      "title": "MU Stock $774: Micron Waits on Trump’s Chip Export Call",
-      "title_ko": "MU 주가 774달러: 마이크론, 트럼프의 반도체 수출 관련 발언을 기다리고 있다",
-      "snippet": "Micron closed at $773.92 on Tuesday, down 3.3% with chip stocks, as Trump weighs the AI chip export bill. Levels: $860 bull, $743 bear; analyst targets $361-$3,000.",
-      "snippet_ko": "트럼프 대통령이 AI 칩 수출 법안을 검토하는 가운데, 마이크론은 화요일 반도체주와 함께 3.3% 하락한 773.92달러에 장을 마감했다. 주요 가격대: 860달러(강세), 743달러(약세); 애널리스트 목표가 361~3,000달러.",
-      "symbol": "AAPL",
-      "sentiment_score": -0.1919,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/micron-mu-stock-774-wednesday-trump-weighs-chip-export-bill-bull-860-bear-743/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T06:50:03.000000Z"
     }
   ]
 }
