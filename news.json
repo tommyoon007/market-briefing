@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-31T12:03:00.826023+00:00",
+  "updated_at": "2026-12-31T20:50:14.748558+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "PANW Stock Slips 2.5% to $509 After StoneX Cuts to Hold",
+      "title_ko": "StoneX가 PANW에 대한 투자의견을 ‘보유(Hold)’로 하향 조정한 후, PANW 주가는 2.5% 하락해 509달러를 기록했다.",
+      "snippet": "Palo Alto Networks fell 2.5% to $509.72 a day after StoneX cut it to Hold, flagging 18% growth ahead and a $4.5B all-stock Applied Compute deal.",
+      "snippet_ko": "스톤엑스(StoneX)가 팔로알토 네트웍스(Palo Alto Networks)에 대한 투자의견을 ‘보유(Hold)’로 하향 조정하고, 향후 18%의 성장 전망과 45억 달러 규모의 전액 주식 거래인 어플라이드 컴퓨트(Applied Compute) 인수를 언급한 지 하루 만에, 해당 종목은 2.5% 하락한 주당 509.72달러를 기록했다.",
+      "symbol": "",
+      "sentiment_score": 0.2479,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/panw-stock-falls-below-510-a-day-after-stonex-cut-it-to-hold/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T19:44:32.000000Z"
+    },
+    {
+      "title": "Micron stock on track for first 9-day losing streak since 2015",
+      "title_ko": "마이크론 주가, 2015년 이후 처음으로 9일 연속 하락세 기록할 전망",
+      "snippet": "Micron shares entered Thursday on track for a ninth straight loss, their first nine-day streak since 2015, after falling roughly 22% since Dec.",
+      "snippet_ko": "마이크론 주가는 12월 이후 약 22% 하락한 데 이어 목요일에도 9일 연속 하락세를 이어갈 전망이며, 이는 2015년 이후 처음으로 9일 연속 하락하는 것이다.",
+      "symbol": "",
+      "sentiment_score": 0.2023,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015",
+      "cross_verified": true,
+      "published_at": "2026-12-31T19:39:00.000000Z"
+    },
     {
       "title": "Gen Z Is Doing Research As a Hobby to Reject AI Brainrot",
       "title_ko": "Z세대는 AI로 인한 지적 퇴화를 거부하기 위해 취미로 연구를 하고 있다",
@@ -1177,33 +1201,69 @@
       "url": "https://seekingalpha.com/article/4979222-virtu-financial-a-growing-trading-franchise-at-seven-times-earnings",
       "cross_verified": true,
       "published_at": "2026-12-20T13:00:00.000000Z"
-    },
-    {
-      "title": "Banks step up CD borrowings despite rising costs as liquidity tightens",
-      "title_ko": "유동성 긴축으로 비용이 상승하고 있음에도 불구하고 은행들은 CD 차입을 확대하고 있다",
-      "snippet": "Banks raised ₹88,229 crore through certificates of deposit in the fortnight ended December 15, up nearly 47 per cent YoY, as borrowing costs rose and liquidity tightened",
-      "snippet_ko": "차입 비용이 상승하고 유동성이 위축됨에 따라, 은행들은 12월 15일로 끝난 2주 동안 예금증서를 통해 8,822.9억 루피를 조달했으며, 이는 전년 동기 대비 약 47% 증가한 수치다.",
-      "symbol": "",
-      "sentiment_score": 0.6486,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-20T12:44:53.000000Z"
-    },
-    {
-      "title": "Total Recall: The growing problem of faulty goods",
-      "title_ko": "‘토탈 리콜’: 결함 제품의 심각해지는 문제",
-      "snippet": "The number of product recalls has risen sharply this year, presenting problems for consumers, retailers and manufacturers, writes Adam Maguire.",
-      "snippet_ko": "아담 매과이어는 올해 제품 리콜 건수가 급증하면서 소비자, 소매업체, 제조업체 모두에게 문제가 되고 있다고 전한다.",
-      "symbol": "",
-      "sentiment_score": 0.0386,
-      "source": "rte.ie",
-      "url": "https://www.rte.ie/news/business/2026/1220/1603459-recall-fault-consumer/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T07:00:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
+      "title_ko": "시장이 알파벳에 열광했지만, 이제 적정 가치로 돌아왔다 (투자의견 상향)",
+      "snippet": "Alphabet is rated a Buy, as its durable franchise and reasonable valuation support gradual dollar-cost averaging for patient, long-term investors.",
+      "snippet_ko": "알파벳은 견고한 사업 기반과 합리적인 기업 가치를 바탕으로, 인내심 있는 장기 투자자들에게 점진적인 달러 코스트 애버리징 전략을 권장할 만한 ‘매수’ 등급을 받았다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.0156,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade",
+      "cross_verified": true,
+      "published_at": "2026-12-31T19:41:40.000000Z"
+    },
+    {
+      "title": "Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1%",
+      "title_ko": "오늘 주식 시장이 왜 하락했을까? 유가가 6% 급등하고 10년물 국채 수익률이 5.1%를 넘어섰다",
+      "snippet": "The US stock market fell on Thursday, December 31, as a sharp increase in oil prices and rising Treasury yields intensified concerns about persistent",
+      "snippet_ko": "12월 31일 목요일, 유가 급등과 국채 수익률 상승으로 인해 지속적인 인플레이션에 대한 우려가 고조되면서 미국 증시가 하락했다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.2561,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/why-is-the-stock-market-down-today-oil-jumps-6-and-the-10-year-yield-tops-5-1/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T17:13:06.000000Z"
+    },
+    {
+      "title": "3 Business Services Stocks Poised for Promising Growth",
+      "title_ko": "유망한 성장이 기대되는 비즈니스 서비스 관련 주식 3종",
+      "snippet": "AI-driven innovation, resilient demand for essential services, expanding recurring-revenue opportunities, and strategic acquisitions bolster growth prospects for ZIP, APG and BBUC.",
+      "snippet_ko": "AI 기반 혁신, 필수 서비스에 대한 탄력적인 수요, 반복 수익 기회의 확대, 그리고 전략적 인수가 ZIP, APG 및 BBUC의 성장 전망을 뒷받침하고 있습니다.",
+      "symbol": "MSFT",
+      "sentiment_score": 0.0,
+      "source": "flipboard.com",
+      "url": "https://www.zacks.com/commentary/3053565/3-business-services-stocks-poised-for-promising-growth?cid=CS-FLIPBOARDSTOCKS-FT-industry_outlook-3053565",
+      "cross_verified": true,
+      "published_at": "2026-12-31T16:04:00.000000Z"
+    },
+    {
+      "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+      "title_ko": "독립 영화 제작사 A24, 로스앤젤레스의 ‘로스 펠리즈 3’ 극장 인수",
+      "snippet": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+      "snippet_ko": "독립 영화 제작사 A24가 로스앤젤레스의 ‘로스 펠리즈 3 극장’을 매입했다. 이 극장은 초기 할리우드와 깊은 연고가 있는 동부 지역 내에 위치한 아르데코 양식의 랜드마크이다.",
+      "symbol": "NFLX",
+      "sentiment_score": 0.5859,
+      "source": "livemint.com",
+      "url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html",
+      "cross_verified": true,
+      "published_at": "2026-12-31T18:48:46.000000Z"
+    },
+    {
+      "title": "Market Retreats on Final Trading Day of 2026 as Investors Pivot to Commodities",
+      "title_ko": "2026년 마지막 거래일, 투자자들이 원자재 시장으로 눈을 돌리면서 증시 하락",
+      "snippet": "As the final trading session of 2026 unfolds this Thursday, December 31st, the U.S. equity markets are experiencing a notable pullback. Midday trading",
+      "snippet_ko": "2026년의 마지막 거래일인 이번 주 목요일, 12월 31일, 미국 주식 시장은 눈에 띄는 조정 국면을 보이고 있습니다. 정오 거래",
+      "symbol": "NVDA",
+      "sentiment_score": 0.4142,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/market-retreats-on-final-trading-day-of-2026-as-investors-pivot-to-commodities/77059/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T17:07:15.000000Z"
+    },
     {
       "title": "Musk says SpaceX’s Anthropic access restored after dispute",
       "title_ko": "머스크, 분쟁 끝에 스페이스X의 앤트로픽 접속 권한이 복구되었다고 밝혀",
@@ -2343,66 +2403,6 @@
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
       "cross_verified": true,
       "published_at": "2026-12-23T21:06:28.000000Z"
-    },
-    {
-      "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead",
-      "title_ko": "다우존스 선물: 중국과의 무역 휴전 소식에 주가 반등… 앤트로픽, 스페이스X, 엔비디아가 주도",
-      "snippet": "Dow Jones futures: The stock market rebounded, buoyed by a U.S.-China trade truce extension. Anthropic, SpaceX and Nvidia led.",
-      "snippet_ko": "다우존스 선물: 미·중 무역 휴전 기간 연장에 힘입어 주식 시장이 반등했다. 앤트로픽, 스페이스X, 엔비디아가 상승을 주도했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3548,
-      "source": "investors.com",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-china-trade-truce-anthropic-spacex-nvidia/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T21:47:46.000000Z"
-    },
-    {
-      "title": "Markets Rally as Holiday Truce Begins; Altman Proposes Federal AI Oversight",
-      "title_ko": "연휴 휴전기 시작에 따라 시장 반등… 알트먼, 연방 차원의 AI 감독 방안 제안",
-      "snippet": "U.S. equity markets finished Wednesday in positive territory, rebounding from a \"chip-led\" debacle earlier in the week. The Nasdaq Composite (NDAQ)",
-      "snippet_ko": "미국 주식 시장은 수요일 상승세로 마감하며, 주 초반 ‘반도체주 주도’의 급락세에서 반등했다. 나스닥 종합지수(NDAQ)는",
-      "symbol": "NVDA",
-      "sentiment_score": 0.3206,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-as-holiday-truce-begins-altman-proposes-federal-ai-oversight/76727/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T21:38:12.000000Z"
-    },
-    {
-      "title": "META Extends Teen Safety Limits to Instagram, Facebook",
-      "title_ko": "META, 인스타그램과 페이스북으로 청소년 안전 제한 조치 확대",
-      "snippet": "Meta Platforms Inc. (META) announced it is extending its strongest teen safety standard to Instagram and Facebook, adding usage…",
-      "snippet_ko": "메타 플랫폼스(META)는 자사의 가장 엄격한 청소년 안전 기준을 인스타그램과 페이스북으로 확대 적용하고, 이용 관련…",
-      "symbol": "META",
-      "sentiment_score": 0.6908,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9269416/meta-extends-teen-safety-limits-to-instagram-facebook",
-      "cross_verified": true,
-      "published_at": "2026-12-23T17:25:56.000000Z"
-    },
-    {
-      "title": "Tech Resilience and Defensive Rotation Define Midday Trading on Wednesday",
-      "title_ko": "수요일 정오 장, 기술주 회복세와 방어적 종목 전환이 주도",
-      "snippet": "U.S. equity markets are showing a bifurcated performance during midday trading on Wednesday, December 23rd, 2026. As investors navigate the final full trading",
-      "snippet_ko": "2026년 12월 23일 수요일 정오 거래에서 미국 주식 시장은 엇갈린 흐름을 보이고 있습니다. 투자자들이 올해 마지막 전체 거래일을 맞이하며",
-      "symbol": "AAPL",
-      "sentiment_score": 0.5485,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-resilience-and-defensive-rotation-define-midday-trading-on-wednesday/76713/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T17:07:16.000000Z"
-    },
-    {
-      "title": "DIS Maintained by Guggenheim at Buy, PT Raised to $145",
-      "title_ko": "구겐하임, DIS에 대해 ‘매수’ 유지… 목표주가 145달러로 상향 조정",
-      "snippet": "Guggenheim analyst Michael Morris maintained a Buy rating on The Walt Disney Company (DIS) and raised the stock's price target to $145.00…",
-      "snippet_ko": "구겐하임의 애널리스트 마이클 모리스는 월트 디즈니 컴퍼니(DIS)에 대해 ‘매수’ 투자의견을 유지하며 목표 주가를 145.00달러로 상향 조정했다…",
-      "symbol": "DIS",
-      "sentiment_score": 0.3182,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9269399/dis-maintained-by-guggenheim-at-buy-pt-raised-to-145",
-      "cross_verified": true,
-      "published_at": "2026-12-23T17:00:54.000000Z"
     }
   ]
 }
