@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-31T20:50:14.748558+00:00",
+  "updated_at": "2027-01-01T02:33:43.227550+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Trump offers lower auto tariffs to global manufacturers building new plants in the US",
+      "title_ko": "트럼프, 미국에 신규 공장을 짓는 글로벌 자동차 제조사들에 관세 인하 제안",
+      "snippet": "Trump offers reduced tariffs for global automakers building new US plants, with quotas on imports and equipment exemptions.",
+      "snippet_ko": "트럼프 대통령은 미국에 신규 공장을 건설하는 글로벌 자동차 제조사들에 대해 관세 인하를 제안하며, 수입 할당량과 장비 면세 조치를 포함시켰다.",
+      "symbol": "",
+      "sentiment_score": 0.562,
+      "source": "thehindubusinessline.com",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-offers-tariff-cuts-to-global-automakers-building-new-us-plants/article71878521.ece",
+      "cross_verified": true,
+      "published_at": "2026-12-31T23:58:13.000000Z"
+    },
+    {
+      "title": "SBPS and Nomupay link platforms for two-way Japan market access",
+      "title_ko": "SBPS와 Nomupay, 일본 시장 양방향 진출을 위한 플랫폼 연계",
+      "snippet": "SoftBank's payments arm and Dublin-based Nomupay are connecting their networks to give merchants direct access to Japan and 14-plus markets beyond it.",
+      "snippet_ko": "소프트뱅크의 결제 사업부와 더블린에 본사를 둔 노무페이(Nomupay)는 양사의 네트워크를 연계하여 가맹점들이 일본은 물론 일본 이외의 14개 이상의 시장에 직접 진출할 수 있도록 지원할 예정이다.",
+      "symbol": "",
+      "sentiment_score": 0.4697,
+      "source": "thefintechtimes.com",
+      "url": "https://thefintechtimes.com/payments/sbps-and-nomupay-link-platforms-two-way-japan-market-access",
+      "cross_verified": true,
+      "published_at": "2026-12-31T23:13:10.000000Z"
+    },
     {
       "title": "PANW Stock Slips 2.5% to $509 After StoneX Cuts to Hold",
       "title_ko": "StoneX가 PANW에 대한 투자의견을 ‘보유(Hold)’로 하향 조정한 후, PANW 주가는 2.5% 하락해 509달러를 기록했다.",
@@ -1177,33 +1201,45 @@
       "url": "https://seekingalpha.com/article/4979292-nomura-real-estate-securities-fund-q3-2026-commentary",
       "cross_verified": true,
       "published_at": "2026-12-20T17:29:00.000000Z"
-    },
-    {
-      "title": "Trump Submits “Comprehensive” Election Fraud and Foreign Interference Report",
-      "title_ko": "트럼프, “포괄적인” 선거 사기 및 외국 개입 보고서 제출",
-      "snippet": "President Donald Trump announced on Sunday, December 20, 2026, that his administration has officially submitted a report regarding election fraud and foreign",
-      "snippet_ko": "도널드 트럼프 대통령은 2026년 12월 20일 일요일, 자신의 행정부가 선거 사기 및 외국 세력과 관련된 보고서를 공식적으로 제출했다고 발표했습니다.",
-      "symbol": "",
-      "sentiment_score": 0.6597,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/trump-submits-comprehensive-election-fraud-and-foreign-interference-report/76538/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T13:08:17.000000Z"
-    },
-    {
-      "title": "Virtu Financial: A Growing Trading Franchise At 7x Earnings",
-      "title_ko": "버추 파이낸셜: 수익의 7배에 달하는 성장 중인 트레이딩 사업",
-      "snippet": "The bull case for Virtu Financial: its shares trade at 7x earnings, while Q3 market-making income fell just 4% amid cooler US equity volumes.",
-      "snippet_ko": "버추 파이낸셜에 대한 낙관론: 이 회사의 주가는 주당순이익(EPS)의 7배 수준에서 거래되고 있으며, 미국 주식 거래량이 주춤한 가운데 3분기 시장조성 수익은 4% 감소에 그쳤다.",
-      "symbol": "",
-      "sentiment_score": 0.2696,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979222-virtu-financial-a-growing-trading-franchise-at-seven-times-earnings",
-      "cross_verified": true,
-      "published_at": "2026-12-20T13:00:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
+      "title_ko": "2026년 베스트 히트: 지난 한 해 가장 인기 있었던 기사들과 향후 전망",
+      "snippet": "The S&P fell in eight months out of twelve and still finished higher. Chips doubled, then lost a third. Nvidia lost its CEO for 11 days. And here is what all of you read...",
+      "snippet_ko": "S&P 지수는 12개월 중 8개월 동안 하락했음에도 불구하고 결국 상승 마감했습니다. 반도체 주가는 두 배로 치솟았다가 3분의 1이 떨어졌습니다. 엔비디아는 11일 동안 CEO가 자리를 비웠습니다. 그리고 여러분 모두가 읽은 기사는 바로 이것입니다...",
+      "symbol": "GOOGL",
+      "sentiment_score": -0.0351,
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+      "cross_verified": true,
+      "published_at": "2026-12-31T23:20:00.000000Z"
+    },
+    {
+      "title": "Tech and AI Sectors Shine Amid Quiet Year-End Trading Session",
+      "title_ko": "조용한 연말 거래 세션 속 기술 및 AI 부문이 두각을 나타냈다",
+      "snippet": "On this final trading day of 2026, Thursday, December 31st, the U.S. stock market is navigating a session characterized by low holiday volume and a slight",
+      "snippet_ko": "2026년의 마지막 거래일인 12월 31일 목요일, 미국 증시는 연휴로 인한 낮은 거래량과 소폭의",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2936,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-ai-sectors-shine-amid-quiet-year-end-trading-session/77072/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T22:07:12.000000Z"
+    },
+    {
+      "title": "Markets Hold Steady on Final Trading Day of 2026 Amid Light Holiday Volume",
+      "title_ko": "2026년 마지막 거래일, 연휴로 인한 거래량 감소 속 시장 보합세 유지",
+      "snippet": "The U.S. stock market entered its final trading session of 2026 on Thursday, December 31st, with major indexes showing marginal declines in a quiet,",
+      "snippet_ko": "미국 증시는 12월 31일 목요일, 2026년의 마지막 거래일을 맞이했으며, 주요 지수들은 소폭 하락세를 보이며 조용한 분위기 속에서,",
+      "symbol": "NVDA",
+      "sentiment_score": 0.2749,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-hold-steady-on-final-trading-day-of-2026-amid-light-holiday-volume/77069/",
+      "cross_verified": true,
+      "published_at": "2026-12-31T21:07:15.000000Z"
+    },
     {
       "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
       "title_ko": "시장이 알파벳에 열광했지만, 이제 적정 가치로 돌아왔다 (투자의견 상향)",
@@ -2367,42 +2403,6 @@
       "url": "https://financefeeds.com/micron-mu-stock-771-thursday-missed-tech-rebound-bull-860-bear-743/",
       "cross_verified": true,
       "published_at": "2026-12-24T06:50:20.000000Z"
-    },
-    {
-      "title": "Tech and Uranium Lead Modest Gains as Markets Eye Year-End Economic Data",
-      "title_ko": "시장이 연말 경제 지표를 주시하는 가운데, 기술주와 우라늄주가 소폭 상승세를 이끌었다",
-      "snippet": "The U.S. stock market showed resilience on Wednesday, December 23rd, 2026, as major indexes trended slightly higher in a session characterized by steady",
-      "snippet_ko": "2026년 12월 23일 수요일, 미국 증시는 안정적인 흐름이 이어진 가운데 주요 지수들이 소폭 상승세를 보이며 탄력적인 모습을 보였다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.1078,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-uranium-lead-modest-gains-as-markets-eye-year-end-economic-data/76728/",
-      "cross_verified": true,
-      "published_at": "2026-12-23T22:07:16.000000Z"
-    },
-    {
-      "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
-      "title_ko": "알파벳 산하 웨이모, 캘리포니아주로부터 250만 달러 벌금 부과",
-      "snippet": "Alphabet (GOOGL, Financials) could face a $2.5 million penalty in California over rides involving underage passengers on its Waymo robotaxi service. It is…",
-      "snippet_ko": "알파벳(GOOGL, 금융)은 자사의 웨이모(Waymo) 로봇택시 서비스에서 미성년 승객을 태운 운행과 관련해 캘리포니아주로부터 250만 달러의 과징금을 부과받을 수 있다. 이는…",
-      "symbol": "GOOGL",
-      "sentiment_score": -0.765,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9268946/alphabets-waymo-faces-25-million-california-penalty",
-      "cross_verified": true,
-      "published_at": "2026-12-23T21:14:22.000000Z"
-    },
-    {
-      "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
-      "title_ko": "엔비디아 호조에 힘입어 미국 증시는 상승 마감했으나, 인플레이션 지표로 인해 투자 심리가 위축되며 등락이 심한 장세를 보였다",
-      "snippet": "Wall Street's main indexes ended higher on Wednesday, led by Nvidia and chipmakers, as technology stocks recovered from the previous session's selloff. However, persistent underlying inflation and resilient economic growth strengthened expectations of further Federal Reserve rate hikes in 2027. Healthcare, industrial and banking shares also supported the broader market.",
-      "snippet_ko": "수요일 월스트리트의 주요 지수들은 엔비디아와 반도체 업체들의 선전 속에 기술주들이 전날의 매도세에서 반등하면서 상승 마감했다. 그러나 지속되는 기저 인플레이션과 탄탄한 경제 성장세로 인해 2027년 연방준비제도(Fed)의 추가 금리 인상 전망이 강화되었다. 의료, 산업, 은행주 역시 전반적인 시장 상승을 뒷받침했다.",
-      "symbol": "AVGO",
-      "sentiment_score": 0.1435,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-23T21:06:28.000000Z"
     }
   ]
 }
