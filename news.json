@@ -1,7 +1,43 @@
 {
-  "updated_at": "2027-01-01T02:33:43.227550+00:00",
+  "updated_at": "2027-01-01T12:25:37.145792+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Macau – time to place a new bet?",
+      "title_ko": "마카오 – 다시 한 번 베팅해 볼 때인가?",
+      "snippet": "Casino stocks in Macau are down 56-97% from their peak. Could some now offer good investment opportunities?",
+      "snippet_ko": "마카오의 카지노 주가는 최고점 대비 56~97% 하락했다. 지금이 일부 종목에 대한 좋은 투자 기회가 될 수 있을까?",
+      "symbol": "",
+      "sentiment_score": 0.0769,
+      "source": "undervalued-shares.com",
+      "url": "https://www.undervalued-shares.com/weekly-dispatches/macau-time-to-place-a-new-bet/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T10:06:46.000000Z"
+    },
+    {
+      "title": "Ford's CEO tells us his list of New Year's resolutions",
+      "title_ko": "포드 CEO가 새해 다짐 목록을 공개했습니다",
+      "snippet": "Ford's CEO tells Business Insider he's planning a properly gearhead-y 2027. And some yoga.",
+      "snippet_ko": "포드의 CEO는 비즈니스 인사이더와의 인터뷰에서 2027년을 진정한 자동차 매니아들을 위한 한 해로 만들 계획이라고 밝혔다. 그리고 요가도 좀 할 예정이라고 덧붙였다.",
+      "symbol": "",
+      "sentiment_score": -0.25,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/fords-ceo-new-years-resolution-2026-12",
+      "cross_verified": true,
+      "published_at": "2027-01-01T10:01:02.000000Z"
+    },
+    {
+      "title": "Commercial Metals Company: A Better Backdrop Heading Into 2027",
+      "title_ko": "커머셜 메탈스 컴퍼니: 2027년을 앞두고 더 유리한 여건",
+      "snippet": "Commercial Metals Company looks compelling as a long-term infrastructure growth story, trading at roughly 8–10 times earnings after its selloff.",
+      "snippet_ko": "커머셜 메탈스 컴퍼니는 최근 매도세 이후 주가가 약 8~10배의 주가수익비율(PER) 수준에서 거래되고 있어, 장기적인 인프라 성장주로서 매력적인 투자 대상으로 보인다.",
+      "symbol": "",
+      "sentiment_score": 0.2202,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981413-commercial-metals-company-better-backdrop-heading-into-2027",
+      "cross_verified": true,
+      "published_at": "2027-01-01T10:00:12.000000Z"
+    },
     {
       "title": "Trump offers lower auto tariffs to global manufacturers building new plants in the US",
       "title_ko": "트럼프, 미국에 신규 공장을 짓는 글로벌 자동차 제조사들에 관세 인하 제안",
@@ -1165,45 +1201,45 @@
       "url": "https://acquirersmultiple.com/2026/12/the-10-cheapest-large-cap-stocks-this-week-3/",
       "cross_verified": true,
       "published_at": "2026-12-20T20:32:31.000000Z"
-    },
-    {
-      "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks",
-      "title_ko": "사티아 나델라는 AI 사이버 공격에 대응하는 비용을 절감할 수 있는 방안을 제시했다",
-      "snippet": "In an X post on Sunday, Microsoft CEO Satya Nadella published an essay saying the \" floor for cyberattacks has fallen\" as AI advances.",
-      "snippet_ko": "지난 일요일 X에 게시된 글에서 마이크로소프트의 사티아 나델라 CEO는 AI가 발전함에 따라 “사이버 공격의 문턱이 낮아졌다”고 밝힌 에세이를 게재했다.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "businessinsider.com",
-      "url": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
-      "cross_verified": true,
-      "published_at": "2026-12-20T18:47:13.000000Z"
-    },
-    {
-      "title": "The Secret to Getting Through to Your Multigenerational Team",
-      "title_ko": "다세대 팀과 소통하는 비결",
-      "snippet": "Build stronger connections across Multigenerational team by adapting communication, and understanding different perspectives.",
-      "snippet_ko": "소통 방식을 조정하고 서로 다른 관점을 이해함으로써, 여러 세대가 함께 구성된 팀 내에서 더 끈끈한 유대감을 형성하십시오.",
-      "symbol": "",
-      "sentiment_score": -0.0679,
-      "source": "europeanbusinessreview.com",
-      "url": "https://www.europeanbusinessreview.com/the-secret-to-getting-through-to-your-multigenerational-team/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T17:37:59.000000Z"
-    },
-    {
-      "title": "Nomura Real Estate Securities Fund Q3 2026 Commentary",
-      "title_ko": "노무라 부동산 증권 펀드 2026년 3분기 분석 보고서",
-      "snippet": "For 3Q26, Nomura Real Estate Securities Fund (the",
-      "snippet_ko": "26년 3분기 기준, 노무라 부동산 증권 펀드(이하",
-      "symbol": "",
-      "sentiment_score": 0.6809,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979292-nomura-real-estate-securities-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-20T17:29:00.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Nasdaq Composite 2026: Why the Gain Was Only 5.4%",
+      "title_ko": "나스닥 종합지수 2026: 상승률이 5.4%에 그친 이유",
+      "snippet": "The Nasdaq rose just 5.38% in 2026 as an 8.8% fourth-quarter fall, with Nvidia down 41%, erased most of the gain. What held tech back and what comes next.",
+      "snippet_ko": "나스닥 지수는 2026년에 5.38% 상승하는 데 그쳤는데, 4분기에 8.8% 하락하며 엔비디아가 41%나 폭락하면서 상승분의 대부분이 사라졌기 때문이다. 기술주 상승을 가로막은 요인은 무엇이며, 앞으로의 전망은 어떨까.",
+      "symbol": "AAPL",
+      "sentiment_score": 0.2444,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nasdaq-2026-gain-ai-spending-worries/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T06:59:15.000000Z"
+    },
+    {
+      "title": "Major Economies to Withstand AI Job Disruption in 2027, FT Poll Finds",
+      "title_ko": "파이낸셜타임스(FT) 설문조사 결과, 주요 경제국들은 2027년 AI로 인한 일자리 혼란을 견뎌낼 것으로 나타났다",
+      "snippet": "Major economies are positioned to absorb the impact of artificial intelligence without triggering a wave of mass unemployment in 2027. According to the annual",
+      "snippet_ko": "주요 경제국들은 2027년에 인공지능이 미치는 영향을 흡수하면서도 대규모 실업 사태를 유발하지 않을 것으로 전망된다. 연례 보고서에 따르면",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.3818,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/major-economies-to-withstand-ai-job-disruption-in-2027-ft-poll-finds/77082/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T06:38:11.000000Z"
+    },
+    {
+      "title": "MU Stock $680: Nine Straight Losses, First Since 2015",
+      "title_ko": "MU 주가 680달러: 9일 연속 하락, 2015년 이후 처음",
+      "snippet": "Micron closed 2026 at $680.03 after nine straight losses, the first such run since 2015, yet up 138% on the year. Bear $665.15, bull $760: what drives it now.",
+      "snippet_ko": "마이크론은 2026년을 680.03달러로 마감했는데, 이는 2015년 이후 처음으로 9일 연속 하락세를 기록한 것이었으나, 연간 기준으로 138% 상승한 수치다. 약세 전망 665.15달러, 강세 전망 760달러: 현재 주가를 좌우하는 요인은 무엇인가.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.28,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/micron-mu-stock-680-friday-nine-day-slide-bull-760-bear-665/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T06:59:36.000000Z"
+    },
     {
       "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
       "title_ko": "2026년 베스트 히트: 지난 한 해 가장 인기 있었던 기사들과 향후 전망",
@@ -2367,42 +2403,6 @@
       "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
       "cross_verified": true,
       "published_at": "2026-12-24T03:35:47.000000Z"
-    },
-    {
-      "title": "Broadcom (AVGO) EVP Mark Brazeal Sells 12,657 Shares",
-      "title_ko": "브로드컴(AVGO)의 마크 브레이젤(Mark Brazeal) 수석 부사장, 주식 12,657주 매도",
-      "snippet": "Mark Brazeal, Chief Legal & Corp Affairs Officer of Broadcom Inc (AVGO), sold 12,657 shares of the company on 2026-12-23, according to a SEC Filing…",
-      "snippet_ko": "SEC 제출 서류에 따르면, 브로드컴(Broadcom Inc, AVGO)의 최고 법무·기업총무책임자(CLCO)인 마크 브레이젤(Mark Brazeal)은 2026년 12월 23일 자사 주식 12,657주를 매도했다…",
-      "symbol": "AVGO",
-      "sentiment_score": 0.3303,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9269937/broadcom-avgo-evp-mark-brazeal-sells-12657-shares",
-      "cross_verified": true,
-      "published_at": "2026-12-24T02:00:45.000000Z"
-    },
-    {
-      "title": "Stocks up on Christmas Eve on US-China trade deal",
-      "title_ko": "미·중 무역 합의 소식에 크리스마스 이브 주식 시장 상승",
-      "snippet": "Stocks climbed on Christmas Eve jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years.",
-      "snippet_ko": "크리스마스 이브에 주가는 미·중 무역 휴전 기간 연장에 힘입어 급등한 반면, 미국 인플레이션이 고착화되고 금리 인상 전망이 제기되면서 달러는 4년 만에 가장 큰 연간 상승폭을 기록할 기세를 이어갔다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.802,
-      "source": "rte.ie",
-      "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/",
-      "cross_verified": true,
-      "published_at": "2026-12-24T07:17:01.000000Z"
-    },
-    {
-      "title": "Micron (MU) Stock $771: Missed Wednesday’s Tech Rebound",
-      "title_ko": "마이크론(MU) 주가 771달러: 수요일 기술주 반등 흐름에 동참하지 못해",
-      "snippet": "Micron closed at $771.03, down 0.37% as the Nasdaq rose 1.1%, with the chip export bill still unsigned. Bull $860, bear $743, and what the half-day session holds.",
-      "snippet_ko": "나스닥 지수가 1.1% 상승한 가운데, 마이크론은 0.37% 하락한 771.03달러에 장을 마감했다. 반도체 수출 법안은 여전히 서명되지 않은 상태다. 강세 전망 860달러, 약세 전망 743달러, 그리고 반일 거래에서 어떤 움직임이 펼쳐질지 주목된다.",
-      "symbol": "NVDA",
-      "sentiment_score": -0.2409,
-      "source": "financefeeds.com",
-      "url": "https://financefeeds.com/micron-mu-stock-771-thursday-missed-tech-rebound-bull-860-bear-743/",
-      "cross_verified": true,
-      "published_at": "2026-12-24T06:50:20.000000Z"
     }
   ]
 }
