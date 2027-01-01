@@ -1,7 +1,43 @@
 {
-  "updated_at": "2027-01-01T12:25:37.145792+00:00",
+  "updated_at": "2027-01-01T21:13:53.483385+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "U.S. Markets Closed for New Year’s Day: What to Watch for the First Week of 2027",
+      "title_ko": "미국 증시, 새해 첫날 휴장: 2027년 첫 주 주목할 점",
+      "snippet": "U.S. equity and bond markets are closed today, Friday, January 1, 2027, in observance of the New Year’s Day holiday. There will be no regular trading sessions",
+      "snippet_ko": "2027년 1월 1일 금요일, 새해 첫날 휴일을 맞아 미국 주식 및 채권 시장은 휴장합니다. 이날 정규 거래는 진행되지 않습니다.",
+      "symbol": "",
+      "sentiment_score": -0.0103,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/u-s-markets-closed-for-new-years-day-what-to-watch-for-the-first-week-of-2027/77098/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T19:07:10.000000Z"
+    },
+    {
+      "title": "The best running headphones",
+      "title_ko": "최고의 러닝용 헤드폰",
+      "snippet": "We tested more than a dozen earbuds to find the best headphones for running, whether you're outside on a jog or inside grinding on a treadmill.",
+      "snippet_ko": "야외에서 조깅을 하든, 실내에서 러닝머신을 열심히 타든 상관없이 달리기에 가장 적합한 이어폰을 찾기 위해 12종 이상의 이어폰을 테스트해 보았습니다.",
+      "symbol": "",
+      "sentiment_score": 0.8504,
+      "source": "businessinsider.com",
+      "url": "https://www.businessinsider.com/guides/tech/best-running-headphones-tested",
+      "cross_verified": true,
+      "published_at": "2027-01-01T17:00:17.000000Z"
+    },
+    {
+      "title": "3 Reasons Why Growth Investors Shouldn't Overlook Esco Technologies (ESE)",
+      "title_ko": "성장주 투자자들이 에스코 테크놀로지스(ESE)를 간과해서는 안 되는 3가지 이유",
+      "snippet": "Esco Technologies (ESE) possesses solid growth attributes, which could help it handily outperform the market.",
+      "snippet_ko": "에스코 테크놀로지스(ESE)는 탄탄한 성장 요인을 갖추고 있어, 이를 바탕으로 시장 평균을 가볍게 상회하는 성과를 거둘 수 있을 것으로 보인다.",
+      "symbol": "",
+      "sentiment_score": 0.3818,
+      "source": "zacks.com",
+      "url": "https://www.zacks.com/stock/news/3053952/3-reasons-why-growth-investors-shouldnt-overlook-esco-technologies-ese?cid=CS-ZC-FT-fundamental_analysis|yseop_template_11_growth-3053952",
+      "cross_verified": true,
+      "published_at": "2027-01-01T16:45:01.000000Z"
+    },
     {
       "title": "Macau – time to place a new bet?",
       "title_ko": "마카오 – 다시 한 번 베팅해 볼 때인가?",
@@ -1165,45 +1201,57 @@
       "url": "https://www.thehindubusinessline.com/companies/indias-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027/article71840019.ece",
       "cross_verified": true,
       "published_at": "2026-12-21T04:01:54.000000Z"
-    },
-    {
-      "title": "TAL Education: Stronger Operations, Less Predictable Earnings",
-      "title_ko": "TAL Education: 운영은 강화되었으나, 실적 전망은 불투명",
-      "snippet": "TAL Education's Q2 operating margin more than doubled to 23.7%, but investment losses and higher taxes drove a net loss.",
-      "snippet_ko": "TAL 에듀케이션의 2분기 영업이익률은 23.7%로 두 배 이상 증가했으나, 투자 손실과 세금 부담 증가로 인해 순손실을 기록했다.",
-      "symbol": "",
-      "sentiment_score": 0.3918,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979327-tal-education-stronger-operations-less-predictable-earnings",
-      "cross_verified": true,
-      "published_at": "2026-12-21T03:45:34.000000Z"
-    },
-    {
-      "title": "Northrop Grumman: The Growth Inflection Is Here",
-      "title_ko": "노스롭 그루먼: 성장의 전환점이 도래했다",
-      "snippet": "Northrop Grumman Corporation remains an attractive buy as growth accelerates while shares trade below their five-year average valuation.",
-      "snippet_ko": "노스롭 그루먼은 성장세가 가속화되고 있는 반면 주가가 5년 평균 평가치보다 낮은 수준에서 거래되고 있어 여전히 매력적인 매수 대상이다.",
-      "symbol": "",
-      "sentiment_score": 0.4111,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979326-northrop-grumman-the-growth-inflection-is-here",
-      "cross_verified": true,
-      "published_at": "2026-12-21T03:42:28.000000Z"
-    },
-    {
-      "title": "The 10 Cheapest Large-Cap Stocks This Week",
-      "title_ko": "이번 주 가장 저렴한 대형주 10종목",
-      "snippet": "This week's Acquirer’s Multiple® Large-Cap rankings are largely unchanged in composition, with nine of last week’s ten cheapest companies still in the…",
-      "snippet_ko": "이번 주 ‘Acquirer’s Multiple®’ 대형주 순위는 구성 면에서 큰 변동이 없었으며, 지난주 가장 저평가된 10개 기업 중 9곳이 여전히…",
-      "symbol": "",
-      "sentiment_score": 0.5719,
-      "source": "acquirersmultiple.com",
-      "url": "https://acquirersmultiple.com/2026/12/the-10-cheapest-large-cap-stocks-this-week-3/",
-      "cross_verified": true,
-      "published_at": "2026-12-20T20:32:31.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Global Markets Update: Saudi Debt Strategy, Geopolitical Tensions, and AI Cyber Risks",
+      "title_ko": "글로벌 시장 동향: 사우디의 부채 전략, 지정학적 긴장, 그리고 AI 관련 사이버 위험",
+      "snippet": "Saudi Finance Minister Mohammed Al-Jadaan has officially approved the 2027 annual borrowing plan, estimating total financing needs at 253 billion riyals",
+      "snippet_ko": "사우디의 모하메드 알-자단 재무장관은 2027년 연간 차입 계획을 공식 승인했으며, 총 자금 조달 필요액을 2,530억 리얄로 추산했다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.0516,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-update-saudi-debt-strategy-geopolitical-tensions-and-ai-cyber-risks/77091/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T14:08:19.000000Z"
+    },
+    {
+      "title": "Broadcom Inc. (AVGO) is a Top-Ranked Momentum Stock: Should You Buy?",
+      "title_ko": "브로드컴(Broadcom Inc., AVGO)은 모멘텀 주식 중 상위권에 속합니다: 매수해야 할까요?",
+      "snippet": "Whether you're a value, growth, or momentum investor, finding strong stocks becomes easier with the Zacks Style Scores, a top feature of the Zacks Premium research service.",
+      "snippet_ko": "가치 투자자, 성장 투자자, 모멘텀 투자자 중 누구이든, Zacks 프리미엄 리서치 서비스의 핵심 기능인 ‘Zacks 스타일 스코어’를 활용하면 유망한 주식을 더 쉽게 찾을 수 있습니다.",
+      "symbol": "AVGO",
+      "sentiment_score": 0.0,
+      "source": "zacks.com",
+      "url": "https://www.zacks.com/stock/news/3053890/broadcom-inc-avgo-is-a-top-ranked-momentum-stock-should-you-buy?cid=CS-ZC-FT-fundamental_analysis|zacks_education_momentum_score-3053890",
+      "cross_verified": true,
+      "published_at": "2027-01-01T13:50:03.000000Z"
+    },
+    {
+      "title": "AMD Stock $466: Up 118% in 2026 but 28% Below Its Record",
+      "title_ko": "AMD 주가 466달러: 2026년에 118% 상승했으나 사상 최고가보다 28% 낮음",
+      "snippet": "AMD closed 2026 at $466.37, up 117.8% on the year but 28.2% below its October record and the $500 low target. Bear $407.45, bull $512.84.",
+      "snippet_ko": "AMD는 2026년 종가를 466.37달러로 마감했는데, 이는 전년 대비 117.8% 상승한 수치이지만 10월 기록한 최고치와 500달러라는 최저 목표치보다는 28.2% 낮은 수준이다. 약세 전망가는 407.45달러, 강세 전망가는 512.84달러다.",
+      "symbol": "AVGO",
+      "sentiment_score": -0.3441,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/amd-stock-466-friday-up-118-percent-2026-bull-513-bear-407/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T13:20:01.000000Z"
+    },
+    {
+      "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price",
+      "title_ko": "스페이스X 주가 152달러: 2026년 말, 기업공개(IPO) 가격인 135달러보다 13% 높은 수준에서 마감",
+      "snippet": "SpaceX closed 2026 at $152.34, up 12.8% from its $135 IPO price and 10.5% in December, but 27.9% below its June record. Bear $128.20, bull $159.90.",
+      "snippet_ko": "스페이스X는 2026년을 주당 152.34달러로 마감했는데, 이는 기업공개(IPO) 가격인 135달러보다 12.8% 상승한 수치이며 12월 대비 10.5% 오른 것이지만, 6월 기록한 최고가보다는 27.9% 낮은 수준이다. 약세 전망 가격 128.20달러, 강세 전망 가격 159.90달러.",
+      "symbol": "NVDA",
+      "sentiment_score": 0.8402,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/spacex-spcx-stock-152-friday-13-percent-above-ipo-bull-160-bear-128/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T13:32:51.000000Z"
+    },
     {
       "title": "Nasdaq Composite 2026: Why the Gain Was Only 5.4%",
       "title_ko": "나스닥 종합지수 2026: 상승률이 5.4%에 그친 이유",
@@ -2355,54 +2403,6 @@
       "url": "https://www.gurufocus.com/news/9270692/aapl-retakes-top-market-cap-as-investors-favor-stability",
       "cross_verified": true,
       "published_at": "2026-12-24T15:30:34.000000Z"
-    },
-    {
-      "title": "INTC: Intel CEO Lip-Bu Tan Launches Salience Capital Fund",
-      "title_ko": "INTC: 인텔 CEO 립부 탄, 살리언스 캐피털 펀드 출범",
-      "snippet": "Intel (NASDAQ: INTC) CEO Lip-Bu Tan drew attention for launching a new venture capital firm, Salience Capital, alongside his son Andrew…",
-      "snippet_ko": "인텔(나스닥: INTC)의 립부 탄(Lip-Bu Tan) 최고경영자(CEO)가 아들 앤드류와 함께 새로운 벤처 캐피털 회사인 ‘살리언스 캐피털(Salience Capital)’을 설립해 주목을 받았다…",
-      "symbol": "NVDA",
-      "sentiment_score": 0.2288,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9270689/intc-intel-ceo-lipbu-tan-launches-salience-capital-fund",
-      "cross_verified": true,
-      "published_at": "2026-12-24T15:11:47.000000Z"
-    },
-    {
-      "title": "Santa Claus Rally Ignites: Markets Climb on Christmas Eve Amid Crypto Surge",
-      "title_ko": "‘산타 랠리’ 본격화: 암호화폐 급등 속에 크리스마스 이브 증시 상승",
-      "snippet": "U.S. equity markets opened with a festive spirit this Thursday, December 24th, 2024, as investors embraced a traditional \"Santa Claus Rally\" during",
-      "snippet_ko": "2024년 12월 24일 목요일, 미국 주식 시장은 투자자들이 전통적인 ‘산타클로스 랠리’에 힘입어 축제 분위기 속에서 개장했으며,",
-      "symbol": "AAPL",
-      "sentiment_score": 0.598,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/santa-claus-rally-ignites-markets-climb-on-christmas-eve-amid-crypto-surge/76767/",
-      "cross_verified": true,
-      "published_at": "2026-12-24T15:07:16.000000Z"
-    },
-    {
-      "title": "Asian shares rise on US-China trade truce extension, rally by US stocks",
-      "title_ko": "미중 무역 휴전 기간 연장과 미국 증시의 강세에 힘입어 아시아 증시가 상승했다",
-      "snippet": "Technology stocks lead gains in Japan, South Korea and Taiwan, while US stock futures advance after Beijing confirms the extension of the trade agreement until July 10",
-      "snippet_ko": "일본, 한국, 대만에서는 기술주들이 상승세를 주도한 반면, 중국 정부가 무역 협정 기한을 7월 10일까지 연장한다고 확인함에 따라 미국 주식 선물도 상승세를 보였다.",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6236,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/markets/news/asian-shares-rise-on-us-china-trade-truce-extension-rally-by-us-stocks-126122400314_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-24T07:13:22.000000Z"
-    },
-    {
-      "title": "Rare-Earth stocks retreat after US-China trade truce extension",
-      "title_ko": "미·중 무역 휴전 기간 연장 소식에 희토류 관련주가 하락세를 보였다",
-      "snippet": "Under the terms, USA will maintain a freeze on high tariffs and China will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products",
-      "snippet_ko": "이 합의에 따라 미국은 높은 관세 동결을 유지하고, 중국은 희토류 광물에 대한 수출 통제를 유보하는 한편 미국 농산물 구매를 확대할 방침이다.",
-      "symbol": "MP",
-      "sentiment_score": -0.1266,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-24T03:35:47.000000Z"
     }
   ]
 }
