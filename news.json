@@ -1,7 +1,31 @@
 {
-  "updated_at": "2027-01-01T21:13:53.483385+00:00",
+  "updated_at": "2027-01-02T02:31:17.650607+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "H.B. Fuller Company Is Being Underestimated",
+      "title_ko": "H.B. 풀러 컴퍼니는 과소평가되고 있다",
+      "snippet": "The bull case for H.B. Fuller Company: pricing gains supported third-quarter profit growth across all three segments; net leverage is 4.06.",
+      "snippet_ko": "H.B. 풀러 컴퍼니에 대한 낙관적 전망: 가격 인상 효과가 3개 사업 부문 전반에 걸쳐 3분기 이익 성장을 뒷받침했으며, 순레버리지 비율은 4.06이다.",
+      "symbol": "",
+      "sentiment_score": -0.2732,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated",
+      "cross_verified": true,
+      "published_at": "2027-01-01T20:57:59.000000Z"
+    },
+    {
+      "title": "Chicago. PhD Core Exam. Theory of Income, Employment, and Price Level. Winter Quarter, 1970",
+      "title_ko": "시카고. 박사 과정 핵심 시험. 소득, 고용 및 물가 수준 이론. 1970년 겨울 학기",
+      "snippet": "The economics PhD Core examination in the theory of income, employment and price level at the U. of Chicago, Winter Qtr, 1970",
+      "snippet_ko": "1970년 겨울 학기, 시카고 대학교 경제학 박사 과정의 소득·고용·물가 수준 이론 핵심 시험",
+      "symbol": "",
+      "sentiment_score": 0.3818,
+      "source": "irwincollier.com",
+      "url": "https://www.irwincollier.com/chicago-phd-core-exam-theory-of-income-employment-and-price-level-winter-quarter-1970/",
+      "cross_verified": true,
+      "published_at": "2027-01-01T20:17:09.000000Z"
+    },
     {
       "title": "U.S. Markets Closed for New Year’s Day: What to Watch for the First Week of 2027",
       "title_ko": "미국 증시, 새해 첫날 휴장: 2027년 첫 주 주목할 점",
@@ -1177,30 +1201,6 @@
       "url": "https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351",
       "cross_verified": true,
       "published_at": "2026-12-21T13:58:27.000000Z"
-    },
-    {
-      "title": "SPDR SSGA US Large Cap Low Volatility Index ETF declares quarterly distribution of $1.1616",
-      "title_ko": "SPDR SSGA 미국 대형주 저변동성 지수 ETF가 분기 배당금으로 1.1616달러를 지급한다고 발표했습니다.",
-      "snippet": "SPDR SSGA US Large Cap Low Volatility Index ETF (LGLV) - $1.1616. 30-Day SEC Yield of 2.13% as of Dec. 17. Payable Dec 23; for shareholders of record Dec 21; ex-div Dec 21.",
-      "snippet_ko": "SPDR SSGA 미국 대형주 저변동성 지수 ETF (LGLV) - 1.1616달러. 12월 17일 기준 30일 SEC 수익률 2.13%. 12월 23일 지급 예정; 12월 21일 기준 주주 대상; 12월 21일 배당락일.",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4685093-spdr-ssga-us-large-cap-low-volatility-index-etf-declares-quarterly-distribution-of-11616",
-      "cross_verified": true,
-      "published_at": "2026-12-21T13:57:49.000000Z"
-    },
-    {
-      "title": "India’s $68-billion M&A boom fuels bright deals outlook for 2027",
-      "title_ko": "680억 달러 규모의 인도 M&A 붐이 2027년 거래 전망을 밝게 하고 있다",
-      "snippet": "India’s $68B M&A surge signals a strong deals outlook for 2027 across healthcare, tech, infra, and outbound acquisitions.",
-      "snippet_ko": "인도의 680억 달러 규모 M&A 급증은 2027년 의료, 기술, 인프라 분야 및 해외 인수합병 시장에서 거래 전망이 밝음을 시사한다.",
-      "symbol": "",
-      "sentiment_score": 0.61,
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/companies/indias-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027/article71840019.ece",
-      "cross_verified": true,
-      "published_at": "2026-12-21T04:01:54.000000Z"
     }
   ],
   "portfolio_news": [
