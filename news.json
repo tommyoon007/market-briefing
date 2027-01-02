@@ -1,7 +1,43 @@
 {
-  "updated_at": "2027-01-02T11:14:32.099838+00:00",
+  "updated_at": "2027-01-02T18:05:56.403931+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Iran Retaliates with Regional Strikes Following US-Israeli Offensive",
+      "title_ko": "미국-이스라엘의 공세에 이어 이란, 지역 내 공격으로 보복",
+      "snippet": "The Middle East has descended into a state of high-intensity conflict following a wave of retaliatory strikes by Iran’s Islamic Revolutionary Guard Corps",
+      "snippet_ko": "이란 이슬람 혁명수비대의 연이은 보복 공격에 이어 중동은 격렬한 분쟁 상태에 빠져들었다.",
+      "symbol": "",
+      "sentiment_score": 0.296,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/iran-retaliates-with-regional-strikes-following-us-israeli-offensive/77126/",
+      "cross_verified": true,
+      "published_at": "2027-01-02T16:38:18.000000Z"
+    },
+    {
+      "title": "Enbridge's High-Yielding Preferred Shares: Resetting Or Calling - Either Option Is Fine",
+      "title_ko": "엔브리지의 고수익 우선주: 재설정 또는 조기 상환 – 어느 쪽이든 괜찮다",
+      "snippet": "Enbridge's preferred dividends consumed under 3.3% of nine-month pre-dividend DCF. The 2027 payout ratio could decline to approximately 3.1%–3.15%.",
+      "snippet_ko": "엔브리지의 우선주 배당금은 9개월간 배당 전 DCF의 3.3% 미만을 차지했다. 2027년 배당성향은 약 3.1%~3.15%로 하락할 수 있다.",
+      "symbol": "",
+      "sentiment_score": 0.6309,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4980654-enbridges-high-yielding-preferred-shares-resetting-or-calling-either-option-is-fine",
+      "cross_verified": true,
+      "published_at": "2027-01-02T16:35:00.000000Z"
+    },
+    {
+      "title": "Middle East Tensions Escalate as US and Israel Launch Major Strikes on Iran",
+      "title_ko": "미국과 이스라엘이 이란을 상대로 대규모 공습을 감행하면서 중동 긴장이 고조되고 있다",
+      "snippet": "The Middle East has entered a period of extreme volatility following a coordinated military offensive by the United States and Israel against the Islamic",
+      "snippet_ko": "미국과 이스라엘이 이슬람 단체를 상대로 공동 군사 공세를 펼친 이후, 중동은 극심한 불안정기에 접어들었다.",
+      "symbol": "",
+      "sentiment_score": -0.0516,
+      "source": "thestockmarketwatch.com",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/middle-east-tensions-escalate-as-us-and-israel-launch-major-strikes-on-iran/77125/",
+      "cross_verified": true,
+      "published_at": "2027-01-02T16:08:19.000000Z"
+    },
     {
       "title": "Simply Good Foods: Q1 Earnings Preview; Awaiting The Turnaround",
       "title_ko": "Simply Good Foods: 1분기 실적 전망; 실적 반등을 기대하며",
@@ -1165,45 +1201,45 @@
       "url": "https://seekingalpha.com/news/4685559-fmc-shares-fall-as-co-suspends-dividend-to-save-50myear-pulls-fy26-free-cash-flow-guidance",
       "cross_verified": true,
       "published_at": "2026-12-22T05:16:35.000000Z"
-    },
-    {
-      "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
-      "title_ko": "엔비디아 스캔들 여파로 미국 의회, 반도체 수출 규제 강화 법안 통과",
-      "snippet": "The legislation cleared the House Monday by a 331 to 0 vote, a day after winning unanimous Senate approval",
-      "snippet_ko": "이 법안은 상원에서 만장일치로 통과된 지 하루 만인 월요일, 하원에서 331대 0의 표차로 가결되었다.",
-      "symbol": "",
-      "sentiment_score": 0.0439,
-      "source": "business-standard.com",
-      "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
-      "cross_verified": true,
-      "published_at": "2026-12-22T04:35:03.000000Z"
-    },
-    {
-      "title": "Columbia Seligman Global Technology Fund Q3 2026 Commentary",
-      "title_ko": "컬럼비아 셀리그먼 글로벌 테크놀로지 펀드 2026년 3분기 투자 동향 보고서",
-      "snippet": "Columbia Seligman Global Technology Fund returned -0.61% in Q3 2026, trailing its benchmark. Read the full quarterly review and outlook.",
-      "snippet_ko": "컬럼비아 셀리그먼 글로벌 테크놀로지 펀드는 2026년 3분기에 -0.61%의 수익률을 기록하며 벤치마크를 하회했습니다. 분기별 리뷰 및 전망 전문을 읽어보세요.",
-      "symbol": "",
-      "sentiment_score": 0.6222,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979579-columbia-seligman-global-technology-fund-q3-2026-commentary",
-      "cross_verified": true,
-      "published_at": "2026-12-22T04:15:00.000000Z"
-    },
-    {
-      "title": "Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy",
-      "title_ko": "마이크론: 투자자들이 잘못된 이유로 매도하고 있어, 오히려 매수 기회가 더욱 확실해졌다",
-      "snippet": "The bull case for Micron Technology, Inc.: Q1 sales rose 17% sequentially to $63.6 billion, with cloud memory and core data center contributing 80% of the increase.",
-      "snippet_ko": "마이크론 테크놀로지(Micron Technology, Inc.)에 대한 낙관적 전망: 1분기 매출은 전분기 대비 17% 증가한 636억 달러를 기록했으며, 이 중 클라우드 메모리와 핵심 데이터 센터 부문이 증가분의 80%를 차지했다.",
-      "symbol": "",
-      "sentiment_score": 0.6597,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4979521-micron-investors-are-selling-for-the-wrong-reasons-making-it-an-even-stronger-buy",
-      "cross_verified": true,
-      "published_at": "2026-12-21T22:04:02.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Alphabet: Buy The CapEx Fear For 40% Upside",
+      "title_ko": "알파벳: 매수, 설비투자 우려에도 40% 상승 여력",
+      "snippet": "Alphabet is a Strong Buy, as new AI models show it emerging as an AI leader, while higher CapEx could add computing capacity from its own TPUs in 2027.",
+      "snippet_ko": "알파벳은 강력한 매수 추천 종목입니다. 새로운 AI 모델들을 통해 이 회사가 AI 분야의 선두주자로 부상하고 있음을 보여주고 있으며, 설비투자(CapEx) 증가로 인해 2027년에는 자체 TPU를 통한 컴퓨팅 용량이 확대될 전망이기 때문입니다.",
+      "symbol": "GOOGL",
+      "sentiment_score": 0.1905,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981519-alphabet-buy-the-capex-fear-for-40-percent-upside",
+      "cross_verified": true,
+      "published_at": "2027-01-02T12:42:52.000000Z"
+    },
+    {
+      "title": "The S&P 500 Faces a Triple Threat to Start 2027",
+      "title_ko": "S&P 500 지수, 2027년 초 삼중 위협에 직면",
+      "snippet": "The S&P 500 faces a difficult start to 2027 as accelerating Treasury issuance, rising interest rates, a strengthening dollar, and Nvidia’s massive loss in market capitalization threaten equity market performance.",
+      "snippet_ko": "S&P 500 지수는 국채 발행 증가, 금리 상승, 달러 강세, 그리고 엔비디아의 시가총액 급감 등이 주식 시장 실적을 위협함에 따라 2027년을 어려운 출발을 맞이할 전망이다.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.3612,
+      "source": "mottcapitalmanagement.com",
+      "url": "https://mottcapitalmanagement.com/the-sp-500-faces-a-triple-threat-to-start-2027/",
+      "cross_verified": true,
+      "published_at": "2027-01-02T15:13:26.000000Z"
+    },
+    {
+      "title": "Nvidia Stock $134.85: Chip Export Law in Force Before CES",
+      "title_ko": "엔비디아 주가 134.85달러: CES 개최 전 반도체 수출 규제법 발효",
+      "snippet": "Nvidia closed 2026 at $134.85, down 27.7% for the year. The chip export law banning Blackwell sales to China took effect 1 January; CES and a jobs report are ahead. Bull $153, bear $119.",
+      "snippet_ko": "엔비디아는 2026년 종가를 134.85달러로 마감하며, 연간 27.7% 하락했다. 블랙웰 제품의 중국 수출을 금지하는 반도체 수출법이 1월 1일부터 발효되었으며, CES와 고용 보고서가 예정되어 있다. 강세 전망 153달러, 약세 전망 119달러.",
+      "symbol": "NVDA",
+      "sentiment_score": -0.0868,
+      "source": "financefeeds.com",
+      "url": "https://financefeeds.com/nvidia-nvda-stock-134-saturday-week-ahead-export-law-in-force-bull-153-bear-119/",
+      "cross_verified": true,
+      "published_at": "2027-01-02T13:27:38.000000Z"
+    },
     {
       "title": "Meta Platforms: Muse Opportunity Is Exiting, Valuation Less So (Downgrade)",
       "title_ko": "메타 플랫폼스: 뮤즈의 성장 잠재력은 매력적이지만, 기업 가치는 그렇지 않다 (투자의견 하향)",
@@ -2367,42 +2403,6 @@
       "url": "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
       "cross_verified": true,
       "published_at": "2026-12-24T18:49:38.000000Z"
-    },
-    {
-      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-      "title_ko": "크리스마스 이브, 무역 협상 낙관론과 초대형주 상승에 힘입어 미국 증시 상승 마감",
-      "snippet": "US stocks ended higher on Christmas Eve, with the Dow Jones, S&P 500 and Nasdaq posting gains in a shortened trading session. An extension of the US-China trade truce lifted investor sentiment, while gains in megacap stocks supported Wall Street. Investors also monitored AI chip volatility and inflation concerns.",
-      "snippet_ko": "크리스마스 이브에 미국 증시는 상승 마감했으며, 단축된 거래 시간 동안 다우존스, S&P 500, 나스닥 지수가 모두 상승세를 기록했다. 미중 무역 휴전 기간 연장이 투자 심리를 개선시킨 가운데, 초대형주들의 상승세가 월가 증시를 뒷받침했다. 투자자들은 또한 AI 칩 시장의 변동성과 인플레이션 우려를 주시했다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.212,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "cross_verified": true,
-      "published_at": "2026-12-24T18:10:53.000000Z"
-    },
-    {
-      "title": "Markets Rally on US-China Trade Truce as Trump Signals Action on Cuba and Tech Exports",
-      "title_ko": "트럼프 대통령이 쿠바 및 기술 수출에 대한 조치를 시사함에 따라 미·중 무역 휴전 소식에 증시 반등",
-      "snippet": "Global markets reacted positively on Thursday to the announcement that the United States and China have agreed to extend their trade truce for another six",
-      "snippet_ko": "목요일, 미국과 중국이 무역 휴전 기간을 6개월 더 연장하기로 합의했다는 발표에 세계 시장이 긍정적으로 반응했다.",
-      "symbol": "NVDA",
-      "sentiment_score": 0.6022,
-      "source": "thestockmarketwatch.com",
-      "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-on-us-china-trade-truce-as-trump-signals-action-on-cuba-and-tech-exports/76780/",
-      "cross_verified": true,
-      "published_at": "2026-12-24T19:08:17.000000Z"
-    },
-    {
-      "title": "Alphabet: Heads I Win, Tails I Win",
-      "title_ko": "알파벳: 앞면이 나오든 뒷면이 나오든 내가 이긴다",
-      "snippet": "The bull case for Alphabet Inc.: Google Cloud could overtake Search in revenue by 2028 and account for nearly 78% of Alphabet's operating income growth.",
-      "snippet_ko": "알파벳(Alphabet Inc.)에 대한 낙관론: 구글 클라우드(Google Cloud)가 2028년까지 검색(Search) 부문을 매출 규모에서 추월할 수 있으며, 알파벳의 영업이익 증가분의 약 78%를 차지할 것으로 전망된다.",
-      "symbol": "GOOGL",
-      "sentiment_score": 0.6461,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/article/4980210-alphabet-heads-i-win-tails-i-win",
-      "cross_verified": true,
-      "published_at": "2026-12-24T15:33:05.000000Z"
     }
   ]
 }
