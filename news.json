@@ -1,7 +1,43 @@
 {
-  "updated_at": "2027-01-02T02:31:17.650607+00:00",
+  "updated_at": "2027-01-02T11:14:32.099838+00:00",
   "status": "ok",
   "market_news": [
+    {
+      "title": "Simply Good Foods: Q1 Earnings Preview; Awaiting The Turnaround",
+      "title_ko": "Simply Good Foods: 1분기 실적 전망; 실적 반등을 기대하며",
+      "snippet": "The Simply Good Foods Company remains a hold, and a $12.50 price target implies roughly 4% downside, with FY27 a reset year.",
+      "snippet_ko": "심플리 굿 푸드(Simply Good Foods)는 여전히 ‘보유’ 추천을 유지하며, 목표주가 12.50달러는 약 4%의 하락 여지를 시사하고, 2027 회계연도는 재도약의 해가 될 것으로 보인다.",
+      "symbol": "",
+      "sentiment_score": 0.1531,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981496-simply-good-foods-q1-earnings-preview-awaiting-the-turnaround",
+      "cross_verified": true,
+      "published_at": "2027-01-02T10:15:32.000000Z"
+    },
+    {
+      "title": "ORIC Pharmaceuticals: Still In The 'Potential' Stage",
+      "title_ko": "오릭 제약: 여전히 ‘잠재력’ 단계에 머물러 있다",
+      "snippet": "ORIC Pharmaceuticals' rinzimetostat matched Pfizer's 84% five-month progression-free survival in early studies, but Pfizer has a Phase 3 head start.",
+      "snippet_ko": "오릭 파마슈티컬스(ORIC Pharmaceuticals)의 린지메토스타트는 초기 연구에서 화이자의 5개월 무진행 생존율 84%와 비슷한 결과를 보였으나, 화이자는 3상 임상시험에서 한발 앞서 있다.",
+      "symbol": "",
+      "sentiment_score": -0.418,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981494-oric-pharmaceuticals-still-in-potential-stage",
+      "cross_verified": true,
+      "published_at": "2027-01-02T10:04:25.000000Z"
+    },
+    {
+      "title": "Clipper Realty: This 12% REIT Remains A Sell",
+      "title_ko": "클리퍼 리얼티: 이 12% 수익률의 REIT는 여전히 매도 대상이다",
+      "snippet": "Clipper Realty is rated a Sell, as its 12.9% dividend yield is unsupported, and the May 2027 loan reset could add roughly $22.6 million in annual interest.",
+      "snippet_ko": "클리퍼 리얼티는 12.9%의 배당 수익률이 근거가 부족하고, 2027년 5월 대출 금리 재조정으로 인해 연간 이자 부담이 약 2,260만 달러 증가할 수 있어 ‘매도’ 등급을 받았다.",
+      "symbol": "",
+      "sentiment_score": 0.1366,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981492-clipper-realty-this-12-percent-reit-remains-a-sell",
+      "cross_verified": true,
+      "published_at": "2027-01-02T09:51:19.000000Z"
+    },
     {
       "title": "H.B. Fuller Company Is Being Underestimated",
       "title_ko": "H.B. 풀러 컴퍼니는 과소평가되고 있다",
@@ -1165,45 +1201,21 @@
       "url": "https://seekingalpha.com/article/4979521-micron-investors-are-selling-for-the-wrong-reasons-making-it-an-even-stronger-buy",
       "cross_verified": true,
       "published_at": "2026-12-21T22:04:02.000000Z"
-    },
-    {
-      "title": "QQQ Announces $1.1812 Per Share Distribution",
-      "title_ko": "QQQ, 주당 1.1812달러 배당금 지급 발표",
-      "snippet": "Invesco QQQ Trust (QQQ) announced a distribution of $1.1812 per share, with shareholders of record on December 21 set to receive the…",
-      "snippet_ko": "인베스코 QQQ 트러스트(QQQ)는 주당 1.1812달러의 배당금을 지급한다고 발표했으며, 12월 21일 기준 주주들은…",
-      "symbol": "",
-      "sentiment_score": 0.7184,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9266361/qqq-announces-11812-per-share-distribution",
-      "cross_verified": true,
-      "published_at": "2026-12-21T21:55:59.000000Z"
-    },
-    {
-      "title": "SEC Charges Broker/Dealer, RIA in $68M ETF Fraud",
-      "title_ko": "SEC, 6,800만 달러 규모의 ETF 사기 사건과 관련해 증권사 및 등록 투자자문사(RIA)를 기소",
-      "snippet": "The SEC has charged B/D Broad Street with charging inflated and unnecessary costs to ETF investors and then sending kickbacks to conspirator SRN Advisors.",
-      "snippet_ko": "미국 증권거래위원회(SEC)는 증권사 브로드 스트리트(Broad Street)가 ETF 투자자들에게 부풀려진 불필요한 비용을 청구한 뒤, 공모 관계자인 SRN 어드바이저스(SRN Advisors)에 리베이트를 제공한 혐의로 기소했다.",
-      "symbol": "",
-      "sentiment_score": -0.3342,
-      "source": "wealthmanagement.com",
-      "url": "https://www.wealthmanagement.com/regulation-compliance/sec-charges-new-jersey-broker-dealer-including-ceo-and-head-trader-in-68m-etf-fraud-scheme",
-      "cross_verified": true,
-      "published_at": "2026-12-21T21:54:41.000000Z"
-    },
-    {
-      "title": "SPDR S&P 500 ESG ETF declares quarterly distribution of $0.2351",
-      "title_ko": "SPDR S&P 500 ESG ETF, 분기 배당금 0.2351달러를 발표",
-      "snippet": "SPDR S&P 500 ESG ETF (EFIV) sets a $0.2351 dividend; its 1.18% 30-day SEC yield is as of Dec. 17, payable Dec. 23 to Dec.",
-      "snippet_ko": "SPDR S&P 500 ESG ETF(EFIV)는 배당금을 0.2351달러로 확정했으며, 12월 17일 기준 30일 SEC 수익률은 1.18%이며, 배당금은 12월 23일부터 12월",
-      "symbol": "",
-      "sentiment_score": 0.0,
-      "source": "seekingalpha.com",
-      "url": "https://seekingalpha.com/news/4685094-spdr-sp-500-esg-etf-declares-quarterly-distribution-of-02351",
-      "cross_verified": true,
-      "published_at": "2026-12-21T13:58:27.000000Z"
     }
   ],
   "portfolio_news": [
+    {
+      "title": "Meta Platforms: Muse Opportunity Is Exiting, Valuation Less So (Downgrade)",
+      "title_ko": "메타 플랫폼스: 뮤즈의 성장 잠재력은 매력적이지만, 기업 가치는 그렇지 않다 (투자의견 하향)",
+      "snippet": "Meta Platforms' Q3 revenue rose 26.1%, while operating income fell 36.7%. My intrinsic value estimate is $736.14.",
+      "snippet_ko": "메타 플랫폼스의 3분기 매출은 26.1% 증가한 반면, 영업이익은 36.7% 감소했다. 내가 추산한 내재 가치는 736.14달러다.",
+      "symbol": "META",
+      "sentiment_score": 0.7992,
+      "source": "seekingalpha.com",
+      "url": "https://seekingalpha.com/article/4981462-meta-platforms-muse-opportunity-is-exiting-valuation-less-so",
+      "cross_verified": true,
+      "published_at": "2027-01-02T03:56:00.000000Z"
+    },
     {
       "title": "Global Markets Update: Saudi Debt Strategy, Geopolitical Tensions, and AI Cyber Risks",
       "title_ko": "글로벌 시장 동향: 사우디의 부채 전략, 지정학적 긴장, 그리고 AI 관련 사이버 위험",
@@ -2391,18 +2403,6 @@
       "url": "https://seekingalpha.com/article/4980210-alphabet-heads-i-win-tails-i-win",
       "cross_verified": true,
       "published_at": "2026-12-24T15:33:05.000000Z"
-    },
-    {
-      "title": "AAPL Retakes Top Market Cap as Investors Favor Stability",
-      "title_ko": "투자자들이 안정성을 선호함에 따라 AAPL이 시가총액 1위 자리를 되찾았다",
-      "snippet": "Apple (NASDAQ: AAPL) reclaimed the title of the world's most valuable company, according to Wolf Financial data cited in a recent report…",
-      "snippet_ko": "최근 보고서에 인용된 울프 파이낸셜(Wolf Financial)의 자료에 따르면, 애플(나스닥: AAPL)이 세계에서 가장 가치 있는 기업이라는 타이틀을 되찾았다…",
-      "symbol": "AAPL",
-      "sentiment_score": 0.6923,
-      "source": "gurufocus.com",
-      "url": "https://www.gurufocus.com/news/9270692/aapl-retakes-top-market-cap-as-investors-favor-stability",
-      "cross_verified": true,
-      "published_at": "2026-12-24T15:30:34.000000Z"
     }
   ]
 }
